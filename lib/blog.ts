@@ -1718,6 +1718,63 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "h1b-wage-level-salary-2027",
+    title: "H-1B Wage Level Salary 2027: What Each Level Pays in Real FY 2026 Filings — and the February 9 Shift",
+    excerpt:
+      "Data study of 472,223 certified FY 2026 H-1B LCAs with a reported wage level: 58.9% sit at Level I-II, median offers run $86,154 (Level I) to $169,100 (Level IV), and Software Developer is 65.7% Level II. What the February 9, 2027 prevailing-wage floors would change if they take effect as scheduled — and the drop-a-level number nobody can honestly compute yet.",
+    datePublished: "2026-12-19T00:00:00+00:00",
+    dateModified: "2026-12-19T00:00:00+00:00",
+    readingMinutes: 11,
+    tags: ["Prevailing Wage", "H-1B Salaries", "H-1B Lottery", "H-1B Odds"],
+    faqs: [
+      {
+        question: "What is an H-1B wage level?",
+        answer:
+          "It is the Department of Labor classification of where a job's offered wage falls in the OEWS wage distribution for that occupation and worksite area: Level I entry (about the 17th percentile today), Level II qualified (34th), Level III experienced (50th), and Level IV fully competent (67th). If the DOL final rule takes effect as scheduled on February 9, 2027, the levels move to the 34th, about the 52nd, about the 70th, and the 88th percentiles.",
+      },
+      {
+        question: "What salary is Level II for H-1B in 2027?",
+        answer:
+          "There is no single national number: the level depends on the SOC code, worksite area, duties, and offered wage. In certified FY 2026 filings with a reported level, the median Level II offer was $112,500 overall, $126,901 for Software Engineer title-group filings and $112,923 for Software Developer. Those are market medians, not prevailing wages — check your occupation and area in the DOL wage search.",
+      },
+      {
+        question: "How does wage level affect H-1B lottery odds?",
+        answer:
+          "Under the DHS wage-weighted selection rule (90 FR 60864, effective February 27, 2026), each registration is entered once at Level I, twice at Level II, three times at Level III, and four times at Level IV. DHS modeled selection chances of 15.29%, 30.58%, 45.87%, and 61.16% respectively, against 29.59% under the old random draw. These are modeled estimates, not observed FY 2028 odds.",
+      },
+      {
+        question: "What share of H-1B filings are wage level 1?",
+        answer:
+          "In FY 2026, 89,233 of 472,223 certified H-1B LCAs with a reported wage level were Level I — 18.9%. Level II was 40.0%, Level III 20.2%, and Level IV 20.9%. Filings without a reported level (10.6% of certified cases) are excluded from these shares.",
+      },
+      {
+        question: "Will my salary drop a wage level on February 9, 2027?",
+        answer:
+          "If the DOL rule takes effect as scheduled, the percentile behind each level rises 17-21 points, so an unchanged salary in the same occupation and area would generally classify lower than it does today — new Level I is priced at today's Level II percentile. The exact share of offers that would drop cannot be computed from LCA data alone, because reclassification needs the full OEWS distribution for each SOC code and area. A court could also pause the rule, as happened to the 2020 attempt.",
+      },
+      {
+        question: "When is FY 2028 H-1B registration?",
+        answer:
+          "USCIS had not announced FY 2028 registration dates as of December 19, 2026. Registration is expected in March 2027 based on prior seasons, and USCIS must announce the period at least 30 days before it opens and keep it open at least 14 days. Any specific March date circulating online is an expectation, not an announcement.",
+      },
+      {
+        question: "Which job titles are most exposed to the wage-level shift?",
+        answer:
+          "Titles concentrated at Level II. Software Developer filings were 65.7% Level II in certified FY 2026 LCAs with a reported level, with a Level II median offer of $112,923 and only 4.6% at Level IV. Data Engineer was 49.0% Level II. Software Engineer was more spread out, with 21.6% at Level IV.",
+      },
+      {
+        question: "Does the February 2027 rule change existing H-1B approvals?",
+        answer:
+          "No. The final rule applies prospectively to prevailing wage requests and LCAs submitted on or after February 9, 2027. Approved LCAs and petitions are not reopened. New filings after that date — including cap petitions after FY 2028 selection, extensions, amendments, and transfers — would use the new levels if the rule is in effect.",
+      },
+      {
+        question: "How can I check my own wage level?",
+        answer:
+          "Your level is stated on the LCA, and the DOL wage search shows prevailing wages by occupation and area. Our wage level checker estimates your level and the salary distance to the next level from FY 2026 title medians, using today's percentile structure — treat it as a current-rules estimate until the February 9, 2027 question is settled.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
