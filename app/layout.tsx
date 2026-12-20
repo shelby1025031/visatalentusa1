@@ -3,6 +3,7 @@ import Script from "next/script";
 import Link from "next/link";
 import Header from "./Header";
 import RouteProgress from "./RouteProgress";
+import EmailCapture from "@/components/EmailCapture";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -158,6 +159,11 @@ function Footer() {
               Built from the U.S. Department of Labor&apos;s public Labor
               Condition Application (LCA) disclosure data, FY2024–FY2026 (full-year FY2026).
             </p>
+            <p className="mt-2 text-sm">
+              <Link href="/h1b-statistics" className="font-medium text-blue-700 hover:underline">
+                H-1B Statistics FY2026 →
+              </Link>
+            </p>
           </div>
         </div>
         <div className="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-4 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">
@@ -220,6 +226,7 @@ export default function RootLayout({
         <RouteProgress />
         <Header />
         <main className="flex-1">{children}</main>
+        <EmailCapture />
         <Footer />
       </body>
     </html>

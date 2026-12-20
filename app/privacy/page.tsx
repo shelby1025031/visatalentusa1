@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
       <h1 className="text-3xl font-bold text-slate-900">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-slate-500">Last updated: October 2026</p>
+      <p className="mt-2 text-sm text-slate-500">Last updated: December 2026</p>
       <div className="mt-6 space-y-4 leading-relaxed text-slate-700">
         <p>
           VisaTalentUSA is a public data reference site. We collect as little
@@ -29,8 +29,15 @@ export default function PrivacyPage() {
           message only as long as needed to respond.
         </p>
         <p>
-          <strong>Accounts:</strong> we offer no accounts, logins, or
-          newsletters, so we store no user profiles.
+          <strong>Accounts:</strong> we offer no accounts or logins, so we
+          store no user profiles.
+        </p>
+        <p>
+          <strong>Newsletter:</strong> if you join the H-1B Data Brief, we
+          store only the name and email address you give us, solely to send
+          the newsletter (about one email a month). We never sell it. Every
+          email includes an unsubscribe link, and you can ask us to delete
+          your details at any time via the contact address below.
         </p>
         <h2 className="pt-2 text-xl font-bold text-slate-900">Cookies</h2>
         <p>

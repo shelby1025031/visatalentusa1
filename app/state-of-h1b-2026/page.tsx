@@ -6,6 +6,17 @@ export const metadata: Metadata = {
   description:
     "A data report on 539,670 full-year FY2026 H-1B Labor Condition Applications from real U.S. Department of Labor disclosure data: the consulting pullback, flat Big Tech, rising median pay, and what happened next.",
   alternates: { canonical: "https://visatalentusa.com/state-of-h1b-2026" },
+  openGraph: {
+    title: "State of H-1B 2026: Filings Fell 5.7%, Pay Rose, and Consulting Pulled Back",
+    description:
+      "A data report on 539,670 full-year FY2026 H-1B Labor Condition Applications from real U.S. Department of Labor disclosure data.",
+    url: "https://visatalentusa.com/state-of-h1b-2026",
+    type: "article",
+    publishedTime: "2026-10-28",
+    modifiedTime: "2026-12-15",
+    siteName: "VisaTalentUSA",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 const jsonLd = {
@@ -25,6 +36,8 @@ const jsonLd = {
     name: "VisaTalentUSA",
     url: "https://visatalentusa.com",
   },
+  image: "https://visatalentusa.com/state-of-h1b-2026/opengraph-image",
+  mainEntityOfPage: "https://visatalentusa.com/state-of-h1b-2026",
 };
 
 function Stat({ value, label }: { value: string; label: string }) {

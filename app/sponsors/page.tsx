@@ -51,7 +51,7 @@ export default async function SponsorsPage() {
   const faqs = [
     {
       q: "Which companies sponsor the most H-1B visas?",
-      a: `In FY2026, Amazon led with nearly 20,000 H-1B filings, followed by Google, Meta, Microsoft, and other major technology employers. This page ranks the top ${count} sponsors by certified Labor Condition Application filings from U.S. Department of Labor disclosure data.`,
+      a: `In FY2026, Amazon led with 25,214 H-1B LCA filings (grouped-employer total), followed by Google, Meta, Microsoft, and other major technology employers. This page ranks the top ${count} sponsors by certified Labor Condition Application filings from U.S. Department of Labor disclosure data.`,
     },
     {
       q: "How do I find companies that sponsor H-1B visas?",
@@ -115,6 +115,18 @@ export default async function SponsorsPage() {
           name: s.name,
           url: `https://visatalentusa.com/sponsors/${s.slug}`,
         })),
+      },
+      {
+        "@type": "Dataset",
+        name: "VisaTalentUSA H-1B Sponsor Database — FY2026",
+        description:
+          "Grouped-employer H-1B sponsor profiles built from U.S. Department of Labor LCA disclosure data, full-year FY2026 (539,670 H-1B filings; national median offered wage $126,447). LCA filings are not USCIS petition approvals.",
+        url: "https://visatalentusa.com/sponsors",
+        creator: { "@type": "Organization", name: "VisaTalentUSA", url: "https://visatalentusa.com/" },
+        isBasedOn: "U.S. Department of Labor Labor Condition Application disclosure data, FY2024-FY2026",
+        temporalCoverage: "2023-10-01/2026-09-30",
+        spatialCoverage: "United States",
+        variableMeasured: ["H-1B LCA filings by employer", "LCA certification rate", "Median offered wage"],
       },
       {
         "@type": "FAQPage",

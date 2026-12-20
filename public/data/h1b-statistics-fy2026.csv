@@ -1,0 +1,171 @@
+section,category,metric,value,denominator,definition
+summary,FY2026,h1b_lca_filings,539670,all programs in FY2026 LCA file,visa_class = H-1B
+summary,FY2026,certified_or_certified_withdrawn,528265,539670,"case_status in (Certified, Certified - Withdrawn)"
+summary,FY2026,lca_certification_rate_pct,97.9,539670,"certified set / H-1B filings; DOL LCA stage only, not USCIS petition approval"
+summary,FY2026,median_offered_wage_all_filings_usd,126447,539657,"median annualised offered wage, all H-1B filings"
+summary,FY2026,median_offered_wage_certified_set_usd,126818,528257,"median annualised offered wage, certified set"
+summary,FY2026,offered_wage_p10_certified_set_usd,77189,528265,"annualised offered wage percentile, certified set"
+summary,FY2026,offered_wage_p25_certified_set_usd,96900,528265,"annualised offered wage percentile, certified set"
+summary,FY2026,offered_wage_p75_certified_set_usd,165131,528265,"annualised offered wage percentile, certified set"
+summary,FY2026,offered_wage_p90_certified_set_usd,210000,528265,"annualised offered wage percentile, certified set"
+summary,FY2026,employer_groups_certified_set,59190,528265,distinct grouped employer families with a certified-set filing
+wage_level,Level I,filings,89233,472223,certified set with a wage level
+wage_level,Level I,share_pct,18.9,472223,share of wage-level set
+wage_level,Level I,median_offered_wage_usd,86154,89233,median annualised offered wage
+wage_level,Level I,median_prevailing_wage_usd,73174,89233,median annualised prevailing wage
+wage_level,Level I,median_offered_to_prevailing_ratio,1.1175,89233,median filing-by-filing offered/prevailing ratio
+wage_level,Level II,filings,189089,472223,certified set with a wage level
+wage_level,Level II,share_pct,40.0,472223,share of wage-level set
+wage_level,Level II,median_offered_wage_usd,112500,189089,median annualised offered wage
+wage_level,Level II,median_prevailing_wage_usd,101837,189089,median annualised prevailing wage
+wage_level,Level II,median_offered_to_prevailing_ratio,1.0243,189089,median filing-by-filing offered/prevailing ratio
+wage_level,Level III,filings,95433,472223,certified set with a wage level
+wage_level,Level III,share_pct,20.2,472223,share of wage-level set
+wage_level,Level III,median_offered_wage_usd,135465,95433,median annualised offered wage
+wage_level,Level III,median_prevailing_wage_usd,125008,95433,median annualised prevailing wage
+wage_level,Level III,median_offered_to_prevailing_ratio,1.0373,95433,median filing-by-filing offered/prevailing ratio
+wage_level,Level IV,filings,98468,472223,certified set with a wage level
+wage_level,Level IV,share_pct,20.9,472223,share of wage-level set
+wage_level,Level IV,median_offered_wage_usd,169100,98468,median annualised offered wage
+wage_level,Level IV,median_prevailing_wage_usd,151840,98468,median annualised prevailing wage
+wage_level,Level IV,median_offered_to_prevailing_ratio,1.069,98468,median filing-by-filing offered/prevailing ratio
+top_employers_all_filings,Amazon,filings,25214,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Amazon,median_offered_wage_usd,162600,25214,"median annualised offered wage, all filings"
+top_employers_all_filings,Google,filings,8979,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Google,median_offered_wage_usd,197000,8979,"median annualised offered wage, all filings"
+top_employers_all_filings,Apple,filings,7362,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Apple,median_offered_wage_usd,175892,7362,"median annualised offered wage, all filings"
+top_employers_all_filings,Cognizant,filings,7076,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Cognizant,median_offered_wage_usd,113630,7076,"median annualised offered wage, all filings"
+top_employers_all_filings,EY (Ernst & Young),filings,6661,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,EY (Ernst & Young),median_offered_wage_usd,160121,6661,"median annualised offered wage, all filings"
+top_employers_all_filings,Microsoft,filings,6067,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Microsoft,median_offered_wage_usd,177350,6067,"median annualised offered wage, all filings"
+top_employers_all_filings,Meta (Facebook),filings,5999,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Meta (Facebook),median_offered_wage_usd,214032,5999,"median annualised offered wage, all filings"
+top_employers_all_filings,Deloitte,filings,5807,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Deloitte,median_offered_wage_usd,133973,5807,"median annualised offered wage, all filings"
+top_employers_all_filings,Infosys,filings,5515,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Infosys,median_offered_wage_usd,92581,5515,"median annualised offered wage, all filings"
+top_employers_all_filings,Tata Consultancy Services (TCS),filings,4041,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Tata Consultancy Services (TCS),median_offered_wage_usd,93538,4041,"median annualised offered wage, all filings"
+top_employers_all_filings,Tesla,filings,3507,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Tesla,median_offered_wage_usd,151240,3507,"median annualised offered wage, all filings"
+top_employers_all_filings,JPMorgan Chase,filings,3274,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,JPMorgan Chase,median_offered_wage_usd,162000,3274,"median annualised offered wage, all filings"
+top_employers_all_filings,NVIDIA,filings,3091,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,NVIDIA,median_offered_wage_usd,187937,3091,"median annualised offered wage, all filings"
+top_employers_all_filings,Walmart,filings,2887,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Walmart,median_offered_wage_usd,148949,2887,"median annualised offered wage, all filings"
+top_employers_all_filings,Fidelity Investments,filings,2671,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Fidelity Investments,median_offered_wage_usd,129022,2671,"median annualised offered wage, all filings"
+top_employers_all_filings,COMPUNNEL SOFTWARE GROUP,filings,2565,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,COMPUNNEL SOFTWARE GROUP,median_offered_wage_usd,113000,2565,"median annualised offered wage, all filings"
+top_employers_all_filings,Goldman Sachs,filings,2306,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Goldman Sachs,median_offered_wage_usd,135000,2306,"median annualised offered wage, all filings"
+top_employers_all_filings,Wipro,filings,2276,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Wipro,median_offered_wage_usd,109824,2276,"median annualised offered wage, all filings"
+top_employers_all_filings,Capgemini,filings,2159,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Capgemini,median_offered_wage_usd,131788,2159,"median annualised offered wage, all filings"
+top_employers_all_filings,Salesforce,filings,2105,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Salesforce,median_offered_wage_usd,202417,2105,"median annualised offered wage, all filings"
+top_employers_all_filings,Accenture,filings,2079,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Accenture,median_offered_wage_usd,146400,2079,"median annualised offered wage, all filings"
+top_employers_all_filings,Intel,filings,2012,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Intel,median_offered_wage_usd,135907,2012,"median annualised offered wage, all filings"
+top_employers_all_filings,GRANDISON MANAGEMENT,filings,1988,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,GRANDISON MANAGEMENT,median_offered_wage_usd,73715,1988,"median annualised offered wage, all filings"
+top_employers_all_filings,HCL Technologies,filings,1871,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,HCL Technologies,median_offered_wage_usd,119537,1871,"median annualised offered wage, all filings"
+top_employers_all_filings,Capital One,filings,1742,539670,"grouped employer family, all H-1B filings"
+top_employers_all_filings,Capital One,median_offered_wage_usd,137612,1742,"median annualised offered wage, all filings"
+top_states_certified_set,CA,filings,103214,528265,certified set
+top_states_certified_set,CA,share_pct,19.5,528265,share of certified set
+top_states_certified_set,CA,median_offered_wage_usd,167369,103214,"median annualised offered wage, certified set"
+top_states_certified_set,TX,filings,78769,528265,certified set
+top_states_certified_set,TX,share_pct,14.9,528265,share of certified set
+top_states_certified_set,TX,median_offered_wage_usd,115752,78769,"median annualised offered wage, certified set"
+top_states_certified_set,NY,filings,44456,528265,certified set
+top_states_certified_set,NY,share_pct,8.4,528265,share of certified set
+top_states_certified_set,NY,median_offered_wage_usd,140100,44456,"median annualised offered wage, certified set"
+top_states_certified_set,WA,filings,34737,528265,certified set
+top_states_certified_set,WA,share_pct,6.6,528265,share of certified set
+top_states_certified_set,WA,median_offered_wage_usd,163378,34737,"median annualised offered wage, certified set"
+top_states_certified_set,NJ,filings,23966,528265,certified set
+top_states_certified_set,NJ,share_pct,4.5,528265,share of certified set
+top_states_certified_set,NJ,median_offered_wage_usd,126818,23966,"median annualised offered wage, certified set"
+top_states_certified_set,IL,filings,21718,528265,certified set
+top_states_certified_set,IL,share_pct,4.1,528265,share of certified set
+top_states_certified_set,IL,median_offered_wage_usd,108675,21718,"median annualised offered wage, certified set"
+top_states_certified_set,NC,filings,20470,528265,certified set
+top_states_certified_set,NC,share_pct,3.9,528265,share of certified set
+top_states_certified_set,NC,median_offered_wage_usd,116908,20470,"median annualised offered wage, certified set"
+top_states_certified_set,GA,filings,19119,528265,certified set
+top_states_certified_set,GA,share_pct,3.6,528265,share of certified set
+top_states_certified_set,GA,median_offered_wage_usd,113382,19119,"median annualised offered wage, certified set"
+top_states_certified_set,MA,filings,18470,528265,certified set
+top_states_certified_set,MA,share_pct,3.5,528265,share of certified set
+top_states_certified_set,MA,median_offered_wage_usd,125653,18470,"median annualised offered wage, certified set"
+top_states_certified_set,FL,filings,16400,528265,certified set
+top_states_certified_set,FL,share_pct,3.1,528265,share of certified set
+top_states_certified_set,FL,median_offered_wage_usd,110600,16400,"median annualised offered wage, certified set"
+top_states_certified_set,PA,filings,13916,528265,certified set
+top_states_certified_set,PA,share_pct,2.6,528265,share of certified set
+top_states_certified_set,PA,median_offered_wage_usd,109845,13916,"median annualised offered wage, certified set"
+top_states_certified_set,MI,filings,13262,528265,certified set
+top_states_certified_set,MI,share_pct,2.5,528265,share of certified set
+top_states_certified_set,MI,median_offered_wage_usd,108950,13262,"median annualised offered wage, certified set"
+top_states_certified_set,VA,filings,12952,528265,certified set
+top_states_certified_set,VA,share_pct,2.5,528265,share of certified set
+top_states_certified_set,VA,median_offered_wage_usd,125000,12952,"median annualised offered wage, certified set"
+top_states_certified_set,OH,filings,10848,528265,certified set
+top_states_certified_set,OH,share_pct,2.1,528265,share of certified set
+top_states_certified_set,OH,median_offered_wage_usd,102000,10848,"median annualised offered wage, certified set"
+top_states_certified_set,AZ,filings,9453,528265,certified set
+top_states_certified_set,AZ,share_pct,1.8,528265,share of certified set
+top_states_certified_set,AZ,median_offered_wage_usd,111500,9453,"median annualised offered wage, certified set"
+top_titles_certified_set,Software Engineer,filings,49812,528265,certified set
+top_titles_certified_set,Software Engineer,share_pct,9.4,528265,share of certified set
+top_titles_certified_set,Software Engineer,median_offered_wage_usd,151000,49812,"median annualised offered wage, certified set"
+top_titles_certified_set,Software Developer,filings,19226,528265,certified set
+top_titles_certified_set,Software Developer,share_pct,3.6,528265,share of certified set
+top_titles_certified_set,Software Developer,median_offered_wage_usd,112923,19226,"median annualised offered wage, certified set"
+top_titles_certified_set,Manager,filings,12061,528265,certified set
+top_titles_certified_set,Manager,share_pct,2.3,528265,share of certified set
+top_titles_certified_set,Manager,median_offered_wage_usd,169770,12061,"median annualised offered wage, certified set"
+top_titles_certified_set,Engineer,filings,9049,528265,certified set
+top_titles_certified_set,Engineer,share_pct,1.7,528265,share of certified set
+top_titles_certified_set,Engineer,median_offered_wage_usd,136282,9049,"median annualised offered wage, certified set"
+top_titles_certified_set,Data Engineer,filings,8799,528265,certified set
+top_titles_certified_set,Data Engineer,share_pct,1.7,528265,share of certified set
+top_titles_certified_set,Data Engineer,median_offered_wage_usd,125400,8799,"median annualised offered wage, certified set"
+top_titles_certified_set,Software Dev Engineer,filings,7584,528265,certified set
+top_titles_certified_set,Software Dev Engineer,share_pct,1.4,528265,share of certified set
+top_titles_certified_set,Software Dev Engineer,median_offered_wage_usd,169900,7584,"median annualised offered wage, certified set"
+top_titles_certified_set,Assistant Professor,filings,7144,528265,certified set
+top_titles_certified_set,Assistant Professor,share_pct,1.4,528265,share of certified set
+top_titles_certified_set,Assistant Professor,median_offered_wage_usd,110500,7144,"median annualised offered wage, certified set"
+top_titles_certified_set,Associate,filings,7141,528265,certified set
+top_titles_certified_set,Associate,share_pct,1.4,528265,share of certified set
+top_titles_certified_set,Associate,median_offered_wage_usd,140000,7141,"median annualised offered wage, certified set"
+top_titles_certified_set,Software Development Engineer,filings,7107,528265,certified set
+top_titles_certified_set,Software Development Engineer,share_pct,1.3,528265,share of certified set
+top_titles_certified_set,Software Development Engineer,median_offered_wage_usd,164035,7107,"median annualised offered wage, certified set"
+top_titles_certified_set,Data Scientist,filings,7041,528265,certified set
+top_titles_certified_set,Data Scientist,share_pct,1.3,528265,share of certified set
+top_titles_certified_set,Data Scientist,median_offered_wage_usd,138000,7041,"median annualised offered wage, certified set"
+top_titles_certified_set,Vice President,filings,5415,528265,certified set
+top_titles_certified_set,Vice President,share_pct,1.0,528265,share of certified set
+top_titles_certified_set,Vice President,median_offered_wage_usd,178110,5415,"median annualised offered wage, certified set"
+top_titles_certified_set,Director,filings,4781,528265,certified set
+top_titles_certified_set,Director,share_pct,0.9,528265,share of certified set
+top_titles_certified_set,Director,median_offered_wage_usd,198390,4781,"median annualised offered wage, certified set"
+top_titles_certified_set,Product Manager,filings,4131,528265,certified set
+top_titles_certified_set,Product Manager,share_pct,0.8,528265,share of certified set
+top_titles_certified_set,Product Manager,median_offered_wage_usd,169100,4131,"median annualised offered wage, certified set"
+top_titles_certified_set,Software Engineering,filings,4055,528265,certified set
+top_titles_certified_set,Software Engineering,share_pct,0.8,528265,share of certified set
+top_titles_certified_set,Software Engineering,median_offered_wage_usd,177000,4055,"median annualised offered wage, certified set"
+top_titles_certified_set,Analyst,filings,3799,528265,certified set
+top_titles_certified_set,Analyst,share_pct,0.7,528265,share of certified set
+top_titles_certified_set,Analyst,median_offered_wage_usd,102003,3799,"median annualised offered wage, certified set"

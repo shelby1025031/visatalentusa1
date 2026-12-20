@@ -6,7 +6,7 @@ import WageLevelChecker from "./WageLevelChecker";
 export const metadata: Metadata = {
   title: "H-1B Wage Level Checker",
   description:
-    "Free H-1B wage level checker: enter your job title and salary to estimate your DOL wage level (I–IV) from 1.5M+ real LCA filing records. See what your level means for wage-weighted lottery odds.",
+    "Free H-1B wage level checker: enter your job title and salary to estimate your DOL wage level (I–IV) from 1.5M+ real LCA filing records — under both the current percentiles and the higher 34th/52nd/70th/88th percentiles DOL set for filings from 9 February 2027. See what your level means for wage-weighted lottery odds.",
   keywords: [
     "h1b wage level",
     "h1b wage level checker",
@@ -44,7 +44,11 @@ const FAQS = [
   },
   {
     q: "How does DOL determine the official H-1B wage level?",
-    a: "The official determination uses the DOL's Occupational Employment and Wage Statistics (OES) survey data for the specific occupation (SOC code) and metropolitan/statistical worksite area — roughly the 17th, 34th, 50th, and 67th percentiles of that local wage distribution. Your employer or attorney looks this up in the DOL wage library; it is not something you can self-certify.",
+    a: "The official determination uses the DOL's Occupational Employment and Wage Statistics (OEWS) survey data for the specific occupation (SOC code) and metropolitan/statistical worksite area. Levels I–IV currently sit at roughly the 17th, 34th, 50th, and 67th percentiles of that local wage distribution. Under DOL's final rule published 11 December 2026, they move to the 34th, about the 52nd, about the 70th, and the 88th percentiles for prevailing-wage requests and LCAs filed on or after 9 February 2027 — if the rule takes effect as scheduled; litigation could delay or block it. Your employer or attorney looks the official figure up in the DOL wage library; it is not something you can self-certify.",
+  },
+  {
+    q: "What changes on 9 February 2027?",
+    a: "That is the effective date of DOL's prevailing-wage final rule (RIN 1205-AC30, FR Doc. 2026-25225). For prevailing-wage requests and LCAs filed on or after 9 February 2027, the wage levels move from roughly the 17th/34th/50th/67th percentiles of the local wage distribution to the 34th, about the 52nd, about the 70th, and the 88th — so the same salary can land one level lower than it does today. Filings made before that date keep the current percentiles. The rule could still be delayed or blocked by litigation, which is why this checker shows both regimes side by side instead of switching silently.",
   },
   {
     q: "Is this checker the official DOL wage level determination?",
@@ -52,7 +56,7 @@ const FAQS = [
   },
   {
     q: "Why does my H-1B wage level matter for the lottery?",
-    a: "Under the wage-weighted selection system, each registration is entered into the lottery a number of times based on its wage level: Level I gets 1 entry (~15% odds), Level II gets 2 (~31%), Level III gets 3 (~46%), and Level IV gets 4 (~61%), per DHS projections. Moving from Level II to Level III roughly adds 15 percentage points of selection probability.",
+    a: "Under the wage-weighted selection system, each registration is entered into the lottery a number of times based on its wage level: Level I gets 1 entry (~15% modeled odds), Level II gets 2 (~31%), Level III gets 3 (~46%), and Level IV gets 4 (~61%), per DHS modeled projections — estimates, not guarantees. Moving from Level II to Level III roughly adds 15 percentage points of selection probability.",
   },
   {
     q: "What salary do I need to reach the next wage level?",
@@ -205,7 +209,7 @@ export default async function WageLevelPage() {
             {
               n: 4,
               t: "Read your level and lottery impact",
-              d: "Your estimated Level I–IV appears with experience expectations, lottery entries (1×–4×), and approximate selection odds. Click through to the lottery odds calculator for the full picture.",
+              d: "Your estimated Level I–IV appears with experience expectations, lottery entries (1×–4×), and modeled selection odds — under the current percentiles and, with one tap, under the higher percentiles DOL set for filings from 9 February 2027. Click through to the lottery odds calculator for the full picture.",
             },
           ].map((s) => (
             <div
@@ -287,10 +291,16 @@ export default async function WageLevelPage() {
                   Typical experience
                 </th>
                 <th className="border border-slate-200 px-4 py-2.5">
+                  Percentile before 9 Feb 2027
+                </th>
+                <th className="border border-slate-200 px-4 py-2.5">
+                  Percentile from 9 Feb 2027*
+                </th>
+                <th className="border border-slate-200 px-4 py-2.5">
                   Lottery entries
                 </th>
                 <th className="border border-slate-200 px-4 py-2.5">
-                  Approx. odds
+                  Modeled odds
                 </th>
               </tr>
             </thead>
@@ -302,6 +312,8 @@ export default async function WageLevelPage() {
                 <td className="border border-slate-200 px-4 py-2.5">
                   0–2 years, closely supervised
                 </td>
+                <td className="border border-slate-200 px-4 py-2.5">~17th</td>
+                <td className="border border-slate-200 px-4 py-2.5">34th</td>
                 <td className="border border-slate-200 px-4 py-2.5">1×</td>
                 <td className="border border-slate-200 px-4 py-2.5">~15%</td>
               </tr>
@@ -312,6 +324,8 @@ export default async function WageLevelPage() {
                 <td className="border border-slate-200 px-4 py-2.5">
                   2–4 years, moderate judgment
                 </td>
+                <td className="border border-slate-200 px-4 py-2.5">~34th</td>
+                <td className="border border-slate-200 px-4 py-2.5">~52nd</td>
                 <td className="border border-slate-200 px-4 py-2.5">2×</td>
                 <td className="border border-slate-200 px-4 py-2.5">~31%</td>
               </tr>
@@ -322,6 +336,8 @@ export default async function WageLevelPage() {
                 <td className="border border-slate-200 px-4 py-2.5">
                   4–6+ years, independent work
                 </td>
+                <td className="border border-slate-200 px-4 py-2.5">~50th</td>
+                <td className="border border-slate-200 px-4 py-2.5">~70th</td>
                 <td className="border border-slate-200 px-4 py-2.5">3×</td>
                 <td className="border border-slate-200 px-4 py-2.5">~46%</td>
               </tr>
@@ -332,6 +348,8 @@ export default async function WageLevelPage() {
                 <td className="border border-slate-200 px-4 py-2.5">
                   6+ years, expert-level
                 </td>
+                <td className="border border-slate-200 px-4 py-2.5">~67th</td>
+                <td className="border border-slate-200 px-4 py-2.5">88th</td>
                 <td className="border border-slate-200 px-4 py-2.5">4×</td>
                 <td className="border border-slate-200 px-4 py-2.5">~61%</td>
               </tr>
@@ -339,8 +357,11 @@ export default async function WageLevelPage() {
           </table>
         </div>
         <p className="mt-3 text-sm text-slate-500">
-          Odds are DHS projections for wage-weighted selection, also used in
-          our{" "}
+          *From 9 February 2027, if DOL&apos;s final rule takes effect as
+          scheduled — it applies to prevailing-wage requests and LCAs filed
+          on or after that date, and litigation could delay or block it.
+          Odds are DHS modeled projections for wage-weighted selection, also
+          used in our{" "}
           <Link
             href="/tools/lottery-odds"
             className="text-blue-700 underline underline-offset-2 hover:text-blue-900"
@@ -358,8 +379,11 @@ export default async function WageLevelPage() {
           takes the Occupational Employment and Wage Statistics (OES) survey
           for your exact occupation code (SOC) in your worksite&apos;s
           metropolitan area, then maps the offered wage onto that local
-          distribution — approximately the 17th, 34th, 50th, and 67th
-          percentiles. Two identical salaries in San Jose and Omaha can land
+          distribution — currently approximately the 17th, 34th, 50th, and
+          67th percentiles, rising to the 34th, about the 52nd, about the
+          70th, and the 88th for requests and LCAs filed on or after
+          9 February 2027 if DOL&apos;s final rule takes effect as
+          scheduled. Two identical salaries in San Jose and Omaha can land
           in completely different wage levels. That is why this checker is an{" "}
           <strong>estimate</strong>: it uses national filing data for your
           title, which is excellent for planning but cannot replace the
@@ -376,7 +400,7 @@ export default async function WageLevelPage() {
           times, a Level I only once. In practice, that means{" "}
           <strong>negotiating from Level II to Level III can matter more than
           most candidates realize</strong> — roughly 15 percentage points of
-          selection probability, according to DHS projections. Use the
+          modeled selection probability, according to DHS projections. Use the
           what-if slider above to see exactly what that jump costs for your
           title.
         </p>
@@ -436,9 +460,14 @@ export default async function WageLevelPage() {
       </section>
 
       <p className="mt-10 text-xs leading-relaxed text-slate-500">
-        Methodology: wage-level boundaries are estimated from the median
+        Methodology: wage-level boundaries are modeled from the median
         offered wage across 1,532,089 DOL LCA records (FY2024–FY2026) for each
-        job title. This is an informational estimate, not legal advice and
+        job title; the from-9-February-2027 view shifts those boundaries by
+        the percentile ratios in the FY2026 certified LCA prevailing-wage
+        distribution. Percentiles: current ~17th/34th/50th/67th; DOL final
+        rule (FR Doc. 2026-25225, published 11 December 2026) 34th/~52nd/
+        ~70th/88th for filings on or after 9 February 2027, if it takes
+        effect as scheduled. This is an informational estimate, not legal advice and
         not the official DOL prevailing-wage determination. VisaTalentUSA is an
         independent research project, not affiliated with DOL or USCIS.
       </p>

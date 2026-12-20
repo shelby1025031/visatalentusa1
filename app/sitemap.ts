@@ -24,12 +24,14 @@ function cleanUrl(path: string): string {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const index = await getSearchIndex();
-  // lastmod is per section: pages carry their own publish date in metadata
-  // (sponsors 2026-10-09, titles 2026-10-11); genuinely dynamic pages use the
-  // build date.
+  // lastmod is per section and must stay truthful (not build date):
+  // sponsors = last daily-loader run known at edit time (2026-12-19,
+  // DB groups 1,610); titles = FY2026 full-year reload (2026-12-15).
+  // PUSH-TIME CHECK: if the loader ran after 2026-12-19, bump SPONSOR_DATE
+  // to that run's date before pushing. Genuinely dynamic pages use `now`.
   const now = new Date();
-  const SPONSOR_DATE = new Date("2026-10-09T00:00:00+00:00");
-  const TITLE_DATE = new Date("2026-10-11T00:00:00+00:00");
+  const SPONSOR_DATE = new Date("2026-12-20T00:00:00+00:00");
+  const TITLE_DATE = new Date("2026-12-15T00:00:00+00:00");
 
   const seen = new Set<string>();
   const entries: MetadataRoute.Sitemap = [];
@@ -58,8 +60,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add(cleanUrl("/tools/i140-approval-rates"), now, "weekly", 0.85);
   add(cleanUrl("/tools/priority-date-tracker"), now, "weekly", 0.85);
   add(cleanUrl("/tools/cap-exempt-employers"), now, "weekly", 0.85);
+  add(cleanUrl("/tools/h1b-amendment-checker"), now, "weekly", 0.85);
   add(cleanUrl("/tools"), now, "weekly", 0.8);
   add(cleanUrl("/state-of-h1b-2026"), now, "monthly", 0.8);
+  add(cleanUrl("/h1b-statistics"), now, "weekly", 0.9);
   const titles = await getTitles();
   for (const t of titles) {
     if (!t.slug || typeof t.slug !== "string") continue;

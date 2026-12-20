@@ -23,12 +23,43 @@ export function avgLotteryEntries(mix: Record<string, number>): number | null {
 export function seniorShare(mix: Record<string, number>): number | null {
   let total = 0;
   let senior = 0;
-  for (const [lvl, n] of Object.entries(mix)) {
+  for (const lvl of ["I", "II", "III", "IV"]) {
+    const n = mix[lvl] ?? 0;
     if (!n) continue;
     total += n;
     if (lvl === "III" || lvl === "IV") senior += n;
   }
   return total > 0 ? senior / total : null;
+}
+
+export interface WageLevelShare {
+  level: "I" | "II" | "III" | "IV";
+  count: number;
+  /** Share of filings with a reported wage level (0–1). */
+  share: number;
+}
+
+/**
+ * Wage-level distribution for one employer-year.
+ * Denominator = filings with a reported prevailing-wage level (I–IV) only;
+ * filings with no level reported in the DOL disclosure data are excluded
+ * from every share. Returns the reported total alongside so callers can
+ * label coverage (reported vs all filings) on the page.
+ */
+export function wageLevelShares(mix: Record<string, number>): {
+  reported: number;
+  shares: WageLevelShare[];
+} {
+  const levels = ["I", "II", "III", "IV"] as const;
+  const reported = levels.reduce((a, l) => a + (mix[l] ?? 0), 0);
+  return {
+    reported,
+    shares: levels.map((level) => ({
+      level,
+      count: mix[level] ?? 0,
+      share: reported > 0 ? (mix[level] ?? 0) / reported : 0,
+    })),
+  };
 }
 
 function trendWord(yoy: number | null): string {
@@ -79,8 +110,12 @@ export function composeIntro(
   const avgEntries = avgLotteryEntries(y.wage_level_mix);
   const senior = seniorShare(y.wage_level_mix);
   if (avgEntries != null && senior != null) {
+    const { shares } = wageLevelShares(y.wage_level_mix);
+    const levelI = shares[0];
     paras.push(
-      `${formatPct(senior, 0)} of ${name}'s filings with a reported wage level were at prevailing-wage Level III or above. ` +
+      `By wage level, ${formatPct(levelI.share, 1)} of ${name}'s FY2026 filings with a reported wage level were Level I (entry level), ` +
+        `${formatPct(shares[1].share, 1)} Level II, ${formatPct(shares[2].share, 1)} Level III and ${formatPct(shares[3].share, 1)} Level IV. ` +
+        `${formatPct(senior, 0)} were at prevailing-wage Level III or above. ` +
         `Under the 2026 wage-weighted lottery, that translates to an estimated average of ${avgEntries.toFixed(1)} lottery entries per candidate — ` +
         (avgEntries >= 2
           ? `meaning its candidates get meaningfully better odds than the typical Level I–II filing.`
@@ -165,9 +200,15 @@ export function composeFaqs(s: Sponsor, y: YearData, rank: number): Faq[] {
 
   const avgEntries = avgLotteryEntries(y.wage_level_mix);
   if (avgEntries != null) {
+    const { reported, shares } = wageLevelShares(y.wage_level_mix);
+    faqs.push({
+      q: `What wage levels does ${name} file H-1B cases at?`,
+      a: `Of ${name}'s FY2026 H-1B filings with a reported prevailing-wage level (${formatNum(reported)} of ${formatNum(y.total_cases)} filings), ${shares.map((x) => `${formatPct(x.share, 1)} were Level ${x.level}`).join(", ")}. Shares are calculated only among filings with a reported wage level; filings with no level in the DOL disclosure data are excluded. Wage level reflects where the offered wage sits in the local wage distribution for the occupation — Level I is entry level, Level IV fully competent.`,
+      link: { href: "/tools/wage-level", label: "H-1B wage level checker" },
+    });
     faqs.push({
       q: `What are the H-1B lottery odds at ${name}?`,
-      a: `No employer can guarantee lottery selection, but wage levels matter: under the 2026 wage-weighted system, Level I filings get 1 entry while Level IV get 4. Based on ${name}'s FY2026 wage mix, its candidates averaged an estimated ${avgEntries.toFixed(1)} entries per filing. Higher-wage offers at the same employer carry better odds.`,
+      a: `No employer can guarantee lottery selection, but wage levels matter: under the 2026 wage-weighted system, Level I filings get 1 entry while Level IV get 4. Based on ${name}'s FY2026 wage mix, its candidates averaged an estimated ${avgEntries.toFixed(1)} entries per filing (modeled estimate). Higher-wage offers at the same employer carry better modeled odds.`,
       link: { href: "/blog/h1b-lottery", label: "H-1B lottery guide" },
     });
   }

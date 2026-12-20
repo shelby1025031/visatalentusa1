@@ -1,0 +1,66 @@
+# VisaTalentUSA
+
+> Free H-1B sponsor database built from real U.S. Department of Labor Labor Condition Application (LCA) disclosure data, FY2024-FY2026 (full-year FY2026: 539,670 H-1B filings, national median offered wage $126,447). Employer pages group related legal entities under one sponsor profile (for example Amazon: 25,214 grouped FY2026 filings, $162,600 median). LCA filings are not USCIS petition approvals; the LCA certification rate is not an approval rate. No signup, no cost.
+
+## Key data pages
+
+- [H-1B Sponsors List](https://visatalentusa.com/sponsors): ranked grouped-employer sponsor profiles with filing history, LCA certification rates and median salaries
+- [State of H-1B 2026](https://visatalentusa.com/state-of-h1b-2026): full-year FY2026 data report
+- [H-1B Statistics FY2026](https://visatalentusa.com/h1b-statistics): headline FY2026 statistics hub with methodology, wage-level distribution and downloadable CSV (median $126,447 across all filings; $126,818 certified set)
+- [H-1B Wage Level Salary 2027](https://visatalentusa.com/blog/h1b-wage-level-salary-2027): what each wage level pays in real FY2026 filings
+
+## Tools
+
+- [H-1B Wage Level Checker](https://visatalentusa.com/tools/wage-level)
+- [H-1B Sponsor Match Finder](https://visatalentusa.com/tools/sponsor-match)
+- [H-1B Lottery Odds Calculator](https://visatalentusa.com/tools/lottery-odds)
+- [H-1B Lottery Results Tracker](https://visatalentusa.com/tools/lottery-results)
+- [H-1B Transfer Tool](https://visatalentusa.com/tools/h1b-transfer)
+- [H-1B Amendment Checker](https://visatalentusa.com/tools/h1b-amendment-checker)
+- [H-1B Processing Time Tracker](https://visatalentusa.com/tools/processing-time)
+- [EB-2 Priority Date Tracker](https://visatalentusa.com/tools/priority-date-tracker)
+- [I-140 Approval Rates Explorer](https://visatalentusa.com/tools/i140-approval-rates)
+- [H-1B Cap-Exempt Employers Finder](https://visatalentusa.com/tools/cap-exempt-employers)
+- [Day 1 CPT Guide & OPT Calculator](https://visatalentusa.com/tools/day-1-cpt)
+
+## Guides
+
+- [H-1B Lottery 2028: Odds, Dates & Wage-Weighted Guide](https://visatalentusa.com/blog/h1b-lottery-2028)
+- [H-1B Lottery Guide: Process, Results & Odds](https://visatalentusa.com/blog/h1b-lottery)
+- [H-1B Visa Stamping 2026: Slots, Dropbox & Interview Guide](https://visatalentusa.com/blog/h1b-visa-stamping)
+- [H-1B Extension Deference Ending: What Changes (Oct 2026)](https://visatalentusa.com/blog/h1b-extension-process-2026-changes)
+- [PERM Processing Time 2026: DOL Timeline Guide](https://visatalentusa.com/blog/perm-processing-time)
+- [I-140 Processing Time 2026: USCIS Timeline Guide](https://visatalentusa.com/blog/i140-processing-time)
+- [USCIS Filing Deadline Rule Changes Oct 23, 2026](https://visatalentusa.com/blog/uscis-filing-deadline-rule-2026)
+- [November 2026 Visa Bulletin: India EB-2 Stuck at 2013, Rest of World Reaches 2025](https://visatalentusa.com/blog/november-2026-visa-bulletin)
+- [H-1B 100K Fee Status: Is the $100,000 Fee Active Now?](https://visatalentusa.com/blog/h1b-100k-fee-status)
+- [H-4 EAD Guide 2026: Who Qualifies, How to Apply, Fee & Renewal Rules](https://visatalentusa.com/blog/h4-ead-guide)
+- [H-1B Salary Database Guide 2026: How to Search, Read & Compare Real LCA Salaries](https://visatalentusa.com/blog/h1b-salary-database)
+- [H-1B Grace Period After Layoff: The 60-Day Rule, Day-by-Day Plan & the 2026 Elimination Proposal](https://visatalentusa.com/blog/h1b-grace-period)
+- [H-1B LCA Guide 2026: The Employer Filing Playbook, From Wage Check to Certified LCA](https://visatalentusa.com/blog/h1b-lca)
+- [H-4 Visa Guide 2026: Stamping, Status, Work Rules, and the Age-21 Playbook](https://visatalentusa.com/blog/h4-visa-guide)
+- [H-1B Visa Cost 2026: How Much Does It Really Cost to Sponsor an H-1B Worker?](https://visatalentusa.com/blog/h1b-visa-cost)
+- [H-1B Change of Status in 2026: F-1 to H-1B, Cap-Gap, and How to File](https://visatalentusa.com/blog/h1b-change-of-status)
+- [H-1B Visa Slots in India 2026: Current Wait Times, Why Appointments Vanished, and What to Do](https://visatalentusa.com/blog/h1b-visa-slots-india)
+- [STEM OPT Guide 2026: The 24-Month Extension, How to Apply, and What's Actually Changing](https://visatalentusa.com/blog/stem-opt)
+- [Duration of Status (D/S) Guide 2026: What It Is, the Vacated Rule, and What to Do Now](https://visatalentusa.com/blog/duration-of-status)
+- [IBM Ends H-1B and Green Card Sponsorship for Most IBM Consulting Roles](https://visatalentusa.com/blog/ibm-ends-h1b-sponsorship)
+- [H-1B to Green Card: The Complete Pathway Guide (2026)](https://visatalentusa.com/blog/h1b-to-green-card)
+- [Green Card Renewal 2026: Form I-90 Fees, Timeline & Steps](https://visatalentusa.com/blog/green-card-renewal)
+- [PERM Overhaul 2026: DOL's Proposed Rule Explained — Schedule A, 90-Day Recruitment, 2-Year Layoff Bar](https://visatalentusa.com/blog/perm-overhaul-2026)
+- [L-1 Visa 2026: The Complete Guide — L-1A vs L-1B, Fees, and the Green Card Path](https://visatalentusa.com/blog/l1-visa)
+- [O-1 Visa 2026: The Complete Guide — Requirements, Fees, and the Green Card Path](https://visatalentusa.com/blog/o1-visa)
+- [E-3 Visa 2026: The Complete Guide — Requirements, Fees, Cap, and the Green Card Path](https://visatalentusa.com/blog/e3-visa)
+- [H-1B RFE Guide 2026: How to Respond, Deadlines & Rates](https://visatalentusa.com/blog/h1b-rfe-guide)
+- [DOL OIG H-1B and PERM Audit 2026: What the Nationwide Audit Means for Employers and Workers](https://visatalentusa.com/blog/dol-oig-h1b-perm-audit)
+- [DOL Prevailing Wage Rule 2026: H-1B Pay Floors Published — Effective February 9, 2027](https://visatalentusa.com/blog/dol-prevailing-wage-rule-2026)
+- [H-1B Visa Screening 2026: Trump's 'Foreign Extremism' Order Adds New Consular Checks](https://visatalentusa.com/blog/h1b-visa-screening-executive-order-2026)
+- [H-1B Bill Would End H-4 Work Permits and Job Portability: What H.R. 11265 Actually Says](https://visatalentusa.com/blog/h1b-enforcement-accountability-act-2026)
+- [Proposed Premium Processing Rule (2026): EB-1A & EB-1B Clocks Would Double, H-1B Clock Would Start Later — and USCIS Could Keep Your Fee](https://visatalentusa.com/blog/premium-processing-rule-2026)
+- [H-1B Wage Level Salary 2027: What Each Level Pays in Real FY 2026 Filings — and the February 9 Shift](https://visatalentusa.com/blog/h1b-wage-level-salary-2027)
+
+## About
+
+- [About VisaTalentUSA](https://visatalentusa.com/about)
+- [Author: Muhammad Talha](https://visatalentusa.com/author/muhammad-talha)
+- Contact: contact@visatalentusa.com

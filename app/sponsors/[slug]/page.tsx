@@ -14,6 +14,7 @@ import {
   composeFaqs,
   avgLotteryEntries,
   seniorShare,
+  wageLevelShares,
 } from "@/lib/analysis";
 
 export async function generateStaticParams() {
@@ -31,7 +32,14 @@ export async function generateMetadata({
   if (!s) return {};
   const y = s.years["2026"];
   const title = `${s.display_name} H-1B Sponsorship 2026`;
-  const description = `${s.display_name} filed ${y.total_cases.toLocaleString()} H-1B applications in FY2026 with a ${y.approval_rate != null ? (y.approval_rate * 100).toFixed(2) + "%" : "—"} LCA certification rate and ${y.median_wage_annual != null ? "$" + Math.round(y.median_wage_annual).toLocaleString() : "—"} median salary. See top roles, worksite states, and lottery odds.`;
+  const { reported: reportedLevels, shares: levelShares } = wageLevelShares(
+    y.wage_level_mix
+  );
+  const levelBit =
+    reportedLevels > 0
+      ? ` Wage levels: ${levelShares.map((x) => `Level ${x.level} ${(x.share * 100).toFixed(1)}%`).join(", ")} of filings with a reported wage level.`
+      : "";
+  const description = `${s.display_name} filed ${y.total_cases.toLocaleString()} H-1B applications in FY2026 with a ${y.approval_rate != null ? (y.approval_rate * 100).toFixed(2) + "%" : "—"} LCA certification rate and ${y.median_wage_annual != null ? "$" + Math.round(y.median_wage_annual).toLocaleString() : "—"} median salary.${levelBit} See top roles, worksite states, and lottery odds.`;
   const url = `https://visatalentusa.com/sponsors/${slug}`;
   return {
     title,
@@ -114,8 +122,9 @@ export default async function SponsorPage({
     }
   }
 
-  const mixOrder = ["I", "II", "III", "IV"];
-  const mixTotal = mixOrder.reduce((a, l) => a + (y.wage_level_mix[l] ?? 0), 0);
+  const { reported: mixTotal, shares: levelShares } = wageLevelShares(
+    y.wage_level_mix
+  );
 
   const pageUrl = `https://visatalentusa.com/sponsors/${slug}`;
   const description = `${s.display_name} filed ${y.total_cases.toLocaleString()} H-1B applications in FY2026 with a ${y.approval_rate != null ? (y.approval_rate * 100).toFixed(2) : "—"}% LCA certification rate.`;
@@ -232,42 +241,97 @@ export default async function SponsorPage({
         />
       </div>
 
-      {/* Lottery odds box */}
-      {avgEntries != null && senior != null && (
-        <div className="mt-8 rounded-lg border border-blue-200 bg-blue-50 p-6">
-          <h2 className="text-lg font-semibold text-slate-900">
-            H-1B lottery positioning
+      {/* Wage-level distribution + lottery positioning */}
+      {mixTotal > 0 && (
+        <section className="mt-10">
+          <h2 className="text-2xl font-bold text-slate-900">
+            {s.display_name} wage level distribution (FY2026)
           </h2>
-          <p className="mt-2 text-sm text-slate-700">
-            Under the 2026 wage-weighted lottery, Level I filings receive 1
-            entry, Level II get 2, Level III get 3, and Level IV get 4.{" "}
-            {formatPct(senior, 0)} of {s.display_name}&apos;s FY2026 filings with a reported wage level
-            were Level III or above, giving its candidates an estimated average of{" "}
-            {avgEntries.toFixed(1)} entries per filing.
+          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+            Share of {s.display_name}&apos;s FY2026 H-1B filings at each DOL
+            prevailing-wage level. Percentages are calculated{" "}
+            <strong>
+              only among filings with a reported wage level
+            </strong>{" "}
+            — {formatNum(mixTotal)} of {formatNum(y.total_cases)} filings (
+            {formatPct(y.total_cases ? mixTotal / y.total_cases : null, 1)})
+            reported a level in the DOL disclosure data; filings with no
+            level reported are excluded from every share. Level I is entry
+            level, Level IV fully competent.
           </p>
-          <div className="mt-4 space-y-2">
-            {mixOrder.map((lvl) => {
-              const n = y.wage_level_mix[lvl] ?? 0;
-              const pct = mixTotal ? (n / mixTotal) * 100 : 0;
-              return (
-                <div key={lvl} className="flex items-center gap-3 text-sm">
-                  <span className="w-16 font-medium text-slate-700">
-                    Level {lvl}
-                  </span>
-                  <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-blue-100">
-                    <div
-                      className="h-full rounded-full bg-blue-600"
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                  <span className="w-24 text-right tabular-nums text-slate-600">
-                    {formatNum(n)} ({pct.toFixed(0)}%)
-                  </span>
-                </div>
-              );
-            })}
+          <div className="mt-4 overflow-x-auto rounded-lg border border-slate-200">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-slate-50 text-slate-600">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">Wage level</th>
+                  <th className="px-4 py-3 font-semibold text-right">
+                    Filings
+                  </th>
+                  <th className="px-4 py-3 font-semibold text-right">
+                    Share of reported
+                  </th>
+                  <th className="px-4 py-3 font-semibold">Distribution</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {levelShares.map((x) => (
+                  <tr key={x.level} className="hover:bg-slate-50">
+                    <td className="px-4 py-2.5 font-medium text-slate-800">
+                      Level {x.level}
+                      {x.level === "I"
+                        ? " — entry"
+                        : x.level === "II"
+                          ? " — qualified"
+                          : x.level === "III"
+                            ? " — experienced"
+                            : " — fully competent"}
+                    </td>
+                    <td className="px-4 py-2.5 text-right tabular-nums">
+                      {formatNum(x.count)}
+                    </td>
+                    <td className="px-4 py-2.5 text-right font-semibold tabular-nums">
+                      {formatPct(x.share, 1)}
+                    </td>
+                    <td className="px-4 py-2.5">
+                      <div className="h-2.5 w-full min-w-24 overflow-hidden rounded-full bg-blue-100">
+                        <div
+                          className="h-full rounded-full bg-blue-600"
+                          style={{ width: `${x.share * 100}%` }}
+                        />
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-        </div>
+          {avgEntries != null && senior != null && (
+            <div className="mt-4 rounded-lg border border-blue-200 bg-blue-50 p-6">
+              <h3 className="text-lg font-semibold text-slate-900">
+                H-1B lottery positioning
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-700">
+                Under the wage-weighted lottery, Level I filings receive 1
+                entry, Level II get 2, Level III get 3, and Level IV get 4.{" "}
+                {formatPct(senior, 1)} of {s.display_name}&apos;s FY2026
+                filings with a reported wage level were Level III or above,
+                giving its candidates an estimated average of{" "}
+                {avgEntries.toFixed(1)} entries per filing (modeled
+                estimate). From 9 February 2027, DOL&apos;s final rule raises
+                the wage-level percentiles (34th / ~52nd / ~70th / 88th) for
+                new filings if it takes effect as scheduled — the same salary
+                may then land a level lower.{" "}
+                <Link
+                  href="/tools/wage-level"
+                  className="font-semibold text-blue-700 underline underline-offset-2 hover:text-blue-900"
+                >
+                  Check a salary under both percentile regimes
+                </Link>
+                .
+              </p>
+            </div>
+          )}
+        </section>
       )}
 
       {/* Top titles */}
@@ -390,7 +454,7 @@ export default async function SponsorPage({
         Certification — Labor Condition Application disclosure data,
         FY2024–FY2026. An LCA is filed by the employer before an H-1B
         petition; disclosure data does not indicate USCIS petition outcomes.
-        Last updated: October 2026.
+        Last updated: December 2026 (FY2026 full-year DOL disclosure data).
       </p>
     </div>
   );

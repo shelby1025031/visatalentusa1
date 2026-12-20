@@ -76,23 +76,79 @@ const LEVELS = [
   },
 ];
 
-/* Boundaries as fractions of the title's median offered wage.
-   Anchored on real LCA filing data: median sits near the
-   Level II/III boundary, matching the DOL percentile structure
-   (I≈17th, II≈34th, III≈50th, IV≈67th of the OES distribution). */
-const BOUNDARIES = [0.8, 0.95, 1.15]; // L1|L2, L2|L3, L3|L4
+/* ------------------------------------------------------------------ */
+/* Two percentile regimes.                                             */
+/*                                                                     */
+/* Current (pre-9 Feb 2027): DOL wage levels sit at roughly the        */
+/* 17th / 34th / 50th / 67th percentiles of the local OEWS wage        */
+/* distribution for the occupation + worksite area.                    */
+/*                                                                     */
+/* From 9 Feb 2027: the DOL final rule (RIN 1205-AC30, FR Doc.         */
+/* 2026-25225, published 11 Dec 2026) moves the levels to the          */
+/* 34th / ~52nd / ~70th / 88th percentiles for prevailing-wage         */
+/* requests and LCAs filed on or after that date — if the rule         */
+/* takes effect as scheduled. Litigation could delay or block it,      */
+/* so the new regime is always labelled conditional in the UI.         */
+/*                                                                     */
+/* Boundaries are fractions of the title's median offered wage — a     */
+/* modeled estimate, not the official SOC + area determination.       */
+/* Current boundaries [0.80, 0.95, 1.15] are the tool's existing       */
+/* calibration. New-regime boundaries shift each boundary by the       */
+/* ratio of the corresponding percentiles in the FY2026 certified      */
+/* LCA prevailing-wage distribution (472,223 filings with a reported   */
+/* wage level): q52/q34 = 1.187, q70/q50 = 1.193, q88/q67 = 1.271,     */
+/* giving [0.95, 1.13, 1.46]. Derived from real DOL data; still an     */
+/* approximation of how any one occupation/area distribution moves.   */
+/* ------------------------------------------------------------------ */
+const RULE_EFFECTIVE = new Date("2027-02-09T00:00:00");
 
-function levelForSalary(salary: number, median: number): number {
+type RegimeKey = "current" | "feb2027";
+
+const REGIMES: Record<
+  RegimeKey,
+  {
+    key: RegimeKey;
+    label: string;
+    shortLabel: string;
+    percentiles: [string, string, string, string];
+    boundaries: [number, number, number]; // L1|L2, L2|L3, L3|L4
+  }
+> = {
+  current: {
+    key: "current",
+    label: "Current rules — before 9 Feb 2027",
+    shortLabel: "Before 9 Feb 2027",
+    percentiles: ["~17th", "~34th", "~50th", "~67th"],
+    boundaries: [0.8, 0.95, 1.15],
+  },
+  feb2027: {
+    key: "feb2027",
+    label: "New DOL rule — from 9 Feb 2027 (if it takes effect as scheduled)",
+    shortLabel: "From 9 Feb 2027",
+    percentiles: ["34th", "~52nd", "~70th", "88th"],
+    boundaries: [0.95, 1.13, 1.46],
+  },
+};
+
+function levelForSalary(
+  salary: number,
+  median: number,
+  boundaries: [number, number, number]
+): number {
   if (median <= 0) return 2;
   const r = salary / median;
-  if (r < BOUNDARIES[0]) return 1;
-  if (r < BOUNDARIES[1]) return 2;
-  if (r < BOUNDARIES[2]) return 3;
+  if (r < boundaries[0]) return 1;
+  if (r < boundaries[1]) return 2;
+  if (r < boundaries[2]) return 3;
   return 4;
 }
 
-function boundarySalary(median: number, idx: number): number {
-  return Math.round((median * BOUNDARIES[idx]) / 1000) * 1000;
+function boundarySalary(
+  median: number,
+  idx: number,
+  boundaries: [number, number, number]
+): number {
+  return Math.round((median * boundaries[idx]) / 1000) * 1000;
 }
 
 export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
@@ -106,6 +162,17 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
   );
   const [open, setOpen] = useState(false);
   const [salary, setSalary] = useState(150000);
+  /* Default regime follows the calendar: before 9 Feb 2027 the current
+     percentiles govern filings, so they are the default view and the new
+     rule is the comparison. On/after that date the default flips. Either
+     way both regimes stay one tap away — the rule could be delayed or
+     blocked by litigation, so the tool never hard-switches silently. */
+  const ruleInEffect = new Date() >= RULE_EFFECTIVE;
+  const [regimeKey, setRegimeKey] = useState<RegimeKey>(
+    ruleInEffect ? "feb2027" : "current"
+  );
+  const regime = REGIMES[regimeKey];
+  const otherRegime = REGIMES[regimeKey === "current" ? "feb2027" : "current"];
 
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -117,8 +184,14 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
 
   const median = selected?.median_wage ?? 0;
   const hasData = median > 0;
-  const level = hasData ? levelForSalary(salary, median) : 2;
+  const level = hasData
+    ? levelForSalary(salary, median, regime.boundaries)
+    : 2;
+  const otherLevel = hasData
+    ? levelForSalary(salary, median, otherRegime.boundaries)
+    : 2;
   const current = LEVELS[level - 1];
+  const BOUNDARIES = regime.boundaries;
 
   /* Gauge geometry */
   const gaugeMin = hasData ? Math.floor(median * 0.5) : 0;
@@ -127,7 +200,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
     Math.min(100, Math.max(0, ((v - gaugeMin) / (gaugeMax - gaugeMin)) * 100));
 
   const nextLevel = level < 4 ? LEVELS[level] : null;
-  const salaryToNext = nextLevel ? boundarySalary(median, level - 1) - salary : 0;
+  const salaryToNext = nextLevel ? boundarySalary(median, level - 1, BOUNDARIES) - salary : 0;
 
   const p25 = hasData ? Math.round(median * 0.85) : null;
   const p75 = hasData ? Math.round(median * 1.15) : null;
@@ -143,7 +216,52 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
     <div>
       {/* ---- Title + salary inputs ---- */}
       <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-        <div className="grid gap-5 md:grid-cols-2">
+        {/* ---- Percentile regime toggle ---- */}
+        <div>
+          <p className="text-sm font-semibold text-slate-900">
+            Which DOL percentile rules?
+          </p>
+          <div
+            className="mt-2 grid gap-2 sm:grid-cols-2"
+            role="group"
+            aria-label="Wage-level percentile regime"
+          >
+            {(Object.values(REGIMES) as (typeof REGIMES)[RegimeKey][]).map(
+              (r) => (
+                <button
+                  key={r.key}
+                  type="button"
+                  onClick={() => setRegimeKey(r.key)}
+                  aria-pressed={regimeKey === r.key}
+                  className={`rounded-lg border-2 px-4 py-3 text-left ${
+                    regimeKey === r.key
+                      ? "border-blue-600 bg-blue-50"
+                      : "border-slate-200 bg-white hover:border-slate-300"
+                  }`}
+                >
+                  <span className="block text-sm font-bold text-slate-900">
+                    {r.shortLabel}
+                    {r.key === (ruleInEffect ? "feb2027" : "current") && (
+                      <span className="ml-2 rounded-full bg-blue-100 px-2 py-0.5 text-[11px] font-semibold text-blue-800">
+                        applies today
+                      </span>
+                    )}
+                  </span>
+                  <span className="mt-0.5 block text-xs text-slate-500">
+                    Levels I–IV at the {r.percentiles.join(" / ")} percentiles
+                  </span>
+                </button>
+              )
+            )}
+          </div>
+          <p className="mt-2 text-xs leading-relaxed text-slate-500">
+            {ruleInEffect
+              ? "The DOL final rule's higher percentiles (34th / ~52nd / ~70th / 88th) apply to prevailing-wage requests and LCAs filed on or after 9 February 2027. Switch above to compare against the previous 17th / 34th / 50th / 67th structure."
+              : "DOL's final rule (published 11 December 2026) raises the wage-level percentiles to the 34th / ~52nd / ~70th / 88th for prevailing-wage requests and LCAs filed on or after 9 February 2027 — if it takes effect as scheduled; litigation could delay or block it. Until then the current 17th / 34th / 50th / 67th structure governs, so that is the default view. Use the toggle to preview the new floors."}
+          </p>
+        </div>
+
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
           <div className="relative">
             <label
               htmlFor="wl-title"
@@ -248,7 +366,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">
-                  Estimated H-1B wage level
+                  Estimated H-1B wage level — {regime.shortLabel.toLowerCase()}
                 </p>
                 <p className={`mt-1 text-4xl font-extrabold ${current.textColor}`}>
                   {current.name}
@@ -268,20 +386,35 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
                   {current.entries}×
                 </p>
                 <p className="text-sm text-slate-600">
-                  ≈ {formatPct(current.odds, 0)} selection odds
+                  ≈ {formatPct(current.odds, 0)} modeled selection odds
                 </p>
               </div>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-700">
-              {current.blurb}
+              {current.blurb} Under the {regime.shortLabel.toLowerCase()}{" "}
+              percentiles, {current.name} sits at the{" "}
+              {regime.percentiles[level - 1]} percentile of the local wage
+              distribution.
             </p>
+            <div className="mt-4 rounded-lg bg-white/70 p-4 text-sm text-slate-700">
+              <strong>Same salary, other rules:</strong> under the{" "}
+              {otherRegime.shortLabel.toLowerCase()} percentiles (
+              {otherRegime.percentiles.join(" / ")}), this offer estimates at{" "}
+              <strong>{LEVELS[otherLevel - 1].name}</strong> (
+              {LEVELS[otherLevel - 1].entries}× lottery entries, ≈
+              {formatPct(LEVELS[otherLevel - 1].odds, 0)} modeled odds).
+              {otherLevel !== level &&
+                (regimeKey === "current"
+                  ? " The February 2027 floors would move this salary down a level if the rule takes effect as scheduled."
+                  : " That is where this salary sat under the previous, lower floors.")}
+            </div>
             {nextLevel && salaryToNext > 0 && (
               <div className="mt-4 rounded-lg bg-white/70 p-4 text-sm text-slate-700">
                 <strong className={nextLevel.textColor}>
                   Reach {nextLevel.name}:
                 </strong>{" "}
                 about <strong>{formatUSD(salaryToNext)}</strong> more per year
-                (around {formatUSD(boundarySalary(median, level - 1))}) would
+                (around {formatUSD(boundarySalary(median, level - 1, BOUNDARIES))}) would
                 move this offer into {nextLevel.name} — worth{" "}
                 {nextLevel.entries - current.entries} extra lottery{" "}
                 {nextLevel.entries - current.entries === 1 ? "entry" : "entries"}.
@@ -295,16 +428,18 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               Where your salary falls — {selected.title}
             </h3>
             <p className="mt-1 text-sm text-slate-500">
-              Boundaries estimated from {formatNum(selected.total_cases)}{" "}
-              real DOL filings (median {formatUSD(median)})
+              Boundaries modeled from {formatNum(selected.total_cases)} real
+              DOL filings (median {formatUSD(median)}) under the{" "}
+              {regime.shortLabel.toLowerCase()} percentiles (
+              {regime.percentiles.join(" / ")})
             </p>
             <div className="relative mt-8">
               <div className="flex h-8 w-full overflow-hidden rounded-full">
                 {LEVELS.map((l, i) => {
                   const start =
-                    i === 0 ? 0 : pct(boundarySalary(median, i - 1));
+                    i === 0 ? 0 : pct(boundarySalary(median, i - 1, BOUNDARIES));
                   const end =
-                    i === 3 ? 100 : pct(boundarySalary(median, i));
+                    i === 3 ? 100 : pct(boundarySalary(median, i, BOUNDARIES));
                   return (
                     <div
                       key={l.level}
@@ -330,9 +465,9 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
                   <span
                     key={i}
                     className="absolute -translate-x-1/2"
-                    style={{ left: `${pct(boundarySalary(median, i))}%` }}
+                    style={{ left: `${pct(boundarySalary(median, i, BOUNDARIES))}%` }}
                   >
-                    {formatUSD(boundarySalary(median, i))}
+                    {formatUSD(boundarySalary(median, i, BOUNDARIES))}
                   </span>
                 ))}
               </div>
@@ -382,11 +517,12 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
                       )}
                     </div>
                     <p className="mt-1 text-xs text-slate-500">
-                      {l.experience}
+                      {l.experience} · {regime.percentiles[l.level - 1]}{" "}
+                      percentile ({regime.shortLabel.toLowerCase()})
                     </p>
                     <div className="mt-3">
                       <div className="flex justify-between text-xs text-slate-500">
-                        <span>Lottery odds</span>
+                        <span>Modeled lottery odds</span>
                         <span className="font-bold text-slate-800">
                           {l.entries}× entries · ≈{formatPct(l.odds, 0)}
                         </span>
@@ -463,7 +599,14 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               <strong>specific occupation (SOC code) and worksite area</strong>{" "}
               — which this tool cannot replicate. Employers must use the
               official DOL wage data; never substitute this estimate on an
-              actual filing.
+              actual filing. The &ldquo;from 9 Feb 2027&rdquo; view models
+              the DOL final rule&apos;s higher percentiles (34th / ~52nd /
+              ~70th / 88th) for requests and LCAs filed on or after that
+              date, assuming the rule takes effect as scheduled — a court
+              could delay or block it, and DOL could revise the wage data,
+              so treat that view as a planning scenario, not a filing
+              determination. Lottery odds shown are modeled projections,
+              not guarantees.
             </p>
           </div>
 
