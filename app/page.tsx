@@ -164,6 +164,27 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* H-1B Statistics hub — featured data page */}
+      <section className="mx-auto max-w-6xl px-4 pb-6">
+        <Link
+          href="/h1b-statistics"
+          className="block rounded-xl border-2 border-blue-700 bg-blue-700 p-6 text-white hover:bg-blue-800 md:p-8"
+        >
+          <p className="text-sm font-semibold tracking-wide text-blue-200">
+            H-1B STATISTICS · FULL-YEAR FY2026 · FREE CSV
+          </p>
+          <h2 className="mt-2 text-2xl font-bold leading-tight">
+            H-1B Statistics FY2026: 539,670 Filings, $126,447 Median Wage
+          </h2>
+          <p className="mt-2 text-blue-100">
+            Wage levels, top sponsors, states and job titles from real U.S.
+            Department of Labor disclosure data — every number labelled by
+            its set, with a downloadable CSV for researchers and journalists.
+          </p>
+          <p className="mt-4 text-sm font-semibold">Explore the statistics →</p>
+        </Link>
+      </section>
+
       {/* State of H-1B 2026 report — featured data report */}
       <section className="mx-auto max-w-6xl px-4 pb-12">
         <Link

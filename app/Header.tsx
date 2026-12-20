@@ -74,6 +74,7 @@ export default function Header() {
   const links = [
     { href: "/", label: "Home" },
     { href: "/#top-sponsors", label: "Top Sponsors" },
+    { href: "/h1b-statistics", label: "Statistics", highlight: true },
     { href: "/blog", label: "Blog" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -88,8 +89,16 @@ export default function Header() {
 
         {/* Desktop nav */}
         <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
-          {links.slice(0, 3).map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-blue-700">
+          {links.slice(0, 4).map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={
+                l.highlight
+                  ? "rounded-full bg-blue-700 px-3 py-1 font-semibold text-white hover:bg-blue-800"
+                  : "hover:text-blue-700"
+              }
+            >
               {l.label}
             </Link>
           ))}
@@ -139,8 +148,16 @@ export default function Header() {
             )}
           </div>
 
-          {links.slice(3).map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-blue-700">
+          {links.slice(4).map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={
+                l.highlight
+                  ? "rounded-full bg-blue-700 px-3 py-1 font-semibold text-white hover:bg-blue-800"
+                  : "hover:text-blue-700"
+              }
+            >
               {l.label}
             </Link>
           ))}
@@ -180,11 +197,11 @@ export default function Header() {
       {/* Mobile menu */}
       {open && (
         <nav className="border-t border-slate-200 bg-white px-4 py-2 md:hidden">
-          {links.slice(0, 3).map((l) => (
+          {links.slice(0, 4).map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className="block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700"
+              className={l.highlight ? "block py-2.5 text-sm font-semibold text-blue-700" : "block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700"}
               onClick={() => setOpen(false)}
             >
               {l.label}
@@ -226,7 +243,7 @@ export default function Header() {
             </div>
           )}
 
-          {links.slice(3).map((l) => (
+          {links.slice(4).map((l) => (
             <Link
               key={l.href}
               href={l.href}
