@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import { formatNum, formatUSD, formatPct } from "@/lib/format";
 import type { TitleEntry } from "@/lib/data";
@@ -167,10 +167,14 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
      rule is the comparison. On/after that date the default flips. Either
      way both regimes stay one tap away — the rule could be delayed or
      blocked by litigation, so the tool never hard-switches silently. */
-  const ruleInEffect = new Date() >= RULE_EFFECTIVE;
-  const [regimeKey, setRegimeKey] = useState<RegimeKey>(
-    ruleInEffect ? "feb2027" : "current"
-  );
+  const [ruleInEffect, setRuleInEffect] = useState(false);
+  const [regimeKey, setRegimeKey] = useState<RegimeKey>("current");
+  useEffect(() => {
+    if (new Date() >= RULE_EFFECTIVE) {
+      setRuleInEffect(true);
+      setRegimeKey("feb2027");
+    }
+  }, []);
   const regime = REGIMES[regimeKey];
   const otherRegime = REGIMES[regimeKey === "current" ? "feb2027" : "current"];
 
