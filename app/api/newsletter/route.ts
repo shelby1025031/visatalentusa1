@@ -53,7 +53,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Too many signups, try again later" }, { status: 429 });
   }
 
-  const url = process.env.SUPABASE_URL;
+  const url = process.env.SUPABASE_URL || "https://fytleawqvncryxfjmjre.supabase.co";
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) {
     console.error("newsletter: SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set");
