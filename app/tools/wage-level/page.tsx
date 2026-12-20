@@ -456,6 +456,19 @@ export default async function WageLevelPage() {
               title — with real median salaries to benchmark your offer.
             </p>
           </li>
+          <li>
+            <Link
+              href="/blog/h1b-wage-level-salary-2027"
+              className="font-semibold text-blue-700 underline underline-offset-2 hover:text-blue-900"
+            >
+              H-1B Wage Level Salary 2027 — what each level actually pays
+            </Link>
+            <p className="mt-1 text-slate-600">
+              Real FY2026 filing data: Level I median $86,154 vs Level IV
+              $169,100, and what the 9 February 2027 percentile shift means
+              for your salary and lottery odds.
+            </p>
+          </li>
         </ul>
       </section>
 
