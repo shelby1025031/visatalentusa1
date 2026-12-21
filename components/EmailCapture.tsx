@@ -21,7 +21,18 @@ export default function EmailCapture({ source = "sitewide" }: { source?: string 
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, website, source }),
       });
-      setState(res.ok ? "done" : "error");
+      if (res.ok) {
+        // The brief is sent from Substack, so finish the signup there too:
+        // open the publication subscribe page with the email prefilled.
+        window.open(
+          "https://theh1bdatabrief.substack.com/subscribe?email=" + encodeURIComponent(email),
+          "_blank",
+          "noopener"
+        );
+        setState("done");
+      } else {
+        setState("error");
+      }
     } catch {
       setState("error");
     }
@@ -33,7 +44,7 @@ export default function EmailCapture({ source = "sitewide" }: { source?: string 
         <div className="mx-auto max-w-6xl px-4 py-8 text-center">
           <p className="text-lg font-bold text-slate-900">You&apos;re on the list.</p>
           <p className="mt-1 text-sm text-slate-600">
-            The next H-1B Data Brief will land in your inbox. One email a month, real DOL numbers, no spam.
+            One last step: confirm on the Substack page that just opened, and the next H-1B Data Brief will land in your inbox.
           </p>
         </div>
       </section>
