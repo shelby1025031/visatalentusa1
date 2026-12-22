@@ -48,6 +48,23 @@ export default async function SponsorsPage() {
     : 0;
   const topSponsor = top10[0];
 
+  // Full A-Z index of every sponsor, server-rendered so every sponsor page
+  // has a crawlable internal link from this hub (the interactive table above
+  // only shows the first page of results until "show more" is clicked).
+  const azGroups = new Map<string, typeof sponsors>();
+  for (const s of [...sponsors].sort((a, b) =>
+    a.name.localeCompare(b.name, "en-US"),
+  )) {
+    const first = s.name.trim().charAt(0).toUpperCase();
+    const letter = first >= "A" && first <= "Z" ? first : "#";
+    const group = azGroups.get(letter);
+    if (group) group.push(s);
+    else azGroups.set(letter, [s]);
+  }
+  const azLetters = [...azGroups.keys()].sort((a, b) =>
+    a === "#" ? 1 : b === "#" ? -1 : a.localeCompare(b),
+  );
+
   const faqs = [
     {
       q: "Which companies sponsor the most H-1B visas?",
@@ -386,6 +403,55 @@ export default async function SponsorsPage() {
             >
               <h3 className="font-semibold text-slate-900">{f.q}</h3>
               <p className="mt-2 text-sm text-slate-600">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Full A-Z sponsor index — every sponsor page linked from this hub */}
+      <section className="mt-12">
+        <h2 className="text-2xl font-bold text-slate-900">
+          All {count} H-1B Sponsors A–Z
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm text-slate-600">
+          Browse the complete alphabetical index of H-1B sponsoring companies
+          on this list. Click any employer for its FY2026 filing count, LCA
+          certification rate, median salary, top job titles, and worksite
+          states.
+        </p>
+        <nav aria-label="Sponsors by letter" className="mt-4 flex flex-wrap gap-1.5">
+          {azLetters.map((letter) => (
+            <a
+              key={letter}
+              href={`#sponsors-${letter === "#" ? "other" : letter.toLowerCase()}`}
+              className="rounded border border-slate-200 px-2 py-1 text-xs font-semibold text-blue-700 hover:bg-slate-50"
+            >
+              {letter}
+            </a>
+          ))}
+        </nav>
+        <div className="mt-6 space-y-8">
+          {azLetters.map((letter) => (
+            <div
+              key={letter}
+              id={`sponsors-${letter === "#" ? "other" : letter.toLowerCase()}`}
+              className="scroll-mt-24"
+            >
+              <h3 className="text-lg font-bold text-slate-900">
+                {letter === "#" ? "0–9 & other" : letter}
+                <span className="ml-2 text-sm font-normal text-slate-500">
+                  {azGroups.get(letter)!.length.toLocaleString("en-US")}{" "}
+                  sponsors
+                </span>
+              </h3>
+              <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-1.5 text-sm text-slate-500 sm:grid-cols-2 lg:grid-cols-3 [&_a]:text-blue-700 [&_a:hover]:underline [&_a]:underline-offset-2">
+                {azGroups.get(letter)!.map((s) => (
+                  <li key={s.slug}>
+                    <Link href={`/sponsors/${s.slug}`}>{s.name}</Link> (
+                    {formatNum(s.cases)})
+                  </li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>
