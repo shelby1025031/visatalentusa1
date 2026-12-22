@@ -1775,6 +1775,58 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+{
+  slug: "h1b-child-tax-credit-irs-final-rule-2026",
+  title: "H-1B Child Tax Credit: IRS Rule Ends Refunded Portion (2026)",
+  excerpt:
+    "IRS final rule TD 10064 ends the refunded child tax credit for H-1B-only families from tax year 2026. Who still qualifies, joint-return exception, Schedule 3-A.",
+  datePublished: "2026-12-22T00:00:00+00:00",
+  dateModified: "2026-12-22T00:00:00+00:00",
+  readingMinutes: 7,
+  tags: ["Policy News", "Green Card", "H-1B Guides", "H-4 Visa"],
+  faqs: [
+    {
+      question: "Can H-1B workers still claim the child tax credit in 2026?",
+      answer:
+        "Yes, in part. Under Treasury/IRS final regulations TD 10064 (December 21, 2026), an H-1B filer can still use the child tax credit and the other three covered credits to reduce income tax owed to zero. What stops is the refunded portion — the aggregate credit amount above tax liability — unless the filer, or one spouse on a joint return, is a U.S. citizen, U.S. national, or qualified alien such as a green card holder on the filing date.",
+    },
+    {
+      question: "Is an H-1B worker a qualified alien under PRWORA?",
+      answer:
+        "No. Qualified alien is a closed statutory list in 8 U.S.C. 1641(b): lawful permanent residents, asylees, refugees, people paroled for at least one year, people granted withholding of removal, Cuban and Haitian entrants, certain Compact of Free Association residents, and certain abuse survivors. H-1B, H-4, L-1, F-1, TN, and E-3 status are not on the list, and U.S. tax residency does not change that.",
+    },
+    {
+      question: "Does a pending green card application (I-485) qualify?",
+      answer:
+        "No. A pending adjustment of status application, an approved I-140, an approved PERM, and an employment authorization document do not make someone a qualified alien. Only actual lawful permanent residence counts. Status is tested on the date the return first claiming the credit is filed, so a green card approved before filing preserves the refunded portion. Approval after filing does not — Example 4 in each regulation section bars recovery through an amended return, because status is fixed when the credit is first claimed. Filing on extension (Form 4868, extension to file, not to pay) may be worth discussing with a tax professional if approval is close.",
+    },
+    {
+      question: "My child is a U.S. citizen. Does that preserve the refund?",
+      answer:
+        "No. Eligibility for the refunded portion turns on the filer's status — or, on a joint return, at least one spouse being a citizen, national, or qualified alien. The child's citizenship and SSN still matter for claiming the child tax credit itself, but they do not satisfy the PRWORA test for the refunded portion.",
+    },
+    {
+      question: "Which credits does the IRS final rule cover?",
+      answer:
+        "Four: the child tax credit including the additional child tax credit (section 24), the earned income credit (section 32), the American opportunity credit (section 25A), and the adoption credit (section 23). The premium tax credit for health insurance is not covered by this rule, and the Saver's Match was left to a separate rulemaking.",
+    },
+    {
+      question: "When does the rule apply?",
+      answer:
+        "The final regulations were placed on public inspection December 21, 2026, are scheduled for Federal Register publication December 23, 2026, apply to tax years ending on or after publication — so tax year 2026 returns filed January to April 2027 are first affected — and formally take effect 60 days after publication.",
+    },
+    {
+      question: "What is Schedule 3-A?",
+      answer:
+        "A new schedule attached to Form 1040, Federal Public Benefit. Part I calculates the refunded portion of the four credits; Part II asks whether you or your spouse is a U.S. citizen, U.S. national, or qualified alien, declared under penalty of perjury. A filer who does not claim a refunded portion can skip the status question. It is separate from Schedule 3. The IRS draft is dated June 24, 2026; use the final version for filing.",
+    },
+    {
+      question: "Will my withholding refund also be blocked?",
+      answer:
+        "No. Excess tax withheld from pay is still refunded in full. The bar applies only to the portion of the four covered credits that exceeds income tax liability, calculated on the credits combined. That excess also cannot be credited against other tax debts or offset against non-tax federal debts for a non-qualified filer.",
+    },
+  ],
+},
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {

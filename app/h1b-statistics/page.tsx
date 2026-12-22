@@ -31,6 +31,7 @@ const jsonLd = [
     creator: { "@type": "Organization", name: "VisaTalentUSA", url: "https://visatalentusa.com" },
     isBasedOn: "U.S. Department of Labor LCA disclosure data, FY2026 (full year)",
     temporalCoverage: "2025-10-01/2026-09-30",
+    license: "https://creativecommons.org/licenses/by/4.0/",
     distribution: [
       {
         "@type": "DataDownload",
