@@ -4,9 +4,9 @@ import PriorityDateTracker from "./PriorityDateTracker";
 import { BULLETIN } from "./bulletinData";
 
 export const metadata: Metadata = {
-  title: "EB-2 Priority Date Tracker 2026: Wait Time Estimator",
+  title: "EB-2 Priority Date Tracker 2027: Wait Time Estimator",
   description:
-    "Check if your EB-2 priority date is current with real November 2026 Visa Bulletin data. Free wait-time estimator for India, China & ROW, cutoff history charts, and a complete guide.",
+    "Check if your EB-2 priority date is current with real January 2027 Visa Bulletin data. Free wait-time estimator for India, China & ROW, cutoff history charts, and a complete guide.",
   keywords: [
     "eb2 priority date",
     "eb-2 priority date",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://visatalentusa.com/tools/priority-date-tracker" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
-    title: "EB-2 Priority Date Tracker 2026",
+    title: "EB-2 Priority Date Tracker 2027",
     description:
       "Is your priority date current? Check against real Visa Bulletin data, see cutoff history, and estimate your green card wait.",
     url: "https://visatalentusa.com/tools/priority-date-tracker",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EB-2 Priority Date Tracker 2026",
+    title: "EB-2 Priority Date Tracker 2027",
     description:
       "Real Visa Bulletin data: check if your priority date is current and estimate your wait.",
   },
@@ -47,19 +47,19 @@ const FAQS = [
   },
   {
     q: "What is the current EB-2 priority date for India?",
-    a: "In the November 2026 Visa Bulletin, the EB-2 Final Action Date for India is still November 1, 2013 (01NOV13), unchanged for a second month. Only applicants with a priority date on or before that date can move forward. India was marked 'Unavailable' (U) from July through September 2026 before dates resumed with the new fiscal year.",
+    a: "In the January 2027 Visa Bulletin, the EB-2 Final Action Date for India is March 1, 2014 (01MAR14), advanced four months after sitting at November 1, 2013 for three straight bulletins. Only applicants with a priority date earlier than that date can move forward. India was marked 'Unavailable' (U) from July through September 2026 before dates resumed with the new fiscal year.",
   },
   {
     q: "What is the current EB-2 priority date for China?",
-    a: "In the November 2026 Visa Bulletin, the EB-2 Final Action Date for mainland China-born applicants is October 1, 2021 (01OCT21), unchanged from October 2026.",
+    a: "In the January 2027 Visa Bulletin, the EB-2 Final Action Date for mainland China-born applicants is April 1, 2022 (01APR22), advanced six months from October 1, 2021.",
   },
   {
     q: "What is the difference between Final Action Dates and Dates for Filing?",
-    a: "Final Action Dates control when a green card can actually be approved and a visa number assigned. Dates for Filing control when you may submit your I-485 adjustment-of-status application early (when USCIS says so). Filing dates are usually later (more favorable) than final action dates — for example, EB-2 India's filing date is January 15, 2015 versus a final action date of November 1, 2013.",
+    a: "Final Action Dates control when a green card can actually be approved and a visa number assigned. Dates for Filing control when you may submit your I-485 adjustment-of-status application early (when USCIS says so). Filing dates are usually later (more favorable) than final action dates — for example, EB-2 India's filing date is January 15, 2015 versus a final action date of March 1, 2014.",
   },
   {
     q: "Why is the wait so long for India and China?",
-    a: "U.S. immigration law caps each country at 7% of employment-based green cards per year, while about 140,000 EB green cards are available annually across all countries. Demand from India and China far exceeds their 7% share, creating decade-plus backlogs. Applicants from most other countries face little or no wait.",
+    a: "U.S. immigration law caps each country at 7% of the combined family-sponsored (226,000) and employment-based (140,000 minimum) preference limits — 25,620 visas across both systems, or a 9,800 baseline against the employment-based floor alone. Demand from India and China far exceeds that share, creating decade-plus backlogs. Applicants from most other countries face little or no wait.",
   },
   {
     q: "Can the cutoff dates move backward (retrogress)?",
@@ -128,7 +128,7 @@ export default function PriorityDateTrackerPage() {
         <span className="text-slate-700">EB-2 Priority Date Tracker</span>
       </nav>
       <h1 className="text-3xl font-extrabold text-slate-900 sm:text-4xl">
-        EB-2 Priority Date Tracker 2026
+        EB-2 Priority Date Tracker 2027
       </h1>
       <p className="mt-3 text-lg text-slate-600">
         Is your green card priority date current? Check instantly against the
@@ -144,7 +144,7 @@ export default function PriorityDateTrackerPage() {
           EB-2 India · China · ROW
         </span>
         <span className="rounded-full bg-indigo-100 px-3 py-1 font-semibold text-indigo-700">
-          Updated: {BULLETIN.month} 2026
+          Updated: {BULLETIN.month}
         </span>
       </div>
 
@@ -199,7 +199,7 @@ export default function PriorityDateTrackerPage() {
                 (only when USCIS announces it will honor filing dates that
                 month). Filing dates are usually more favorable — e.g., EB-2
                 India&apos;s filing date is January 15, 2015, while its final
-                action date is November 1, 2013.
+                action date is March 1, 2014.
               </li>
             </ul>
             <p>
@@ -220,16 +220,19 @@ export default function PriorityDateTrackerPage() {
               <strong>140,000 employment-based green cards</strong> are
               available per year across all countries and categories. Second,
               no single country may take more than{" "}
-              <strong>7% of the total</strong> — roughly 9,800 EB visas per
-              country per year.
+              <strong>7% of the combined family-sponsored and
+              employment-based preference limits</strong> — 25,620 visas
+              across both systems, a 9,800 baseline against the EB floor
+              alone.
             </p>
             <p>
               Demand from India vastly exceeds its 7% share. The result, in
               the {BULLETIN.month} bulletin: EB-2 India&apos;s cutoff sits at{" "}
-              <strong>November 1, 2013</strong> — meaning applicants who filed
-              over a decade ago are only now becoming eligible. EB-3 India is
-              even further back at January 1, 2014. China faces shorter but
-              still multi-year waits (EB-2: October 1, 2021), while most other
+              <strong>March 1, 2014</strong> — meaning applicants who filed
+              over a decade ago are only now becoming eligible, after a
+              four-month jump in January 2027. EB-3 India sits a little
+              ahead at May 22, 2014. China faces shorter but still
+              multi-year waits (EB-2: April 1, 2022), while most other
               countries are current or nearly so.
             </p>
             <p>
@@ -260,7 +263,7 @@ export default function PriorityDateTrackerPage() {
               </li>
               <li>
                 <strong>Dates like 01NOV13</strong> — day-month-year format.
-                Only priority dates <em>on or before</em> the cutoff are
+                Only priority dates <em>earlier than</em> the cutoff are
                 eligible.
               </li>
               <li>
@@ -414,10 +417,10 @@ export default function PriorityDateTrackerPage() {
         </div>
 
         <p className="text-xs text-slate-500">
-          Data: U.S. Department of State Visa Bulletins, April–November 2026.
+          Data: U.S. Department of State Visa Bulletins, April 2026–January 2027.
           Wait estimates are rough projections based on recent cutoff movement
           and are not guarantees. This page is for informational purposes only
-          and is not legal advice. Last updated: November 2026.
+          and is not legal advice. Last updated: January 2027 bulletin (released December 22, 2026).
         </p>
       </div>
     </main>
