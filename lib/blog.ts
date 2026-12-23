@@ -1827,6 +1827,58 @@ export const blogPosts: BlogPostMeta[] = [
     },
   ],
 },
+{
+  slug: "january-2027-visa-bulletin",
+  title: "January 2027 Visa Bulletin: India EB-2/EB-3 Advance 4 Months",
+  excerpt:
+    "January 2027 Visa Bulletin: India EB-2 advances to March 1, 2014 and EB-3 to May 22, 2014, rest-of-world EB-2 jumps to January 1, 2026, no retrogression. But do not wait for January to file — USCIS authorized Dates for Filing for December 2026, so EB-2 India priority dates before January 15, 2015 should file by December 31; the January filing chart was still unannounced as of December 23, 2026.",
+  datePublished: "2026-12-23T00:00:00+00:00",
+  dateModified: "2026-12-23T00:00:00+00:00",
+  readingMinutes: 11,
+  tags: ["Visa Bulletin", "Green Card", "EB-2", "Priority Dates"],
+  faqs: [
+    {
+      question: "What is India EB-2's final action date in January 2027?",
+      answer:
+        "March 1, 2014 — advanced four months from November 1, 2013, where it had sat for three straight bulletins. Only EB-2 India applicants with a priority date earlier than March 1, 2014 can have a green card approved in January 2027.",
+    },
+    {
+      question: "What is India EB-3's final action date in January 2027?",
+      answer:
+        "May 22, 2014 — advanced four months from January 22, 2014. EB-3 India remains a little under three months ahead of EB-2 India.",
+    },
+    {
+      question: "Did any date retrogress in the January 2027 Visa Bulletin?",
+      answer:
+        "No employment-based final action date moved backward. The bulletin does warn that retrogression may be necessary in the upcoming months, because dates were advanced while immigrant visa issuance is slow.",
+    },
+    {
+      question: "Which chart do I use to file my I-485 in January 2027?",
+      answer:
+        "As of December 23, 2026, USCIS had not announced which chart January adjustment-of-status applicants must use. Until USCIS posts otherwise at uscis.gov/visabulletininfo, the bulletin default is the Final Action Dates chart. USCIS authorized Dates for Filing for December 2026, so anyone already eligible under December filing cutoffs should file by December 31; USCIS decides each month, so check before filing in January.",
+    },
+    {
+      question: "My EB-2 India priority date is December 2014. Should I wait for January 2027?",
+      answer:
+        "No — file in December 2026. Your green card cannot be approved yet, because December 2014 is later than the March 1, 2014 final action cutoff. But you are earlier than the January 15, 2015 Dates for Filing cutoff, and USCIS authorized the Dates for Filing chart for December 2026 employment-based filings, so you can file your I-485 by December 31, 2026, with Form I-693 medical included, instead of waiting for the January chart announcement.",
+    },
+    {
+      question: "What is the difference between Final Action Dates and Dates for Filing?",
+      answer:
+        "Final Action Dates control when a green card can actually be approved and a visa number assigned. Dates for Filing control when you may submit your I-485 adjustment-of-status application early — only in months when USCIS says that chart may be used. Being able to file is not the same as being approved.",
+    },
+    {
+      question: "Does the Visa Bulletin affect the H-1B lottery?",
+      answer:
+        "No. The Visa Bulletin governs immigrant visas (green cards). The H-1B lottery is a separate USCIS process for temporary work status. The bulletin matters once you are in the green card queue, not for lottery selection.",
+    },
+    {
+      question: "When will the February 2027 Visa Bulletin come out?",
+      answer:
+        "Visa Bulletins are usually released in the middle of the month before they take effect, so expect the February 2027 bulletin in mid-January 2027.",
+    },
+  ],
+},
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
