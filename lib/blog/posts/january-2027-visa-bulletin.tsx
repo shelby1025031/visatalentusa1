@@ -14,9 +14,9 @@ export default function January2027VisaBulletinContent() {
         EB-3 date jumped 17 months. No employment-based final action date
         moved backward. Two cautions come with the good news: the State
         Department again warns that retrogression may be necessary in the
-        coming months, and as of December 23, 2026, USCIS had not yet
-        announced which chart January adjustment-of-status applicants must
-        use to file.
+        coming months. On December 23, 2026, USCIS confirmed that January
+        2027 adjustment-of-status filings will use the Dates for Filing
+        chart for all family-sponsored and employment-based categories.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
@@ -47,8 +47,10 @@ export default function January2027VisaBulletinContent() {
             nine months from April 1, 2025
           </li>
           <li>
-            <strong>Filing chart for January:</strong> not yet announced by
-            USCIS as of December 23, 2026 — check{" "}
+            <strong>Filing chart for January:</strong> USCIS confirmed on
+            December 23, 2026 that January 2027 filings use the{" "}
+            <strong>Dates for Filing</strong> chart for all family-sponsored
+            and employment-based categories — see{" "}
             <a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-700">
               uscis.gov/visabulletininfo
             </a>{" "}
@@ -204,7 +206,7 @@ export default function January2027VisaBulletinContent() {
         the people inside the window; it is not the end of the backlog.
       </p>
 
-      <h2>Final Action vs Dates for Filing, and the Missing USCIS Answer</h2>
+      <h2>Final Action vs Dates for Filing: USCIS Confirms Chart B for January</h2>
       <p>
         Every bulletin carries two charts, and they do different jobs.
       </p>
@@ -220,14 +222,15 @@ export default function January2027VisaBulletinContent() {
         </li>
       </ul>
       <p>
-        As of December 23, 2026, USCIS had{" "}
-        <strong>not yet announced</strong> which chart employment-based
-        applicants must use for January 2027 filings. Until USCIS posts
-        otherwise, the safe assumption — and the bulletin&apos;s stated
-        default — is the Final Action Dates chart; treat Dates for Filing
-        as available in January only once USCIS actually says so. USCIS used the Dates for Filing chart for
-        employment-based filings in December, but it decides month by month,
-        so December&apos;s choice does not guarantee January&apos;s.
+        On December 23, 2026, USCIS confirmed that January 2027
+        adjustment-of-status filings will use the{" "}
+        <strong>Dates for Filing</strong> chart for all family-sponsored
+        and all employment-based categories. That means anyone whose
+        priority date is earlier than the January Dates for Filing cutoff
+        for their category and country may submit Form I-485 in January,
+        even if their Final Action Date has not yet been reached. USCIS
+        also used the Dates for Filing chart in December, but it decides
+        month by month, so February&apos;s chart is a separate decision.
       </p>
       <p>
         India&apos;s January Dates for Filing cutoffs for EB-1 (July 1,
@@ -305,7 +308,7 @@ export default function January2027VisaBulletinContent() {
         Filing chart for employment-based adjustment filings in{" "}
         <strong>December 2026</strong>. So this applicant can file Form
         I-485 <strong>now, by December 31, 2026</strong>, and should not
-        wait to see which chart USCIS picks for January. Filing now locks
+        wait for January. Filing now locks
         in the application and opens the door to an Employment
         Authorization Document (EAD) and advance parole while approval
         waits for the Final Action Date.
@@ -323,8 +326,10 @@ export default function January2027VisaBulletinContent() {
         newly covered only by January&apos;s advanced{" "}
         <em>filing</em> dates — for example a rest-of-world EB-2 priority
         date in mid-2026, earlier than the new August 15, 2026 filing
-        cutoff but later than December&apos;s March 15, 2026 cutoff — must
-        wait for USCIS to announce the January chart before filing.
+        cutoff but later than December&apos;s March 15, 2026 cutoff — can
+        file in January, because USCIS has confirmed the Dates for Filing
+        chart for January 2027. They must still wait until January 1,
+        2027, when the January cutoffs take effect.
       </p>
       <div className="rounded-lg border border-red-200 bg-red-50 p-5">
         <p className="text-sm text-red-900">
@@ -341,8 +346,8 @@ export default function January2027VisaBulletinContent() {
           are December-eligible and the medical is not already done, book it
           today and use tracked delivery, and make sure USCIS actually
           receives the package in December, because a package that arrives
-          in January is a January filing, judged under January&apos;s chart
-          announcement.
+          in January is a January filing, judged under January&apos;s confirmed
+          Dates for Filing chart.
         </p>
       </div>
 
@@ -377,11 +382,11 @@ export default function January2027VisaBulletinContent() {
           cutoff, you do not wait for any January announcement: file by
           December 31, 2026, under December&apos;s authorized chart. If
           your priority date is earlier than January&apos;s Final Action
-          cutoff, you can file in January whichever chart USCIS picks —
-          the announcement does not affect you. The announcement matters
-          only for people between the two January charts: later than
-          January Final Action but earlier than January Dates for Filing,
-          who can file in January only if USCIS authorizes Chart B.
+          cutoff, you can file in January and approval is possible.
+          People between the two January charts — later than January
+          Final Action but earlier than January Dates for Filing — can
+          also file in January, because USCIS has authorized Chart B
+          (Dates for Filing) for January 2027.
           Earlier than January Final Action also means approval is
           possible in January. Later than both charts means keep waiting
           — and keep your
@@ -396,13 +401,13 @@ export default function January2027VisaBulletinContent() {
           Since December 2, 2024, USCIS requires Form I-693, the medical
           examination and vaccination record signed by a civil surgeon, to
           be submitted <em>with</em> the I-485 — without it, USCIS may
-          reject the application. Book the medical now, not after the
-          chart announcement, so a complete package can go out the moment
+          reject the application. Book the medical now, so a complete
+          package can go out the moment
           you are eligible. If you are eligible under December&apos;s
           chart, that moment is now; if you depend on January&apos;s new
-          dates, wait for the announcement at{" "}
-          <a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">uscis.gov/visabulletininfo</a>{" "}
-          and do not mail early (see the lockbox warning above).
+          dates, USCIS has confirmed the Dates for Filing chart for
+          January 2027 — but do not mail early, because January cutoffs
+          apply only from January 1, 2027 (see the lockbox warning above).
         </li>
         <li>
           <strong>Use the tracker.</strong> Our{" "}
@@ -526,9 +531,11 @@ export default function January2027VisaBulletinContent() {
       <h2>What to Watch Next</h2>
       <ul>
         <li>
-          <strong>USCIS January chart announcement</strong> — expected within
-          days at <a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">uscis.gov/visabulletininfo</a>. This decides whether people
-          between the charts can file in January.
+          <strong>USCIS January chart — confirmed.</strong> USCIS announced
+          on December 23, 2026 that January 2027 filings use the Dates for
+          Filing chart for all family-sponsored and employment-based
+          categories (<a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">uscis.gov/visabulletininfo</a>). People between the two January
+          charts can file in January.
         </li>
         <li>
           <strong>February 2027 Visa Bulletin</strong> — expected in
@@ -566,11 +573,13 @@ export default function January2027VisaBulletinContent() {
 
       <h3>Which chart do I use to file my I-485 in January 2027?</h3>
       <p>
-        As of December 23, 2026, USCIS had not announced. Until USCIS posts
-        otherwise at <a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">uscis.gov/visabulletininfo</a>, the safe assumption is the Final Action Dates chart. Check that page before filing.
-        December 2026 used Dates for Filing, so anyone already eligible
-        under December&apos;s filing cutoffs should file by December 31
-        rather than wait; USCIS decides each month separately.
+        Use the Dates for Filing chart. USCIS confirmed on December 23,
+        2026 that January 2027 adjustment-of-status filings use Dates for
+        Filing for all family-sponsored and employment-based categories
+        (see <a href="https://www.uscis.gov/visabulletininfo" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">uscis.gov/visabulletininfo</a>). December 2026 also used Dates
+        for Filing, so anyone already eligible under December&apos;s
+        filing cutoffs should still file by December 31 rather than wait;
+        USCIS decides each month separately.
       </p>
 
       <h3>My EB-2 India priority date is December 2014. Should I wait for January?</h3>
@@ -580,8 +589,9 @@ export default function January2027VisaBulletinContent() {
         cutoff. But you are earlier than the January 15, 2015 Dates for
         Filing cutoff, and USCIS authorized the Dates for Filing chart for
         December 2026 filings. So you can file your I-485 by December 31,
-        2026, with Form I-693 medical included, instead of gambling on
-        which chart USCIS picks for January.
+        2026, with Form I-693 medical included. January 2027 also uses
+        the Dates for Filing chart, but filing in December locks in your
+        application a month earlier.
       </p>
 
       <h3>What is the difference between Final Action Dates and Dates for Filing?</h3>
@@ -613,8 +623,9 @@ export default function January2027VisaBulletinContent() {
         December 22, 2026), cross-checked against multiple immigration law
         firm summaries of the same bulletin. December-to-January movements
         were computed against the official December 2026 bulletin (Number
-        21, Volume XI) on travel.state.gov. USCIS chart status is as of
-        December 23, 2026. This article reports what the bulletin says; it
+        21, Volume XI) on travel.state.gov. USCIS confirmed the January
+        2027 Dates for Filing chart on December 23, 2026; this article was
+        updated the same week to reflect that announcement. This article reports what the bulletin says; it
         does not predict future movement.
       </p>
 
@@ -659,8 +670,9 @@ export default function January2027VisaBulletinContent() {
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: December 23, 2026. We will update this guide when USCIS
-          announces the January filing chart. Not legal advice — consult a
+          Published: December 23, 2026. Updated December 24, 2026, after
+          USCIS confirmed the January 2027 Dates for Filing chart. Not
+          legal advice — consult a
           qualified immigration attorney for your specific situation.
         </em>
       </p>

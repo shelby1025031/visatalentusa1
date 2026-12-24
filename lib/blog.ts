@@ -1831,9 +1831,9 @@ export const blogPosts: BlogPostMeta[] = [
   slug: "january-2027-visa-bulletin",
   title: "January 2027 Visa Bulletin: India EB-2/EB-3 Advance 4 Months",
   excerpt:
-    "January 2027 Visa Bulletin: India EB-2 advances to March 1, 2014 and EB-3 to May 22, 2014, rest-of-world EB-2 jumps to January 1, 2026, no retrogression. But do not wait for January to file — USCIS authorized Dates for Filing for December 2026, so EB-2 India priority dates before January 15, 2015 should file by December 31; the January filing chart was still unannounced as of December 23, 2026.",
+    "January 2027 Visa Bulletin: India EB-2 advances to March 1, 2014 and EB-3 to May 22, 2014, rest-of-world EB-2 jumps to January 1, 2026, no retrogression. But do not wait for January to file — USCIS authorized Dates for Filing for December 2026, so EB-2 India priority dates before January 15, 2015 should file by December 31; USCIS confirmed on December 23, 2026 that January 2027 filings also use the Dates for Filing chart.",
   datePublished: "2026-12-23T00:00:00+00:00",
-  dateModified: "2026-12-23T00:00:00+00:00",
+  dateModified: "2026-12-24T00:00:00+00:00",
   readingMinutes: 11,
   tags: ["Visa Bulletin", "Green Card", "EB-2", "Priority Dates"],
   faqs: [
