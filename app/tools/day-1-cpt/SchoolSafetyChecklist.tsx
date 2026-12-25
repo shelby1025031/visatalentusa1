@@ -12,13 +12,13 @@ const CHECKLIST = [
   {
     id: "accreditation",
     title: "Regional Accreditation",
-    desc: "Check the U.S. Department of Education database. National-only or unaccredited = major red flag.",
+    desc: "Check the U.S. Department of Education database. Accreditation type alone is not the SEVP test, but an unaccredited school is a major red flag.",
     weight: 3,
   },
   {
     id: "required",
-    title: "CPT Required (Not Optional) in Curriculum",
-    desc: "Per August 2026 SEVP guidance, CPT must be required for ALL students in the program — not just available as an option.",
+    title: "CPT Integral to the Established Curriculum",
+    desc: "Under 8 CFR 214.2(f)(10)(i), CPT must be an integral part of an established curriculum; Day 1 CPT requires a graduate program that requires immediate practical training. SEVP's August 2026 'required for all students' broadcasts are stayed and enjoined and, per ICE, should not be relied on — but ask your DSO how the school documents the curricular basis for your training.",
     weight: 3,
   },
   {
@@ -53,8 +53,8 @@ const CHECKLIST = [
   },
   {
     id: "agreement",
-    title: "Signed Cooperative Agreement",
-    desc: "There must be a signed agreement between the school and your employer. Verbal or informal arrangements don't count.",
+    title: "Cooperative Agreement With the School",
+    desc: "The regulation defines CPT as training offered by sponsoring employers through cooperative agreements with the school. Ask how the school documents that arrangement for your employer — purely verbal or informal arrangements are a red flag.",
     weight: 1,
   },
   {
@@ -79,7 +79,21 @@ export default function SchoolSafetyChecklist() {
   const pct = Math.round((score / totalWeight) * 100);
   const checkedCount = Object.values(checked).filter(Boolean).length;
 
+  const missingCritical = CHECKLIST.filter(
+    (c) => c.weight >= 3 && !checked[c.id]
+  );
+
   const getRating = () => {
+    // Hard cap: any unchecked CRITICAL (top-3) item is a dealbreaker and
+    // caps the verdict below "Looks Solid", whatever the percentage says.
+    if (missingCritical.length > 0 && pct >= 60)
+      return {
+        color: "amber",
+        label: "🟡 Not Solid Yet — Critical Check Missing",
+        desc: `Dealbreaker: ${missingCritical
+          .map((c) => c.title)
+          .join(", ")} still unchecked. Any single red flag in the top 3 (SEVP certification, accreditation, curricular basis) caps this verdict below "Looks Solid" — verify it before enrolling, whatever the percentage says.`,
+      };
     if (pct >= 85)
       return {
         color: "green",
@@ -90,7 +104,7 @@ export default function SchoolSafetyChecklist() {
       return {
         color: "amber",
         label: "🟡 Proceed With Caution",
-        desc: "Several important checks are missing. Investigate the unchecked items — any single red flag in the top 3 (SEVP, accreditation, required CPT) should be a dealbreaker.",
+        desc: "Several important checks are missing. Investigate the unchecked items — any single red flag in the top 3 (SEVP certification, accreditation, curricular basis) is a dealbreaker and caps the verdict below \"Looks Solid\".",
       };
     return {
       color: "red",
@@ -121,7 +135,7 @@ export default function SchoolSafetyChecklist() {
             <circle
               cx="18" cy="18" r="15.9"
               fill="none"
-              stroke={pct >= 85 ? "#16a34a" : pct >= 60 ? "#d97706" : "#dc2626"}
+              stroke={rating.color === "green" ? "#16a34a" : rating.color === "amber" ? "#d97706" : "#dc2626"}
               strokeWidth="3"
               strokeDasharray={`${pct}, 100`}
               strokeLinecap="round"

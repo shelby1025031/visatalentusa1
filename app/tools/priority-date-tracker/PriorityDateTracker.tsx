@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import {
   BULLETIN,
   CATEGORIES,
@@ -56,8 +57,12 @@ export default function PriorityDateTracker() {
   const [checked, setChecked] = useState(false);
   // Set after mount so prerender never reads the current time.
   const [maxDate, setMaxDate] = useState("");
+  // December-vs-January banner: shown only before Jan 1, 2027. Starts false
+  // so prerendered HTML never reads the current time; set after mount.
+  const [showDecemberBanner, setShowDecemberBanner] = useState(false);
   useEffect(() => {
     const d = new Date();
+    setShowDecemberBanner(d < new Date(2027, 0, 1));
     setMaxDate(
       `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(
         d.getDate()
@@ -79,7 +84,9 @@ export default function PriorityDateTracker() {
       return { status: "current" as const, cutoffStr, filingStr, filingDate, pd };
     }
     const cutoff = parseBulletinDate(cutoffStr)!;
-    if (pd <= cutoff) {
+    // USCIS/State Dept rule: PD must be *earlier than* the cutoff.
+    // A PD equal to the cutoff day is NOT current yet.
+    if (pd < cutoff) {
       return { status: "current" as const, cutoffStr, filingStr, filingDate, pd, cutoff };
     }
     const gapMonths = monthsBetween(cutoff, pd);
@@ -107,6 +114,49 @@ export default function PriorityDateTracker() {
 
   return (
     <div className="space-y-6">
+      {showDecemberBanner && (
+        <div className="rounded-2xl border border-amber-300 bg-amber-50 p-5 shadow-sm">
+          <p className="text-base font-bold text-amber-900">
+            ⚠️ December 2026 bulletin still controls through December 31, 2026
+          </p>
+          <div className="mt-2 space-y-2 text-sm leading-relaxed text-amber-900">
+            <p>
+              The January 2027 cutoffs below apply from{" "}
+              <strong>January 1, 2027</strong> — not in December. USCIS has{" "}
+              <strong>confirmed</strong> (announced December 23, 2026) that
+              January 2027 adjustment-of-status filings will use the{" "}
+              <strong>Dates for Filing</strong> chart.
+            </p>
+            <p>
+              Already eligible under December&apos;s Dates for Filing chart —
+              including India EB-2/EB-3 priority dates{" "}
+              <strong>earlier than January 15, 2015</strong>?{" "}
+              <strong>File Form I-485 by December 31, 2026 — don&apos;t wait
+              for January.</strong>{" "}
+              And don&apos;t mail a filing in December relying on January
+              dates: January-only eligibility starts January 1.
+            </p>
+            <p>
+              <Link
+                href="/blog/january-2027-visa-bulletin"
+                className="font-semibold text-indigo-700 hover:underline"
+              >
+                January 2027 Visa Bulletin explained →
+              </Link>{" "}
+              ·{" "}
+              <a
+                href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-132"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-indigo-700 hover:underline"
+              >
+                USCIS January 2027 filing chart →
+              </a>
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* Checker card */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">
@@ -114,7 +164,9 @@ export default function PriorityDateTracker() {
         </h2>
         <p className="mt-1 text-sm text-slate-600">
           Answer 3 quick questions — we check against the real{" "}
-          {BULLETIN.month} Visa Bulletin.
+          {BULLETIN.month} Visa Bulletin (applies from January 1, 2027). A
+          priority date must be <strong>earlier than</strong> the cutoff to be
+          current — equal to the cutoff is not current yet.
         </p>
 
         <div className="mt-5 space-y-4">
@@ -173,16 +225,37 @@ export default function PriorityDateTracker() {
                   🎉 Your priority date is CURRENT!
                 </p>
                 <p className="mt-2 text-sm text-green-700">
-                  {category} cutoff for {COUNTRY_LABELS[country]} is{" "}
-                  <strong>{formatBulletinDate(result.cutoffStr)}</strong> and
-                  your date (
-                  {result.pd.toLocaleDateString("en-US", {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  })}
-                  ) is on or before it. A visa number is available for you.
+                  {result.cutoffStr === "C" ? (
+                    <>
+                      {category} for {COUNTRY_LABELS[country]} is{" "}
+                      <strong>Current</strong> in the {BULLETIN.month}{" "}
+                      bulletin — no backlog, so a visa number is available
+                      for you.
+                    </>
+                  ) : (
+                    <>
+                      {category} cutoff for {COUNTRY_LABELS[country]} is{" "}
+                      <strong>{formatBulletinDate(result.cutoffStr)}</strong>{" "}
+                      and your date (
+                      {result.pd.toLocaleDateString("en-US", {
+                        month: "short",
+                        day: "numeric",
+                        year: "numeric",
+                      })}
+                      ) is earlier than it. A visa number is available for
+                      you under the {BULLETIN.month} bulletin.
+                    </>
+                  )}
                 </p>
+                {showDecemberBanner && (
+                  <p className="mt-2 rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+                    <strong>Timing:</strong> January dates apply from January
+                    1, 2027. Don&apos;t mail a filing in December relying on
+                    January eligibility — unless you are already eligible
+                    under December&apos;s Dates for Filing chart, in which
+                    case file by December 31, 2026 instead of waiting.
+                  </p>
+                )}
                 <div className="mt-3 rounded-lg bg-white/70 p-3">
                   <p className="text-sm font-bold text-slate-800">
                     What to do now:
@@ -226,12 +299,27 @@ export default function PriorityDateTracker() {
                 </p>
                 <p className="mt-2 text-sm text-slate-700">
                   The {category} cutoff for {COUNTRY_LABELS[country]} is{" "}
-                  <strong>{formatBulletinDate(result.cutoffStr)}</strong>.
-                  Your priority date is{" "}
-                  <strong className="text-indigo-700">
-                    {formatDuration(result.gapMonths)} behind
-                  </strong>{" "}
-                  the cutoff.
+                  <strong>{formatBulletinDate(result.cutoffStr)}</strong>.{" "}
+                  {result.cutoff &&
+                  result.pd.getTime() === result.cutoff.getTime() ? (
+                    <>
+                      Your priority date is{" "}
+                      <strong className="text-indigo-700">
+                        equal to the cutoff — that is not current yet
+                      </strong>
+                      . Only priority dates{" "}
+                      <strong>earlier than</strong> the cutoff are eligible,
+                      so the cutoff must advance past your date first.
+                    </>
+                  ) : (
+                    <>
+                      Your priority date is{" "}
+                      <strong className="text-indigo-700">
+                        {formatDuration(result.gapMonths)} behind
+                      </strong>{" "}
+                      the cutoff.
+                    </>
+                  )}
                 </p>
                 {/* Progress bar */}
                 <div className="mt-4">
@@ -250,15 +338,38 @@ export default function PriorityDateTracker() {
                     visa number becomes available.
                   </p>
                 </div>
-                {result.filingDate && result.pd <= result.filingDate && (
+                {result.filingDate && result.pd < result.filingDate && (
                   <p className="mt-3 rounded-lg bg-blue-50 p-3 text-sm text-blue-800">
-                    💡 Good news: your date is already past the{" "}
+                    💡 Good news: your date is earlier than the{" "}
                     <strong>Dates for Filing</strong> cutoff (
-                    {formatBulletinDate(result.filingStr)}). Depending on
-                    USCIS guidance, you may be able to file I-485 early — ask
-                    your attorney.
+                    {formatBulletinDate(result.filingStr)}). USCIS has
+                    confirmed January 2027 filings use the Dates for Filing
+                    chart, so you may be able to file Form I-485 in January
+                    if otherwise eligible — ask your attorney.
+                    {showDecemberBanner &&
+                      country === "India" &&
+                      (category === "EB-2" || category === "EB-3") && (
+                        <>
+                          {" "}
+                          <strong>
+                            You are also eligible under December&apos;s chart
+                            (earlier than January 15, 2015) — file by December
+                            31, 2026, don&apos;t wait for January.
+                          </strong>
+                        </>
+                      )}
                   </p>
                 )}
+                {result.filingDate &&
+                  result.pd.getTime() === result.filingDate.getTime() && (
+                    <p className="mt-3 rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+                      Note: your date is{" "}
+                      <strong>equal to</strong> the Dates for Filing cutoff (
+                      {formatBulletinDate(result.filingStr)}), which is{" "}
+                      <strong>not</strong> filing-eligible yet — your priority
+                      date must be earlier than the cutoff.
+                    </p>
+                  )}
                 {result.estimateMonths !== null &&
                   result.estimateMonths !== undefined && (
                     <div className="mt-3 rounded-lg border border-indigo-200 bg-indigo-50 p-4">
@@ -277,7 +388,7 @@ export default function PriorityDateTracker() {
                   result.estimateMonths === undefined) && (
                   <p className="mt-3 text-xs text-slate-500">
                     No wait estimate available for this combination yet — we
-                    only track movement pace for EB-2 India, China, and ROW so
+                    only track movement pace for EB-2 India and EB-2 China so
                     far.
                   </p>
                 )}
@@ -313,7 +424,7 @@ export default function PriorityDateTracker() {
       {/* Current bulletin tables */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">
-          Current Visa Bulletin — {BULLETIN.month}
+          Visa Bulletin — {BULLETIN.month} (applies from January 1, 2027)
         </h2>
         <p className="mt-1 text-sm text-slate-600">
           Final Action Dates (employment-based), exactly as published by the
@@ -375,11 +486,12 @@ export default function PriorityDateTracker() {
       {/* EB-2 movement chart */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">
-          EB-2 cutoff movement — last 7 bulletins
+          EB-2 cutoff movement — last 10 bulletins
         </h2>
         <p className="mt-1 text-sm text-slate-600">
-          Final Action Dates for EB-2, Apr–Oct 2026. Note India&apos;s
-          “Unavailable” stretch (Jul–Sep 2026) and the October jump.
+          Final Action Dates for EB-2, Apr 2026–Jan 2027. Note India&apos;s
+          “Unavailable” stretch (Jul–Sep 2026), the October resumption, and
+          the January 2027 jump.
         </p>
         <MovementChart />
         <p className="mt-3 text-xs text-slate-500">

@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "How do I know if my priority date is current?",
-    a: "Compare your priority date to the Final Action Date for your EB category and country of birth in the latest Visa Bulletin. If your date is on or before the cutoff date — or the cutoff shows 'C' (Current) — your date is current and a visa number is available. Use the checker above for an instant answer.",
+    a: "Compare your priority date to the Final Action Date for your EB category and country of birth in the Visa Bulletin. Your date is current only if it is earlier than the cutoff date — a priority date equal to the cutoff day is not current yet — or if the cutoff shows 'C' (Current). The January 2027 cutoffs on this page apply from January 1, 2027; the December 2026 bulletin controls through December 31, 2026. Use the checker above for an instant answer.",
   },
   {
     q: "What is the current EB-2 priority date for India?",
@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "What is the difference between Final Action Dates and Dates for Filing?",
-    a: "Final Action Dates control when a green card can actually be approved and a visa number assigned. Dates for Filing control when you may submit your I-485 adjustment-of-status application early (when USCIS says so). Filing dates are usually later (more favorable) than final action dates — for example, EB-2 India's filing date is January 15, 2015 versus a final action date of March 1, 2014.",
+    a: "Final Action Dates control when a green card can actually be approved and a visa number assigned. Dates for Filing control when you may submit your I-485 adjustment-of-status application early. USCIS confirmed on December 23, 2026 that January 2027 filings will use the Dates for Filing chart for family-sponsored and employment-based categories; your priority date must be earlier than the filing cutoff (equal to it is not eligible). Filing dates are usually later (more favorable) than final action dates — for example, EB-2 India's January 2027 filing date is January 15, 2015 versus a final action date of March 1, 2014. Anyone already eligible under December 2026 Dates for Filing — including India EB-2/EB-3 priority dates earlier than January 15, 2015 — should file by December 31, 2026 and not wait for January.",
   },
   {
     q: "Why is the wait so long for India and China?",
@@ -132,9 +132,16 @@ export default function PriorityDateTrackerPage() {
       </h1>
       <p className="mt-3 text-lg text-slate-600">
         Is your green card priority date current? Check instantly against the
-        real <strong>{BULLETIN.month} Visa Bulletin</strong>, see how the
-        cutoff has moved, and get a rough wait estimate — no signup, no
-        guesswork.
+        real <strong>{BULLETIN.month} Visa Bulletin</strong> (applies from
+        January 1, 2027; December 2026 controls through December 31, 2026),
+        see how the cutoff has moved, and get a rough wait estimate — no
+        signup, no guesswork.{" "}
+        <Link
+          href="/blog/january-2027-visa-bulletin"
+          className="font-semibold text-indigo-600 hover:underline"
+        >
+          Read the January 2027 Visa Bulletin breakdown →
+        </Link>
       </p>
       <div className="mt-4 flex flex-wrap gap-2 text-xs">
         <span className="rounded-full bg-indigo-100 px-3 py-1 font-semibold text-indigo-700">
@@ -194,12 +201,17 @@ export default function PriorityDateTrackerPage() {
                 actually be approved. This is the date the checker above uses.
               </li>
               <li>
-                <strong>Dates for Filing</strong> — when you may be allowed to
-                <em> submit </em> your I-485 adjustment application early
-                (only when USCIS announces it will honor filing dates that
-                month). Filing dates are usually more favorable — e.g., EB-2
+                <strong>Dates for Filing</strong> — when you may{" "}
+                <em>submit</em> your I-485 adjustment application early. For
+                January 2027 this is confirmed: USCIS announced on December
+                23, 2026 that January filings use the Dates for Filing chart
+                (your priority date must be earlier than the filing cutoff).
+                Filing dates are usually more favorable — e.g., EB-2
                 India&apos;s filing date is January 15, 2015, while its final
-                action date is March 1, 2014.
+                action date is March 1, 2014. Already eligible under
+                December 2026 Dates for Filing? File by December 31, 2026 —
+                don&apos;t wait for January, and don&apos;t mail in December
+                relying on January dates.
               </li>
             </ul>
             <p>
@@ -304,9 +316,13 @@ export default function PriorityDateTrackerPage() {
                 priority date means nothing if you have fallen out of status.
               </li>
               <li>
-                <strong>Watch the Dates for Filing chart.</strong> When USCIS
-                honors it, you can file I-485 early and get an EAD/AP combo
-                card while waiting for final action.
+                <strong>Use the Dates for Filing chart.</strong> USCIS has
+                confirmed January 2027 filings use Dates for Filing, so if
+                your priority date is earlier than that cutoff you can file
+                I-485 early in January and get an EAD/AP combo card while
+                waiting for final action. If you are already eligible under
+                December 2026 Dates for Filing, file by December 31, 2026
+                instead of waiting.
               </li>
               <li>
                 <strong>Talk to an immigration attorney</strong> before making
@@ -345,6 +361,19 @@ export default function PriorityDateTrackerPage() {
             cover the rest.
           </p>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <Link
+              href="/blog/january-2027-visa-bulletin"
+              className="rounded-xl border border-slate-200 p-4 transition hover:border-indigo-300 hover:shadow-sm"
+            >
+              <p className="font-bold text-indigo-700">
+                January 2027 Visa Bulletin Explained →
+              </p>
+              <p className="mt-1 text-sm text-slate-600">
+                India EB-2/EB-3 advance four months, USCIS confirms Dates for
+                Filing for January — and why December-eligible filers should
+                file by December 31, 2026.
+              </p>
+            </Link>
             <Link
               href="/tools/i140-approval-rates"
               className="rounded-xl border border-slate-200 p-4 transition hover:border-indigo-300 hover:shadow-sm"

@@ -5,9 +5,9 @@ import CPTDecisionQuiz from "./CPTDecisionQuiz";
 import SchoolSafetyChecklist from "./SchoolSafetyChecklist";
 
 export const metadata: Metadata = {
-  title: "Day 1 CPT 2026 Guide: Rules & OPT Calculator",
+  title: "Day 1 CPT Guide: Rules, Court Stay & OPT Calculator",
   description:
-    "Day 1 CPT explained: what it is, who qualifies, OPT eligibility calculator (12-month rule), August 2026 SEVP crackdown, risks, and FAQs. Independent, data-driven guide for F-1 students.",
+    "Day 1 CPT explained: what it is, who qualifies, OPT eligibility calculator (12-month rule), the November 17, 2026 court stay of SEVP's August 2026 CPT broadcasts, risks, and FAQs. Updated December 25, 2026.",
   keywords: [
     "day 1 cpt",
     "day-1 cpt",
@@ -20,18 +20,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://visatalentusa.com/tools/day-1-cpt" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
-    title: "Day 1 CPT 2026: Rules, OPT Calculator & Risks",
+    title: "Day 1 CPT: Rules, Court Stay, OPT Calculator & Risks",
     description:
-      "Independent Day 1 CPT guide: OPT eligibility calculator, SEVP August 2026 updates, risks, and FAQs.",
+      "Independent Day 1 CPT guide: OPT eligibility calculator, November 2026 court stay of the August 2026 SEVP broadcasts, risks, and FAQs. Updated December 25, 2026.",
     url: "https://visatalentusa.com/tools/day-1-cpt",
     type: "website",
     siteName: "VisaTalentUSA",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Day 1 CPT 2026 Guide + OPT Calculator",
+    title: "Day 1 CPT Guide + OPT Calculator",
     description:
-      "Will Day 1 CPT kill your OPT? Use the calculator + read the independent guide.",
+      "Will Day 1 CPT end your OPT? Use the calculator + read the independent guide, updated for the November 2026 court stay.",
   },
   robots: { index: true, follow: true },
 };
@@ -42,13 +42,14 @@ export default function Day1CPTPage() {
     "@graph": [
       {
         "@type": "WebApplication",
-        name: "Day 1 CPT Guide — OPT Eligibility Calculator & 2026 Rules",
+        name: "Day 1 CPT Guide — OPT Eligibility Calculator & Current Rules",
         description:
-          "Free interactive guide: Day 1 CPT rules, OPT eligibility calculator based on the 12-month full-time CPT rule, August 2026 SEVP guidance updates, risks, and FAQs.",
+          "Free interactive guide: Day 1 CPT rules, OPT eligibility calculator based on the 12-month full-time CPT rule, the November 17, 2026 court stay of SEVP's August 2026 CPT broadcasts, risks, and FAQs. Updated December 25, 2026.",
         url: "https://visatalentusa.com/tools/day-1-cpt",
         applicationCategory: "EducationalApplication",
         operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        dateModified: "2026-12-25",
         author: {
           "@type": "Organization",
           name: "VisaTalentUSA",
@@ -59,7 +60,7 @@ export default function Day1CPTPage() {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://visatalentusa.com/" },
-          { "@type": "ListItem", position: 2, name: "Tools", item: "https://visatalentusa.com/tools/day-1-cpt" },
+          { "@type": "ListItem", position: 2, name: "Tools", item: "https://visatalentusa.com/tools" },
           { "@type": "ListItem", position: 3, name: "Day 1 CPT Guide", item: "https://visatalentusa.com/tools/day-1-cpt" },
         ],
       },
@@ -84,10 +85,10 @@ export default function Day1CPTPage() {
           },
           {
             "@type": "Question",
-            name: "Is Day 1 CPT legal in 2026?",
+            name: "Is Day 1 CPT legal now?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Day 1 CPT itself remains legal under federal regulation, but SEVP's August 2026 guidance tightened enforcement: schools must now authorize CPT only where training is required for ALL students in the curriculum. Four higher-education associations sued DHS over this guidance in October 2026. Many universities (Berkeley, Penn, NYU, USC, UW) have tightened or paused CPT approvals.",
+              text: "Day 1 CPT remains available under the CPT regulation, 8 CFR 214.2(f)(10)(i), where a graduate program requires immediate practical training that is an integral part of an established curriculum and the DSO authorizes it. SEVP's August 2026 broadcast messages (2608-01 and 2608-02), which read the regulation to allow CPT only where training is required for all students, are not binding now: on November 17, 2026, the U.S. District Court for the District of Massachusetts in Association of American Universities v. DHS, No. 1:26-cv-14520-JEK, stayed both broadcasts nationwide pending judicial review and preliminarily enjoined their enforcement against the plaintiff associations and their members. ICE states the broadcasts are enjoined and stayed and should not be relied on or followed at this time. That is not a green light: the regulation still applies, the ruling is preliminary, and each school sets its own CPT policy, so confirm with your DSO.",
             },
           },
           {
@@ -122,7 +123,7 @@ export default function Day1CPTPage() {
           Home
         </Link>
         <span className="mx-2">/</span>
-        <Link href="/tools/lottery-odds" className="hover:text-blue-700 underline underline-offset-2">
+        <Link href="/tools" className="hover:text-blue-700 underline underline-offset-2">
           Tools
         </Link>
         <span className="mx-2">/</span>
@@ -130,23 +131,52 @@ export default function Day1CPTPage() {
       </nav>
 
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
-        Day 1 CPT 2026: The Independent Guide
+        Day 1 CPT: The Independent Guide
       </h1>
       <div className="mt-4 max-w-3xl space-y-3 text-slate-600">
+        <p className="text-sm font-semibold text-slate-500">
+          Updated December 25, 2026
+        </p>
         <p className="text-lg">
           <strong>Day 1 CPT</strong> lets F-1 students work from the first day of
-          a graduate program — but one wrong move can <strong>permanently kill
-          your OPT</strong>. This independent guide (no university sales pitch)
-          covers the rules, the <strong>August 2026 SEVP crackdown</strong>, real
-          risks, and includes an <strong>OPT eligibility calculator</strong>.
+          a graduate program — but one wrong move can <strong>eliminate your
+          OPT at that degree level</strong>. This independent guide (no
+          university sales pitch) covers the rules, the 
+          <strong>November 2026 court stay of SEVP&apos;s August 2026 CPT
+          broadcasts</strong>, real risks, and includes an 
+          <strong>OPT eligibility calculator</strong>.
         </p>
-        <p className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
-          ⚠️ <strong>October 2026 update:</strong> Four higher-education
-          associations sued DHS over the August 2026 SEVP guidance. Schools
-          including Berkeley, Penn, NYU, USC, and UW have tightened or paused
-          CPT approvals. Verify current policy with your school&apos;s DSO
-          before making decisions.
-        </p>
+        <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
+          <p>
+            ⚠️ <strong>December 2026 update:</strong> SEVP&apos;s August 2026
+            broadcast messages (2608-01 and 2608-02) — which read the CPT
+            regulation to allow CPT only where training is required for all
+            students — are <strong>not binding now</strong>. On 
+            <strong>November 17, 2026</strong>, the U.S. District Court for the
+            District of Massachusetts in 
+            <em>Association of American Universities v. DHS</em>, No.
+            1:26-cv-14520-JEK, <strong>stayed both broadcasts nationwide</strong> 
+            pending judicial review and <strong>preliminarily enjoined</strong> 
+            their enforcement against the plaintiff associations and their
+            members. ICE states the broadcasts &ldquo;are enjoined and stayed
+            and should not be relied on or followed at this time&rdquo; (
+            <a href="https://www.ice.gov/sevis/i17" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+              ICE/SEVP notice
+            </a>
+            ; 
+            <a href="https://www.nixonpeabody.com/insights/alerts/2026/11/18/federal-court-halts-sevp-august-cpt-guidance" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+              court-order summary (secondary source)
+            </a>
+            ).
+          </p>
+          <p className="mt-2">
+            <strong>A stay is not a green light.</strong> The CPT regulation,
+            8 CFR 214.2(f)(10)(i), still applies, the ruling is preliminary,
+            and each school sets its own CPT policy — some schools may still be
+            cautious. Confirm current policy with your school&apos;s DSO before
+            making decisions.
+          </p>
+        </div>
       </div>
 
       <div className="mt-8 space-y-8">
@@ -177,8 +207,11 @@ export default function Day1CPTPage() {
             </p>
             <p>
               <strong>Why students choose it:</strong> After not being selected
-              in the H-1B lottery, Day 1 CPT lets F-1 students maintain legal
-              status and keep working while waiting for the next lottery — our{" "}
+              in the H-1B lottery, some F-1 students enroll in a qualifying
+              graduate program to keep studying and, where the DSO authorizes
+              it, keep working while waiting for the next lottery. Enrollment
+              alone maintains nothing — genuine study, a full course load, and
+              DSO authorization for the specific training are what matter. Our{" "}
               <Link href="/tools/lottery-results" className="text-blue-700 underline underline-offset-2">
                 lottery results tracker
               </Link>{" "}
@@ -220,21 +253,23 @@ export default function Day1CPTPage() {
 
         <div>
           <h2 className="text-2xl font-bold text-slate-900">
-            August 2026 SEVP Crackdown: What Changed
+            August 2026 SEVP Broadcasts — Stayed by Court (November 17, 2026)
           </h2>
           <div className="mt-4 space-y-4 text-slate-600">
             <p>
-              In <strong>August 2026</strong>, SEVP issued broadcast messages
-              tightening CPT authorization standards. The key shift: schools must
-              now authorize CPT <strong>only where the training is required for
-              all students in the curriculum</strong> — not just available as an
-              option.
+              In <strong>August 2026</strong>, SEVP issued two broadcast
+              messages (2608-01 on August 12 and 2608-02 on August 24) reading
+              the CPT regulation to allow CPT 
+              <strong>only where the training is required for all students in
+              the curriculum</strong> — effectively barring elective, for-credit
+              internships. Four higher-education associations sued DHS on
+              October 5, 2026.
             </p>
             <ul className="space-y-2 text-sm">
-              <li className="flex gap-2"><span>•</span><span><strong>Schools tightening:</strong> UC Berkeley, Penn, NYU, USC, University of Washington, University of Rochester all changed or tightened CPT practices in late August 2026.</span></li>
-              <li className="flex gap-2"><span>•</span><span><strong>Legal challenge:</strong> Four higher-education associations sued DHS on October 5, 2026. Until courts rule, schools apply the stricter standard.</span></li>
-              <li className="flex gap-2"><span>•</span><span><strong>Stakes for schools:</strong> DHS warned non-compliant institutions could lose authorization to enroll international students entirely.</span></li>
-              <li className="flex gap-2"><span>•</span><span><strong>What it means for you:</strong> CPT applications face more scrutiny, longer reviews, and possible pauses. Apply early and ensure your program genuinely requires the training.</span></li>
+              <li className="flex gap-2"><span>•</span><span><strong>Court order, November 17, 2026:</strong> In <em>Association of American Universities v. DHS</em>, No. 1:26-cv-14520-JEK (D. Mass.), the court stayed both broadcasts nationwide pending judicial review — they may not be enforced or applied — and preliminarily enjoined their enforcement against the plaintiff associations and their members, including for approvals predating the broadcasts. See the <a href="https://www.nixonpeabody.com/insights/alerts/2026/11/18/federal-court-halts-sevp-august-cpt-guidance" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline underline-offset-2">court-order summary (secondary source)</a>.</span></li>
+              <li className="flex gap-2"><span>•</span><span><strong>ICE&apos;s own notice:</strong> ICE states the broadcasts &ldquo;are enjoined and stayed and should not be relied on or followed at this time&rdquo; (<a href="https://www.ice.gov/sevis/i17" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline underline-offset-2">ice.gov/sevis/i17</a> and <a href="https://www.ice.gov/sevis/schools/fru-faqs" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline underline-offset-2">SEVP field-representative FAQs</a>).</span></li>
+              <li className="flex gap-2"><span>•</span><span><strong>What still applies:</strong> The regulation itself, 8 CFR 214.2(f)(10)(i), is unchanged — CPT must be an integral part of an established curriculum, the DSO must authorize it, and Day 1 CPT still depends on a graduate program that requires immediate practical training. The court did not finally decide what &ldquo;integral&rdquo; means.</span></li>
+              <li className="flex gap-2"><span>•</span><span><strong>Not a green light:</strong> The relief is preliminary, the government may appeal or try new agency action, and each school sets its own CPT policy — some schools may still be cautious or slow to restore earlier practices. Confirm with your DSO, and keep records of the academic basis for any CPT authorization.</span></li>
             </ul>
           </div>
         </div>
@@ -247,7 +282,7 @@ export default function Day1CPTPage() {
             {[
               {
                 title: "🔴 OPT Forfeiture",
-                desc: "12+ months of full-time CPT permanently eliminates OPT at that degree level. This is irreversible — plan your months carefully with the calculator above.",
+                desc: "12+ months of full-time CPT eliminates OPT at that degree level. Plan your months carefully with the calculator above — a higher degree level is the route back to OPT eligibility.",
               },
               {
                 title: "🔴 USCIS Scrutiny",
@@ -255,7 +290,7 @@ export default function Day1CPTPage() {
               },
               {
                 title: "🟡 SEVP Enforcement",
-                desc: "If your school is found non-compliant, your CPT authorization — and potentially your F-1 status — could be at risk. Choose SEVP-compliant, accredited programs.",
+                desc: "The August 2026 broadcasts are stayed, but the CPT regulation still applies. If your school is found non-compliant, your CPT authorization — and potentially your F-1 status — could be at risk. Choose SEVP-certified, accredited programs.",
               },
               {
                 title: "🟡 Status Violation Risk",
@@ -305,9 +340,9 @@ export default function Day1CPTPage() {
                 </tr>
                 <tr className="bg-slate-50">
                   <td className="border border-slate-200 p-3 font-semibold">Cap-gap extension</td>
-                  <td className="border border-slate-200 p-3">Yes, if H-1B selected</td>
+                  <td className="border border-slate-200 p-3">Only if your employer timely files a cap-subject H-1B petition requesting change of status while your F-1 admission is still in effect — lottery selection alone is not enough. Work authorization extends only if your OPT/STEM OPT was valid when the petition was filed; a grace-period filing extends stay only, with no work authorization.</td>
                   <td className="border border-slate-200 p-3 text-green-600">No impact</td>
-                  <td className="border border-slate-200 p-3">Bridging OPT → H-1B Oct 1</td>
+                  <td className="border border-slate-200 p-3">Bridging OPT → H-1B start date; cap-gap can run to April 1 of the requested fiscal year or the approved petition&apos;s start date, whichever is earlier</td>
                 </tr>
               </tbody>
             </table>
@@ -320,23 +355,27 @@ export default function Day1CPTPage() {
             {[
               {
                 q: "What is Day 1 CPT?",
-                a: "Day 1 CPT is Curricular Practical Training authorized from the first day of a graduate program, available only at schools whose programs require practical training from the start. The school's DSO authorizes it — no USCIS application needed.",
+                a: "Day 1 CPT is Curricular Practical Training authorized from the first day of a graduate program, instead of after one full academic year. It is only available at schools whose programs require practical training from the start as an integral part of the curriculum. The school's DSO authorizes it — no USCIS application is needed.",
               },
               {
-                q: "Will Day 1 CPT affect my OPT?",
-                a: "12+ months of full-time CPT (>20 hrs/week) eliminates OPT at that degree level. Part-time CPT never affects OPT. Track your months with the calculator above.",
+                q: "Does Day 1 CPT affect OPT eligibility?",
+                a: "Yes — this is the critical rule. 12 months or more of full-time CPT (over 20 hours/week) eliminates OPT eligibility at that degree level. Part-time CPT (20 hours/week or less) never affects OPT, no matter how many months. Use the calculator above to check your situation.",
               },
               {
-                q: "Is Day 1 CPT legal in 2026?",
-                a: "Yes, but SEVP's August 2026 guidance tightened enforcement significantly. Schools must authorize CPT only where training is required for all students. Four associations sued DHS in October 2026; many universities have paused or tightened approvals.",
+                q: "Is Day 1 CPT legal now?",
+                a: "Day 1 CPT remains available under the CPT regulation, 8 CFR 214.2(f)(10)(i), where a graduate program requires immediate practical training that is an integral part of an established curriculum and the DSO authorizes it. SEVP's August 2026 broadcast messages (2608-01 and 2608-02), which read the regulation to allow CPT only where training is required for all students, are not binding now: on November 17, 2026, the U.S. District Court for the District of Massachusetts in Association of American Universities v. DHS, No. 1:26-cv-14520-JEK, stayed both broadcasts nationwide pending judicial review and preliminarily enjoined their enforcement against the plaintiff associations and their members. ICE states the broadcasts are enjoined and stayed and should not be relied on or followed at this time. That is not a green light: the regulation still applies, the ruling is preliminary, and each school sets its own CPT policy, so confirm with your DSO.",
               },
               {
-                q: "Can I get H-1B after Day 1 CPT?",
-                a: "Yes — Day 1 CPT doesn't disqualify you from the H-1B lottery. But ensure your CPT was properly authorized, as USCIS may review your F-1 history during H-1B adjudication.",
+                q: "What are the risks of Day 1 CPT?",
+                a: "Key risks: (1) Losing OPT eligibility after 12 months of full-time CPT; (2) USCIS scrutiny — officers may question whether the program was a legitimate academic program vs. a work visa workaround, especially at H-1B or green card stages; (3) SEVP enforcement — schools found non-compliant can lose authorization to enroll international students; (4) Status violations if CPT was improperly authorized.",
+              },
+              {
+                q: "Can I do Day 1 CPT and then get H-1B?",
+                a: "Yes — Day 1 CPT does not disqualify you from the H-1B lottery. Many students use Day 1 CPT to maintain work authorization and status while waiting for H-1B selection. However, ensure your CPT was properly authorized, as USCIS may review your F-1 history during H-1B adjudication.",
               },
               {
                 q: "How do I choose a Day 1 CPT school safely?",
-                a: "Verify: SEVP certification, regional accreditation, that CPT is truly required (not optional) in the curriculum, and that the school hasn't been flagged. Consult an immigration attorney before enrolling — never rely solely on the school's marketing.",
+                a: "Verify: SEVP certification, accreditation, that the training is an integral part of the established curriculum (for Day 1 CPT, a graduate program that requires immediate practical training), and that the school hasn't been flagged. The stayed August 2026 broadcasts no longer bar elective for-credit training, but your school's own CPT policy and your DSO still decide. Consult an immigration attorney before enrolling — never rely solely on the school's marketing.",
               },
             ].map((faq, i) => (
               <div key={i} className="rounded-lg border border-slate-200 p-5">
@@ -376,11 +415,29 @@ export default function Day1CPTPage() {
       </div>
 
       <p className="mt-8 text-xs text-slate-400">
-        Sources: DHS Study in the States (SEVIS Help Hub — CPT & OPT), 8 CFR
-        214.2(f)(10), SEVP August 2026 broadcast guidance. This guide is for
-        informational purposes only and does not constitute legal advice. Immigration
-        law is complex and changing — consult a licensed immigration attorney for
-        your specific situation.
+        Updated December 25, 2026. Sources: 
+        <a href="https://www.ice.gov/sevis/i17" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          ICE/SEVP notice on the stayed August 2026 broadcasts (ice.gov/sevis/i17)
+        </a>
+        ; 
+        <a href="https://www.ice.gov/sevis/schools/fru-faqs" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          SEVP field-representative FAQs (same notice)
+        </a>
+        ; 
+        <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          8 CFR Part 214 (eCFR), including 214.2(f)(10)(i)
+        </a>
+        ; 
+        <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          USCIS cap-gap extension guidance
+        </a>
+        ; court-order summary (secondary source): 
+        <a href="https://www.nixonpeabody.com/insights/alerts/2026/11/18/federal-court-halts-sevp-august-cpt-guidance" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+          Nixon Peabody, &ldquo;Federal court halts SEVP&apos;s August CPT guidance&rdquo; (Nov. 18, 2026)
+        </a>
+        . This guide is for informational purposes only and does not constitute
+        legal advice. Immigration law is complex and changing — consult a
+        licensed immigration attorney for your specific situation.
       </p>
     </div>
   );

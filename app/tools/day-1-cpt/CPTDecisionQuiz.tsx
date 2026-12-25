@@ -67,6 +67,20 @@ export default function CPTDecisionQuiz() {
   }, 0);
 
   const getVerdict = () => {
+    if (answers["lottery"] === "yes") {
+      return {
+        color: "amber",
+        title: "🟡 Selected? Pursue the H-1B Petition / Cap-Gap First",
+        desc: "You were selected in the lottery — Day 1 CPT is not your next step. Selection alone gives you no status or work authorization: your employer must timely file a cap-subject H-1B petition requesting change of status while your F-1 admission is still in effect. If it does, cap-gap can extend your F-1 status to April 1 of the requested fiscal year or the approved petition's start date, whichever is earlier — and your work authorization extends too only if your OPT/STEM OPT was valid when the petition was filed (a grace-period filing extends stay only). Protect that path first; only if the petition fails should you talk to an immigration attorney about alternatives such as CPT.",
+      };
+    }
+    if (answers["opt_months"] === "9-12") {
+      return {
+        color: "amber",
+        title: "🟠 Danger — 9–12 Months of Full-Time CPT Already Used",
+        desc: "You are within one term of the 12-month full-time CPT limit: crossing it eliminates OPT eligibility at this degree level. More full-time Day 1 CPT is not a green light. Count your exact CPT dates with your DSO before authorizing anything new, consider part-time CPT (20 hrs/week or less never counts toward the limit) or pausing, and get immigration advice before you trade away your OPT.",
+      };
+    }
     if (answers["opt_months"] === "12+") {
       return {
         color: "red",
@@ -78,7 +92,7 @@ export default function CPTDecisionQuiz() {
       return {
         color: "amber",
         title: "🟡 Pause — Verify First",
-        desc: "Before anything else, verify the school: SEVP certification, regional accreditation, and that CPT is genuinely required in the curriculum (not optional). An unverified school is the #1 risk factor. Use our School Safety Checklist below, then retake this quiz.",
+        desc: "Before anything else, verify the school: SEVP certification, accreditation, and that the training is an integral part of the established curriculum (for Day 1 CPT, a graduate program that requires immediate practical training). An unverified school is the #1 risk factor. Use our School Safety Checklist below, then retake this quiz.",
       };
     }
     if (totalScore >= 10) {
@@ -92,7 +106,7 @@ export default function CPTDecisionQuiz() {
       return {
         color: "amber",
         title: "🟡 Maybe — Proceed With Caution",
-        desc: "Day 1 CPT is possible but not clearly ideal for you. Weigh it against alternatives: cap-gap extension (if H-1B selected), STEM OPT (if eligible), or waiting for the next lottery. If you proceed, verify the school thoroughly and monitor your 12-month CPT limit closely.",
+        desc: "Day 1 CPT is possible but not clearly ideal for you. Weigh it against alternatives: STEM OPT (if eligible), cap-gap if an employer timely files a cap-subject change-of-status petition for you after selection (selection alone is not enough), or waiting for the next lottery. If you proceed, verify the school thoroughly and monitor your 12-month CPT limit closely.",
       };
     }
     return {
