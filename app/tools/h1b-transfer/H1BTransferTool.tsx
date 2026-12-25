@@ -4,11 +4,13 @@ import { useMemo, useState } from "react";
 
 /* ------------------------------------------------------------------ */
 /* USCIS fee schedule for H-1B change-of-employer ("transfer")         */
-/* petitions, per the G-1055 fee schedule (edition 10/26/26). Base     */
+/* petitions, per the G-1055 fee schedule (edition 11/30/26). Base     */
 /* filing fees are the ONLINE rates (paper filing is $780 for a        */
-/* regular employer). The $100K proclamation fee is presented as an    */
-/* opt-in toggle because its legal status has been uncertain. Always   */
-/* verify current fees at uscis.gov before filing.                     */
+/* regular employer). The $100,000 proclamation payment is NOT a       */
+/* calculator line: it is currently blocked / not collected, and even  */
+/* under the original USCIS guidance an in-U.S. change-of-employer     */
+/* petition granted a stay was outside its scope. Always verify        */
+/* current fees at uscis.gov before filing.                            */
 /* ------------------------------------------------------------------ */
 const FEES = {
   baseRegular: 730, // Form I-129, online filing, regular employer
@@ -20,7 +22,7 @@ const FEES = {
   asylumNonprofit: 0, // nonprofits are exempt from the Asylum Program fee
   fraudPrevention: 500, // change of employer petitions
   premium: 2965, // Form I-907, 15 business days (since Mar 1, 2026)
-  proclamation100k: 100000, // Sept 2025 proclamation — status uncertain
+  pl114113: 4000, // Pub. L. 114-113: 50+ U.S. employees, >50% in H-1B/L status
 };
 
 const fmt = (n: number) =>
@@ -49,7 +51,8 @@ function FeeCalculator() {
   const [size, setSize] = useState<"small" | "large">("large");
   const [orgType, setOrgType] = useState<"forProfit" | "nonprofit">("forProfit");
   const [premium, setPremium] = useState(false);
-  const [include100k, setInclude100k] = useState(false);
+  const [acwiaExempt, setAcwiaExempt] = useState(false);
+  const [pl114113, setPl114113] = useState(false);
 
   const rows = useMemo(() => {
     const baseFee =
@@ -77,11 +80,16 @@ function FeeCalculator() {
       },
       {
         label: "ACWIA training fee",
-        amount: size === "small" ? FEES.acwiaSmall : FEES.acwiaLarge,
-        note:
-          size === "small"
-            ? "Employers with 25 or fewer full-time employees pay $750."
-            : "Employers with 26+ full-time employees pay $1,500.",
+        amount: acwiaExempt
+          ? 0
+          : size === "small"
+            ? FEES.acwiaSmall
+            : FEES.acwiaLarge,
+        note: acwiaExempt
+          ? "ACWIA-exempt employer (e.g. institution of higher education, affiliated nonprofit, nonprofit/government research organization, primary/secondary school, or qualifying clinical-training nonprofit) — no ACWIA fee."
+          : size === "small"
+            ? "Employers with 25 or fewer full-time equivalent employees (counting affiliates/subsidiaries) pay $750."
+            : "Employers with 26+ full-time equivalent employees (counting affiliates/subsidiaries) pay $1,500.",
       },
       {
         label: "Asylum Program fee",
@@ -106,15 +114,15 @@ function FeeCalculator() {
         note: "Optional. USCIS must take an agency action — approval, denial, RFE, or notice of intent to deny — within 15 business days.",
       });
     }
-    if (include100k) {
+    if (pl114113) {
       list.push({
-        label: "2025 proclamation fee",
-        amount: FEES.proclamation100k,
-        note: "Sept 2025 proclamation amount. Legal status uncertain — verify before relying on it.",
+        label: "Public Law 114-113 fee",
+        amount: FEES.pl114113,
+        note: "Covered employers only: 50+ employees in the U.S. (full- and part-time) with more than 50% in H-1B/L status, for petitions filed on or before Sept 30, 2027. Applies to change-of-employer petitions.",
       });
     }
     return list;
-  }, [size, orgType, premium, include100k]);
+  }, [size, orgType, premium, acwiaExempt, pl114113]);
 
   const total = rows.reduce((a, r) => a + r.amount, 0);
 
@@ -126,8 +134,8 @@ function FeeCalculator() {
           <div className="mt-3 flex gap-2">
             {(
               [
-                { v: "small", l: "1–25 employees" },
-                { v: "large", l: "26+ employees" },
+                { v: "small", l: "1–25 full-time employees" },
+                { v: "large", l: "26+ full-time employees" },
               ] as const
             ).map((o) => (
               <button
@@ -198,21 +206,44 @@ function FeeCalculator() {
           <label className="mt-3 flex cursor-pointer items-start gap-3">
             <input
               type="checkbox"
-              checked={include100k}
-              onChange={(e) => setInclude100k(e.target.checked)}
+              checked={acwiaExempt}
+              onChange={(e) => setAcwiaExempt(e.target.checked)}
+              className="mt-1 h-4 w-4 accent-blue-700"
+            />
+            <span className="text-sm text-slate-700">
+              <span className="font-semibold">ACWIA-exempt employer</span>{" "}
+              (ACWIA fee $0)
+              <span className="block text-xs text-slate-500">
+                Higher education, affiliated nonprofit, nonprofit/government
+                research, primary/secondary school, or qualifying
+                clinical-training nonprofit.
+              </span>
+            </span>
+          </label>
+          <label className="mt-3 flex cursor-pointer items-start gap-3">
+            <input
+              type="checkbox"
+              checked={pl114113}
+              onChange={(e) => setPl114113(e.target.checked)}
               className="mt-1 h-4 w-4 accent-blue-700"
             />
             <span className="text-sm text-slate-700">
               <span className="font-semibold">
-                Include 2025 proclamation fee
+                Public Law 114-113 covered employer
               </span>{" "}
-              (+{fmt(FEES.proclamation100k)})
+              (+{fmt(FEES.pl114113)})
               <span className="block text-xs text-slate-500">
-                Off by default — its legal status has been uncertain. Ask your
-                attorney whether it applies to your case.
+                50+ U.S. employees with more than 50% in H-1B/L status.
               </span>
             </span>
           </label>
+          <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            The $100,000 proclamation payment is not included: it is
+            currently blocked and not being collected, and an in-U.S.
+            change-of-employer petition granted a stay was outside its
+            original USCIS scope. Check USCIS before filing — court orders
+            can change.
+          </p>
         </div>
       </div>
 
@@ -245,12 +276,13 @@ function FeeCalculator() {
 
       <p className="mt-4 text-xs leading-relaxed text-slate-500">
         Estimates only, based on the USCIS fee schedule (G-1055, edition
-        10/26/26). Employers — not workers — must pay the I-129, ACWIA,
-        asylum, and fraud fees by law; premium processing may be paid by
-        either party. Certain nonprofits (universities and affiliated
-        research organizations) are exempt from the ACWIA fee entirely —
-        totals above assume an ordinary nonprofit. Fees change: verify at
-        uscis.gov before filing. Not legal advice.
+        11/30/26). The ACWIA and fraud fees can never be borne by the
+        worker; the I-129 and Asylum Program fees are employer business
+        expenses that cannot push pay below the required wage. Premium
+        processing may be worker-paid only where it is sought for the
+        worker&apos;s benefit and does not drop pay below the required
+        wage. Fees change: verify at uscis.gov before filing. Not legal
+        advice.
       </p>
     </div>
   );
@@ -262,10 +294,10 @@ const TIMELINES = {
   regular: {
     label: "Regular processing",
     stages: [
-      { name: "Petition filed", range: "Day 0", detail: "New employer files Form I-129 with USCIS." },
-      { name: "Receipt notice", range: "1–3 weeks", detail: "USCIS issues Form I-797C receipt. Under AC21 portability you may start working for the new employer now." },
+      { name: "Certified LCA, then petition filed", range: "Day 0", detail: "New employer first obtains a certified LCA from DOL, then properly files Form I-129. Under AC21 portability, eligible workers may start on proper filing (or the requested start date, if later) — the receipt notice is evidence, not the legal trigger." },
+      { name: "Receipt notice", range: "1–3 weeks", detail: "USCIS issues Form I-797C receipt. Many workers prudently wait for it before resigning, even though portability starts on proper filing." },
       { name: "USCIS adjudication", range: "2–4 months", detail: "Typical range for change-of-employer petitions; varies by service center and workload." },
-      { name: "Approval (I-797)", range: "Month 3–5", detail: "Approval notice extends your H-1B with the new employer." },
+      { name: "Approval (I-797)", range: "Month 2–4+", detail: "Approval notice extends your H-1B with the new employer." },
     ],
     note: "Regular processing has no guaranteed decision date. If timing is critical, premium processing is the lever.",
   },
@@ -273,11 +305,11 @@ const TIMELINES = {
     label: "Premium processing",
     stages: [
       { name: "Petition filed", range: "Day 0", detail: "I-129 + I-907 filed together (or I-907 upgraded later)." },
-      { name: "Receipt notice", range: "Days", detail: "Receipt arrives quickly; AC21 portability still applies." },
-      { name: "USCIS decision", range: "≤ 15 business days", detail: "Approval, denial, RFE, or notice of intent to deny — guaranteed within 15 business days of receipt." },
+      { name: "Receipt notice", range: "Days", detail: "Receipt arrives quickly; AC21 portability runs from proper filing (or the requested start date, if later)." },
+      { name: "USCIS agency action", range: "≤ 15 business days", detail: "Approval, denial, RFE, or notice of intent to deny — an agency action, not necessarily a final decision, within 15 business days." },
       { name: "Start date", range: "~3–4 weeks", detail: "Most premium transfer cases are fully resolved within about a month of filing." },
     ],
-    note: "The 15-business-day clock pauses if USCIS issues an RFE, then restarts when you respond.",
+    note: "If USCIS issues an RFE or NOID, a new 15-business-day period runs from receipt of the response.",
   },
 } as const;
 
@@ -332,19 +364,24 @@ function TimelineEstimator() {
             AC21 portability — you don&apos;t have to wait
           </p>
           <p className="mt-1 text-sm text-amber-800">
-            Once the new employer&apos;s petition is <em>filed</em> (receipt
-            issued), you may legally begin working for the new employer while
-            USCIS adjudicates — you don&apos;t need to wait for approval.
+            Once the new employer <em>properly files</em> a non-frivolous
+            petition (or on the requested start date, if later), eligible
+            workers may begin working for the new employer while USCIS
+            adjudicates — you don&apos;t need to wait for the receipt or
+            approval. Conditions: lawfully admitted in H-1B status, filed
+            before your authorized stay expires, and no unauthorized
+            employment since your last admission. Waiting for the receipt
+            before resigning is prudent practice, not the legal trigger.
             {t.note && <span className="mt-1 block">{t.note}</span>}
           </p>
         </div>
       </div>
 
       <p className="mt-4 text-xs leading-relaxed text-slate-500">
-        Ranges are typical, not guarantees — service-center backlogs shift.
-        Premium processing guarantees a <em>decision</em> (approval, denial, or
-        RFE) within 15 business days, not necessarily an approval. Not legal
-        advice.
+        Ranges are typical, not guarantees — check current USCIS processing
+        times for your form and category. Premium processing guarantees an
+        agency <em>action</em> (approval, denial, RFE, or NOID) within 15
+        business days, not necessarily an approval. Not legal advice.
       </p>
     </div>
   );
@@ -355,11 +392,11 @@ function TimelineEstimator() {
 const QUIZ: { q: string; hint: string }[] = [
   {
     q: "Are you currently maintaining valid H-1B status?",
-    hint: "Working for your petitioning employer, in status, not out of status or in a grace period beyond 60 days.",
+    hint: "Working for your petitioning employer and in status. After employment ends, a discretionary grace period of up to 60 days (or until your authorized validity ends, whichever is shorter, once per validity period, no work authorization) may apply — DHS proposed eliminating it in Sept 2026 (91 FR 57807); no final rule yet, so check before relying on it.",
   },
   {
     q: "Have you already been counted against the H-1B cap?",
-    hint: "If your current H-1B went through the lottery (or was cap-exempt), a transfer does NOT need a new lottery registration.",
+    hint: "Answer Yes only if you were previously counted against the cap (e.g. selected in the lottery). A cap-exempt H-1B alone does NOT count: moving from a cap-exempt to a cap-subject employer is cap-subject and needs cap selection — unless the cap-exempt job continues concurrently.",
   },
   {
     q: "Are you within your 6-year H-1B maximum (or eligible for extensions beyond it)?",
@@ -384,25 +421,33 @@ function EligibilityChecker() {
   const yesCount = answers.filter((a) => a === true).length;
   const done = answered === QUIZ.length;
 
-  const verdict = done
-    ? yesCount === QUIZ.length
+  // Fatal-answer scoring: status, cap-count, and a bona fide offer are
+  // gating — a "no" there cannot be averaged away by other yeses.
+  const verdict = !done
+    ? null
+    : answers[1] === false
       ? {
-          tone: "emerald",
-          title: "Likely eligible",
-          body: "You answered yes to all five checks — the classic fact pattern for a routine H-1B change-of-employer petition. Your new employer can file Form I-129 and you may port under AC21 once receipted.",
+          tone: "rose",
+          title: "Cap selection likely needed first",
+          body: "You have not been counted against the cap. Moving from cap-exempt to cap-subject employment is cap-subject: the new employer generally needs cap selection (the lottery) before filing, unless you keep the cap-exempt job and add the cap-subject job concurrently. This is not a routine transfer — get attorney advice on timing and the concurrent-employment option.",
         }
-      : yesCount >= 3
+      : answers[0] === false || answers[3] === false
         ? {
-            tone: "amber",
-            title: "Possibly eligible — review the “no” answers",
-            body: "One or more answers suggest complications (status gaps, cap issues, or documentation). Transfers are still often possible, but the specific “no” answers above need an attorney's review before filing.",
-          }
-        : {
             tone: "rose",
             title: "Consult an immigration attorney first",
-            body: "Multiple answers point to significant issues. Do not assume a transfer will work — an attorney needs to evaluate your status history, cap count, and remaining H-1B time before anyone files.",
+            body: "A gating answer is \u201cno\u201d — current valid status and a bona fide offer from the petitioning employer are prerequisites for a routine transfer, and other yeses do not cure them. Do not resign or assume portability until an attorney reviews your status history.",
           }
-    : null;
+        : answers[2] === false || answers[4] === false
+          ? {
+              tone: "amber",
+              title: "Possibly eligible — review the \u201cno\u201d answers",
+              body: "The gating checks pass, but the 6-year clock / extension eligibility or status documentation needs review before filing. Confirm recapture time, any AC21 extension basis, and recent pay evidence with the new employer's attorney.",
+            }
+          : {
+              tone: "emerald",
+              title: "Likely eligible",
+              body: "You answered yes to all five checks — the classic fact pattern for a routine H-1B change-of-employer petition. Your new employer can file Form I-129 and, if portability conditions are met, you may start on proper filing (or the requested start date, if later).",
+            };
 
   const toneClasses: Record<string, string> = {
     emerald: "border-emerald-300 bg-emerald-50",

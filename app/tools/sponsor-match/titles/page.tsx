@@ -5,7 +5,7 @@ import { getTitles } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Browse All H-1B Job Titles A-Z | VisaTalentUSA",
   description:
-    "Browse the complete A-Z list of 500 H-1B job titles with real sponsor data: total filings, median salaries, and DOL LCA certification rates from 1.5M+ official Department of Labor records.",
+    "Browse the 500 most-filed FY2026 H-1B job titles A-Z with real sponsor data: total filings, median salaries, and DOL LCA certification rates from 1.6M+ official Department of Labor records.",
   keywords: [
     "h1b job titles",
     "h1b job titles list",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
     title: "Browse All H-1B Job Titles A-Z | VisaTalentUSA",
     description:
-      "The complete A-Z directory of 500 H-1B job titles with real filing counts, median salaries, and sponsor data from official DOL records.",
+      "The A-Z directory of the 500 most-filed FY2026 H-1B job titles, with real filing counts, median salaries, and sponsor data from official DOL records.",
     url: "https://visatalentusa.com/tools/sponsor-match/titles",
     type: "website",
     siteName: "VisaTalentUSA",
@@ -40,10 +40,13 @@ function letterOf(title: string): string {
 }
 
 export default async function TitlesHubPage() {
-  // NOTE 2026-10-13: this comment forces a fresh prerender of the hub page.
-  // The 2026-10-13 14:19 UTC build reused a stale prerender (only 457 of 500
-  // titles listed, 12 letter groups missing) even though titles.json has all
-  // 500 — touching this file busts the Next.js build cache for this route.
+  // Root cause of the recurring 457/500 hub (Oct + Dec 2026): getTitles()
+  // read .build-data/titles.json via fs, which the bundler does not track,
+  // so a restored build cache could reuse a stale prerender of this route
+  // while the data file (and the [slug] pages) had moved on. lib/data.ts
+  // now imports titles.json, so a data change changes the module graph and
+  // busts the prerender cache. The assertion below makes any future
+  // partial render fail the build loudly instead of shipping silently.
   const titles = await getTitles();
   const sorted = [...titles].sort((a, b) => b.total_cases - a.total_cases);
 
@@ -54,6 +57,12 @@ export default async function TitlesHubPage() {
     groups.get(letter)!.push(t);
   }
   const letters = [...groups.keys()].sort();
+  const groupedCount = letters.reduce((a, l) => a + groups.get(l)!.length, 0);
+  if (groupedCount !== sorted.length) {
+    throw new Error(
+      `Titles hub grouped ${groupedCount} of ${sorted.length} titles — refusing to prerender a partial hub.`
+    );
+  }
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -109,10 +118,14 @@ export default async function TitlesHubPage() {
         Browse All {sorted.length} H-1B Job Titles A-Z
       </h1>
       <p className="mt-4 text-lg text-slate-600">
-        Every job title in our H-1B database, grouped alphabetically. Click any
-        title for the full sponsor report: total filings, median offered
-        salary, DOL LCA certification rate, and the top sponsoring companies —
-        all from 1.5M+ official Department of Labor records.
+        The {sorted.length} most-filed FY2026 job titles in our H-1B
+        database, grouped alphabetically ({groupedCount} titles in{" "}
+        {letters.length} letter groups). Click any title for the full sponsor
+        report: total filings (all case statuses), median offered salary, DOL
+        LCA certification rate, and the top sponsoring companies — all from
+        1.6M+ official Department of Labor records (FY2024–FY2026). Titles
+        ranked below the top 500 exist in the DOL data but have no page here
+        yet.
       </p>
 
       {/* Sticky A-Z jump nav */}

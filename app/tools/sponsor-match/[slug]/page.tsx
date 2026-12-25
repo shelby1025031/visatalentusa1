@@ -32,7 +32,7 @@ export async function generateMetadata({
   const rank = titles.findIndex((x) => x.slug === slug) + 1;
   const url = `${BASE}/tools/sponsor-match/${t.slug}`;
   const title = `${t.title} H-1B Sponsors — Top Companies, Salaries & Filing Data`;
-  const description = `Which companies sponsor H-1B visas for the ${t.title} title? Ranked #${rank} of 500 titles with ${formatNum(t.total_cases)} FY2026 filings, median salary ${t.median_wage != null ? formatUSD(t.median_wage) : "n/a"}, and the top sponsoring employers — from 1.5M+ real DOL records.`;
+  const description = `Which companies sponsor H-1B visas for the ${t.title} title? Ranked #${rank} of 500 titles with ${formatNum(t.total_cases)} FY2026 filings, median salary ${t.median_wage != null ? formatUSD(t.median_wage) : "n/a"}, and the top sponsoring employers — from 1.6M+ real DOL records (FY2024–FY2026).`;
   return {
     title,
     description,
@@ -177,7 +177,7 @@ function buildInsights(t: TitleEntry, ctx: TitleContext): { label: string; text:
     const diff = ((t.median_wage - ctx.nationalMedian) / ctx.nationalMedian) * 100;
     out.push({
       label: "Salary position",
-      text: `Median offered pay of ${formatUSD(t.median_wage)} is ${pct(diff)} vs the median across listed employers of ${formatUSD(ctx.nationalMedian)}.`,
+      text: `Median offered pay of ${formatUSD(t.median_wage)} is ${pct(diff)} vs the median across listed employers of ${formatUSD(ctx.nationalMedian)} (the median of listed employers' median wages — not the $126,447 national filing median).`,
     });
   } else {
     out.push({
@@ -348,7 +348,7 @@ export default async function TitleReportPage({
         description: `Which companies sponsor H-1B visas for the ${t.title} title? Ranked #${ctx.rank} of 500 titles with ${formatNum(t.total_cases)} FY2026 filings, median salary ${t.median_wage != null ? formatUSD(t.median_wage) : "n/a"}, and the top sponsoring employers from official DOL LCA disclosure data.`,
         url,
         datePublished: "2026-10-11T00:00:00+00:00",
-        dateModified: "2026-10-11T00:00:00+00:00",
+        dateModified: "2026-12-25T00:00:00+00:00",
         author: {
           "@type": "Organization",
           name: "VisaTalentUSA",

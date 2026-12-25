@@ -184,11 +184,12 @@ export default function CapExemptFinder({
             {Math.min(shown, results.length)}
           </strong>{" "}
           of <strong className="text-slate-900">{results.length}</strong>{" "}
-          cap-exempt employers
+          tracked cap-exempt candidates
           {title && (
             <>
               {" "}
-              that filed for <strong className="text-slate-900">{title}</strong>
+              with <strong className="text-slate-900">{title}</strong> in
+              their top 8 titles
             </>
           )}{" "}
           (FY2024–FY2026 filings)
@@ -206,9 +207,10 @@ export default function CapExemptFinder({
 
       {results.length === 0 ? (
         <div className="mt-6 rounded-lg border border-slate-200 bg-slate-50 p-6 text-center text-sm text-slate-600">
-          No cap-exempt employers match that combination yet. Try a broader job
-          title or clear the state filter — the list only includes employers
-          whose recent DOL filings match your filters.
+          No tracked cap-exempt candidates match that combination. Matching
+          only checks each employer&apos;s top 8 job titles and top 6 worksite
+          states, so this does not prove no cap-exempt employer filed for the
+          role — try a broader job title or clear the state filter.
         </div>
       ) : (
         <div className="mt-5 grid gap-4 md:grid-cols-2">
@@ -244,7 +246,7 @@ export default function CapExemptFinder({
                       {formatUSD(e.median_wage)}
                     </p>
                     <p className="text-[11px] font-medium uppercase tracking-wide text-emerald-700">
-                      Median salary
+                      Median salary FY{e.latest_year}
                     </p>
                   </div>
                   <div className="rounded-lg bg-violet-50 px-2 py-2.5">
@@ -252,13 +254,13 @@ export default function CapExemptFinder({
                       {formatPct(e.cert_rate)}
                     </p>
                     <p className="text-[11px] font-medium uppercase tracking-wide text-violet-700">
-                      LCA cert. rate
+                      LCA cert. rate ’24–’26
                     </p>
                   </div>
                 </div>
                 <div className="mt-3 flex-1">
                   <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                    Top job titles (avg salary)
+                    Top job titles — latest-year avg salary · filings ’24–’26
                   </p>
                   <ul className="mt-1.5 space-y-1 text-sm">
                     {orderedTitles.slice(0, 3).map((t) => (
@@ -273,8 +275,9 @@ export default function CapExemptFinder({
                         {t.title}
                         <span className="text-slate-500">
                           {" "}
-                          — {formatUSD(t.avg_wage)} · {formatNum(t.cases)}{" "}
-                          filings
+                          — {formatUSD(t.avg_wage)}
+                          {t.avg_wage_year ? ` avg FY${t.avg_wage_year}` : " avg (latest yr)"} ·{" "}
+                          {formatNum(t.cases)} filings ’24–’26
                         </span>
                       </li>
                     ))}
@@ -316,10 +319,13 @@ export default function CapExemptFinder({
       <p className="mt-6 text-xs leading-relaxed text-slate-500">
         Employers are flagged as cap-exempt candidates from their sector and
         filing patterns in U.S. Department of Labor LCA disclosure data
-        (FY2024–FY2026). Title figures reflect each employer&apos;s most common
-        titles in those filings. Always confirm an employer&apos;s cap-exempt
-        status with the employer or an immigration attorney before relying on
-        it.
+        (FY2024–FY2026) — a tracked subset of loaded sponsor groups, not
+        every cap-exempt filer. Title and state matching checks only each
+        employer&apos;s top 8 titles and top 6 worksite states; the title
+        dropdown lists the 80 most common titles. Filings and certification
+        rates are FY2024–FY2026; salaries are latest-year figures, labelled
+        per card. Always confirm an employer&apos;s cap-exempt status with
+        the employer or an immigration attorney before relying on it.
       </p>
     </div>
   );

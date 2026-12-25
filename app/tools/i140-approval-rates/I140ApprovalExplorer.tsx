@@ -2,31 +2,44 @@
 
 import { useState } from "react";
 
-// Real USCIS I-140 quarterly data (FY2026 Q1-Q3)
+// Real USCIS I-140 quarterly data (FY2026 Q1-Q4)
 // Source: USCIS Form I-140 by Fiscal Year, Quarter and Case Status
-// Analyzed by VisaTalentUSA from official quarterly XLSX publications
+// (FY2026 Q4 file, published December 16, 2026)
+// https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data
+// Analyzed by VisaTalentUSA from official quarterly XLSX publications.
+// Approval rate = approved / (approved + denied) for decisions made in
+// that quarter. Pending is shown only where verified against the Q4
+// file (Q4); earlier-quarter pending values were removed on
+// 2026-12-25 after an audit found them internally inconsistent.
 const I140_DATA = [
   // Q1 FY2026
-  { fy: 2026, q: 1, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 7814, approved: 2164, denied: 2394, pending: 24785, rate: 47.5 },
-  { fy: 2026, q: 1, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1509, approved: 1328, denied: 72, pending: 2233, rate: 94.9 },
-  { fy: 2026, q: 1, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3787, approved: 2429, denied: 75, pending: 12636, rate: 97.0 },
-  { fy: 2026, q: 1, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 13884, approved: 2365, denied: 3200, pending: 18816, rate: 42.5 },
-  { fy: 2026, q: 1, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 10954, approved: 15755, denied: 242, pending: 5172, rate: 98.5 },
-  { fy: 2026, q: 1, category: "EB-3", label: "EB-3 (Skilled/Professional)", received: 21423, approved: 23578, denied: 420, pending: 11054, rate: 98.2 },
+  { fy: 2026, q: 1, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 7813, approved: 2161, denied: 2387, pending: null, rate: 47.5 },
+  { fy: 2026, q: 1, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1509, approved: 1328, denied: 72, pending: null, rate: 94.9 },
+  { fy: 2026, q: 1, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3787, approved: 2429, denied: 75, pending: null, rate: 97.0 },
+  { fy: 2026, q: 1, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 13884, approved: 2358, denied: 3199, pending: null, rate: 42.4 },
+  { fy: 2026, q: 1, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 10954, approved: 15755, denied: 242, pending: null, rate: 98.5 },
+  { fy: 2026, q: 1, category: "EB-3", label: "EB-3 (Skilled/Professional/Other)", received: 21423, approved: 23578, denied: 420, pending: null, rate: 98.2 },
   // Q2 FY2026
-  { fy: 2026, q: 2, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 6646, approved: 1720, denied: 2394, pending: 27126, rate: 41.8 },
-  { fy: 2026, q: 2, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1334, approved: 1543, denied: 103, pending: 2233, rate: 93.7 },
-  { fy: 2026, q: 2, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3648, approved: 3334, denied: 104, pending: 12636, rate: 97.0 },
-  { fy: 2026, q: 2, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 12648, approved: 3038, denied: 3282, pending: 16216, rate: 48.1 },
-  { fy: 2026, q: 2, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 10923, approved: 10926, denied: 693, pending: 5172, rate: 94.0 },
-  { fy: 2026, q: 2, category: "EB-3", label: "EB-3 (Skilled/Professional)", received: 15944, approved: 26714, denied: 647, pending: 11790, rate: 97.6 },
+  { fy: 2026, q: 2, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 6645, approved: 1716, denied: 2384, pending: null, rate: 41.9 },
+  { fy: 2026, q: 2, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1334, approved: 1543, denied: 103, pending: null, rate: 93.7 },
+  { fy: 2026, q: 2, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3648, approved: 3334, denied: 104, pending: null, rate: 97.0 },
+  { fy: 2026, q: 2, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 12648, approved: 3028, denied: 3280, pending: null, rate: 48.0 },
+  { fy: 2026, q: 2, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 10923, approved: 10926, denied: 693, pending: null, rate: 94.0 },
+  { fy: 2026, q: 2, category: "EB-3", label: "EB-3 (Skilled/Professional/Other)", received: 15944, approved: 26714, denied: 647, pending: null, rate: 97.6 },
   // Q3 FY2026
-  { fy: 2026, q: 3, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 6036, approved: 1348, denied: 2832, pending: 28874, rate: 32.2 },
-  { fy: 2026, q: 3, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1328, approved: 1408, denied: 106, pending: 1687, rate: 93.0 },
-  { fy: 2026, q: 3, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3554, approved: 3658, denied: 96, pending: 12657, rate: 97.4 },
-  { fy: 2026, q: 3, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 13831, approved: 3835, denied: 3103, pending: 96297, rate: 55.3 },
-  { fy: 2026, q: 3, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 15476, approved: 12154, denied: 323, pending: 8644, rate: 97.4 },
-  { fy: 2026, q: 3, category: "EB-3", label: "EB-3 (Skilled/Professional)", received: 22707, approved: 15572, denied: 609, pending: 55045, rate: 96.2 },
+  { fy: 2026, q: 3, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 6042, approved: 1340, denied: 2815, pending: null, rate: 32.3 },
+  { fy: 2026, q: 3, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1328, approved: 1408, denied: 106, pending: null, rate: 93.0 },
+  { fy: 2026, q: 3, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3554, approved: 3658, denied: 96, pending: null, rate: 97.4 },
+  { fy: 2026, q: 3, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 13831, approved: 3819, denied: 3103, pending: null, rate: 55.2 },
+  { fy: 2026, q: 3, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 15476, approved: 12154, denied: 323, pending: null, rate: 97.4 },
+  { fy: 2026, q: 3, category: "EB-3", label: "EB-3 (Skilled/Professional/Other)", received: 22707, approved: 15572, denied: 609, pending: null, rate: 96.2 },
+  // Q4 FY2026 (Jul-Sep 2026), published December 16, 2026
+  { fy: 2026, q: 4, category: "EB-1A", label: "EB-1A (Extraordinary Ability)", received: 5411, approved: 1217, denied: 3183, pending: 29770, rate: 27.7 },
+  { fy: 2026, q: 4, category: "EB-1B", label: "EB-1B (Outstanding Researcher)", received: 1375, approved: 1464, denied: 94, pending: 1515, rate: 94.0 },
+  { fy: 2026, q: 4, category: "EB-1C", label: "EB-1C (Multinational Executive)", received: 3628, approved: 3085, denied: 140, pending: 13023, rate: 95.7 },
+  { fy: 2026, q: 4, category: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)", received: 13693, approved: 3714, denied: 4727, pending: 101854, rate: 44.0 },
+  { fy: 2026, q: 4, category: "EB-2-PERM", label: "EB-2 (PERM-based)", received: 21525, approved: 15902, denied: 312, pending: 14194, rate: 98.1 },
+  { fy: 2026, q: 4, category: "EB-3", label: "EB-3 (Skilled/Professional/Other)", received: 26316, approved: 17801, denied: 636, pending: 63425, rate: 96.6 },
 ];
 
 const CATEGORIES = [
@@ -35,7 +48,7 @@ const CATEGORIES = [
   { id: "EB-1C", label: "EB-1C (Multinational Executive)" },
   { id: "EB-2-NIW", label: "EB-2 NIW (National Interest Waiver)" },
   { id: "EB-2-PERM", label: "EB-2 (PERM-based)" },
-  { id: "EB-3", label: "EB-3 (Skilled/Professional)" },
+  { id: "EB-3", label: "EB-3 (Skilled/Professional/Other)" },
 ];
 
 function formatNumber(n: number): string {
@@ -69,7 +82,7 @@ export default function I140ApprovalExplorer() {
   const compareLatest = compareData[compareData.length - 1];
 
   // All categories latest quarter for overview
-  const latestQuarter = I140_DATA.filter((d) => d.fy === 2026 && d.q === 3);
+  const latestQuarter = I140_DATA.filter((d) => d.fy === 2026 && d.q === 4);
 
   return (
     <div className="space-y-8">
@@ -96,7 +109,7 @@ export default function I140ApprovalExplorer() {
       {/* Main stats card */}
       <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-900">
-          {latestData.label} — FY2026 Q3
+          {latestData.label} — FY2026 Q4
         </h2>
 
         <div className="mt-4 grid grid-cols-2 gap-4 md:grid-cols-4">
@@ -158,9 +171,12 @@ export default function I140ApprovalExplorer() {
           </p>
         </div>
 
-        <p className="mt-4 text-sm text-slate-500">
-          Pending: {formatNumber(latestData.pending)} cases awaiting decision
-        </p>
+        {latestData.pending !== null && (
+          <p className="mt-4 text-sm text-slate-500">
+            Pending: {formatNumber(latestData.pending)} cases awaiting decision
+            (as of September 30, 2026)
+          </p>
+        )}
       </div>
 
       {/* Comparison */}
@@ -218,7 +234,7 @@ export default function I140ApprovalExplorer() {
 
       {/* All categories overview */}
       <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="text-xl font-bold text-slate-900">All Categories — FY2026 Q3 Overview</h2>
+        <h2 className="text-xl font-bold text-slate-900">All Categories — FY2026 Q4 Overview</h2>
         <div className="mt-4 space-y-3">
           {latestQuarter
             .sort((a, b) => b.rate - a.rate)
@@ -240,7 +256,7 @@ export default function I140ApprovalExplorer() {
             ))}
         </div>
         <p className="mt-4 text-xs text-slate-400">
-          Source: USCIS Form I-140 quarterly data, FY2026 Q3. Approval rate = approved ÷ (approved + denied).
+          Source: USCIS Form I-140 quarterly data, FY2026 Q4 (Jul–Sep 2026, published December 16, 2026). Approval rate = approved ÷ (approved + denied) for decisions made in the quarter; pending and withdrawn cases are excluded. Updated December 25, 2026.
         </p>
       </div>
     </div>

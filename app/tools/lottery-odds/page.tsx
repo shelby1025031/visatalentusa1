@@ -5,7 +5,7 @@ import OddsCalculator from "./OddsCalculator";
 export const metadata: Metadata = {
   title: "H-1B Lottery Odds Calculator 2028",
   description:
-    "Free H-1B lottery odds calculator: enter your salary to estimate your wage level and selection odds (15%–61%) under the wage-weighted system. Includes master's cap boost and negotiation tips.",
+    "Free H-1B lottery odds calculator: enter your salary to estimate your wage level and selection odds (15%–61%) under the wage-weighted system. Includes the master's second selection round explained and negotiation tips.",
   keywords: [
     "h1b lottery odds calculator",
     "h1b lottery chances",
@@ -67,7 +67,7 @@ export default function LotteryOddsPage() {
             "@type": "ListItem",
             position: 2,
             name: "Tools",
-            item: "https://visatalentusa.com/tools/lottery-odds",
+            item: "https://visatalentusa.com/tools",
           },
           {
             "@type": "ListItem",
@@ -84,12 +84,12 @@ export default function LotteryOddsPage() {
           {
             "@type": "HowToStep",
             name: "Enter your salary",
-            text: "Move the salary slider to your offered annual salary. The tool estimates your OEWS wage level from the national H-1B salary distribution.",
+            text: "Move the salary slider to your offered annual salary. The tool estimates your OEWS wage level from national salary bands anchored to FY2026 median offered wages by level, with a toggle for DOL's higher percentiles scheduled from 9 February 2027.",
           },
           {
             "@type": "HowToStep",
             name: "Check master's eligibility",
-            text: "If you hold a U.S. master's degree or higher, tick the box — you get two lottery draws and higher combined odds.",
+            text: "If you hold a U.S. master's degree or higher, tick the box — USCIS selects the regular cap first, then runs a second advanced-degree round for remaining master's registrations, so your true chance is higher than the DHS pooled figure shown.",
           },
           {
             "@type": "HowToStep",
@@ -106,7 +106,7 @@ export default function LotteryOddsPage() {
             name: "How are H-1B lottery odds calculated?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Under the wage-weighted system (effective February 2026), each registration gets 1–4 lottery entries based on its OEWS wage level. DHS projects ~15% selection for Level I, ~31% for Level II, ~46% for Level III, and ~61% for Level IV.",
+              text: "Under the wage-weighted system (DHS final rule 90 FR 60864, effective 27 February 2026), each registration gets 1–4 lottery entries based on its OEWS wage level. DHS modeled ~15% selection for Level I, ~31% for Level II, ~46% for Level III, and ~61% for Level IV, treating the 65,000 regular cap and 20,000 advanced-degree exemption as one combined pool and using a past registration pool — a model, not a forecast for FY2028, whose registration dates USCIS has not announced.",
             },
           },
           {
@@ -114,7 +114,7 @@ export default function LotteryOddsPage() {
             name: "Does a master's degree improve H-1B lottery odds?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes — U.S. master's holders get two draws: the 20,000 advanced-degree exemption first, then the 65,000 regular cap. But wage weighting applies in both draws, so a low wage level still hurts. Toggle the master's option in the calculator to see combined odds.",
+              text: "Yes — but the order is regular cap first. USCIS first selects for the 65,000 regular cap from all registrations (including U.S. master's holders), then selects for the 20,000 advanced-degree exemption from the remaining master's registrations; wage weighting applies in both rounds. DHS published only combined-pool odds by wage level, with no separate official percentage for master's holders, so this calculator shows the DHS pooled figure and labels it as such: a master's holder's true chance is higher than that figure, a non-master's slightly lower.",
             },
           },
           {
@@ -122,7 +122,7 @@ export default function LotteryOddsPage() {
             name: "How accurate is the salary-to-wage-level estimate?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "It is a rough national estimate. Your actual OEWS wage level is determined by your specific SOC occupation code and worksite geographic area — the same salary can be Level II in one city and Level I in another. Confirm with your employer or immigration attorney.",
+              text: "It is a rough national model. Bands are rounded midpoints between FY2026 median offered wages by level ($86,154 / $112,500 / $135,465 / $169,100), shifted up in the from-9-February-2027 view for DOL's higher percentiles (34th/~52nd/~70th/88th, if that rule takes effect as scheduled). Your actual OEWS wage level is the highest level your wage equals or exceeds for your SOC occupation code and worksite area — the same salary can be Level II in one city and Level I in another. Confirm with your employer or immigration attorney, or use our title-specific wage-level checker.",
             },
           },
           {
@@ -165,10 +165,15 @@ export default function LotteryOddsPage() {
           reach the next level.
         </p>
         <p>
-          Since February 2026, USCIS no longer draws names randomly:{" "}
-          <strong>Level IV filings get 4 lottery entries, Level I gets just
-          1</strong>. DHS projects selection rates from ~15% (Level I) to ~61%
-          (Level IV).
+          Since 27 February 2026, USCIS no longer draws names purely
+          randomly: <strong>Level IV filings get 4 lottery entries, Level I
+          gets just 1</strong>. DHS modeled selection rates from ~15%
+          (Level I) to ~61% (Level IV) across both caps combined. FY2028
+          registration dates have not been announced by USCIS (registration
+          typically runs in March), and DOL&apos;s higher wage-level
+          percentiles are scheduled for filings from 9 February 2027 if
+          that rule takes effect — the calculator defaults to that view
+          and lets you switch back.
         </p>
       </div>
 
@@ -188,8 +193,30 @@ export default function LotteryOddsPage() {
             </h3>
             <p className="mt-2 text-sm text-slate-600">
               Each registration gets 1–4 entries by OEWS wage level. DHS
-              projects ~15% (Level I), ~31% (Level II), ~46% (Level III), ~61%
-              (Level IV) selection rates.
+              modeled ~15% (Level I), ~31% (Level II), ~46% (Level III),
+              ~61% (Level IV) selection probabilities in its December 2025
+              final rule (effective 27 February 2026), treating the regular
+              cap and advanced-degree exemption as one combined pool based
+              on a past registration pool. Treat them as a model, not a
+              FY2028 forecast: the actual pool size and wage mix will
+              differ, and USCIS has not announced FY2028 dates.
+            </p>
+          </div>
+          <div className="rounded-lg border border-slate-200 p-5">
+            <h3 className="font-semibold text-slate-900">
+              Does a U.S. master&apos;s degree improve my odds?
+            </h3>
+            <p className="mt-2 text-sm text-slate-600">
+              Yes. USCIS selects the 65,000 regular cap first from all
+              registrations, then runs a second selection for the 20,000
+              advanced-degree exemption among the remaining U.S.
+              master&apos;s registrations — wage weighting applies in both
+              rounds. DHS published only combined-pool odds by wage level,
+              so there is no official separate master&apos;s percentage to
+              show: your true chance with a qualifying master&apos;s is
+              higher than the pooled figure in the calculator, and without
+              one slightly lower. We label it that way rather than invent a
+              multiplier.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 p-5">
@@ -197,9 +224,17 @@ export default function LotteryOddsPage() {
               How accurate is the salary-to-level estimate?
             </h3>
             <p className="mt-2 text-sm text-slate-600">
-              Rough national estimate only. Your real level depends on SOC code
-              and worksite area — the same salary can be Level II in one metro
-              and Level I in another. Confirm with your employer or attorney.
+              Rough national model only: bands sit between the FY2026 median
+              offered wages by level ($86,154 / $112,500 / $135,465 /
+              $169,100) and shift up in the February 2027 view for DOL&apos;s
+              higher percentiles. Your real level depends on SOC code and
+              worksite area — the same salary can be Level II in one metro
+              and Level I in another. Confirm with your employer or
+              attorney, or try the{" "}
+              <Link href="/tools/wage-level" className="text-blue-700 underline underline-offset-2">
+                wage-level checker
+              </Link>{" "}
+              for a title-specific estimate.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 p-5">
@@ -226,8 +261,8 @@ export default function LotteryOddsPage() {
         <p className="font-semibold text-blue-900">Want the full breakdown?</p>
         <p className="mt-1 text-sm text-blue-800">
           Our in-depth guide covers registration dates, fees, anti-gaming
-          rules, and 7 strategies to maximize your odds — all grounded in 2M+
-          real DOL filing records.
+          rules, and 7 strategies to maximize your odds — grounded in real DOL LCA filing records —
+          including 539,670 H-1B cases in FY2026 alone.
         </p>
         <Link
           href="/blog/h1b-lottery-2028"

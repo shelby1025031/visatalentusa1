@@ -10,8 +10,6 @@ const LEVELS = [
     label: "Entry level",
     entries: 1,
     odds: 0.15,
-    minSalary: 0,
-    maxSalary: 109999,
     color: "bg-red-500",
     textColor: "text-red-700",
     bgLight: "bg-red-50",
@@ -24,8 +22,6 @@ const LEVELS = [
     label: "Qualified",
     entries: 2,
     odds: 0.31,
-    minSalary: 110000,
-    maxSalary: 144999,
     color: "bg-orange-500",
     textColor: "text-orange-700",
     bgLight: "bg-orange-50",
@@ -38,8 +34,6 @@ const LEVELS = [
     label: "Experienced",
     entries: 3,
     odds: 0.46,
-    minSalary: 145000,
-    maxSalary: 184999,
     color: "bg-blue-500",
     textColor: "text-blue-700",
     bgLight: "bg-blue-50",
@@ -52,8 +46,6 @@ const LEVELS = [
     label: "Fully competent",
     entries: 4,
     odds: 0.61,
-    minSalary: 185000,
-    maxSalary: 999999,
     color: "bg-emerald-500",
     textColor: "text-emerald-700",
     bgLight: "bg-emerald-50",
@@ -62,29 +54,113 @@ const LEVELS = [
   },
 ];
 
-function levelForSalary(salary: number) {
-  return LEVELS.find((l) => salary >= l.minSalary && salary <= l.maxSalary) ?? LEVELS[0];
+/*
+ * Salary-to-level bands are a rough national model, not an official
+ * determination (the real level is the highest OEWS level the offered wage
+ * equals or exceeds for the SOC code + worksite area).
+ *
+ * "current" thresholds ($100K / $125K / $150K) are rounded midpoints between
+ * the FY2026 median offered wages by level in our DOL LCA data / blog #33
+ * (Level I $86,154, II $112,500, III $135,465, IV $169,100), so each level's
+ * median offer falls inside its own band.
+ *
+ * "feb2027" thresholds shift those boundaries by the same percentile ratios
+ * the wage-level checker uses for DOL's final rule (34th/~52nd/~70th/88th
+ * percentiles for prevailing-wage requests and LCAs filed on or after
+ * 9 Feb 2027, if the rule takes effect as scheduled): x1.187 / x1.193 /
+ * x1.271, rounded to $120K / $150K / $190K. FY2028 registration is expected
+ * after that date (USCIS has not announced FY2028 dates), so feb2027 is the
+ * default view here; switch to "current" if the rule is delayed or blocked.
+ */
+const REGIMES = {
+  current: {
+    label: "Current percentiles (~17th/34th/50th/67th)",
+    thresholds: [100000, 125000, 150000],
+  },
+  feb2027: {
+    label: "From 9 Feb 2027 if DOL rule takes effect (34th/~52nd/~70th/88th)",
+    thresholds: [120000, 150000, 190000],
+  },
+} as const;
+type RegimeKey = keyof typeof REGIMES;
+
+function levelForSalary(salary: number, regime: RegimeKey) {
+  const t = REGIMES[regime].thresholds;
+  if (salary < t[0]) return LEVELS[0];
+  if (salary < t[1]) return LEVELS[1];
+  if (salary < t[2]) return LEVELS[2];
+  return LEVELS[3];
 }
 
 export default function OddsCalculator() {
   const [salary, setSalary] = useState(130000);
   const [masters, setMasters] = useState(false);
   const [manualLevel, setManualLevel] = useState<number | null>(null);
+  const [regime, setRegime] = useState<RegimeKey>("feb2027");
 
-  const estimated = useMemo(() => levelForSalary(salary), [salary]);
+  const estimated = useMemo(() => levelForSalary(salary, regime), [salary, regime]);
   const current = manualLevel ? LEVELS[manualLevel - 1] : estimated;
 
+  /*
+   * Odds shown are DHS's published modeled selection probabilities by wage
+   * level (weighted-selection final rule, 90 FR 60864, effective
+   * 27 Feb 2026): ~15% / ~31% / ~46% / ~61%. DHS modeled the 65,000
+   * regular cap and the 20,000 advanced-degree exemption as one combined
+   * pool, so there is no official separate combined percentage for U.S.
+   * master's holders. In the real two-round process (regular cap first
+   * from all registrations, then the advanced-degree round from the
+   * remaining master's registrations) a master's holder's true chance is
+   * higher than the pooled figure and a non-master's slightly lower — by
+   * an amount DHS does not publish. We therefore show the DHS pooled
+   * figure labelled as such instead of inventing a master's multiplier.
+   */
   const baseOdds = current.odds;
-  const combinedOdds = masters
-    ? 1 - (1 - baseOdds) * (1 - baseOdds * 0.7)
-    : baseOdds;
 
-  // Next level boost
-  const nextLevel = current.level < 4 ? LEVELS[current.level] : null;
-  const salaryToNext = nextLevel ? nextLevel.minSalary - salary : 0;
+  // Next level boost — always from the salary-implied level, so a manual
+  // level override cannot produce a nonsensical negotiation target.
+  const nextLevel = estimated.level < 4 ? LEVELS[estimated.level] : null;
+  const nextThreshold = nextLevel
+    ? REGIMES[regime].thresholds[estimated.level - 1]
+    : 0;
+  const salaryToNext = nextLevel ? nextThreshold - salary : 0;
 
   return (
     <div>
+      {/* Percentile regime toggle */}
+      <div className="mb-6 rounded-lg border border-slate-200 bg-white p-4">
+        <p className="text-sm font-semibold text-slate-900">
+          Which DOL wage-level percentiles?
+        </p>
+        <div className="mt-2 grid gap-2 sm:grid-cols-2" role="group" aria-label="Wage-level percentile regime">
+          {(Object.keys(REGIMES) as RegimeKey[]).map((k) => (
+            <button
+              key={k}
+              type="button"
+              onClick={() => { setRegime(k); setManualLevel(null); }}
+              aria-pressed={regime === k}
+              className={`rounded-lg border-2 px-3 py-2 text-left text-xs ${
+                regime === k
+                  ? "border-blue-600 bg-blue-50 font-semibold text-slate-900"
+                  : "border-slate-200 bg-white text-slate-600 hover:border-slate-300"
+              }`}
+            >
+              {REGIMES[k].label}
+            </button>
+          ))}
+        </div>
+        <p className="mt-2 text-xs leading-relaxed text-slate-500">
+          FY2028 registration dates have not been announced by USCIS, but
+          registration typically runs in March — after DOL&apos;s higher
+          percentiles are scheduled to apply to filings on or after
+          9 February 2027, if that rule takes effect as scheduled
+          (litigation could delay or block it). That is why the
+          February 2027 view is the default here; switch to current
+          percentiles to compare, or if the rule is blocked. Same salary,
+          higher floors = a lower estimated level. For a title-specific
+          estimate use our wage-level checker.
+        </p>
+      </div>
+
       {/* Salary slider */}
       <div className="rounded-lg border border-slate-200 bg-white p-6">
         <div className="flex items-center justify-between">
@@ -119,8 +195,11 @@ export default function OddsCalculator() {
           </strong>
         </p>
         <p className="mt-1 text-xs text-slate-500">
-          Rough estimate based on national H-1B salary distribution. Your actual
-          level depends on your SOC occupation code and worksite area.
+          Rough national model: bands are rounded midpoints between the
+          FY2026 median offered wages by level ($86,154 / $112,500 / $135,465 /
+          $169,100), shifted for the February 2027 percentiles in that view.
+          Your actual level is the highest OEWS level your wage equals or
+          exceeds for your SOC occupation code and worksite area.
         </p>
       </div>
 
@@ -167,7 +246,7 @@ export default function OddsCalculator() {
             I hold a U.S. master&apos;s degree or higher
           </span>
           <span className="block text-slate-500">
-            Eligible for the 20,000 advanced-degree exemption draw first
+            Second selection round: USCIS selects the 65,000 regular cap first (all registrations), then the 20,000 advanced-degree exemption from remaining U.S. master's registrations
           </span>
         </span>
       </label>
@@ -177,10 +256,10 @@ export default function OddsCalculator() {
         <div className="flex items-end justify-between">
           <div>
             <p className="text-sm font-medium text-slate-600">
-              Your projected H-1B lottery odds
+              DHS modeled selection odds for {current.name} (both caps combined)
             </p>
             <p className={`mt-1 text-6xl font-extrabold ${current.textColor}`}>
-              {formatPct(combinedOdds, 0)}
+              {formatPct(baseOdds, 0)}
             </p>
           </div>
           <div className="text-right text-sm text-slate-600">
@@ -190,14 +269,19 @@ export default function OddsCalculator() {
             <p>
               {current.entries} {current.entries === 1 ? "lottery entry" : "lottery entries"}
             </p>
-            {masters && <p className="text-xs">+ master&apos;s cap 2nd draw</p>}
+            {masters && (
+              <p className="text-xs">
+                + advanced-degree 2nd round (true chance higher than this
+                pooled figure — see note below)
+              </p>
+            )}
           </div>
         </div>
         {/* Gauge bar */}
         <div className="mt-4 h-4 overflow-hidden rounded-full bg-white/70">
           <div
             className={`h-full rounded-full ${current.bar} transition-all duration-500`}
-            style={{ width: `${combinedOdds * 100}%` }}
+            style={{ width: `${baseOdds * 100}%` }}
           />
         </div>
       </div>
@@ -208,10 +292,13 @@ export default function OddsCalculator() {
           <p className="font-semibold text-amber-900">💡 Boost your odds</p>
           <p className="mt-1 text-sm text-amber-800">
             Negotiate <strong>{formatUSD(salaryToNext)} more</strong> (to{" "}
-            {formatUSD(nextLevel.minSalary)}) and you&apos;d move to{" "}
-            <strong>{nextLevel.name}</strong> — jumping from{" "}
-            <strong>{formatPct(baseOdds, 0)}</strong> to{" "}
-            <strong>{formatPct(nextLevel.odds, 0)}</strong> odds.
+            {formatUSD(nextThreshold)}) and your salary-implied level would
+            move from <strong>{estimated.name}</strong> to{" "}
+            <strong>{nextLevel.name}</strong> in this percentile view —
+            DHS modeled odds <strong>{formatPct(estimated.odds, 0)}</strong>{" "}
+            → <strong>{formatPct(nextLevel.odds, 0)}</strong>. Whether that
+            salary actually reaches {nextLevel.name} depends on your SOC
+            code and worksite area.
           </p>
         </div>
       )}
@@ -252,11 +339,21 @@ export default function OddsCalculator() {
       </div>
 
       <p className="mt-8 text-xs text-slate-500">
-        Salary-to-level mapping is a rough national estimate. Your actual OEWS
-        wage level is determined by your SOC occupation code and worksite
-        geographic area — consult your employer or attorney. Odds projections
-        from DHS (Dec 2025 final rule). Educational estimate only, not legal
-        advice.
+        How to read these odds: ~15% / ~31% / ~46% / ~61% are DHS&apos;s
+        modeled selection probabilities by wage level from the
+        weighted-selection final rule (90 FR 60864, effective 27 February
+        2026), based on a past registration pool — not a forecast for
+        FY2028, whose registration dates USCIS has not announced and whose
+        pool size and wage mix will differ. DHS modeled the 65,000 regular
+        cap and 20,000 advanced-degree exemption as one combined pool, so
+        no official separate percentage exists for U.S. master&apos;s
+        holders: with a qualifying master&apos;s your true chance is higher
+        than the pooled figure shown (you are in the regular-cap round and,
+        if not selected, the advanced-degree round), and without one it is
+        slightly lower. Salary-to-level mapping is a rough national model
+        (see bands above); your actual OEWS wage level depends on your SOC
+        occupation code and worksite area — consult your employer or
+        attorney. Educational estimate only, not legal advice.
       </p>
     </div>
   );

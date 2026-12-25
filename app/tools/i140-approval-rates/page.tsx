@@ -5,7 +5,7 @@ import I140ApprovalExplorer from "./I140ApprovalExplorer";
 export const metadata: Metadata = {
   title: "I-140 Approval Rates 2026 by EB Category",
   description:
-    "Explore real I-140 approval rates by EB category from USCIS quarterly data. EB-1A: 32.2%, EB-2 NIW: 55.3%, EB-1C: 97.4%. Interactive charts, trends, and strategy guide.",
+    "Explore real I-140 approval rates by EB category from USCIS FY2026 Q4 data. EB-1A: 27.7%, EB-2 NIW: 44.0%, EB-2 PERM: 98.1%. Interactive charts, trends, and strategy guide.",
   keywords: [
     "i-140 approval rate",
     "i140 approval rate",
@@ -69,7 +69,7 @@ export default function I140ApprovalRatesPage() {
         name: "What is the I-140 approval rate for EB-1A?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "In FY2026 Q3, EB-1A (Extraordinary Ability) had a 32.2% approval rate — the lowest of any EB category. USCIS denied 2,832 EB-1A petitions in a single quarter, reflecting the high evidentiary bar.",
+          text: "In FY2026 Q4 (July–September 2026), EB-1A (Extraordinary Ability) had a 27.7% approval rate — the lowest of any EB category, down from 47.5% in Q1. USCIS approved 1,217 and denied 3,183 EB-1A petitions in the quarter. Approval rate here means approvals divided by approvals plus denials for decisions made in that quarter.",
         },
       },
       {
@@ -77,7 +77,7 @@ export default function I140ApprovalRatesPage() {
         name: "What is the I-140 approval rate for EB-2 NIW?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "EB-2 National Interest Waiver had a 55.3% approval rate in FY2026 Q3, up from 42.5% in Q1 — showing an improving trend for NIW applicants.",
+          text: "EB-2 National Interest Waiver had a 44.0% approval rate in FY2026 Q4 (3,714 approved, 4,727 denied), down sharply from 55.2% in Q3 after rising earlier in the year. 101,854 NIW petitions were pending at the end of September 2026.",
         },
       },
       {
@@ -85,7 +85,7 @@ export default function I140ApprovalRatesPage() {
         name: "Which EB category has the highest I-140 approval rate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "EB-1C (Multinational Executive) and EB-2 PERM-based both had 97.4% approval rates in FY2026 Q3, followed by EB-3 at 96.2%. Employer-sponsored categories with PERM labor certification have the highest approval rates.",
+          text: "EB-2 PERM-based had the highest I-140 approval rate in FY2026 Q4 at 98.1% (15,902 approved, 312 denied), followed by EB-3 overall at 96.6% and EB-1C at 95.7%. Employer-sponsored categories with PERM labor certification have the highest approval rates.",
         },
       },
       {
@@ -93,7 +93,7 @@ export default function I140ApprovalRatesPage() {
         name: "Where does this approval rate data come from?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "All data comes from USCIS quarterly Form I-140 petition reports published on the USCIS Immigration and Citizenship Data page. VisaTalentUSA downloads, parses, and analyzes these official publications quarterly.",
+          text: "All data comes from USCIS quarterly Form I-140 petition reports published on the USCIS Immigration and Citizenship Data page. The FY2026 Q4 file was published December 16, 2026. VisaTalentUSA downloads, parses, and analyzes these official publications quarterly. Updated December 25, 2026.",
         },
       },
     ],
@@ -128,7 +128,11 @@ export default function I140ApprovalRatesPage() {
         <p className="mt-3 text-lg text-slate-600">
           Real USCIS quarterly data reveals which EB categories get approved —
           and which face the toughest odds. Explore approval rates, trends, and
-          what they mean for your green card strategy.
+          what they mean for your green card strategy.{" "}
+          <span className="font-medium text-slate-700">
+            Updated December 25, 2026 with FY2026 Q4 data (published December
+            16, 2026).
+          </span>
         </p>
 
         <I140ApprovalExplorer />
@@ -143,12 +147,12 @@ export default function I140ApprovalRatesPage() {
             (see our <Link href="/blog/i140-processing-time" className="text-blue-600 underline">I-140 processing time guide</Link> for
             timelines), this explorer answers a different question:{" "}
             <strong>how likely is your I-140 to be approved?</strong> The answer
-            varies dramatically by category — from 32% to 97%.
+            varies dramatically by category — from 27.7% to 98.1% in FY2026 Q4. Note that a quarter's approval rate describes decisions USCIS made that quarter, many on petitions filed earlier; it is not the probability that any individual petition will be approved.
           </p>
 
           <div className="bg-white rounded-xl border border-slate-200 p-6 mb-6 shadow-sm">
             <h3 className="text-xl font-bold text-slate-900 mb-3">
-              🔴 Why EB-1A Has Only a 32.2% Approval Rate
+              🔴 Why EB-1A Has Only a 27.7% Approval Rate
             </h3>
             <p className="text-slate-600 leading-relaxed mb-4">
               EB-1A (Extraordinary Ability) is self-petitioned — no employer, no
@@ -156,47 +160,60 @@ export default function I140ApprovalRatesPage() {
               evidentiary bar in employment-based immigration. USCIS officers
               evaluate whether you meet at least 3 of 10 regulatory criteria
               (major awards, published material, original contributions, etc.)
-              AND whether you are truly at the top of your field. In FY2026 Q3
-              alone, USCIS denied 2,832 EB-1A petitions — more denials than any
-              other subcategory.
+              AND whether you are truly at the top of your field. The EB-1A
+              approval rate fell every quarter of FY2026 — 47.5% in Q1, 41.9%
+              in Q2, 32.3% in Q3, and 27.7% in Q4, when USCIS approved 1,217
+              petitions and denied 3,183. USCIS publishes counts only, not
+              denial reasons, so the data alone cannot prove why the rate
+              fell.
             </p>
             <div className="bg-red-50 border-l-4 border-red-400 p-4 rounded-r-lg">
               <p className="text-sm text-red-800">
                 <strong>Strategy implication:</strong> Do not file EB-1A unless your
                 evidence package is genuinely strong. A denial wastes months and
-                filing fees. Consider EB-2 NIW as an alternative self-petition
-                route with a higher (and improving) approval rate.
+                filing fees. EB-2 NIW remains an alternative self-petition
+                route with a higher approval rate (44.0% in Q4), but that rate
+                is also falling — see below.
               </p>
             </div>
           </div>
 
           <div className="bg-white rounded-xl border border-slate-200 p-6 mb-6 shadow-sm">
             <h3 className="text-xl font-bold text-slate-900 mb-3">
-              📈 EB-2 NIW: The Improving Bet (55.3% and Rising)
+              📉 EB-2 NIW: The Trend Reversed (44.0% in Q4)
             </h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              The National Interest Waiver approval rate climbed from 42.5% in
-              FY2026 Q1 to 55.3% in Q3 — a significant improvement. This likely
-              reflects USCIS providing clearer adjudication guidance on the
-              three-prong Dhanasar framework. For researchers, entrepreneurs,
-              and professionals whose work has national importance, NIW remains
-              the most accessible self-petition path.
+              The National Interest Waiver approval rate climbed from 42.4% in
+              FY2026 Q1 to 55.2% in Q3 — then dropped 11.2 percentage points
+              to 44.0% in Q4, when USCIS denied 4,727 NIW petitions, more
+              than any other subcategory that quarter. Our earlier read of
+              NIW as an improving, favorable window no longer holds. The
+              pending queue also keeps growing: 101,854 NIW petitions were
+              awaiting a decision at the end of September 2026. For
+              researchers, entrepreneurs, and professionals whose work has
+              national importance, NIW is still a self-petition path, but
+              current data says most NIW petitions decided in Q4 were
+              denied.
             </p>
             <div className="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg">
               <p className="text-sm text-amber-800">
                 <strong>Strategy implication:</strong> If you are deciding between
-                EB-1A and EB-2 NIW, the data favors NIW for most applicants unless
-                your EB-1A credentials are exceptional.
+                EB-1A and EB-2 NIW, NIW still had the higher Q4 approval rate
+                (44.0% vs 27.7%), but neither self-petition route is a safe
+                bet right now. Build the strongest possible evidence package
+                for the three-prong Dhanasar framework, and do not assume the
+                earlier NIW improvement will resume.
               </p>
             </div>
           </div>
 
           <div className="bg-white rounded-xl border border-slate-200 p-6 mb-6 shadow-sm">
             <h3 className="text-xl font-bold text-slate-900 mb-3">
-              🟢 Why Employer-Sponsored Categories Exceed 96%
+              🟢 Why Employer-Sponsored Categories Stay Above 94%
             </h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              EB-1C (97.4%), EB-2 PERM (97.4%), and EB-3 (96.2%) dominate approval
+              EB-2 PERM (98.1%, the highest of any category in Q4), EB-3 overall
+              (96.6%), EB-1C (95.7%), and EB-1B (94.0%) dominate approval
               rates because the hardest vetting already happened: the PERM labor
               certification process (for EB-2/EB-3) or the multinational executive
               relationship documentation (for EB-1C). By the time USCIS sees the
@@ -224,15 +241,15 @@ export default function I140ApprovalRatesPage() {
               </div>
               <div className="bg-white rounded-lg p-4 border border-slate-200">
                 <p className="font-semibold text-slate-900 mb-1">Setting expectations</p>
-                <p className="text-sm text-slate-600">A 32% EB-1A rate means most applicants need a backup plan.</p>
+                <p className="text-sm text-slate-600">A 27.7% EB-1A rate means most applicants need a backup plan.</p>
               </div>
               <div className="bg-white rounded-lg p-4 border border-slate-200">
                 <p className="font-semibold text-slate-900 mb-1">Timing your filing</p>
-                <p className="text-sm text-slate-600">Rising NIW rates suggest now is a relatively favorable window.</p>
+                <p className="text-sm text-slate-600">NIW rates fell sharply in Q4 (55.2% → 44.0%) — there is no favorable-window signal in the latest data.</p>
               </div>
               <div className="bg-white rounded-lg p-4 border border-slate-200">
                 <p className="font-semibold text-slate-900 mb-1">Evaluating RFE risk</p>
-                <p className="text-sm text-slate-600">Low approval rate categories face more Requests for Evidence — budget extra time.</p>
+                <p className="text-sm text-slate-600">Approval rates alone do not show RFE frequency — this dataset does not report RFEs, so budget extra time either way.</p>
               </div>
             </div>
           </div>
@@ -240,13 +257,17 @@ export default function I140ApprovalRatesPage() {
           <div className="text-sm text-slate-500 bg-slate-50 rounded-lg p-4 border border-slate-200">
             <p className="font-semibold text-slate-700 mb-1">Data Methodology</p>
             <p>
-              Approval rate = approved ÷ (approved + denied). Pending cases are
-              excluded. Data sourced from USCIS Form I-140 quarterly reports
-              (FY2026 Q1–Q3), downloaded from the{" "}
+              Approval rate = approved ÷ (approved + denied) for decisions made
+              in that quarter. Pending, withdrawn, and administratively closed
+              cases are excluded, and a quarter's decisions include petitions
+              filed in earlier periods — so the rate is a description of that
+              quarter's decisions, not an individual applicant's odds. Data
+              sourced from USCIS Form I-140 quarterly reports
+              (FY2026 Q1–Q4; Q4 published December 16, 2026), downloaded from the{" "}
               <a href="https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">
                 USCIS Immigration and Citizenship Data page
               </a>{" "}
-              and analyzed by VisaTalentUSA. Updated quarterly.
+              and analyzed by VisaTalentUSA. Updated quarterly. Last updated December 25, 2026.
             </p>
           </div>
         </div>

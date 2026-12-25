@@ -148,7 +148,11 @@ function boundarySalary(
   idx: number,
   boundaries: [number, number, number]
 ): number {
-  return Math.round((median * boundaries[idx]) / 1000) * 1000;
+  // Round UP to the next $1,000 so the displayed boundary is always a
+  // salary that actually reaches the next level. Rounding to nearest
+  // created a dead zone (e.g. median $151K: displayed $143,000 boundary
+  // still tested as Level II and the "reach next level" box vanished).
+  return Math.ceil((median * boundaries[idx]) / 1000) * 1000;
 }
 
 export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
@@ -163,15 +167,17 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
   const [open, setOpen] = useState(false);
   const [salary, setSalary] = useState(150000);
   /* Default regime follows the calendar: before 9 Feb 2027 the current
-     percentiles govern filings, so they are the default view and the new
-     rule is the comparison. On/after that date the default flips. Either
-     way both regimes stay one tap away — the rule could be delayed or
-     blocked by litigation, so the tool never hard-switches silently. */
-  const [ruleInEffect, setRuleInEffect] = useState(false);
+     percentiles govern filings, so they are the default view. On/after
+     that date the default view switches to the new percentiles — but the
+     copy NEVER asserts the rule is in effect, because a court could have
+     delayed or blocked it and this static tool cannot know. The badge
+     and explanation stay conditional ("scheduled to apply — verify")
+     on both sides of the date, and both regimes stay one tap away. */
+  const [ruleDatePassed, setRuleDatePassed] = useState(false);
   const [regimeKey, setRegimeKey] = useState<RegimeKey>("current");
   useEffect(() => {
     if (new Date() >= RULE_EFFECTIVE) {
-      setRuleInEffect(true);
+      setRuleDatePassed(true);
       setRegimeKey("feb2027");
     }
   }, []);
@@ -245,9 +251,14 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
                 >
                   <span className="block text-sm font-bold text-slate-900">
                     {r.shortLabel}
-                    {r.key === (ruleInEffect ? "feb2027" : "current") && (
+                    {r.key === "current" && !ruleDatePassed && (
                       <span className="ml-2 rounded-full bg-blue-100 px-2 py-0.5 text-[11px] font-semibold text-blue-800">
                         applies today
+                      </span>
+                    )}
+                    {r.key === "feb2027" && ruleDatePassed && (
+                      <span className="ml-2 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                        scheduled to apply — verify status
                       </span>
                     )}
                   </span>
@@ -259,8 +270,8 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
             )}
           </div>
           <p className="mt-2 text-xs leading-relaxed text-slate-500">
-            {ruleInEffect
-              ? "The DOL final rule's higher percentiles (34th / ~52nd / ~70th / 88th) apply to prevailing-wage requests and LCAs filed on or after 9 February 2027. Switch above to compare against the previous 17th / 34th / 50th / 67th structure."
+            {ruleDatePassed
+              ? "9 February 2027 has passed: DOL's final rule scheduled the higher percentiles (34th / ~52nd / ~70th / 88th) for prevailing-wage requests and LCAs filed on or after that date, so that view is now the default — but only if the rule took effect as scheduled. Litigation could have delayed or blocked it, and this tool cannot verify its current status, so confirm with DOL, your employer, or your attorney before relying on either view. Switch above to compare against the previous 17th / 34th / 50th / 67th structure."
               : "DOL's final rule (published 11 December 2026) raises the wage-level percentiles to the 34th / ~52nd / ~70th / 88th for prevailing-wage requests and LCAs filed on or after 9 February 2027 — if it takes effect as scheduled; litigation could delay or block it. Until then the current 17th / 34th / 50th / 67th structure governs, so that is the default view. Use the toggle to preview the new floors."}
           </p>
         </div>
@@ -432,8 +443,9 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               Where your salary falls — {selected.title}
             </h3>
             <p className="mt-1 text-sm text-slate-500">
-              Boundaries modeled from {formatNum(selected.total_cases)} real
-              DOL filings (median {formatUSD(median)}) under the{" "}
+              Title median {formatUSD(median)} from{" "}
+              {formatNum(selected.total_cases)} FY2026 DOL filings; boundaries
+              modeled as fractions of that median under the{" "}
               {regime.shortLabel.toLowerCase()} percentiles (
               {regime.percentiles.join(" / ")})
             </p>
@@ -547,12 +559,12 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
           {/* ---- Real data context ---- */}
           <div className="mt-6 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
             <h3 className="text-lg font-bold text-slate-900">
-              Real filing data behind this estimate
+              Filing data + modeled estimates behind this result
             </h3>
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
               <div className="rounded-lg bg-slate-50 p-4 text-center">
                 <p className="text-xs font-semibold uppercase text-slate-500">
-                  Median offered
+                  Median offered (FY2026)
                 </p>
                 <p className="mt-1 text-xl font-extrabold text-slate-900">
                   {formatUSD(median)}
@@ -560,7 +572,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               </div>
               <div className="rounded-lg bg-slate-50 p-4 text-center">
                 <p className="text-xs font-semibold uppercase text-slate-500">
-                  Est. 25th pct
+                  Modeled 25th pct*
                 </p>
                 <p className="mt-1 text-xl font-extrabold text-slate-900">
                   {formatUSD(p25)}
@@ -568,7 +580,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               </div>
               <div className="rounded-lg bg-slate-50 p-4 text-center">
                 <p className="text-xs font-semibold uppercase text-slate-500">
-                  Est. 75th pct
+                  Modeled 75th pct*
                 </p>
                 <p className="mt-1 text-xl font-extrabold text-slate-900">
                   {formatUSD(p75)}
@@ -576,7 +588,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               </div>
               <div className="rounded-lg bg-slate-50 p-4 text-center">
                 <p className="text-xs font-semibold uppercase text-slate-500">
-                  FY filings
+                  FY2026 filings
                 </p>
                 <p className="mt-1 text-xl font-extrabold text-slate-900">
                   {formatNum(selected.total_cases)}
@@ -584,9 +596,12 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               </div>
             </div>
             <p className="mt-3 text-xs text-slate-500">
-              Percentiles are rough estimates derived from the median of actual
-              DOL LCA filings for “{selected.title}” — illustrative, not
-              official prevailing-wage figures.
+              *Modeled, not measured: the 25th/75th figures are simply
+              0.85× and 1.15× the title median, and level boundaries are
+              fixed fractions of that median. The median and filing count
+              are FY2026 DOL LCA data for “{selected.title}” (title data is
+              FY2026 only). Illustrative, not official prevailing-wage
+              figures.
             </p>
           </div>
 
@@ -597,9 +612,9 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
             </p>
             <p className="mt-2 text-sm leading-relaxed text-amber-800">
               This checker estimates your wage level by comparing your salary
-              against <strong>actual H-1B LCA filing salaries</strong> for your
-              job title. The official prevailing wage is determined by the
-              Department of Labor using OES survey data for your{" "}
+              against the <strong>FY2026 median H-1B LCA offered wage</strong>{" "}
+              for your job title, with boundaries modeled from that median. The official prevailing wage is determined by the
+              Department of Labor using OEWS survey data for your{" "}
               <strong>specific occupation (SOC code) and worksite area</strong>{" "}
               — which this tool cannot replicate. Employers must use the
               official DOL wage data; never substitute this estimate on an

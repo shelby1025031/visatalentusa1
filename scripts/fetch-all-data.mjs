@@ -181,7 +181,14 @@ const capExempt = Object.values(capGroups)
       latest_year: latest.fiscal_year,
       years_active: [...new Set(slugRows.map((r) => r.fiscal_year))].sort((a, b) => a - b),
       top_titles: Object.values(titleMap)
-        .map(({ title, cases, avg_wage }) => ({ title, cases, avg_wage }))
+        // avg_wage is the LATEST year's average while cases is the 3-year
+        // sum — emit the wage year so cards can label the vintage.
+        .map(({ title, cases, avg_wage, _yr }) => ({
+          title,
+          cases,
+          avg_wage,
+          avg_wage_year: _yr || null,
+        }))
         .sort((a, b) => b.cases - a.cases)
         .slice(0, 8),
       top_states: Object.entries(stateMap)
@@ -237,4 +244,24 @@ const titles = titleRows.map((r) => ({
 }));
 fs.writeFileSync(path.join(OUT_DIR, "titles.json"), JSON.stringify(titles));
 console.log(`Wrote titles.json (${titles.length} entries)`);
+// Guard the titles-hub failure mode (457/500 listed, letter groups missing):
+// fail prebuild loudly if the title set is short or a letter group vanishes
+// between the DB rows and titles.json.
+{
+  const groups = {};
+  for (const t of titles) {
+    const ch = t.title.trim().charAt(0).toUpperCase();
+    const letter = ch >= "A" && ch <= "Z" ? ch : "#";
+    groups[letter] = (groups[letter] ?? 0) + 1;
+  }
+  const grouped = Object.values(groups).reduce((a, n) => a + n, 0);
+  console.log(
+    `Titles by letter: ${Object.entries(groups).sort().map(([l, n]) => `${l}:${n}`).join(" ")} (total ${grouped})`
+  );
+  if (titles.length !== 500 || grouped !== titles.length) {
+    throw new Error(
+      `titles.json incomplete: ${titles.length} titles, ${grouped} grouped (expected 500/500)`
+    );
+  }
+}
 console.log("Done!");

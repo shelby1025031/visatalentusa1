@@ -47,27 +47,27 @@ const FAQS = [
   },
   {
     q: "When is an H-1B amendment required?",
-    a: "Under 8 CFR 214.2(h)(2)(i)(E) and the Matter of Simeio Solutions decision (2015), an amended or new petition is required whenever there is a material change in the terms and conditions of employment. The classic triggers are: a move outside the metro area (MSA) on the certified LCA, materially different job duties, a full-time to part-time (or reverse) change, and a move to a new third-party client site. The amendment must be filed before the change takes effect.",
+    a: "Under 8 CFR 214.2(h)(2)(i)(E) and the Matter of Simeio Solutions decision (2015), an amended or new petition is required whenever there is a material change in the terms and conditions of employment. The classic triggers are: a move outside the area of intended employment on the certified LCA, materially different job duties, and a full-time to part-time (or reverse) change. A new client site or a pay cut is conditional: same-area/same-duties client moves and cuts that stay at or above the LCA required wage are review-and-document cases, not automatic triggers. The amendment must be filed before the change takes effect — and once properly filed, work on the new terms may begin without waiting for approval.",
   },
   {
     q: "Do I need an amendment if I move within the same city?",
-    a: "Generally no, for the location alone. If the new worksite is in the same metropolitan area (MSA) covered by your certified LCA, the move is usually not a material change. Two caveats: your LCA must cover the area, and a home worksite must be listed on it. A move to a different MSA needs a new LCA and an amended petition first.",
+    a: "Generally no, for the location alone. If the new worksite (including a home worksite) is in the same area of intended employment covered by your certified LCA, the move is usually not a material change and no new LCA is needed — the new address does not need to be added to the existing LCA. But the employer must post/provide the LCA notice at the new worksite on or before the first day of work there (20 CFR 655.734(a)(2)) and document it. A move to a different area needs a new LCA and an amended petition filed before the move.",
   },
   {
     q: "How long does an H-1B amendment take?",
-    a: "Under standard processing, a few months, varying noticeably by service center. With premium processing (Form I-907, $2,965), USCIS guarantees a decision — approval, denial, or a Request for Evidence — within 15 business days. Timing matters more than speed here: the amendment must be filed before the change takes effect, so file early.",
+    a: "Under standard processing, a few months, varying by workload — check current USCIS processing times. With premium processing (Form I-907, $2,965), USCIS guarantees an agency action — approval, denial, RFE, or notice of intent to deny — within 15 business days. Timing matters more than speed here: the amendment must be filed before the change takes effect, and once properly filed you may start at the new location/on the new terms without waiting for approval.",
   },
   {
     q: "How much does an H-1B amendment cost?",
-    a: "An amended petition filed without an extension request is exempt from the ACWIA training fee, which makes a standalone amendment cheaper than a new H-1B petition. The exact total depends on employer size and nonprofit status — confirm it on the current USCIS H and L filing fees page before filing. Premium processing is an optional $2,965 on top.",
+    a: "For an amendment without an extension: the I-129 base fee ($730 online / $780 paper for a regular employer; $460 for a small employer or nonprofit) plus the Asylum Program Fee ($600 regular / $300 small / $0 nonprofit). The ACWIA training fee, the $500 fraud prevention fee, and the $4,000 Public Law 114-113 fee are not due on an amendment without an extension — they can apply if an extension is bundled. Premium processing is an optional $2,965 on top. Confirm current amounts on the USCIS H and L filing fees page / G-1055 (edition 11/30/26) before filing.",
   },
   {
     q: "Can I start the new role or location while the amendment is pending?",
-    a: "The safe answer is: keep working under the existing approved terms until the amendment is approved. Unlike a change of employer — where AC21 portability lets you start on receipt — an amendment has no equivalent portability rule for the new terms. Starting the new location or duties before approval carries status risk, so most attorneys advise waiting. Discuss your specific timing with your attorney.",
+    a: "Yes, once the amended petition is properly filed. USCIS Simeio guidance: once the petitioner properly files the amended or new petition, the H-1B employee can immediately begin to work at the new place of employment — the petitioner does not have to wait for a final decision. The legal test is filed before the change, not approved before the change. Do not start the new location or duties before that proper filing.",
   },
   {
     q: "What is the difference between an amendment and a transfer?",
-    a: "Same employer, changed job = amendment (amended I-129). New employer = transfer (a brand-new I-129 from the new employer that reuses your existing cap count, so no new lottery is needed if you were already counted). Under AC21 portability, transfer workers can start on receipt; amendment workers have no such rule for new terms. Use the checker above — its first question routes you to the right one.",
+    a: "Same employer, changed job = amendment (amended I-129). New employer = transfer (a brand-new I-129 from the new employer that reuses your existing cap count, so no new lottery is needed if you were already counted). Both can start on proper filing: transfer workers under AC21 portability, amendment workers under USCIS Simeio guidance for the new location/terms. Use the checker above — its first question routes you to the right one.",
   },
   {
     q: "What happens if I change jobs without filing a required amendment?",
@@ -107,7 +107,7 @@ export default function H1BAmendmentCheckerPage() {
             "@type": "ListItem",
             position: 2,
             name: "Tools",
-            item: "https://visatalentusa.com/tools/h1b-amendment-checker",
+            item: "https://visatalentusa.com/tools",
           },
           {
             "@type": "ListItem",
@@ -134,7 +134,7 @@ export default function H1BAmendmentCheckerPage() {
           {
             "@type": "HowToStep",
             name: "File before the change, if required",
-            text: "Get a new certified LCA first, then file the amended Form I-129 before the change takes effect. Use the checklist on the results screen.",
+            text: "Get a corresponding certified LCA first (new where the existing LCA does not cover the change), then file the amended Form I-129 before the change takes effect; work on the new terms may begin once it is properly filed. Use the checklist on the results screen.",
           },
           {
             "@type": "HowToStep",
@@ -171,6 +171,10 @@ export default function H1BAmendmentCheckerPage() {
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
         H-1B Amendment Checker
       </h1>
+      <p className="mt-2 text-sm text-slate-500">
+        Last updated December 25, 2026 · Fees per USCIS G-1055, edition
+        11/30/26
+      </p>
       <div className="mt-4 space-y-3 text-slate-600">
         <p className="text-lg">
           Changed jobs, moved cities, got promoted, or switched to remote
@@ -206,12 +210,12 @@ export default function H1BAmendmentCheckerPage() {
             {
               n: 2,
               t: "Read the verdict and the triggers",
-              d: "Three outcomes are possible: amendment required (with every trigger listed), transfer instead, or no filing needed. The notes explain the edge cases — short trips, same-MSA moves, and raises.",
+              d: "Outcomes include: amendment required (with every trigger listed), review-before-the-change for conditional cases (pay cuts, 31–60-workday placements), transfer instead, or no filing needed. The notes explain short-term placement, same-area notice posting, and raises.",
             },
             {
               n: 3,
               t: "Follow the filing checklist",
-              d: "If an amendment is required, the results screen gives you the sequence: new certified LCA first, then the amended I-129, plus the support letter and evidence to attach.",
+              d: "If an amendment is required, the results screen gives you the sequence: corresponding certified LCA first, then the amended I-129 filed before the change — work on the new terms may begin once it is properly filed.",
             },
             {
               n: 4,
@@ -297,14 +301,21 @@ export default function H1BAmendmentCheckerPage() {
         <p className="mt-3 leading-relaxed text-slate-600">
           Your certified LCA covers an area of intended employment —
           effectively a metropolitan statistical area (MSA). A move
-          within the same MSA is generally not a material change for
-          the location alone. A move outside it is: the employer must
-          obtain a new certified LCA for the new area and then file the
-          amended petition. A home address counts as a worksite, so a
-          work-from-home move to a different MSA follows the same rule.
-          One narrow exception exists for short-term placement (up to
-          30 days, extendable to 60 in limited cases) — temporary
-          placement only, never a permanent move.
+          within the same area is generally not a material change for
+          the location alone and needs no new LCA — but the employer
+          must post/provide the LCA notice at the new worksite on or
+          before day one (20 CFR 655.734(a)(2)). A move outside it is:
+          the employer must obtain a new certified LCA for the new area
+          and file the amended petition before the move; once properly
+          filed, work at the new location may begin without waiting for
+          approval. A home address counts as a worksite, so a
+          work-from-home move to a different area follows the same rule,
+          while a same-area home move needs notice posting, not a new
+          LCA listing. One narrow exception exists for short-term
+          placement (20 CFR 655.735: up to 30 workdays total per year,
+          31–60 workdays only in limited cases, with wage and
+          travel/lodging conditions) — temporary placement only, never
+          a permanent move.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-slate-900">
@@ -327,8 +338,8 @@ export default function H1BAmendmentCheckerPage() {
                   Amended Form I-129 petition
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">
-                  Per current USCIS H and L fee page (varies by employer
-                  size and nonprofit status)
+                  $730 online / $780 paper (regular employer); $460
+                  (small employer or nonprofit)
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">
                   Employer
@@ -345,20 +356,44 @@ export default function H1BAmendmentCheckerPage() {
               </tr>
               <tr>
                 <td className="border border-slate-200 px-4 py-2.5 font-semibold">
+                  Asylum Program Fee
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">
+                  $600 (regular) / $300 (small) / $0 (nonprofit)
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">
+                  Employer
+                </td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 px-4 py-2.5 font-semibold">
+                  Fraud prevention fee / Public Law 114-113 fee
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">
+                  Not due on an amendment without an extension ($500 /
+                  $4,000 can apply if an extension is bundled)
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">—</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 px-4 py-2.5 font-semibold">
                   Premium processing (optional)
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">$2,965</td>
                 <td className="border border-slate-200 px-4 py-2.5">
-                  Employer or worker
+                  Employer, or worker only where sought for the
+                  worker&apos;s benefit and not below the required wage
+                  (beneficiary cannot sign/file Form I-907)
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
         <p className="mt-3 text-sm text-slate-500">
-          Fee schedule per USCIS — verify current amounts before
-          filing, as fees change. Premium processing guarantees a
-          decision (approval, denial, or RFE) within 15 business days.
+          Fee schedule per USCIS G-1055, edition 11/30/26 — verify
+          current amounts before filing, as fees change. Premium
+          processing guarantees an agency action (approval, denial,
+          RFE, or NOID) within 15 business days.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-slate-900">
@@ -387,10 +422,11 @@ export default function H1BAmendmentCheckerPage() {
             below it is a violation independent of any amendment.
           </li>
           <li>
-            <strong>Working the new terms while pending.</strong> Unlike
-            transfers, amendments carry no portability rule for new
-            terms. Wait for approval before starting the new
-            location or duties.
+            <strong>Starting before filing — or waiting needlessly for
+            approval.</strong> The amendment must be properly filed
+            before the change; once filed, USCIS Simeio guidance allows
+            work at the new location / on the new terms while it is
+            pending. Starting before filing is the violation.
           </li>
         </ul>
       </section>
@@ -463,10 +499,25 @@ export default function H1BAmendmentCheckerPage() {
 
       <p className="mt-10 text-xs leading-relaxed text-slate-500">
         Methodology: verdicts apply the material-change rule (8 CFR
-        214.2(h)(2)(i)(E); Matter of Simeio Solutions, 2015), the MSA
-        worksite rule, and the LCA wage-floor rule. Fee and timing
-        figures reflect the USCIS fee schedule and standard
-        adjudication practice, not guarantees. This tool is for
+        214.2(h)(2)(i)(E); Matter of Simeio Solutions, 2015), the
+        area-of-intended-employment worksite rule, LCA notice posting
+        (20 CFR 655.734), short-term placement (20 CFR 655.735), and
+        the LCA wage-floor rule. Sources:{" "}
+        <a
+          href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+          className="underline underline-offset-2 hover:text-blue-700"
+        >
+          USCIS H-1B Specialty Occupations
+        </a>
+        ,{" "}
+        <a
+          href="https://www.uscis.gov/forms/all-forms/h-and-l-filing-fees-for-form-i-129-petition-for-a-nonimmigrant-worker"
+          className="underline underline-offset-2 hover:text-blue-700"
+        >
+          USCIS H and L filing fees
+        </a>
+        , and DOL LCA regulations (20 CFR part 655, subpart H). Fee
+        figures reflect G-1055 edition 11/30/26, not guarantees. This tool is for
         informational purposes only and is not legal advice.
         Immigration outcomes depend on individual circumstances —
         consult a licensed immigration attorney before changing

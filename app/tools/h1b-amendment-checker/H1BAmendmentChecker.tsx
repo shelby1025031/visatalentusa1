@@ -13,9 +13,15 @@ import Link from "next/link";
 /*    BEFORE the change takes effect.                                  */
 /*  - Move outside the MSA on the certified LCA = new LCA + amended    */
 /*    petition. Move within the same MSA generally needs neither.      */
-/*  - Short-term placement (up to 30 days, extendable to 60 in limited */
-/*    cases) at a new location may not need a new LCA — temporary      */
-/*    placement only, not a permanent move.                            */
+/*  - Short-term placement (20 CFR 655.735): up to 30 WORKDAYS total   */
+/*    per year, 31-60 workdays only in limited cases, with conditions */
+/*    (required wage, travel/lodging, permanent-worksite ties) —       */
+/*    temporary placement only, not a permanent move.                  */
+/*  - Same-area move: no new LCA/amendment for location alone, but     */
+/*    LCA notice must be posted/provided at the new worksite on or     */
+/*    before day one (20 CFR 655.734(a)(2)).                           */
+/*  - Simeio: once the amended petition is properly filed, work at     */
+/*    the new location/terms may begin — no waiting for approval.      */
 /*  - Salary must never drop below the LCA required wage, amended or  */
 /*    not. A pay cut below that wage is a violation in itself.         */
 /*  - Full-time <-> part-time change and a new third-party client     */
@@ -65,9 +71,14 @@ const QUESTIONS: Question[] = [
         hint: "Different city / region than your LCA covers",
       },
       {
-        value: "short-trip",
-        label: "Short trip only — under 30 days",
-        hint: "Temporary placement, not a permanent move",
+        value: "short-30",
+        label: "Short-term placement — 30 workdays or fewer this year (total)",
+        hint: "Temporary placement outside the LCA area, not a permanent move",
+      },
+      {
+        value: "short-60",
+        label: "Short-term placement — 31–60 workdays this year (total)",
+        hint: "Only in limited cases with extra conditions; count all trips this year",
       },
     ],
   },
@@ -101,9 +112,14 @@ const QUESTIONS: Question[] = [
         hint: "Raise with the same role",
       },
       {
-        value: "down",
-        label: "Going down",
-        hint: "Pay cut — check the LCA wage floor",
+        value: "down-above",
+        label: "Going down, but still at or above the LCA required wage",
+        hint: "Same duties/hours/location unless you say otherwise below",
+      },
+      {
+        value: "down-below",
+        label: "Going down below the LCA required wage, or not sure",
+        hint: "Pay must never drop below the higher of prevailing/actual wage",
       },
     ],
   },
@@ -126,8 +142,13 @@ const QUESTIONS: Question[] = [
     options: [
       { value: "no", label: "No — same worksite arrangement" },
       {
-        value: "yes",
-        label: "Yes — new client / third-party site",
+        value: "same-msa",
+        label: "Yes — new client site in the same metro area (MSA)",
+        hint: "Same duties and within the LCA area",
+      },
+      {
+        value: "diff-msa",
+        label: "Yes — new client site in a different metro area, or unsure",
       },
       {
         value: "na",
@@ -153,7 +174,7 @@ const QUESTIONS: Question[] = [
   },
 ];
 
-type Verdict = "transfer" | "amendment" | "none";
+type Verdict = "transfer" | "amendment" | "review" | "none";
 
 function compute(answers: AnswerMap): {
   verdict: Verdict;
@@ -166,23 +187,28 @@ function compute(answers: AnswerMap): {
       triggers: ["You are changing employers."],
       notes: [
         "A change of employer is a brand-new Form I-129 petition from the new employer — it reuses your existing cap count, so no new lottery is needed if you were already counted.",
-        "Under AC21 portability you may start work for the new employer once USCIS issues the receipt notice for the new petition — you do not need to wait for approval.",
+        "Under AC21 portability you may start work for the new employer once the new petition is properly filed (or on the requested start date, if later) — you do not need to wait for the receipt or approval, provided you were lawfully admitted in H-1B status, the petition is filed before your authorized stay expires, and you have not worked without authorization since your last admission.",
       ],
     };
   }
   const triggers: string[] = [];
+  const reviews: string[] = [];
   const notes: string[] = [];
   if (answers.location === "diff-msa")
     triggers.push(
       "Work location moves outside the metro area (MSA) covered by your certified LCA."
     );
-  if (answers.location === "short-trip")
+  if (answers.location === "short-30")
     notes.push(
-      "Short-term placement of up to 30 days (extendable to 60 in limited cases) at a new location may not need a new LCA — but this covers temporary placement only, not a permanent move, and it has conditions. Confirm before relying on it."
+      "Short-term placement of up to 30 workdays total in a one-year period (20 CFR 655.735) outside the LCA area may not need a new LCA or amendment if every condition is met: required wage continued, actual travel/lodging costs paid, no strike/lockout placement, and LCA compliance at the permanent worksite. Count workdays cumulatively across trips — a second trip can exhaust the allowance."
+    );
+  if (answers.location === "short-60")
+    reviews.push(
+      "31–60 workdays of short-term placement in a year is allowed only in limited cases (20 CFR 655.735(c)): e.g. you keep an office/workstation at the permanent worksite, spend a substantial portion of time there, and maintain a residence there, with required wage and travel/lodging paid. Confirm every condition with counsel before relying on it — if any fails, a new LCA and amended petition are needed before the placement."
     );
   if (answers.location === "same-msa")
     notes.push(
-      "A move within the same metro area generally does not need a new LCA or amendment for the location alone — but your LCA must cover the area, and a home worksite must be listed on it."
+      "A move within the same area of intended employment generally does not need a new LCA or amendment for the location alone — but the employer must post/provide the LCA notice at the new worksite on or before the first day of work there (20 CFR 655.734(a)(2), 10 calendar days) and document it in the public access file."
     );
   if (answers.duties === "material")
     triggers.push("Your job duties are changing materially.");
@@ -190,12 +216,14 @@ function compute(answers: AnswerMap): {
     notes.push(
       "Minor duty tweaks to the same role are generally not a material change — but if the tweaks grow into a different role, re-check."
     );
-  if (answers.salary === "down") {
-    triggers.push("Your salary is decreasing.");
-    notes.push(
-      "Wage-floor warning: your pay must never drop below the required wage on your certified LCA (the higher of the prevailing wage and the actual wage paid to similar workers). A cut below that wage is a violation even if an amendment is filed."
+  if (answers.salary === "down-above")
+    reviews.push(
+      "A pay cut that stays at or above the LCA required wage, with the same duties, hours, and location, is not an automatic amendment trigger — but materiality is fact-specific. Document the new wage against the required wage (higher of prevailing/actual), and have counsel review before the cut takes effect; if duties, hours, or location also change, those decide."
     );
-  }
+  if (answers.salary === "down-below")
+    reviews.push(
+      "Urgent wage-floor problem: pay must never drop below the required wage on the certified LCA (the higher of the prevailing wage and the actual wage). A cut below that wage is a violation an amendment on that LCA cannot cure — do not implement it; a new LCA at a supportable wage and an amended petition, reviewed by counsel first, would be needed for any lower-wage terms."
+    );
   if (answers.salary === "up")
     notes.push(
       "A raise alone, with the same duties and location, usually does not require an amendment — but if duties or location changed too, those changes decide."
@@ -204,9 +232,13 @@ function compute(answers: AnswerMap): {
     triggers.push(
       "You are switching between full-time and part-time employment."
     );
-  if (answers.client === "yes")
+  if (answers.client === "same-msa")
+    notes.push(
+      "A new client site within the same metro area, with the same duties and within the LCA area, is not an automatic amendment trigger for location alone — but LCA notice must be posted/provided at the new worksite on or before day one (20 CFR 655.734(a)(2)), and client evidence (letter/statement of work) should be kept current. If duties, control, or hours materially change, an amendment is required."
+    );
+  if (answers.client === "diff-msa")
     triggers.push(
-      "You are moving to a new third-party client worksite (new LCA and client evidence needed)."
+      "You are moving to a new third-party client worksite outside the LCA area (or the area is unconfirmed) — new LCA, amended petition, and client evidence needed."
     );
   if (answers.wfh === "diff-msa")
     triggers.push(
@@ -214,17 +246,25 @@ function compute(answers: AnswerMap): {
     );
   if (answers.wfh === "same-msa")
     notes.push(
-      "A home move within the same metro area generally needs no amendment for the location alone — but the new home address must be a listed worksite on the LCA."
+      "A home move within the same area of intended employment generally needs no new LCA or amendment for the location alone, and the new home address does not need to be added to the existing LCA — but LCA notice must be posted/provided for the new worksite on or before day one (20 CFR 655.734(a)(2)) and documented. A home in a different area is a location move (see above)."
     );
   if (triggers.length > 0) {
     return {
       verdict: "amendment",
       triggers,
       notes: [
-        "Timing rule: the amended petition must be filed BEFORE the change takes effect — not after you have already moved, changed duties, or taken the pay cut.",
-        "Sequence: first a new certified LCA from the Department of Labor for the new worksite or wage, then the amended Form I-129 petition to USCIS with the new LCA, support letter, and updated evidence.",
+        "Timing rule: the amended petition must be filed BEFORE the change takes effect — not after you have already moved or changed duties. Once it is properly filed, you may begin work at the new location / on the new terms; you do not have to wait for approval (USCIS Simeio guidance).",
+        "Sequence: a corresponding certified LCA from the Department of Labor (a new LCA where the existing one does not cover the new area, wage, or occupation), then the amended Form I-129 petition to USCIS with that LCA, support letter, and updated evidence.",
+        ...reviews,
         ...notes,
       ],
+    };
+  }
+  if (reviews.length > 0) {
+    return {
+      verdict: "review",
+      triggers: [],
+      notes: [...reviews, ...notes],
     };
   }
   return {
@@ -251,6 +291,11 @@ const VERDICT_META: Record<
     title: "Amendment required — file BEFORE the change",
     box: "rounded-lg border border-red-300 bg-red-50 p-5",
     heading: "text-red-900",
+  },
+  review: {
+    title: "Review before the change — not automatic, not clearly exempt",
+    box: "rounded-lg border border-amber-300 bg-amber-50 p-5",
+    heading: "text-amber-900",
   },
   none: {
     title: "No amendment needed for this change",
@@ -328,9 +373,10 @@ export default function H1BAmendmentChecker() {
             </p>
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-600">
               <li>
-                New certified LCA (Form ETA-9035) from the Department of
-                Labor for the new worksite or wage — certified BEFORE
-                the I-129 is filed.
+                Corresponding certified LCA (Form ETA-9035) from the
+                Department of Labor — a new LCA where the existing one
+                does not cover the new area, wage, or occupation —
+                certified BEFORE the I-129 is filed.
               </li>
               <li>
                 Amended Form I-129 petition to USCIS, reflecting the
@@ -355,11 +401,15 @@ export default function H1BAmendmentChecker() {
               </li>
             </ul>
             <p className="mt-3 text-sm text-slate-500">
-              An amended petition filed without an extension request is
-              exempt from the ACWIA training fee. Confirm the exact
-              total on the current USCIS H and L filing fees page
-              before filing — fees depend on employer size and
-              nonprofit status.
+              Fees for an amendment without an extension: I-129 base
+              fee ($730 online / $780 paper regular; $460 small
+              employer or nonprofit) plus the Asylum Program Fee
+              ($600 regular / $300 small / $0 nonprofit). ACWIA, the
+              $500 fraud fee, and the $4,000 Public Law 114-113 fee
+              are not due on an amendment without an extension (they
+              can apply if an extension is bundled). Confirm on the
+              USCIS H and L filing fees page / G-1055 (edition
+              11/30/26) before filing.
             </p>
           </div>
         )}

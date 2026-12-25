@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getCapExemptEmployers } from "@/lib/data";
+import { getCapExemptEmployers, getSearchIndex } from "@/lib/data";
 import { formatNum, formatUSD, formatPct } from "@/lib/format";
 import CapExemptFinder from "./CapExemptFinder";
 
 export const metadata: Metadata = {
   title: "H-1B Cap-Exempt Employers List & Finder",
   description:
-    "Free finder of 180+ H-1B cap-exempt employers — universities, teaching hospitals and research nonprofits that can sponsor you any time of year, with no lottery. Search by job title, compare real DOL salaries and LCA certification rates.",
+    "Free finder of 250+ tracked H-1B cap-exempt employers — universities, teaching hospitals and research nonprofits that can sponsor you any time of year, with no lottery. Search by job title, compare real DOL salaries and LCA certification rates.",
   keywords: [
     "h1b cap exempt employers",
     "cap exempt h1b",
@@ -45,7 +45,7 @@ const FAQS = [
   },
   {
     q: "How do I know if an employer is cap-exempt?",
-    a: "Ask what kind of organization it is. Universities and colleges always qualify. Hospitals and other nonprofits qualify only if they are formally affiliated with a university (most teaching hospitals are) or are primarily engaged in research. For-profit companies almost never qualify on their own. The finder above is a research starting point — always confirm with the employer's HR team or an immigration attorney before relying on cap-exempt status.",
+    a: "Ask what kind of organization it is. Public or nonprofit colleges and universities that meet the Higher Education Act definition qualify — for-profit colleges do not, and neither do K-12 school systems. Hospitals and other nonprofits qualify only if they are formally affiliated with a university or if basic or applied research is a fundamental activity of the organization. For-profit companies almost never qualify on their own. The finder above is a research starting point — always confirm with the employer's HR team or an immigration attorney before relying on cap-exempt status.",
   },
   {
     q: "How can I find cap-exempt H-1B jobs?",
@@ -53,15 +53,15 @@ const FAQS = [
   },
   {
     q: "Are hospitals cap-exempt for H-1B?",
-    a: "Many are, but not all. A hospital qualifies if it is a nonprofit formally affiliated with an institution of higher education (a teaching hospital) or is a nonprofit research organization. Large academic medical centers — Mayo Clinic, Mass General Brigham, Johns Hopkins — file thousands of cap-exempt H-1Bs. A standalone for-profit hospital does not qualify.",
+    a: "Many are, but not all. A hospital qualifies if it is a nonprofit formally affiliated with an institution of higher education (a teaching hospital) or is a nonprofit research organization. Large academic medical centers file thousands of H-1Bs and are tracked here as cap-exempt candidates — filing data alone does not prove any one employer's legal category. A standalone for-profit hospital does not qualify.",
   },
   {
     q: "Are all nonprofits exempt from the H-1B cap?",
-    a: "No — this is the most common misconception. Ordinary nonprofits (charities, NGOs, community organizations) are cap-subject like any company. A nonprofit is cap-exempt only if it is affiliated with a college or university, or if it is primarily engaged in basic or applied research. Filing data alone cannot prove the legal category, which is why our list labels these employers as cap-exempt candidates.",
+    a: "No — this is the most common misconception. Ordinary nonprofits (charities, NGOs, community organizations) are cap-subject like any company. A nonprofit is cap-exempt only if it is affiliated with a college or university, or if basic or applied research is a fundamental activity of the organization (the regulatory test since January 17, 2025 — research need not be its primary mission, but a research label alone is not enough). Filing data alone cannot prove the legal category, which is why our list labels these employers as cap-exempt candidates.",
   },
   {
     q: "Does the $100,000 H-1B fee apply to cap-exempt employees?",
-    a: "Cap-exempt status concerns the lottery cap, not fees — the $100,000 payment never turned on whether an employer was cap-exempt. As of October 2026 the payment is not being collected at all: two federal courts have blocked its enforcement while litigation continues. Even before those rulings, USCIS guidance limited it to new petitions for beneficiaries outside the United States; change-of-status, extension and amendment petitions for workers already in the U.S. were outside its scope. The situation is changing quickly — check the current guidance on the USCIS H-1B page before filing.",
+    a: "Cap-exempt status concerns the lottery cap, not fees — the $100,000 payment never turned on whether an employer was cap-exempt. As of December 2026 the payment is not being collected: federal courts have blocked its enforcement while litigation continues. Even before those rulings, USCIS guidance limited it to new petitions for beneficiaries outside the United States; change-of-status, extension and amendment petitions for workers already in the U.S. were outside its scope. The situation is changing quickly — check the current guidance on the USCIS H-1B page before filing.",
   },
   {
     q: "Can a cap-exempt employer sponsor me at any time of year?",
@@ -69,7 +69,7 @@ const FAQS = [
   },
   {
     q: "If I work for a cap-exempt employer, can I later move to a regular company?",
-    a: "Usually not directly. Time spent in cap-exempt employment does not count you against the cap, so before a cap-subject employer can hire you, you generally must first be selected in the lottery — unless you were previously counted against the cap (for example, an earlier cap-subject H-1B). One exception: you may work for a cap-exempt and a cap-subject employer concurrently, once the cap-subject petition has been approved through the lottery. Plan the sequence with an immigration attorney.",
+    a: "Usually not directly. Time spent in cap-exempt employment does not count you against the cap, so to leave for a cap-subject employer you generally must first be selected in the lottery — unless you were previously counted against the cap (for example, an earlier cap-subject H-1B). But concurrent employment is different: USCIS states that if you are currently employed in a cap-exempt position, you may also work concurrently for a cap-subject employer without the lottery, as long as you continue the cap-exempt job — and you may start the concurrent job as soon as that employer properly files a non-frivolous Form I-129 (or on the requested start date, if later). If the cap-exempt job ends, the concurrent job becomes cap-subject. Plan the sequence with an immigration attorney.",
   },
 ];
 
@@ -88,6 +88,12 @@ export default async function CapExemptEmployersPage() {
   const titleCount = new Set(
     employers.flatMap((e) => e.top_titles.map((t) => t.title))
   ).size;
+  const loadedSponsors = (await getSearchIndex()).length;
+  // Most common latest_year among tracked employers (salary vintage label).
+  const yearCounts = new Map<number, number>();
+  for (const e of employers)
+    yearCounts.set(e.latest_year, (yearCounts.get(e.latest_year) ?? 0) + 1);
+  const medianYear = [...yearCounts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -161,11 +167,15 @@ export default async function CapExemptEmployersPage() {
           Not every H-1B needs the lottery. Universities, teaching hospitals
           and research nonprofits are <strong>exempt from the annual cap</strong>{" "}
           — they can sponsor you <strong>any time of year</strong>. Below are
-          the cap-exempt employers that actually file H-1Bs, with{" "}
+          the {formatNum(employers.length)} cap-exempt candidates we track —
+          the flagged subset of the {formatNum(loadedSponsors)} grouped
+          employers loaded in our sponsor database, not every cap-exempt
+          filer (smaller colleges and research nonprofits below our loading
+          threshold are not listed yet, so absence here does not mean an
+          employer is cap-subject or does not file). Cards show{" "}
           <strong>real salaries</strong> and{" "}
           <strong>DOL LCA certification rates</strong> from official
-          Department of Labor records — including the salary each employer
-          pays for <strong>your job title</strong>.
+          Department of Labor records, with each figure&apos;s year labelled.
         </p>
       </div>
 
@@ -191,7 +201,7 @@ export default async function CapExemptEmployersPage() {
             {formatUSD(typicalMedian)}
           </p>
           <p className="text-xs font-medium text-emerald-700">
-            typical median salary (employer medians)
+            typical median salary (FY{medianYear} employer medians)
           </p>
         </div>
         <div className="rounded-lg bg-violet-50 p-4 text-center">
@@ -199,7 +209,7 @@ export default async function CapExemptEmployersPage() {
             {formatPct(overallRate)}
           </p>
           <p className="text-xs font-medium text-violet-700">
-            overall DOL LCA certification rate
+            overall DOL LCA certification rate, FY2024–FY2026
           </p>
         </div>
       </div>
@@ -237,9 +247,11 @@ export default async function CapExemptEmployersPage() {
               Institutions of higher education
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Accredited colleges and universities — from Stanford and the
-              University of Michigan to small liberal-arts colleges and school
-              systems. This is the largest cap-exempt category.
+              Public or nonprofit accredited colleges and universities that
+              meet the Higher Education Act definition — from Stanford and the
+              University of Michigan to small liberal-arts colleges. K-12
+              school systems and for-profit colleges are not in this category.
+              This is the largest cap-exempt category.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
@@ -247,9 +259,11 @@ export default async function CapExemptEmployersPage() {
               Nonprofits affiliated with a university
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Organizations formally attached to a higher-education institution
-              — most importantly <strong>teaching hospitals</strong> such as
-              Mayo Clinic and Mass General Brigham.
+              Nonprofits formally related to or affiliated with a
+              higher-education institution — most importantly{" "}
+              <strong>teaching hospitals</strong> and academic medical
+              centers. Affiliation must be formal; a loose partnership is not
+              enough.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
@@ -257,9 +271,11 @@ export default async function CapExemptEmployersPage() {
               Nonprofit research organizations
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Nonprofits primarily engaged in basic or applied research —
-              independent labs, research institutes and think tanks with a
-              research mission.
+              Nonprofits for which basic or applied research is{" "}
+              <strong>a fundamental activity</strong> (the test since
+              17 January 2025; research need not be the primary mission) —
+              independent labs and research institutes. Calling an
+              organization a think tank does not by itself qualify it.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
@@ -267,17 +283,21 @@ export default async function CapExemptEmployersPage() {
               Government research organizations
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Federal and state research bodies, including national
-              laboratories and public research agencies.
+              Federal, state or local government bodies for which performing
+              or promoting basic or applied research is a fundamental
+              activity, including national laboratories and public research
+              agencies.
             </p>
           </div>
         </div>
         <p className="mt-4 text-sm text-slate-600">
-          One nuance worth knowing: in some cases a for-profit company can file
-          a cap-exempt petition for an employee who will work{" "}
-          <em>at</em> a qualifying institution (for example, on-site at a
-          university). The exemption follows the qualifying worksite and
-          duties — an immigration attorney can tell you whether a specific role
+          One nuance worth knowing: a for-profit company can file a
+          cap-exempt petition for an employee who will work <em>at</em> a
+          qualifying institution only if the worker spends at least half
+          their work time on duties at that institution that directly further
+          its fundamental purposes (for example, its education or research
+          mission). Merely being placed on a university site is not enough —
+          an immigration attorney can tell you whether a specific role
           qualifies.
         </p>
       </section>
@@ -346,11 +366,15 @@ export default async function CapExemptEmployersPage() {
             </p>
             <p className="mt-2 text-sm text-slate-600">
               Pick your title — Registered Nurse, Assistant Professor, Software
-              Engineer, Physical Therapist — and the list narrows to
-              cap-exempt employers that filed H-1Bs for that exact role across
-              FY2024–FY2026, covering {formatNum(titleCount)} distinct titles.
-              Sort by &ldquo;Highest salary for this title&rdquo; to see who
-              pays your role best.
+              Engineer, Physical Therapist — from the 80 most common titles in
+              the tracked data, and the list narrows to employers whose top 8
+              job titles (FY2024–FY2026) include that role. The tracked cards
+              name {formatNum(titleCount)} distinct top titles between them,
+              but matching only checks each employer&apos;s top 8 titles (and
+              top 6 worksite states), so an employer that filed for your title
+              outside its top 8 will not appear — no match here is not proof
+              an employer never filed for the role. Sort by &ldquo;Highest
+              salary for this title&rdquo; to see who pays your role best.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 p-5">
@@ -359,10 +383,14 @@ export default async function CapExemptEmployersPage() {
               Compare the three numbers that matter
             </p>
             <p className="mt-2 text-sm text-slate-600">
-              Filing volume shows how active the H-1B program is; the median
-              salary is your negotiation benchmark; and the DOL LCA
-              certification rate shows how cleanly the employer files. A big,
-              high-paying, high-certification employer is the strongest target.
+              Filing volume (FY2024–FY2026) shows how active the H-1B program
+              is; the median salary is the employer&apos;s latest-year median
+              (labelled on each card) and your negotiation benchmark; and the
+              DOL LCA certification rate (FY2024–FY2026) shows how cleanly the
+              employer files. Per-title figures pair a latest-year average
+              salary with the 3-year filing count — they are labelled as such
+              on the card. A big, high-paying, high-certification employer is
+              the strongest target.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 p-5">
@@ -392,24 +420,37 @@ export default async function CapExemptEmployersPage() {
           <p>
             Every figure on this page comes from the U.S. Department of
             Labor&apos;s official Labor Condition Application (LCA) disclosure
-            data — 1,532,089 H-1B records across FY2024–FY2026, normalized
-            through an open-source pipeline. No estimates, no dummy data.
+            data — 1,644,807 H-1B records across FY2024–FY2026 (532,850 in
+            FY2024, 572,287 in FY2025, 539,670 in full-year FY2026),
+            normalized through an open-source pipeline. No estimates, no
+            dummy data.
           </p>
           <p>
             Employers appear here because they are flagged as{" "}
-            <strong>cap-exempt candidates</strong>: their sector and filing
-            patterns match the qualifying categories (higher education,
-            affiliated nonprofits, research organizations). LCA data does not
-            itself record an employer&apos;s legal cap status, so treat this
-            list as a well-evidenced starting point and confirm status with
-            the employer or an immigration attorney.
+            <strong>cap-exempt candidates</strong> among the{" "}
+            {formatNum(loadedSponsors)} grouped employers loaded in our
+            sponsor database: their sector and filing patterns match the
+            qualifying categories (higher education, affiliated nonprofits,
+            research organizations). Cap-exempt filers below our loading
+            threshold — small colleges, small research nonprofits, most
+            government research bodies — cannot appear yet, so the{" "}
+            {formatNum(employers.length)} tracked here are a subset, not the
+            full filing universe. LCA data does not itself record an
+            employer&apos;s legal cap status, so treat this list as a
+            well-evidenced starting point and confirm status with the employer
+            or an immigration attorney.
           </p>
           <p>
             The <strong>DOL LCA certification rate</strong> is certified ÷
             filed Labor Condition Applications at the Department of Labor —
             a paperwork-compliance signal, <em>not</em> a USCIS petition
-            approval rate. Salary figures are the offered wages stated on
-            those LCAs. This page is general information, not legal advice.
+            approval rate. Filings and certification rates aggregate
+            FY2024–FY2026; median salaries are each employer&apos;s latest
+            available year (labelled per card), and per-title average
+            salaries are the latest year that title appears in the
+            employer&apos;s top titles, shown next to the 3-year filing count.
+            Salary figures are the offered wages stated on those LCAs. This
+            page is general information, not legal advice.
           </p>
         </div>
       </section>

@@ -46,31 +46,35 @@ const FAQS = [
   },
   {
     q: "How much does an H-1B transfer cost?",
-    a: "For the employer, typical government fees are the I-129 filing fee ($730 for a regular employer, $460 for a small employer or nonprofit), a $750 or $1,500 ACWIA training fee (depending on employer size), a $600 / $300 / $0 Asylum Program fee (regular / small / nonprofit), and a $500 fraud prevention fee — roughly $1,710 to $3,330 before optional premium processing ($2,965). By law the employer must pay the I-129, ACWIA, asylum, and fraud fees; the worker cannot be asked to cover them. Use the fee calculator above for an exact breakdown.",
+    a: "For the employer, typical government fees are the I-129 filing fee ($730 online for a regular employer, $460 for a small employer or nonprofit), a $750 or $1,500 ACWIA training fee (depending on full-time-equivalent employer size; $0 for ACWIA-exempt employers such as universities and qualifying research nonprofits), a $600 / $300 / $0 Asylum Program fee (regular / small / nonprofit), and a $500 fraud prevention fee — roughly $960 (ACWIA-exempt nonprofit) to $3,330 before optional premium processing ($2,965), plus a $4,000 Public Law 114-113 fee for covered employers (50+ U.S. employees, more than 50% in H-1B/L status). The ACWIA and fraud fees can never be borne by the worker. Use the fee calculator above for a line-by-line breakdown.",
   },
   {
     q: "How long does an H-1B transfer take?",
-    a: "With regular processing, expect roughly 2–4 months from filing to approval, varying by service center. With premium processing ($2,965), USCIS guarantees an agency action — approval, denial, RFE, or notice of intent to deny — within 15 business days. Importantly, under AC21 portability you may begin working for the new employer as soon as the petition is filed (receipt issued), without waiting for approval.",
+    a: "With regular processing, expect roughly 2–4 months from filing to approval, varying by workload — check current USCIS processing times. With premium processing ($2,965), USCIS guarantees an agency action — approval, denial, RFE, or notice of intent to deny — within 15 business days. Importantly, under AC21 portability eligible workers may begin working for the new employer as soon as the petition is properly filed (or on the requested start date, if later), without waiting for the receipt or approval.",
   },
   {
     q: "Can I start working for the new employer before approval?",
-    a: "Yes — this is AC21 portability. Once USCIS issues the receipt notice for the new employer's timely-filed, non-frivolous H-1B petition, you are authorized to begin employment with the new employer while the petition is pending. You do not need to wait for the approval notice.",
+    a: "Yes — this is AC21 portability. You are authorized to begin employment as soon as the new employer properly files a non-frivolous H-1B petition, or on the requested start date if later, provided you were lawfully admitted in H-1B status, the petition is filed before your authorized stay expires, and you have not worked without authorization since your last admission. The receipt notice is evidence of filing, not the legal trigger — though many workers prudently wait for it before resigning.",
   },
   {
     q: "Do I need to go through the H-1B lottery again to transfer?",
-    a: "No, if you have already been counted against the cap. A change-of-employer petition reuses your existing cap number — no new registration or lottery selection is required. The main exception is if you are moving from a cap-exempt employer to a cap-subject employer without ever having been counted; that generally requires going through the cap.",
+    a: "No, if you have already been counted against the cap. A change-of-employer petition reuses your existing cap number — no new registration or lottery selection is required. The main exception is moving from a cap-exempt employer to a cap-subject employer without ever having been counted: that petition is cap-subject and generally requires cap selection. One concurrent-employment exception: if the cap-exempt job continues, you may also work for a cap-subject employer without the lottery while the cap-exempt employment continues.",
   },
   {
     q: "What happens if my H-1B transfer is denied?",
-    a: "If the transfer petition is denied while your underlying H-1B status with the prior employer is still valid and you have not yet left that job, you generally remain in status with the original employer. If you already started working for the new employer under AC21 portability and the petition is denied, you fall out of status unless you have another valid status — which is why many workers wait for approval or keep the old job until the receipt arrives. Discuss timing strategy with your attorney.",
+    a: "If the transfer petition is denied while your underlying H-1B status with the prior employer is still valid and you have not yet left that job, you generally remain in status with the original employer. If you already started working for the new employer under AC21 portability and the petition is denied, you fall out of status unless you have another valid status — which is why many workers wait for approval or keep the old job until the receipt arrives as a matter of prudence. Discuss timing strategy with your attorney.",
   },
   {
     q: "Does the $100,000 H-1B fee apply to transfers?",
-    a: "The September 2025 proclamation announced a $100,000 fee on certain new H-1B petitions, and its scope and legal status have been contested since. Whether it applies to change-of-employer petitions in your case is a question for your immigration attorney — toggle it in the fee calculator above to see the arithmetic, but do not rely on it without legal confirmation.",
+    a: "No — do not budget it into a transfer. The $100,000 proclamation payment is currently blocked and not being collected (federal courts vacated the implementing agency policies in 2026; DHS says it is complying while appeals proceed). Even under the original USCIS guidance, a change-of-employer petition for a worker inside the U.S. who is granted the requested stay was outside the payment's scope. Court orders can change, so confirm the current status on USCIS before filing.",
   },
   {
     q: "What documents do I need for an H-1B transfer?",
     a: "The standard package includes your passport, I-94 record, recent pay stubs (last 2–3 months), current I-797 approval notice, the new job offer letter, a certified LCA for the new role, degree certificates and transcripts (plus a credential evaluation for foreign degrees), and your resume. Use the interactive document checklist above to track your progress.",
+  },
+  {
+    q: "What if my H-1B job ends before the transfer is filed — the 60-day grace period?",
+    a: "Current regulation (8 CFR 214.1(l)(2)) provides a discretionary grace period of up to 60 days, or until your authorized validity ends, whichever is shorter, once per validity period, with no work authorization during it. DHS proposed eliminating this grace period on September 11, 2026 (91 FR 57807; comments closed November 10, 2026) — as of this update no final rule has taken effect, but do not plan around the grace period without checking its current status.",
   },
 ];
 
@@ -106,7 +110,7 @@ export default function H1BTransferPage() {
             "@type": "ListItem",
             position: 2,
             name: "Tools",
-            item: "https://visatalentusa.com/tools/h1b-transfer",
+            item: "https://visatalentusa.com/tools",
           },
           {
             "@type": "ListItem",
@@ -170,6 +174,10 @@ export default function H1BTransferPage() {
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
         H-1B Transfer Guide 2026
       </h1>
+      <p className="mt-2 text-sm text-slate-500">
+        Last updated December 25, 2026 · Fees per USCIS G-1055, edition
+        11/30/26
+      </p>
       <div className="mt-4 space-y-3 text-slate-600">
         <p className="text-lg">
           Changing H-1B employers? This free tool covers the{" "}
@@ -200,7 +208,7 @@ export default function H1BTransferPage() {
             {
               n: 1,
               t: "Calculate the fees",
-              d: "Open the Fee Calculator tab and select the new employer's size and type — size sets the ACWIA training fee ($750 vs $1,500) and the Asylum Program fee, while type sets the I-129 base fee ($730 vs $460). Toggle premium processing ($2,965) to see the 15-day option. The breakdown shows every USCIS fee line by line.",
+              d: "Open the Fee Calculator tab and select the new employer's size and type — size sets the ACWIA training fee ($750 vs $1,500) and the Asylum Program fee, while type sets the I-129 base fee ($730 vs $460). Toggle premium processing ($2,965), ACWIA-exempt status, and the $4,000 Public Law 114-113 covered-employer fee where they apply. The breakdown shows every USCIS fee line by line.",
             },
             {
               n: 2,
@@ -294,14 +302,19 @@ export default function H1BTransferPage() {
         </h3>
         <p className="mt-3 leading-relaxed text-slate-600">
           The single most useful rule in H-1B transfers: under{" "}
-          <strong>AC21 §105 portability</strong>, once the new employer&apos;s
-          petition is timely filed and USCIS issues the receipt notice, you
-          may <strong>begin working for the new employer immediately</strong>{" "}
-          — approval can come months later. The risk: if the petition is
-          ultimately denied after you&apos;ve started, you fall out of status.
-          Many workers mitigate this by waiting for the receipt (not the
-          approval) before resigning, or by paying for premium processing to
-          collapse the uncertainty window to 15 business days.
+          <strong>AC21 §105 portability</strong>, once the new employer
+          properly files a non-frivolous petition (or on the requested start
+          date, if later), eligible workers may{" "}
+          <strong>begin working for the new employer immediately</strong> —
+          approval can come months later, and the receipt notice is evidence
+          of filing, not the legal trigger. Conditions: lawful admission in
+          H-1B status, filing before your authorized stay expires, and no
+          unauthorized employment since your last admission. The risk: if the
+          petition is ultimately denied after you&apos;ve started, you fall
+          out of status. Many workers mitigate this by waiting for the
+          receipt (not the approval) before resigning as a matter of
+          prudence, or by paying for premium processing to collapse the
+          uncertainty window to 15 business days.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-slate-900">
@@ -339,7 +352,7 @@ export default function H1BTransferPage() {
               </tr>
               <tr>
                 <td className="border border-slate-200 px-4 py-2.5 font-semibold">
-                  ACWIA training fee (1–25 employees)
+                  ACWIA training fee (1–25 full-time employees)
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">$750</td>
                 <td className="border border-slate-200 px-4 py-2.5">
@@ -348,7 +361,7 @@ export default function H1BTransferPage() {
               </tr>
               <tr>
                 <td className="border border-slate-200 px-4 py-2.5 font-semibold">
-                  ACWIA training fee (26+ employees)
+                  ACWIA training fee (26+ full-time employees)
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">$1,500</td>
                 <td className="border border-slate-200 px-4 py-2.5">
@@ -377,6 +390,27 @@ export default function H1BTransferPage() {
               </tr>
               <tr>
                 <td className="border border-slate-200 px-4 py-2.5 font-semibold">
+                  ACWIA training fee (exempt employers: higher education,
+                  affiliated nonprofit, nonprofit/government research,
+                  primary/secondary schools, qualifying clinical-training
+                  nonprofits)
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">$0</td>
+                <td className="border border-slate-200 px-4 py-2.5">—</td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 px-4 py-2.5 font-semibold">
+                  Public Law 114-113 fee (50+ U.S. employees, more than 50%
+                  in H-1B/L status; petitions filed on or before Sept 30,
+                  2027)
+                </td>
+                <td className="border border-slate-200 px-4 py-2.5">$4,000</td>
+                <td className="border border-slate-200 px-4 py-2.5">
+                  Employer
+                </td>
+              </tr>
+              <tr>
+                <td className="border border-slate-200 px-4 py-2.5 font-semibold">
                   Premium processing (optional)
                 </td>
                 <td className="border border-slate-200 px-4 py-2.5">$2,965</td>
@@ -388,13 +422,13 @@ export default function H1BTransferPage() {
           </table>
         </div>
         <p className="mt-3 text-sm text-slate-500">
-          Fee schedule per USCIS (G-1055, edition 10/26/26) — verify current
+          Fee schedule per USCIS (G-1055, edition 11/30/26) — verify current
           amounts at uscis.gov before filing, as fees change. Base filing
           fees are the online rates; paper filing is $780 for a regular
-          employer ($460 for small employers and nonprofits). The 2025
-          proclamation&apos;s $100,000 fee is intentionally excluded from
-          this table pending legal clarity; toggle it in the calculator
-          above to see the arithmetic.
+          employer ($460 for small employers and nonprofits). The $100,000
+          proclamation payment is excluded because it is currently blocked
+          and not being collected, and an in-U.S. change-of-employer
+          petition granted a stay was outside its original USCIS scope.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-slate-900">
@@ -402,14 +436,19 @@ export default function H1BTransferPage() {
         </h3>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-slate-600">
           <li>
-            <strong>Resigning before the receipt arrives.</strong> AC21
-            portability requires a filed petition with receipt — quitting on
-            the promise of a filing leaves you unprotected.
+            <strong>Resigning before the petition is properly filed.</strong>{" "}
+            AC21 portability runs from proper filing (or the requested start
+            date, if later) — quitting on the promise of a filing leaves you
+            unprotected. Waiting for the receipt before resigning is prudent
+            evidence practice, not the legal trigger.
           </li>
           <li>
-            <strong>Letting status lapse.</strong> A gap between jobs beyond
-            the 60-day grace period (or without valid status) can doom the
-            transfer.
+            <strong>Letting status lapse.</strong> The discretionary grace
+            period after employment ends is up to 60 days or until your
+            authorized validity ends, whichever is shorter, once per validity
+            period, with no work authorization — and DHS proposed eliminating
+            it in September 2026 (91 FR 57807; no final rule yet). A gap
+            beyond it can doom the transfer.
           </li>
           <li>
             <strong>Assuming the lottery is needed again.</strong> Cap-counted
@@ -472,6 +511,18 @@ export default function H1BTransferPage() {
             <p className="mt-1 text-slate-600">
               Check whether your new offer&apos;s salary lands in the right
               DOL wage level before the LCA is filed.
+            </p>
+          </li>
+          <li>
+            <Link
+              href="/tools/cap-exempt-employers"
+              className="font-semibold text-blue-700 underline underline-offset-2 hover:text-blue-900"
+            >
+              H-1B Cap-Exempt Employers Finder
+            </Link>
+            <p className="mt-1 text-slate-600">
+              Moving from a cap-exempt employer? Check whether the new
+              employer is cap-exempt or the move is cap-subject first.
             </p>
           </li>
           <li>

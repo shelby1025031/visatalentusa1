@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getTitles, getSponsorSlugMap } from "@/lib/data";
+import { getTitles, getSponsorSlugMap, getSearchIndex } from "@/lib/data";
 import SponsorMatchSearch from "./SponsorMatchSearch";
 
 export const metadata: Metadata = {
   title: "H-1B Sponsor Match Finder",
   description:
-    "Free H-1B sponsor match tool: enter your job title and instantly see which companies sponsor the most H-1B visas for it, with real salaries and DOL LCA certification rates from 1.5M+ official records.",
+    "Free H-1B sponsor match tool: enter your job title and instantly see which companies sponsor the most H-1B visas for it, with real salaries and DOL LCA certification rates from 1.6M+ official records.",
   keywords: [
     "h1b sponsor finder",
     "find h1b sponsors by job title",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
     title: "H-1B Sponsor Match Finder",
     description:
-      "Enter your job title — instantly see the top H-1B sponsoring companies, real salaries, and certification rates. Free tool built on 1.5M+ DOL records.",
+      "Enter your job title — instantly see the top H-1B sponsoring companies, real salaries, and certification rates. Free tool built on 1.6M+ DOL records.",
     url: "https://visatalentusa.com/tools/sponsor-match",
     type: "website",
     siteName: "VisaTalentUSA",
@@ -39,11 +39,11 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "How do I find companies that sponsor H-1B visas for my job title?",
-    a: "Type your job title into the Sponsor Match Finder above. It searches 1.5M+ official Department of Labor H-1B disclosure records and instantly shows the companies filing the most LCAs for that exact title, their median offered salaries, and DOL LCA certification rates.",
+    a: "Type your job title into the Sponsor Match Finder above. It searches the 500 most-filed FY2026 job titles in official Department of Labor H-1B disclosure records and instantly shows the companies filing the most LCAs for that exact title, plus the title's median offered salary and DOL LCA certification rate. Per-company median salaries are on each employer's sponsor page.",
   },
   {
     q: "Is this H-1B sponsor data real?",
-    a: "Yes. Every number comes from the U.S. Department of Labor's official Labor Condition Application (LCA) disclosure data — 1,532,089 H-1B records across FY2024–FY2026, normalized through an open-source pipeline. No estimates, no dummy data.",
+    a: "Yes. Every number comes from the U.S. Department of Labor's official Labor Condition Application (LCA) disclosure data — 1,644,807 H-1B records across FY2024–FY2026 (532,850 in FY2024, 572,287 in FY2025 and 539,670 in full-year FY2026), normalized through an open-source pipeline. No estimates, no dummy data.",
   },
   {
     q: "What does the DOL LCA certification rate mean?",
@@ -51,7 +51,7 @@ const FAQS = [
   },
   {
     q: "My job title has a typo / isn't found. What now?",
-    a: "The tool only matches verified job titles that appear in official DOL records — misspelled searches don't create pages. Try a broader term (e.g. 'Engineer' instead of a niche variant), or pick from the popular titles. If you typed a typo, use the closest suggestion.",
+    a: "The tool tracks the 500 most-filed FY2026 job titles from official DOL records — misspelled searches don't create pages, and a real DOL title ranked below the top 500 won't have a page here yet. Try a broader term (e.g. 'Engineer' instead of a niche variant), or pick from the popular titles. If you typed a typo, use the closest suggestion.",
   },
   {
     q: "Does a high filing count mean a company will sponsor me?",
@@ -63,11 +63,11 @@ const FAQS = [
   },
   {
     q: "Which job titles have the most H-1B sponsors?",
-    a: "Software Engineer dominates by far (40,000+ FY2026 filings), followed by Software Developer, Manager, and Engineer. Tech occupations account for the majority of H-1B filings, but healthcare, finance, and education titles also have active sponsor lists — search yours above.",
+    a: "Software Engineer dominates by far (50,632 FY2026 filings across all case statuses; 49,812 of them certified), followed by Software Developer, Manager, and Engineer. Tech occupations account for the majority of H-1B filings, but healthcare, finance, and education titles also have active sponsor lists — search yours above.",
   },
   {
     q: "How is this different from other H-1B sponsor finders?",
-    a: "Most finders show generic company lists. The Sponsor Match Finder ranks companies specifically for YOUR job title using actual per-title filing counts, pairs each with real median salaries, and links every title to a full SEO report page with tables you can study before applying.",
+    a: "Most finders show generic company lists. The Sponsor Match Finder ranks companies specifically for YOUR job title using actual per-title filing counts, shows the title's real median salary and DOL LCA certification rate, and links every tracked title to a full report page with tables you can study before applying.",
   },
 ];
 
@@ -75,6 +75,7 @@ export default async function SponsorMatchPage() {
   const titles = await getTitles();
   const sorted = [...titles].sort((a, b) => b.total_cases - a.total_cases);
   const sponsorSlugs = await getSponsorSlugMap();
+  const sponsorCount = (await getSearchIndex()).length;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -157,8 +158,9 @@ export default async function SponsorMatchPage() {
           title</strong>? Stop guessing. Type your title below and instantly
           see the <strong>top sponsoring companies</strong>,{" "}
           <strong>real median salaries</strong>, and{" "}
-          <strong>DOL LCA certification rates</strong> — all from 1.5M+
-          official Department of Labor records.
+          <strong>DOL LCA certification rates</strong> — all from 1.6M+
+          official Department of Labor records (FY2024–FY2026, full-year
+          FY2026 included).
         </p>
       </div>
 
@@ -212,9 +214,11 @@ export default async function SponsorMatchPage() {
             <p className="mt-2 text-sm text-slate-600">
               Start typing — e.g. &ldquo;Software Engineer&rdquo;,
               &ldquo;Data Analyst&rdquo;, or &ldquo;Accountant&rdquo;. The
-              search suggests only verified titles that appear in official DOL
-              H-1B records, so typos won&apos;t lead you astray: you&apos;ll get
-              a &ldquo;try a broader term&rdquo; hint instead of a dead end.
+              search suggests titles from the 500 most-filed FY2026 job
+              titles in official DOL H-1B records, so typos won&apos;t lead
+              you astray: you&apos;ll get a &ldquo;try a broader term&rdquo;
+              hint instead of a dead end. A title outside the top 500 may
+              still exist in the DOL data — it just has no page here yet.
             </p>
           </div>
           <div className="rounded-lg border border-slate-200 p-5">
@@ -236,7 +240,8 @@ export default async function SponsorMatchPage() {
               Open the full report page
             </p>
             <p className="mt-2 text-sm text-slate-600">
-              Every title has a dedicated report page (
+              Every tracked title (the top 500 by FY2026 filings) has a
+              dedicated report page (
               <code className="rounded bg-slate-100 px-1 text-xs">/tools/sponsor-match/&lt;title&gt;</code>)
               with the full top-employer table, salary context, and FAQs.
               Bookmark it, share it, and use it to shortlist where to apply.
@@ -307,26 +312,37 @@ export default async function SponsorMatchPage() {
         <div className="mt-4 space-y-3 text-slate-600">
           <p>
             All figures come from the U.S. Department of Labor&apos;s Labor
-            Condition Application (LCA) disclosure data — 1,532,089 H-1B
-            records across FY2024–FY2026 — normalized through an open-source
-            pipeline. Job titles are grouped and normalized (e.g.
-            &ldquo;Sr. Software Engineer&rdquo; rolls into
-            &ldquo;Software Engineer&rdquo;) so counts reflect real demand,
-            not spelling variants.
+            Condition Application (LCA) disclosure data — 1,644,807 H-1B
+            records across FY2024–FY2026 (532,850 in FY2024, 572,287 in
+            FY2025, 539,670 in full-year FY2026) — normalized through an
+            open-source pipeline. Job titles are grouped into normalized
+            title groups, but employer-specific variants and internal job
+            codes can remain separate groups (for example
+            &ldquo;Manager Jc50&rdquo;), so a group is not always the exact
+            title a job seeker would search.
           </p>
           <p>
             <strong>Filing counts</strong> show how many LCAs named the title
-            in FY2026. <strong>Median salary</strong> is the median offered
+            in FY2026, across all case statuses. Our{" "}
+            <Link href="/h1b-statistics" className="text-blue-700 underline underline-offset-2">
+              H-1B statistics page
+            </Link>{" "}
+            counts the certified set only, so its title counts are lower —
+            Software Engineer is 50,632 filed here and 49,812 certified
+            there. <strong>Median salary</strong> is the median offered
             annual wage across those filings. The{" "}
             <strong>DOL LCA certification rate</strong> is certified ÷ filed —
             a DOL paperwork-compliance signal, not a USCIS petition approval
             rate.
           </p>
           <p>
-            We say <strong>Top 1,000</strong> sponsors because our employer
-            database covers the 1,000 largest H-1B filers — the most useful
-            slice for job targeting, not an exhaustive list of all 52,000+
-            filers.
+            We say <strong>Top 1,000</strong> sponsors as the name of the
+            database — it has grown past that label. This build lists{" "}
+            {sponsorCount.toLocaleString()} grouped employers with sponsor
+            pages (the build is capped at 2,000), added in filing-volume
+            order as we load more of the 59,521 grouped employer families
+            that filed H-1B LCAs in FY2026. It is the most useful slice for
+            job targeting, not an exhaustive list of every filer.
           </p>
         </div>
       </section>
@@ -346,7 +362,8 @@ export default async function SponsorMatchPage() {
         </div>
       </section>
 
-      <div className="mt-10 rounded-lg border border-blue-200 bg-blue-50 p-5">
+      <div className="mt-10 grid gap-4 sm:grid-cols-2">
+      <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">Estimate your lottery odds too</p>
         <p className="mt-1 text-sm text-blue-800">
           Found your sponsors? Now check your H-1B lottery selection chances
@@ -358,6 +375,20 @@ export default async function SponsorMatchPage() {
         >
           Open the Lottery Odds Calculator →
         </Link>
+      </div>
+      <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+        <p className="font-semibold text-slate-900">No lottery at all?</p>
+        <p className="mt-1 text-sm text-slate-700">
+          Universities, teaching hospitals and research nonprofits are
+          cap-exempt — they can sponsor year-round. Search them by job title.
+        </p>
+        <Link
+          href="/tools/cap-exempt-employers"
+          className="mt-3 inline-block rounded-lg bg-slate-800 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-900"
+        >
+          Open the Cap-Exempt Finder →
+        </Link>
+      </div>
       </div>
     </div>
   );

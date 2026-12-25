@@ -6,7 +6,7 @@ import WageLevelChecker from "./WageLevelChecker";
 export const metadata: Metadata = {
   title: "H-1B Wage Level Checker",
   description:
-    "Free H-1B wage level checker: enter your job title and salary to estimate your DOL wage level (I–IV) from 1.5M+ real LCA filing records — under both the current percentiles and the higher 34th/52nd/70th/88th percentiles DOL set for filings from 9 February 2027. See what your level means for wage-weighted lottery odds.",
+    "Free H-1B wage level checker: enter your job title and salary to estimate your DOL wage level (I–IV) from FY2026 DOL LCA filing data by job title — under both the current percentiles and the higher 34th/52nd/70th/88th percentiles DOL set for filings from 9 February 2027. See what your level means for wage-weighted lottery odds.",
   keywords: [
     "h1b wage level",
     "h1b wage level checker",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "H-1B Wage Level Checker",
     description:
-      "Estimate your DOL wage level from 1.5M+ real H-1B filings. Free tool.",
+      "Estimate your DOL wage level from FY2026 H-1B filing data by job title. Free tool.",
   },
   robots: {
     index: true,
@@ -68,11 +68,11 @@ const FAQS = [
   },
   {
     q: "Where does the salary data in this tool come from?",
-    a: "Every figure is computed from the U.S. Department of Labor's official Labor Condition Application (LCA) disclosure data — 1,532,089 H-1B records across FY2024–FY2026. The medians and level boundaries reflect what employers actually offered, not survey estimates or dummy data.",
+    a: "The job-title medians and filing counts come from the U.S. Department of Labor's Labor Condition Application (LCA) disclosure data for FY2026 (title data is FY2026 only, not a multi-year pool). The level boundaries and the 25th/75th percentile figures are modeled from each title's median — boundaries as fixed fractions of the median, 25th/75th as 0.85x and 1.15x the median — not computed percentiles of the underlying filings. We label modeled figures as modeled wherever they appear.",
   },
   {
     q: "What's the difference between wage level and prevailing wage?",
-    a: "The prevailing wage is the DOL's baseline minimum an employer must pay for a given occupation and area. The wage level (I–IV) is which quartile of that wage distribution your offered salary falls into. You can think of it as: prevailing wage sets the floor, wage level describes how far above the floor you are.",
+    a: "Each wage level (I–IV) has its own prevailing wage for a given occupation and area, set at a percentile of the local OEWS wage distribution (currently roughly the 17th/34th/50th/67th). The employer must pay at least the prevailing wage for the level that matches the job, so that level's wage is the floor for the job — not a single floor with levels measured above it.",
   },
 ];
 
@@ -86,7 +86,7 @@ export default async function WageLevelPage() {
         "@type": "WebApplication",
         name: "H-1B Wage Level Checker",
         description:
-          "Free interactive tool: enter your job title and salary to estimate your H-1B wage level (I–IV) from 1.5M+ real DOL LCA filing records, with a visual gauge, what-if slider, and wage-weighted lottery implications.",
+          "Free interactive tool: enter your job title and salary to estimate your H-1B wage level (I–IV) from FY2026 DOL LCA filing data by job title, with a visual gauge, what-if slider, and wage-weighted lottery implications.",
         url: "https://visatalentusa.com/tools/wage-level",
         applicationCategory: "EducationalApplication",
         operatingSystem: "Web",
@@ -127,7 +127,7 @@ export default async function WageLevelPage() {
           {
             "@type": "HowToStep",
             name: "Enter your job title",
-            text: "Type your job title — for example 'Software Engineer' or 'Data Analyst'. The tool matches it against verified titles from 1.5M+ DOL records.",
+            text: "Type your job title — for example 'Software Engineer' or 'Data Analyst'. The tool matches it against job titles from FY2026 DOL LCA disclosure data.",
           },
           {
             "@type": "HowToStep",
@@ -174,7 +174,8 @@ export default async function WageLevelPage() {
           What is your <strong>H-1B wage level</strong> — I, II, III, or IV?
           Enter your job title and salary below to get an{" "}
           <strong>instant estimate</strong> from{" "}
-          <strong>1.5M+ real DOL filings</strong>, see exactly where you fall
+          <strong>FY2026 DOL filing data for your job title</strong>, see
+          exactly where you fall
           on the wage scale, and learn what your level means for the{" "}
           <strong>wage-weighted lottery</strong>.
         </p>
@@ -376,7 +377,7 @@ export default async function WageLevelPage() {
         </h3>
         <p className="mt-3 leading-relaxed text-slate-600">
           The official determination is precise and location-specific. DOL
-          takes the Occupational Employment and Wage Statistics (OES) survey
+          takes the Occupational Employment and Wage Statistics (OEWS) survey
           for your exact occupation code (SOC) in your worksite&apos;s
           metropolitan area, then maps the offered wage onto that local
           distribution — currently approximately the 17th, 34th, 50th, and
@@ -441,7 +442,7 @@ export default async function WageLevelPage() {
             </Link>
             <p className="mt-1 text-slate-600">
               Turn your wage level into selection odds with wage-weighted
-              projections and the master&apos;s cap boost.
+              projections, with the master&apos;s second selection round explained.
             </p>
           </li>
           <li>
@@ -473,9 +474,12 @@ export default async function WageLevelPage() {
       </section>
 
       <p className="mt-10 text-xs leading-relaxed text-slate-500">
-        Methodology: wage-level boundaries are modeled from the median
-        offered wage across 1,532,089 DOL LCA records (FY2024–FY2026) for each
-        job title; the from-9-February-2027 view shifts those boundaries by
+        Methodology: each job title&apos;s median offered wage and filing
+        count come from DOL LCA disclosure data for FY2026 (title data is
+        FY2026 only). Wage-level boundaries are modeled as fixed fractions
+        of that median, and the 25th/75th figures as 0.85× / 1.15× the
+        median — modeled estimates, not computed percentiles. The
+        from-9-February-2027 view shifts those boundaries by
         the percentile ratios in the FY2026 certified LCA prevailing-wage
         distribution. Percentiles: current ~17th/34th/50th/67th; DOL final
         rule (FR Doc. 2026-25225, published 11 December 2026) 34th/~52nd/

@@ -130,8 +130,8 @@ export default function SponsorMatchSearch({
           <div className="absolute z-10 mt-1 w-full rounded-lg border border-slate-200 bg-white p-4 text-sm text-slate-600 shadow-lg">
             No exact match for &ldquo;{query.trim()}&rdquo;. Try a broader term
             like &ldquo;Engineer&rdquo;, &ldquo;Analyst&rdquo;, or
-            &ldquo;Developer&rdquo; — only verified job titles from DOL records
-            have pages.
+            &ldquo;Developer&rdquo; — this tool tracks the 500 most-filed
+            FY2026 titles, so a rarer real DOL title may not have a page yet.
           </div>
         )}
       </div>

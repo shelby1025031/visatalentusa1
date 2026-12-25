@@ -1,13 +1,27 @@
 // lib/data.ts — Local JSON data layer (build time).
 // Data is fetched from Supabase by scripts/fetch-all-data.mjs during prebuild
-// and written to public/data/. This file reads from local JSON (no network).
+// and written to .build-data/. The aggregate files (index, titles,
+// cap-exempt, stats) are IMPORTED, not read via fs: an fs read is invisible
+// to the bundler, so a restored build cache reused stale prerenders when
+// only the data changed (titles hub shipped 457/500 titles in Oct and again
+// in Dec 2026). Importing makes the data part of the module graph, so a
+// data change busts the prerender cache for every page that uses it.
+// Per-sponsor files stay on fs (1,600+ files; new sponsor routes are new
+// prerenders, and existing ones re-render when the imported index changes).
 import fs from "node:fs";
 import path from "node:path";
+import indexJson from "../.build-data/index.json";
+import titlesJson from "../.build-data/titles.json";
+import capExemptJson from "../.build-data/cap-exempt.json";
+import statsJson from "../.build-data/stats.json";
 
 export interface TitleStat {
   title: string;
   cases: number;
   avg_wage: number | null;
+  // Year avg_wage comes from (latest year the title appears); cap-exempt
+  // cards pair it with a 3-year case count, so the vintage must be shown.
+  avg_wage_year?: number | null;
 }
 export interface StateStat {
   state: string;
@@ -60,7 +74,7 @@ function readJson<T>(filename: string): T {
 }
 
 export async function getSearchIndex(): Promise<IndexEntry[]> {
-  return readJson<IndexEntry[]>("index.json");
+  return indexJson as unknown as IndexEntry[];
 }
 
 /** Slugify an employer display name (same rule title pages used to build links). */
@@ -111,15 +125,11 @@ export interface TitleEntry {
 }
 
 export async function getSiteStats(): Promise<SiteStats> {
-  return readJson<SiteStats>("stats.json");
+  return statsJson as unknown as SiteStats;
 }
 
 export async function getTitles(): Promise<TitleEntry[]> {
-  try {
-    return readJson<TitleEntry[]>("titles.json");
-  } catch {
-    return [];
-  }
+  return titlesJson as unknown as TitleEntry[];
 }
 
 export interface CapExemptEmployer {
@@ -137,11 +147,7 @@ export interface CapExemptEmployer {
 }
 
 export async function getCapExemptEmployers(): Promise<CapExemptEmployer[]> {
-  try {
-    return readJson<CapExemptEmployer[]>("cap-exempt.json");
-  } catch {
-    return [];
-  }
+  return capExemptJson as unknown as CapExemptEmployer[];
 }
 
 // Formatting helpers live in the client-safe "./format" module.
