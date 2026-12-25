@@ -24,7 +24,7 @@ export default function AboutPage() {
           public, but it ships as massive spreadsheets that are nearly
           impossible to explore. We clean, normalize, and analyze every
           quarterly disclosure file so you can search any employer and see
-          their filings, approval rates, offered salaries, top roles, and
+          their filings, LCA certification rates, offered salaries, top roles, and
           worksite states.
         </p>
         <p>

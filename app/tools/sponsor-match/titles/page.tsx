@@ -196,7 +196,7 @@ export default async function TitlesHubPage() {
               href="/sponsors"
               className="font-semibold text-blue-700 underline underline-offset-2 hover:text-blue-900"
             >
-              Top 1,000 H-1B Sponsors
+              Top 1,670 H-1B Sponsors
             </Link>
             <p className="mt-1 text-slate-600">
               Browse the full employer database ranked by FY2026 filings.

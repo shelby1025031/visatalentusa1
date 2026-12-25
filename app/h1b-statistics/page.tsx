@@ -229,7 +229,7 @@ export default function H1BStatisticsPage() {
       <p className="mt-3 leading-relaxed text-slate-700">
         Counts below group each employer&apos;s legal entities into one family (for example, all
         Amazon entities together), so they are larger than legal-entity counts elsewhere. Browse
-        the <Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,000 sponsor profiles</Link>{" "}
+        the <Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,670 sponsor profiles</Link>{" "}
         for per-employer salaries and LCA certification rates, or use{" "}
         <Link href="/tools/sponsor-match" className="font-medium text-blue-700 underline underline-offset-2">Sponsor Match</Link>{" "}
         to find who sponsors your job title.
@@ -290,7 +290,7 @@ export default function H1BStatisticsPage() {
         <li><Link href="/state-of-h1b-2026" className="font-medium text-blue-700 underline underline-offset-2">State of H-1B 2026 report</Link> — year-on-year story behind these numbers.</li>
         <li><Link href="/tools/lottery-odds" className="font-medium text-blue-700 underline underline-offset-2">Lottery odds calculator</Link> — modelled selection odds by wage level.</li>
         <li><Link href="/tools/wage-level" className="font-medium text-blue-700 underline underline-offset-2">Wage level checker</Link> and <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-medium text-blue-700 underline underline-offset-2">the 2027 prevailing-wage rule</Link>.</li>
-        <li><Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,000 H-1B sponsors</Link> · <Link href="/tools/cap-exempt-employers" className="font-medium text-blue-700 underline underline-offset-2">Cap-exempt employers</Link> · <Link href="/blog/h1b-lottery-2028" className="font-medium text-blue-700 underline underline-offset-2">FY2028 lottery guide</Link></li>
+        <li><Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,670 H-1B sponsors</Link> · <Link href="/tools/cap-exempt-employers" className="font-medium text-blue-700 underline underline-offset-2">Cap-exempt employers</Link> · <Link href="/blog/h1b-lottery-2028" className="font-medium text-blue-700 underline underline-offset-2">FY2028 lottery guide</Link></li>
       </ul>
       <p className="mt-8 text-sm text-slate-500">
         Independent research from public DOL data; not affiliated with DOL or USCIS, and not legal advice.

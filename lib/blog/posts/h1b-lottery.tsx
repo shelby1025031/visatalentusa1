@@ -5,20 +5,25 @@ export default function H1BLotteryContent() {
     <>
       <p className="lead">
         The <strong>H-1B lottery</strong> is the gateway to America's most
-        sought-after work visa — and with over 400,000 registrations competing
-        for just 85,000 spots each year, understanding how the H-1B visa lottery
+        sought-after work visa — and since FY2027 it is no longer a pure
+        random draw: selection is <strong>wage-weighted</strong>, with each
+        registration receiving 4, 3, 2, or 1 entries depending on its wage
+        level. With hundreds of thousands of registrations competing for just
+        85,000 spots each year, understanding how the H-1B visa lottery
         actually works can make the difference between selection and waiting
         another year. This complete guide explains the H-1B lottery process
-        step by step: how registration works, when H-1B lottery results are
-        announced, what your real odds of selection are, and the strategies
-        that genuinely improve your chances — all grounded in official USCIS
-        data and our analysis of 1.5M+ real Department of Labor filing records.
+        step by step: how registration works, how wage-weighted selection
+        works, when H-1B lottery results are announced, what your real odds
+        of selection are, and the strategies that genuinely improve your
+        chances — all grounded in official USCIS data and our analysis of
+        1,644,807 real Department of Labor LCA records (FY2024–FY2026,
+        FY2026 full year).
       </p>
 
       <div className="overflow-hidden rounded-lg border border-slate-200">
         <img
           src="/blog/h1b-lottery-hero.svg"
-          alt="H-1B lottery explained: how the H-1B visa lottery selection process works"
+          alt="H-1B lottery explained: how wage-weighted H-1B visa lottery selection works"
           className="h-auto w-full"
           width={1200}
           height={630}
@@ -29,29 +34,49 @@ export default function H1BLotteryContent() {
         <p className="font-semibold text-blue-900">H-1B Lottery: Key Facts</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li><strong>Annual cap:</strong> 85,000 visas (65,000 regular + 20,000 U.S. master's exemption)</li>
-          <li><strong>Selection method:</strong> Random lottery from electronic registrations</li>
+          <li><strong>Selection method:</strong> Wage-weighted lottery from electronic registrations — 4-3-2-1 entries by wage level (Level IV = 4 entries, Level I = 1)</li>
+          <li><strong>Wage weighting since:</strong> FY2027, under the DHS final rule (90 FR 60864, effective 27 February 2026)</li>
           <li><strong>Registration fee:</strong> $215 per beneficiary (paid by employer)</li>
           <li><strong>Registration window:</strong> Typically March each year</li>
           <li><strong>Results announced:</strong> By March 31 (selection notifications)</li>
-          <li><strong>FY2026 registrations:</strong> ~400,000+ for 85,000 spots</li>
+          <li><strong>Last updated:</strong> December 25, 2026</li>
         </ul>
       </div>
 
+      <p>
+        This is our evergreen guide to how the lottery process works in any
+        year. Planning for the next cap season specifically? See our{" "}
+        <Link href="/blog/h1b-lottery-2028" className="text-blue-700 underline underline-offset-2">
+          H-1B Lottery 2028 guide
+        </Link>{" "}
+        for FY2028 expected dates and odds by wage level, or estimate your
+        own chances from your salary with our{" "}
+        <Link href="/tools/lottery-odds" className="text-blue-700 underline underline-offset-2">
+          H-1B lottery odds calculator
+        </Link>
+        .
+      </p>
+
       <h2>What Is the H-1B Lottery?</h2>
       <p>
-        The H-1B lottery is the random selection process U.S. Citizenship and
-        Immigration Services (USCIS) uses to choose which H-1B visa petitions it
-        will accept each fiscal year. Because demand for H-1B visas massively
-        exceeds the annual congressional cap of 85,000, USCIS cannot process
-        every petition — so it holds a lottery.
+        The H-1B lottery is the wage-weighted selection process U.S.
+        Citizenship and Immigration Services (USCIS) uses to choose which H-1B
+        visa petitions it will accept each fiscal year. Because demand for
+        H-1B visas massively exceeds the annual congressional cap of 85,000,
+        USCIS cannot process every petition — so it holds a lottery. The draw
+        is still random within the entry pool, but since FY2027 registrations
+        no longer hold equal entries: higher wage levels hold more.
       </p>
       <p>
         Since the FY2021 cap season, the H-1B lottery for the visa program has
         used an <strong>electronic registration system</strong>. Instead of
         filing a full petition upfront, employers first submit a simple online
-        registration for each worker they want to sponsor. USCIS then randomly
-        selects registrations up to the cap. Only selected employers go on to
-        file the full H-1B petition (Form I-129).
+        registration for each worker they want to sponsor. USCIS then runs
+        the wage-weighted selection up to the cap: each registration gets
+        4 entries at wage Level IV, 3 at Level III, 2 at Level II, and 1 at
+        Level I, based on the offered wage against Department of Labor OEWS
+        prevailing-wage levels for the occupation and worksite. Only selected
+        employers go on to file the full H-1B petition (Form I-129).
       </p>
       <p>
         This two-step system — register first, petition only if selected — saves
@@ -82,10 +107,15 @@ export default function H1BLotteryContent() {
         entities for the same worker can disqualify all of them.
       </p>
 
-      <h3>Step 2: Random Selection</h3>
+      <h3>Step 2: Wage-Weighted Selection</h3>
       <p>
-        After registration closes, USCIS runs computerized random selections.
-        The lottery happens in two rounds:
+        After registration closes, USCIS runs the computerized wage-weighted
+        selection. This replaced the old pure random draw from FY2027 onward,
+        under the Department of Homeland Security final rule published in
+        December 2025 (90 FR 60864, effective 27 February 2026). Each
+        registration enters the draw with 4-3-2-1 entries by wage level
+        (Level IV = 4, Level III = 3, Level II = 2, Level I = 1), and wage
+        weighting applies in both rounds. The lottery happens in two rounds:
       </p>
       <ol>
         <li>
@@ -100,8 +130,10 @@ export default function H1BLotteryContent() {
         </li>
       </ol>
       <p>
-        This two-draw structure is why a U.S. master's degree is such an
-        advantage — it effectively gives you two lottery tickets instead of one.
+        This two-round structure is why a U.S. master's degree is such an
+        advantage — your registration is considered in the regular-cap round
+        and, if not selected, again in the advanced-degree round, with its
+        wage-level entries applying in both.
       </p>
 
       <h3>Step 3: Selection Notifications</h3>
@@ -153,9 +185,11 @@ export default function H1BLotteryContent() {
 
       <h2>H-1B Lottery Odds: What Are Your Real Chances?</h2>
       <p>
-        Your H-1B lottery odds depend on one simple ratio: 85,000 available
-        visas divided by the number of eligible registrations. In recent years,
-        that math has been sobering:
+        Your overall H-1B lottery odds start from one ratio — 85,000 available
+        visas divided by the number of eligible registrations — but since
+        FY2027 your personal odds also depend on your wage level, because it
+        sets how many entries your registration holds. In recent years, the
+        overall math has been sobering:
       </p>
       <div className="overflow-x-auto">
         <table>
@@ -190,14 +224,21 @@ export default function H1BLotteryContent() {
         </table>
       </div>
       <p>
-        <em>Source: USCIS cap-season statistics. FY2025's drop in registrations
+        <em>Source: USCIS cap-season statistics. FY2026's ~35.3% is the
+        per-beneficiary rate — 118,660 unique beneficiaries selected from
+        about 336,153 unique beneficiaries (343,981 eligible registrations,
+        120,141 selected registrations). FY2025's drop in registrations
         followed USCIS's beneficiary-centric anti-fraud rule, which eliminated
         most duplicate filings.</em>
       </p>
       <p>
-        Note these are <strong>overall</strong> rates. Your personal odds are
-        better if you hold a U.S. master's degree (two draws instead of one)
-        and vary by wage level under the current selection system. Our{" "}
+        Note these are <strong>overall</strong> rates, and the years above
+        predate wage weighting. Under the current system DHS modeled
+        selection of roughly 15% at Level I, 31% at Level II, 46% at
+        Level III, and 61% at Level IV — a combined-pool model published with
+        the final rule, not a forecast for any specific cap season. Your
+        personal odds are also better if you hold a U.S. master's degree
+        (considered in both selection rounds). Our{" "}
         <Link href="/tools/lottery-odds" className="text-blue-700 underline underline-offset-2">
           H-1B lottery odds calculator
         </Link>{" "}
@@ -262,13 +303,14 @@ export default function H1BLotteryContent() {
 
       <h2>Strategies to Improve Your H-1B Lottery Chances</h2>
       <p>
-        You cannot rig a random draw — but several legitimate strategies
+        You cannot rig a weighted draw — but several legitimate strategies
         genuinely improve your odds:
       </p>
       <ol>
         <li>
-          <strong>Earn a U.S. master's degree.</strong> The single biggest
-          lever: two selection rounds instead of one.
+          <strong>Earn a U.S. master's degree.</strong> Your registration is
+          considered in the regular-cap round and again in the
+          advanced-degree round if not selected first.
         </li>
         <li>
           <strong>Target cap-exempt employers.</strong> Universities and
@@ -276,8 +318,9 @@ export default function H1BLotteryContent() {
         </li>
         <li>
           <strong>Negotiate a higher wage level.</strong> Under wage-weighted
-          selection, higher prevailing-wage levels receive more entries per
-          registration.
+          selection this is now the biggest lever: crossing from Level I to
+          Level II doubles your entries (1 to 2), and Level IV holds four
+          times the entries of Level I.
         </li>
         <li>
           <strong>Multiple legitimate employers.</strong> Each genuine job
@@ -289,7 +332,8 @@ export default function H1BLotteryContent() {
           <Link href="/sponsors" className="text-blue-700 underline underline-offset-2">
             sponsor database
           </Link>{" "}
-          shows which of the top 1,000 H-1B employers have the highest DOL LCA
+          shows which of the 1,670 grouped H-1B employers in our database
+          have the highest DOL LCA
           certification rates — a selected registration still needs an
           approvable petition behind it.
         </li>
@@ -298,9 +342,11 @@ export default function H1BLotteryContent() {
       <h2>Common H-1B Lottery Myths</h2>
       <ul>
         <li>
-          <strong>"Big companies always win."</strong> Selection is random per
-          registration. What big companies have is more registrations — not
-          better luck per ticket.
+          <strong>"Big companies always win."</strong> Selection is weighted
+          by wage level, not company size: a Level IV registration from a
+          small employer holds 4 entries, while a Level I registration from a
+          giant holds 1. What big companies have is more registrations — not
+          better odds per registration at the same wage level.
         </li>
         <li>
           <strong>"Selection means visa approval."</strong> No — it means USCIS
@@ -322,11 +368,13 @@ export default function H1BLotteryContent() {
       <p>
         VisaTalentUSA's lottery analysis is built on the U.S. Department of
         Labor's official Labor Condition Application (LCA) disclosure data —
-        1,532,089 H-1B records across FY2024–FY2026 — normalized through an
-        open-source pipeline. We track the top 1,000 H-1B employers by filing
-        volume, their DOL LCA certification rates, prevailing wage levels, and
-        worksite geography. Selection-rate figures cited above come from
-        USCIS's published cap-season reports.
+        1,644,807 H-1B LCA records across FY2024–FY2026 (FY2026 full year) —
+        normalized through an open-source pipeline. Our sponsor database
+        covers 1,670 grouped H-1B employers, with their DOL LCA certification
+        rates, prevailing wage levels, and worksite geography.
+        Selection-rate figures cited above come from USCIS's published
+        cap-season reports; wage-level odds are DHS's combined-pool model
+        from the December 2025 final rule.
       </p>
       <p>
         <Link href="/about" className="text-blue-700 underline underline-offset-2">
@@ -334,7 +382,7 @@ export default function H1BLotteryContent() {
         </Link>{" "}
         and explore{" "}
         <Link href="/sponsors" className="text-blue-700 underline underline-offset-2">
-          all 1,000 top H-1B sponsors
+          all 1,670 grouped H-1B sponsors in our database
         </Link>
         .
       </p>
@@ -343,7 +391,8 @@ export default function H1BLotteryContent() {
       <ul>
         <li>U.S. Citizenship and Immigration Services — H-1B Electronic Registration Process</li>
         <li>U.S. Citizenship and Immigration Services — FY2026 H-1B Cap Season Statistics</li>
-        <li>U.S. Department of Labor — LCA Disclosure Data (FY2024–FY2026)</li>
+        <li>U.S. Department of Labor — LCA Disclosure Data (FY2024–FY2026, FY2026 full year)</li>
+        <li>Department of Homeland Security — Wage-weighted H-1B selection final rule, 90 FR 60864 (December 2025, effective 27 February 2026)</li>
         <li>Federal Register — H-1B Registration Requirement</li>
       </ul>
     </>

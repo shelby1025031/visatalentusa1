@@ -110,6 +110,7 @@ const REGIMES: Record<
     key: RegimeKey;
     label: string;
     shortLabel: string;
+    shortLabelLower: string; // sentence-case form; toLowerCase() would mangle "Feb"
     percentiles: [string, string, string, string];
     boundaries: [number, number, number]; // L1|L2, L2|L3, L3|L4
   }
@@ -118,6 +119,7 @@ const REGIMES: Record<
     key: "current",
     label: "Current rules — before 9 Feb 2027",
     shortLabel: "Before 9 Feb 2027",
+    shortLabelLower: "before 9 Feb 2027",
     percentiles: ["~17th", "~34th", "~50th", "~67th"],
     boundaries: [0.8, 0.95, 1.15],
   },
@@ -125,6 +127,7 @@ const REGIMES: Record<
     key: "feb2027",
     label: "New DOL rule — from 9 Feb 2027 (if it takes effect as scheduled)",
     shortLabel: "From 9 Feb 2027",
+    shortLabelLower: "from 9 Feb 2027",
     percentiles: ["34th", "~52nd", "~70th", "88th"],
     boundaries: [0.95, 1.13, 1.46],
   },
@@ -381,7 +384,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">
-                  Estimated H-1B wage level — {regime.shortLabel.toLowerCase()}
+                  Estimated H-1B wage level — {regime.shortLabelLower}
                 </p>
                 <p className={`mt-1 text-4xl font-extrabold ${current.textColor}`}>
                   {current.name}
@@ -406,14 +409,14 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               </div>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-700">
-              {current.blurb} Under the {regime.shortLabel.toLowerCase()}{" "}
+              {current.blurb} Under the {regime.shortLabelLower}{" "}
               percentiles, {current.name} sits at the{" "}
               {regime.percentiles[level - 1]} percentile of the local wage
               distribution.
             </p>
             <div className="mt-4 rounded-lg bg-white/70 p-4 text-sm text-slate-700">
               <strong>Same salary, other rules:</strong> under the{" "}
-              {otherRegime.shortLabel.toLowerCase()} percentiles (
+              {otherRegime.shortLabelLower} percentiles (
               {otherRegime.percentiles.join(" / ")}), this offer estimates at{" "}
               <strong>{LEVELS[otherLevel - 1].name}</strong> (
               {LEVELS[otherLevel - 1].entries}× lottery entries, ≈
@@ -446,7 +449,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
               Title median {formatUSD(median)} from{" "}
               {formatNum(selected.total_cases)} FY2026 DOL filings; boundaries
               modeled as fractions of that median under the{" "}
-              {regime.shortLabel.toLowerCase()} percentiles (
+              {regime.shortLabelLower} percentiles (
               {regime.percentiles.join(" / ")})
             </p>
             <div className="relative mt-8">
@@ -534,7 +537,7 @@ export default function WageLevelChecker({ titles }: { titles: TitleEntry[] }) {
                     </div>
                     <p className="mt-1 text-xs text-slate-500">
                       {l.experience} · {regime.percentiles[l.level - 1]}{" "}
-                      percentile ({regime.shortLabel.toLowerCase()})
+                      percentile ({regime.shortLabelLower})
                     </p>
                     <div className="mt-3">
                       <div className="flex justify-between text-xs text-slate-500">

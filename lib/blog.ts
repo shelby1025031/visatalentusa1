@@ -14,9 +14,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-lottery-2028",
     title: "H-1B Lottery 2028: Odds, Dates & Wage-Weighted Guide",
     excerpt:
-      "Complete H-1B lottery 2028 guide: wage-weighted selection odds by level (15% to 61%), expected registration dates, fees, and proven strategies to maximize your chances — backed by 1.5M+ real DOL filing records.",
+      "Complete H-1B lottery 2028 guide: wage-weighted selection odds by level (15% to 61%), expected registration dates, fees, and proven strategies to maximize your chances — backed by 1,644,807 real DOL LCA records (FY2024–FY2026, FY2026 full year).",
     datePublished: "2026-10-10T00:00:00+00:00",
-    dateModified: "2026-10-10T00:00:00+00:00",
+    dateModified: "2026-12-25T00:00:00+00:00",
     readingMinutes: 18,
     tags: ["H-1B Lottery", "Guides", "H-1B Odds", "H-1B Guides"],
     faqs: [
@@ -26,7 +26,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What are my H-1B lottery 2028 chances at Level 2 wage?",
-        answer: "DHS projects roughly 31% selection for Level II wage registrations — about double the Level I rate. Your actual odds depend on the overall wage mix of the registration pool.",
+        answer: "DHS modeled roughly 31% selection for Level II wage registrations — about double the Level I rate — in its combined-pool model published with the December 2025 final rule (90 FR 60864). That is a model, not an FY2028 forecast; your actual odds depend on the overall wage mix of the registration pool.",
       },
       {
         question: "Is the H-1B still a lottery in 2028?",
@@ -46,7 +46,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Will there be a second H-1B lottery round for FY2028?",
-        answer: "Possibly, if the first selection doesn't fill the 85,000 cap. USCIS did not need a second round for FY2027 (~35.3% selected). Watch for announcements in late spring 2027.",
+        answer: "Possibly, if the first selection doesn't fill the 85,000 cap. USCIS did not need a second round for FY2027. Watch for announcements in late spring 2027.",
       },
       {
         question: "What is the H-1B lottery 2028 registration fee?",
@@ -58,15 +58,15 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-lottery",
     title: "H-1B Lottery Guide: Process, Results & Odds",
     excerpt:
-      "Complete H-1B lottery guide: how the H-1B visa lottery works, registration process, when H-1B lottery results are announced, real selection odds, fees, and proven strategies — backed by 1.5M+ real DOL filing records.",
+      "Complete H-1B lottery guide: how wage-weighted H-1B selection works (4-3-2-1 entries by wage level since FY2027), registration process, when results are announced, real selection odds, fees, and proven strategies — backed by 1,644,807 real DOL LCA records (FY2024–FY2026, FY2026 full year).",
     datePublished: "2026-10-11T00:00:00+00:00",
-    dateModified: "2026-10-11T00:00:00+00:00",
+    dateModified: "2026-12-25T00:00:00+00:00",
     readingMinutes: 15,
     tags: ["H-1B Lottery", "Guides", "H-1B Odds", "H-1B Guides"],
     faqs: [
       {
         question: "What is the H-1B lottery?",
-        answer: "The H-1B lottery is USCIS's random selection process for choosing which H-1B visa petitions to accept each fiscal year. Employers first submit electronic registrations ($215 each) in March; USCIS randomly selects up to the 85,000 annual cap (65,000 regular + 20,000 U.S. master's exemption). Only selected employers file full petitions.",
+        answer: "The H-1B lottery is USCIS's wage-weighted selection process for choosing which H-1B visa petitions to accept each fiscal year. Employers first submit electronic registrations ($215 each) in March; since FY2027 each registration receives 4, 3, 2, or 1 entries by wage level (Level IV to Level I) under the DHS final rule (90 FR 60864, effective 27 February 2026), and USCIS selects up to the 85,000 annual cap (65,000 regular cap first, then the 20,000 U.S. master's exemption from remaining master's registrations). Only selected employers file full petitions.",
       },
       {
         question: "When are H-1B lottery results announced?",
@@ -74,7 +74,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What are the odds of winning the H-1B lottery?",
-        answer: "Overall selection rates were ~35% for FY2026 (~344,000 registrations for 85,000 spots). Your personal odds are better with a U.S. master's degree (two selection rounds) and vary by wage level.",
+        answer: "Overall selection was ~35.3% of unique beneficiaries in FY2026 (118,660 selected from about 336,153 unique beneficiaries; 343,981 eligible registrations), before wage weighting. Since FY2027 your personal odds depend mainly on wage level: DHS modeled roughly 15% at Level I, 31% at Level II, 46% at Level III, and 61% at Level IV (combined-pool model, not a forecast). A U.S. master's degree also helps, because your registration is considered in both the regular-cap and advanced-degree rounds.",
       },
       {
         question: "How much does the H-1B lottery cost?",
@@ -86,17 +86,17 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How can I improve my H-1B lottery chances?",
-        answer: "Earn a U.S. master's degree (two draws instead of one), target cap-exempt employers, negotiate a higher wage level, get multiple legitimate employer registrations, and choose sponsors with strong petition approval records.",
+        answer: "Negotiate a higher wage level (crossing Level I to Level II doubles your entries; Level IV holds 4), earn a U.S. master's degree (considered in both selection rounds), target cap-exempt employers, get multiple legitimate employer registrations, and choose sponsors with strong LCA certification and petition records.",
       },
     ],
   },
   {
     slug: "h1b-visa-stamping",
-    title: "H-1B Visa Stamping 2026: Slots, Dropbox & Interview Guide",
+    title: "H-1B Visa Stamping 2026: Process, Documents & Interview Guide",
     excerpt:
-      "Complete H-1B visa stamping guide for 2026: how to find appointment slots in India, Dropbox interview-waiver eligibility self-test, full document checklist, interview questions, 221(g) recovery playbook, timeline planner, and 4 scenario tracks — grounded in official State Department guidance.",
+      "Complete H-1B visa stamping guide for 2026: the step-by-step process, full document checklist, interview questions, 221(g) recovery playbook, and timeline planner. Dropbox (interview waiver) is closed for H-1B and H-4 — an in-person interview is generally required, including for renewals.",
     datePublished: "2026-10-13T00:00:00+00:00",
-    dateModified: "2026-10-13T00:00:00+00:00",
+    dateModified: "2026-12-25T00:00:00+00:00",
     readingMinutes: 20,
     tags: ["H-1B Visa", "Guides", "Visa Stamping", "H-1B Stamping", "H-1B Guides"],
     faqs: [
@@ -106,11 +106,11 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How do I find H-1B visa stamping slots in India?",
-        answer: "Check ustraveldocs.com/in daily, early morning India time, across all five posts (New Delhi, Mumbai, Chennai, Hyderabad, Kolkata). Book 6–8 weeks before December travel. If you qualify for Dropbox, VAC document-drop slots are far easier to secure than interview slots.",
+        answer: "Check ustraveldocs.com/in daily, early morning India time, across all five posts (New Delhi, Mumbai, Chennai, Hyderabad, Kolkata). Book 6–8 weeks before December travel. There is no Dropbox alternative for H-1B or H-4 — the in-person interview slot is the appointment to secure. See our H-1B visa slots in India guide for current wait times by post.",
       },
       {
         question: "Can I get H-1B stamping without an interview in 2026?",
-        answer: "Possibly through the Dropbox interview waiver, but 2026 rules are narrower: you must renew the same classification (H-1B to H-1B), your prior H-1B visa must have expired within 48 months, you must have no prior refusals or violations, and you must apply in your home country.",
+        answer: "Generally no. Dropbox (the interview waiver) is closed for H-1B and H-4. Under the State Department Interview Waiver Update of September 18, 2025, effective October 1, 2025, all nonimmigrant visa applicants — including those under 14 and over 79 — generally require an in-person interview, except diplomatic/official categories (A-1, A-2, C-3 with limits, G-1 to G-4, NATO-1 to NATO-6, TECRO E-1), B-1/B-2 and Border Crossing Card/Foil renewals within 12 months, and H-2A renewals within 12 months, under stated conditions. H-1B and H-4 renewals are not excepted.",
       },
       {
         question: "What does a 221(g) mean for H-1B stamping?",
@@ -118,7 +118,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Is it safe to travel to India for H-1B stamping now?",
-        answer: "Stamping remains routine for straightforward cases, but 2026 brings tighter screening: expanded social-media vetting, narrowed interview waivers, and a 1-reschedule limit. It is risky if you have prior refusals, a recent employer change with thin documentation, or a non-refundable return flight days after your interview.",
+        answer: "Stamping remains routine for straightforward cases, but 2026 brings tighter screening: expanded social-media vetting, a closed interview waiver for H-1B and H-4 (in-person interview generally required), and a 1-reschedule limit. It is risky if you have prior refusals, a recent employer change with thin documentation, or a non-refundable return flight days after your interview.",
       },
       {
         question: "How much does H-1B visa stamping cost?",
@@ -446,7 +446,7 @@ export const blogPosts: BlogPostMeta[] = [
     faqs: [
       {
         question: "Is the salary data in H-1B databases real?",
-        answer: "Yes, when the database cites the Department of Labor. Every figure in this guide comes from DOL Labor Condition Application disclosure data — 1,532,089 H-1B records across FY2024–FY2026. If a salary site cannot name its source, treat its numbers as marketing, not data.",
+        answer: "Yes, when the database cites the Department of Labor. Every figure in this guide comes from DOL Labor Condition Application disclosure data — 1,644,807 H-1B records across FY2024–FY2026 (FY2026 full year). If a salary site cannot name its source, treat its numbers as marketing, not data.",
       },
       {
         question: "What is the difference between LCA wage and actual salary?",
@@ -462,7 +462,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How do I find salaries at a specific company?",
-        answer: "Open the company's sponsor profile from the Top 1,000 sponsor list. Amazon's profile, for example, shows 25,214 full-year FY2026 filings, a $162,600 median offered salary, a 99.94% LCA certification rate, and breakdowns by top titles and worksite states.",
+        answer: "Open the company's sponsor profile from the list of 1,670 grouped H-1B sponsors. Amazon's profile, for example, shows 25,214 full-year FY2026 filings, a $162,600 median offered salary, a 99.94% LCA certification rate, and breakdowns by top titles and worksite states.",
       },
       {
         question: "Can I compare two job offers with this data?",
@@ -1930,5 +1930,5 @@ export const AUTHOR: AuthorInfo = {
     "Muhammad Talha is the founder of HireSkys, the remote-jobs platform behind VisaTalentUSA. He built VisaTalentUSA to turn the U.S. Department of Labor's public H-1B disclosure files — millions of Labor Condition Application records — into a searchable database anyone can use.",
     "His work focuses on the data behind U.S. work visas: which employers actually sponsor H-1B workers, what they pay, how wage levels affect the lottery, and how policy changes — the wage-weighted selection rule, the $100,000 fee — show up in real filing behavior. Every guide on this site is written from that filing data and checked against official USCIS and Department of Labor sources.",
   ],
-  sameAs: ["https://www.hireskys.com", "https://github.com/mtalha102503"],
+  sameAs: ["https://www.hireskys.com"],
 };

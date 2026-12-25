@@ -40,7 +40,7 @@ export default async function Image() {
         <div style={{ display: "flex", gap: 48 }}>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 24, opacity: 0.7 }}>Sponsor profiles</div>
-            <div style={{ fontSize: 48, fontWeight: "bold" }}>1,000+</div>
+            <div style={{ fontSize: 48, fontWeight: "bold" }}>1,670</div>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 24, opacity: 0.7 }}>Data source</div>

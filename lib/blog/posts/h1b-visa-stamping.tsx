@@ -7,11 +7,13 @@ export default function H1BVisaStampingContent() {
         <strong>H-1B visa stamping</strong> is the final gate between your
         approved H-1B petition and actually re-entering the United States — and
         in 2026, it is harder than it has been in years. Appointment slots in
-        India are fiercely competitive, interview waivers have been narrowed,
+        India are fiercely competitive, interview waivers no longer cover
+        H-1B or H-4 applicants,
         and expanded vetting means consular officers are looking closer than
         ever. This complete guide walks you through the entire H-1B visa
         stamping process step by step: how to find appointment slots, the full
-        document checklist, the 2026 Dropbox eligibility rules, likely
+        document checklist, why Dropbox (the interview waiver) is closed
+        for H-1B and H-4, likely
         interview questions, a 221(g) recovery playbook, and a timeline planner
         — everything grounded in official U.S. State Department guidance and
         current consulate practice.
@@ -33,7 +35,7 @@ export default function H1BVisaStampingContent() {
           <li><strong>What it is:</strong> The visa foil placed in your passport at a U.S. embassy/consulate — required to re-enter the U.S. (your I-797 approval alone is not enough)</li>
           <li><strong>Where:</strong> 5 U.S. posts in India — New Delhi, Mumbai, Chennai, Hyderabad, Kolkata</li>
           <li><strong>MRV fee:</strong> $205 (non-refundable, non-transferable)</li>
-          <li><strong>Interview waiver:</strong> Available for renewals under narrowed 2026 rules (same classification, prior stamp expired within 48 months)</li>
+          <li><strong>Interview waiver (Dropbox):</strong> Closed for H-1B and H-4 — an in-person consular interview is generally required, including for renewals (State Department list effective October 1, 2025)</li>
           <li><strong>Peak season:</strong> December–January demand surges ~4x — book 6–8 weeks ahead</li>
           <li><strong>New in 2026:</strong> Expanded social-media vetting (set profiles to public), 1-reschedule limit on appointments</li>
         </ul>
@@ -96,8 +98,9 @@ export default function H1BVisaStampingContent() {
         <strong>non-refundable and non-transferable</strong> — if your plans
         change, you lose it. After payment, schedule two appointments: one at a
         Visa Application Center (VAC) for biometrics, and one at the
-        embassy/consulate for the interview (unless you qualify for the
-        interview waiver below).
+        embassy/consulate for the in-person interview. H-1B and H-4
+        applicants generally need both appointments — there is no Dropbox
+        shortcut (see below).
       </p>
 
       <h3>Step 4: VAC Biometrics Appointment</h3>
@@ -108,12 +111,12 @@ export default function H1BVisaStampingContent() {
         two before the consulate interview.
       </p>
 
-      <h3>Step 5: Consulate Interview (or Dropbox)</h3>
+      <h3>Step 5: Consulate Interview (In Person)</h3>
       <p>
-        Attend your interview at the U.S. embassy or consulate, or submit your
-        documents through the Dropbox interview-waiver process if eligible. The
-        officer will review your documents, ask questions about your job and
-        employer, and decide on the spot in most straightforward cases.
+        Attend your interview in person at the U.S. embassy or consulate.
+        Dropbox document submission is not an option for H-1B or H-4
+        applicants. The officer will review your documents, ask questions
+        about your job and employer, and decide on the spot in most straightforward cases.
       </p>
 
       <h3>Step 6: Passport Return and CEAC Tracking</h3>
@@ -161,9 +164,15 @@ export default function H1BVisaStampingContent() {
           with evidence.
         </li>
         <li>
-          <strong>Consider Dropbox first.</strong> If you are eligible for the
-          interview waiver (see the self-test below), you skip the interview
-          queue entirely — VAC document-drop slots are far easier to get.
+          <strong>Plan for the in-person interview — there is no Dropbox
+          shortcut.</strong> Dropbox is closed for H-1B and H-4, so every
+          applicant needs an interview slot. For current India wait times by
+          post and how slot releases actually work, see our{" "}
+          <Link href="/blog/h1b-visa-slots-india" className="text-blue-700 underline underline-offset-2">
+            H-1B visa slots in India tracker
+          </Link>
+          ; this guide covers the stamping process and documents once you
+          have a slot.
         </li>
       </ul>
 
@@ -176,38 +185,62 @@ export default function H1BVisaStampingContent() {
           height={630}
         />
       </div>
-      <h2>H-1B Dropbox Eligibility Self-Test (2026 Rules)</h2>
+      <h2>Dropbox Is Closed for H-1B and H-4: The Interview Waiver Rules</h2>
       <p>
-        The interview waiver — commonly called <strong>Dropbox</strong> — lets
-        qualifying renewal applicants submit documents at a Visa Application
-        Center without a consular interview. In 2026 the eligibility rules were
-        narrowed, so test yourself honestly against all four conditions:
+        The interview waiver — commonly called <strong>Dropbox</strong> — once
+        let qualifying renewal applicants submit documents at a Visa
+        Application Center without a consular interview.{" "}
+        <strong>That route is closed for H-1B and H-4 applicants.</strong>{" "}
+        Under the U.S. Department of State&apos;s{" "}
+        <a
+          href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Interview Waiver Update of September 18, 2025
+        </a>
+        , effective <strong>October 1, 2025</strong>, all nonimmigrant visa
+        applicants — including applicants under the age of 14 and over the
+        age of 79 — will generally require an in-person interview with a
+        consular officer, except for the narrow categories below. H-1B and
+        H-4 are not on that exception list. Renewing in the same
+        classification, holding a clean record, or having a recently expired
+        prior H-1B visa does not restore waiver eligibility, and the old
+        48-month Dropbox window no longer applies to H-1B or H-4.
       </p>
 
-      <div className="overflow-hidden rounded-lg border border-slate-200">
-        <img
-          src="/blog/h1b-visa-stamping-dropbox.svg"
-          alt="H-1B Dropbox interview waiver eligibility flowchart: 2026 rules self-test"
-          className="h-auto w-full"
-          width={1200}
-          height={760}
-        />
-      </div>
-
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
-        <p className="font-semibold text-amber-900">The 4 Dropbox Conditions (all must be YES)</p>
-        <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-amber-900">
-          <li><strong>Same classification renewal:</strong> You are renewing an H-1B with another H-1B (not changing from F-1, L-1, etc.)</li>
-          <li><strong>48-month window:</strong> Your prior H-1B visa expired no more than 48 months ago</li>
-          <li><strong>Clean record:</strong> No prior visa refusals and no immigration violations or overstays</li>
-          <li><strong>Home country:</strong> You are applying in your country of nationality or residence</li>
-        </ol>
+        <p className="font-semibold text-amber-900">
+          Who may still be eligible for an interview waiver (State Department
+          list, effective October 1, 2025)
+        </p>
+        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
+          <li>Applicants classifiable under the visa symbols A-1, A-2, C-3 (except attendants, servants, or personal employees of accredited officials), G-1, G-2, G-3, G-4, NATO-1 through NATO-6, or TECRO E-1</li>
+          <li>Applicants for diplomatic- or official-type visas</li>
+          <li>Applicants renewing a B-1, B-2, B1/B2 visa or Border Crossing Card/Foil (BBBCC/BBBCV for Mexican applicants) within 12 months of the prior visa&apos;s expiration, when the prior visa was issued for full validity at the time of issuance and the applicant was at least 18 years old</li>
+          <li>Applicants renewing an H-2A visa within 12 months of the prior visa&apos;s expiration, when the prior visa was issued for full validity at the time of issuance and the applicant was at least 18 years old</li>
+        </ul>
         <p className="mt-3 text-sm text-amber-900">
-          A single NO means an in-person interview is required. Even if you
-          pass all four, the consulate can still call you in for an interview —
-          Dropbox is a waiver of the <em>requirement</em>, not a guarantee.
+          Even within those categories, waiver applicants must also apply in
+          their country of nationality or usual residence (except diplomatic
+          and certain official visa applicants), have never been refused a
+          visa (unless the refusal was overcome or waived), and have no
+          apparent or potential ineligibility. Consular officers may still
+          require an in-person interview on a case-by-case basis for any
+          reason. None of these exceptions covers an H-1B worker or an H-4
+          spouse or child — plan on an in-person interview for the whole
+          family.
         </p>
       </div>
+      <p>
+        Because every H-1B and H-4 applicant now needs an interview slot,
+        appointment scarcity is the binding constraint. Our{" "}
+        <Link href="/blog/h1b-visa-slots-india" className="text-blue-700 underline underline-offset-2">
+          H-1B visa slots in India guide
+        </Link>{" "}
+        tracks current wait times by post; this guide is the process and
+        documents hub for the interview itself.
+      </p>
 
       <h2>H-1B Visa Stamping Documents Checklist</h2>
       <p>
@@ -424,19 +457,24 @@ export default function H1BVisaStampingContent() {
 
       <h3>(a) First-Time Stamping in India</h3>
       <p>
-        You were never stamped before. You need the full interview — no Dropbox.
+        You were never stamped before. Like every H-1B applicant, you need
+        the full in-person interview — Dropbox is not available.
         Book the earliest slot you can, prepare for the first-timer questions
         above, and bring extra evidence of your qualifications (degree,
         transcripts, evaluation). First-timers face the most scrutiny, so your
         documents must be flawless.
       </p>
 
-      <h3>(b) Renewal via Dropbox</h3>
+      <h3>(b) Renewal Stamping (In-Person Interview)</h3>
       <p>
-        If you pass the 4-condition self-test, submit documents at a VAC and
-        skip the interview. Dropbox processing is typically faster than the
-        interview queue. But remember: the consulate can still summon you for
-        an interview, so do not make unchangeable travel plans until issuance.
+        Renewing does not skip the interview. Since the State Department&apos;s
+        October 1, 2025 waiver list took effect, H-1B and H-4 renewals
+        generally require an in-person consular interview just like
+        first-time applications — a prior stamp, a clean record, and a
+        same-employer renewal do not change that. Book the VAC biometrics
+        and consulate interview appointments, bring your prior I-797s and
+        recent pay stubs, and do not make unchangeable travel plans until
+        the stamped passport is back in your hands.
       </p>
 
       <h3>(c) Stamping in Canada or Mexico (Third-Country Nationals)</h3>
@@ -469,9 +507,15 @@ export default function H1BVisaStampingContent() {
           applying.
         </li>
         <li>
-          <strong>Narrowed interview waivers:</strong> Dropbox eligibility was
-          tightened — the 48-month prior-visa window and same-classification
-          requirements are now strictly applied.
+          <strong>Interview waiver closed for H-1B and H-4:</strong> Under
+          the State Department&apos;s September 18, 2025 update, effective
+          October 1, 2025, H-1B and H-4 applicants are not on the interview
+          waiver exception list — an in-person interview is generally
+          required, including for renewals and for children under 14 and
+          adults over 79. The only renewal-based waivers left are for
+          B-1/B-2 (and Border Crossing Card/Foil) and H-2A, each within 12
+          months of the prior visa&apos;s expiration under the conditions
+          listed above.
         </li>
         <li>
           <strong>1-reschedule limit:</strong> You can reschedule your
@@ -509,8 +553,13 @@ export default function H1BVisaStampingContent() {
         Check the scheduling portal at ustraveldocs.com/in daily, early in the
         morning India time. Look across all five posts — New Delhi, Mumbai,
         Chennai, Hyderabad, and Kolkata — not just your home city. Book 6–8
-        weeks before December travel. If you qualify for Dropbox, VAC
-        document-drop slots are far easier to secure than interview slots.
+        weeks before December travel. There is no Dropbox alternative for
+        H-1B or H-4, so the interview slot is the appointment to secure —
+        see our{" "}
+        <Link href="/blog/h1b-visa-slots-india" className="text-blue-700 underline underline-offset-2">
+          India slot wait-time tracker
+        </Link>{" "}
+        for current waits by post.
       </p>
 
       <h3>What is the H-1B stamping appointment wait time in India?</h3>
@@ -524,11 +573,16 @@ export default function H1BVisaStampingContent() {
 
       <h3>Can I get H-1B stamping without an interview in 2026?</h3>
       <p>
-        Possibly, through the Dropbox interview waiver — but the 2026 rules
-        are narrower than before. You must be renewing the same classification
-        (H-1B to H-1B), your prior H-1B visa must have expired within the last
-        48 months, you must have no prior refusals or violations, and you must
-        apply in your home country. Use the self-test flowchart above.
+        Generally no. Dropbox (the interview waiver) is closed for H-1B and
+        H-4: under the State Department&apos;s September 18, 2025 update,
+        effective October 1, 2025, all nonimmigrant visa applicants —
+        including those under 14 and over 79 — generally require an
+        in-person interview, except for diplomatic/official categories
+        (A-1, A-2, C-3 with limits, G-1 to G-4, NATO-1 to NATO-6, TECRO
+        E-1), B-1/B-2 and Border Crossing Card/Foil renewals within 12
+        months, and H-2A renewals within 12 months, each under the
+        conditions listed above. H-1B and H-4 renewals are not excepted,
+        however recently the prior visa expired.
       </p>
 
       <h3>What does a 221(g) mean for H-1B stamping?</h3>
@@ -543,8 +597,8 @@ export default function H1BVisaStampingContent() {
       <h3>Is it safe to travel to India for H-1B stamping now?</h3>
       <p>
         Stamping remains routine for straightforward cases, but 2026 brings
-        tighter screening: expanded social-media vetting, narrowed interview
-        waivers, and a 1-reschedule limit. Travel is "safe" if your documents
+        tighter screening: expanded social-media vetting, the closed
+        interview waiver for H-1B and H-4, and a 1-reschedule limit. Travel is "safe" if your documents
         are complete, your case is clean, and you build in buffer time. It is
         risky if you have prior refusals, a recent employer change with thin
         documentation, or a non-refundable return flight days after your
@@ -590,8 +644,10 @@ export default function H1BVisaStampingContent() {
       <h2>Methodology &amp; Sources</h2>
       <p>
         This guide synthesizes current U.S. State Department guidance, U.S.
-        Embassy in India notices, and observed consulate practice as of
-        October 2026. Fee and procedural facts were verified
+        Embassy in India notices, and observed consulate practice. The
+        interview-waiver section was rechecked against the State
+        Department&apos;s September 18, 2025 update (effective October 1,
+        2025) on December 25, 2026. Fee and procedural facts were verified
         against official sources; where practice varies by post or over time,
         we say so. Immigration policy changes frequently — verify critical
         details with your attorney before traveling.
@@ -607,7 +663,7 @@ export default function H1BVisaStampingContent() {
         </Link>
         , or browse the{" "}
         <Link href="/sponsors" className="text-blue-700 underline underline-offset-2">
-          top 1,000 H-1B sponsors
+          1,670 grouped H-1B sponsors
         </Link>{" "}
         backed by 1.5M+ real Department of Labor filing records.
       </p>
@@ -617,12 +673,17 @@ export default function H1BVisaStampingContent() {
         <li>U.S. Department of State — Bureau of Consular Affairs (travel.state.gov)</li>
         <li>U.S. Embassy &amp; Consulates in India — Nonimmigrant Visas (in.usembassy.gov/visas)</li>
         <li>U.S. Department of State — Global Visa Wait Times</li>
-        <li>U.S. Department of State — Visa Renewals / Interview Waiver guidance</li>
+        <li>
+          <a href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html" target="_blank" rel="noopener noreferrer">
+            U.S. Department of State — Interview Waiver Update, September 18, 2025
+          </a>{" "}
+          (effective October 1, 2025; supersedes the July 25, 2025 update)
+        </li>
         <li>U.S. Citizenship and Immigration Services — H-1B Specialty Occupations</li>
       </ul>
 
       <p className="text-sm text-slate-500">
-        <em>Last updated: October 13, 2026. Reviewed against current State
+        <em>Last updated: December 25, 2026. Reviewed against current State
         Department guidance. Not legal advice — consult a qualified immigration
         attorney for your specific situation.</em>
       </p>

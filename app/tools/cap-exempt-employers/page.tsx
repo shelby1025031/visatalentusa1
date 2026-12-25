@@ -7,7 +7,7 @@ import CapExemptFinder from "./CapExemptFinder";
 export const metadata: Metadata = {
   title: "H-1B Cap-Exempt Employers List & Finder",
   description:
-    "Free finder of 250+ tracked H-1B cap-exempt employers — universities, teaching hospitals and research nonprofits that can sponsor you any time of year, with no lottery. Search by job title, compare real DOL salaries and LCA certification rates.",
+    "Free finder of 260 tracked H-1B cap-exempt employers — universities, teaching hospitals and research nonprofits that can sponsor you any time of year, with no lottery. Search by job title, compare real DOL salaries and LCA certification rates.",
   keywords: [
     "h1b cap exempt employers",
     "cap exempt h1b",

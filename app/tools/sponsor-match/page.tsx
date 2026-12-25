@@ -255,7 +255,7 @@ export default async function SponsorMatchPage() {
             <p className="mt-2 text-sm text-slate-600">
               Click through to any company&apos;s page in our{" "}
               <Link href="/sponsors" className="text-blue-700 underline underline-offset-2">
-                Top 1,000 sponsor database
+                Top 1,670 sponsor database
               </Link>{" "}
               to see its overall filing history, wage trends, and worksite
               states before you apply.
@@ -336,8 +336,7 @@ export default async function SponsorMatchPage() {
             rate.
           </p>
           <p>
-            We say <strong>Top 1,000</strong> sponsors as the name of the
-            database — it has grown past that label. This build lists{" "}
+            This build lists{" "}
             {sponsorCount.toLocaleString()} grouped employers with sponsor
             pages (the build is capped at 2,000), added in filing-volume
             order as we load more of the 59,521 grouped employer families

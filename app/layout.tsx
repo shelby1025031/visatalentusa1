@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | VisaTalentUSA",
   },
   description:
-    "Search 1,000+ top U.S. employers that sponsor H-1B visas. Salaries, LCA certification rates, and lottery odds from official Department of Labor disclosure data.",
+    "Search 1,670 top U.S. employers that sponsor H-1B visas. Salaries, LCA certification rates, and lottery odds from official Department of Labor disclosure data.",
   metadataBase: new URL("https://visatalentusa.com"),
   alternates: {
     canonical: "https://visatalentusa.com/",

@@ -178,8 +178,9 @@ export default async function SponsorsPage() {
           Looking for a <strong>list of US companies that sponsor H-1B
           visas</strong>? This list of companies sponsoring H-1B visas in the
           USA ranks the <strong>top {count} employers</strong> by FY2026
-          certified filings — from Amazon&apos;s ~20,000 filings down to
-          employers with a few hundred. Every number comes from the U.S.
+          certified filings — from {topSponsor?.name ?? "Amazon"}&apos;s{" "}
+          {formatNum(topSponsor?.cases ?? 25214)} filings down to employers
+          with as few as {formatNum(minCases)}. Every number comes from the U.S.
           Department of Labor&apos;s public Labor Condition Application (LCA)
           disclosure data.
         </p>
