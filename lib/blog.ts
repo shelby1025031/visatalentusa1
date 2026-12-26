@@ -1143,7 +1143,7 @@ export const blogPosts: BlogPostMeta[] = [
       excerpt:
         "DOL's November 17, 2026 proposal is the first comprehensive PERM rewrite since 2005: Schedule A would be eliminated, 90-day minimum recruitment, a 2-year layoff bar, and a recruitment report with every application. Full guide with verified Federal Register details, the January 19, 2027 comment deadline, and what to do now.",
       datePublished: "2026-11-17T00:00:00+00:00",
-      dateModified: "2026-11-17T00:00:00+00:00",
+      dateModified: "2026-12-26T00:00:00+00:00",
       readingMinutes: 23,
       tags: ["PERM", "Green Card", "Policy News"],
       faqs: [
@@ -1446,9 +1446,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "dol-oig-h1b-perm-audit",
     title: "DOL OIG H-1B and PERM Audit 2026: What the Nationwide Audit Means for Employers and Workers",
     excerpt:
-      "On December 4, 2026, the Labor Department's Inspector General announced a nationwide audit of the H-1B and PERM programs. The audit asks whether U.S. workers could fairly compete for PERM jobs certified for H-1B holders — but the memo behind it is far more cautious than the press release. Full timeline, the eight suspended employers, the Cloudera and Instacart settlements, and what employers and workers should do now.",
+      "On December 4, 2026, the Labor Department's Inspector General announced a nationwide audit of the H-1B and PERM programs. The audit asks whether U.S. workers could fairly compete for PERM jobs certified for H-1B holders — but the memo behind it is far more cautious than the press release. Full timeline, the suspended employers including Kroger (December 10, 2026), the Cloudera and Instacart settlements, and what employers and workers should do now.",
     datePublished: "2026-12-05T00:00:00+00:00",
-    dateModified: "2026-12-05T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 30,
     tags: ["H-1B", "PERM", "Policy News"],
     faqs: [
@@ -1650,9 +1650,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "premium-processing-rule-2026",
     title: "Proposed Premium Processing Rule (2026): EB-1A & EB-1B Clocks Would Double, H-1B Clock Would Start Later — and USCIS Could Keep Your Fee",
     excerpt:
-      "DHS's December 15, 2026 proposed rule would double EB-1A and EB-1B premium processing to 30 business days, start every premium clock only when all prerequisites are in, stop it for biometrics and interview notices, and let USCIS keep the $2,965 fee silently in far wider investigation cases — even with no findings. H-1B stays at 15 business days. It is a proposal, not in effect: what the text says and what to watch.",
+      "DHS's December 15, 2026 proposed rule would double EB-1A and EB-1B premium processing to 30 business days, start every premium clock only when all prerequisites are in, stop it for biometrics and interview notices, and let USCIS keep the $2,965 fee silently in far wider investigation cases — even with no findings. H-1B stays at 15 business days. It is a proposal, not in effect, with comments due February 16, 2027: what the text says.",
     datePublished: "2026-12-15T00:00:00+00:00",
-    dateModified: "2026-12-15T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 10,
     tags: ["Premium Processing", "I-140", "H-1B RFE", "H-1B Visa Cost"],
     faqs: [

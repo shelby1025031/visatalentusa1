@@ -1,28 +1,3 @@
-{/*
-  DRAFT ONLY — do not push to GitHub, do not edit lib/blog.ts, do not publish.
-  Slug: dol-oig-h1b-perm-audit
-  Date: 2026-12-05
-  Focus keyword: "dol oig h1b audit"
-  NOTE: The Semrush gate (volume ≥ 1,000, KD < 50) is user-run and still
-  pending — this is a time-sensitive news piece ordered directly by the user.
-  Every fact in this draft comes from the research report at
-  ~/workspace/research_notes/dol-oig-h1b-perm-audit-2026-20261205-0729/report.md
-  (verified fact sheet, Dec 5, 2026). Adjudicated Dec 5, 2026 against
-  Gemini's B-grade review: the FR document number, Cloudera dates,
-  Aug 13 OIG URL, USCIS fee dates, and the Dec 5 suspension re-check
-  were verified first-hand against primary sources (govinfo, the DOJ
-  settlement agreement, USCIS guidance, oig.dol.gov, fox.com); Gemini's
-  Oct 8 firm list was rejected with evidence. Round 2 (Gemini A-,
-  Dec 5, 2026) fixes applied the same day: Fox sourcing moved out of
-  "Official government sources" into "Media coverage", second transcript
-  source named + linked (VideoFoxNews), interview quotes re-attributed
-  to the Fox appearance, USCIS compliance sentence reworded to the I-129
-  alert verbatim, FR slug trimmed to the canonical API html_url,
-  readingMinutes verified (6,991 rendered words = 28-31 min at 225-250
-  wpm, so 30 stands). See the [VERIFY BEFORE
-  PUBLISH] list in the comment at the bottom of this file before
-  publishing.
-*/}
 import Link from "next/link";
 
 export default function DolOigH1bPermAuditContent() {
@@ -32,8 +7,10 @@ export default function DolOigH1bPermAuditContent() {
         On December 4, 2026, the Labor Department&apos;s Inspector General
         announced a nationwide audit of the H-1B and PERM programs — the
         sharpest escalation yet in a fraud crackdown that has already
-        suspended eight major employers from the green-card process and
-        produced two multi-million-dollar settlements. The audit asks one
+        suspended eight major employers from the green-card process on
+        October 8, produced two multi-million-dollar settlements, and —
+        on December 10, 2026 — suspended PERM processing for The Kroger
+        Co. as well. The audit asks one
         question: could American workers fairly compete for the PERM jobs
         the Labor Department certified for foreign workers holding H-1B
         visas? This guide explains what the audit actually is, what the
@@ -45,7 +22,7 @@ export default function DolOigH1bPermAuditContent() {
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          DOL OIG H-1B and PERM Audit: Key Facts (December 5, 2026)
+          DOL OIG H-1B and PERM Audit: Key Facts (updated December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -83,8 +60,12 @@ export default function DolOigH1bPermAuditContent() {
             on October 8, 2026. Cloudera&apos;s settlement was finalized
             October 13 and announced October 16: a two-year PERM bar, a
             $1.4 million back-pay fund, and $600,000 in civil penalties.
-            Instacart settled October 20 for $5 million. None of those
-            actions is the audit itself.
+            Instacart settled October 20 for $5 million. On December 10,
+            2026, DOL separately suspended PERM processing for The Kroger
+            Co. amid investigations into wage payments and potential
+            misrepresentations, fraud, or abuse. None of those actions is
+            the audit itself, and no completed OIG audit report had been
+            published as of December 26, 2026.
           </li>
           <li>
             <strong>What changes for you today:</strong> nothing in the
@@ -93,12 +74,29 @@ export default function DolOigH1bPermAuditContent() {
             requires you to keep it for five years.
           </li>
         </ul>
-        <p className="mt-3 text-sm italic text-blue-900">
-          This guide is general information, not legal advice. PERM and
-          H-1B compliance turns on the facts of each case; employers and
-          workers with cases affected by the suspensions or the audit
-          should consult an immigration attorney.
-        </p>
+      </div>
+
+      <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+        <p className="font-semibold text-slate-900">In this guide</p>
+        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+          <li><a href="#what-happened" className="text-blue-700 underline underline-offset-2">What happened on December 2 and December 4</a></li>
+          <li><a href="#memo-vs-release" className="text-blue-700 underline underline-offset-2">The memo vs. the press release: read both</a></li>
+          <li><a href="#what-audit-examines" className="text-blue-700 underline underline-offset-2">What the audit will actually examine</a></li>
+          <li><a href="#timeline" className="text-blue-700 underline underline-offset-2">Timeline: how we got here</a></li>
+          <li><a href="#eight-firms" className="text-blue-700 underline underline-offset-2">The eight suspended employers — and why some reports say ten</a></li>
+          <li><a href="#kroger" className="text-blue-700 underline underline-offset-2">Kroger: the December 10 suspension and December 11 response</a></li>
+          <li><a href="#what-suspension-means" className="text-blue-700 underline underline-offset-2">What a PERM suspension actually means</a></li>
+          <li><a href="#cloudera" className="text-blue-700 underline underline-offset-2">The Cloudera case, in detail</a></li>
+          <li><a href="#instacart" className="text-blue-700 underline underline-offset-2">Instacart: the mailbox instead of the apply button</a></li>
+          <li><a href="#what-it-does-not-do" className="text-blue-700 underline underline-offset-2">What the audit does NOT do</a></li>
+          <li><a href="#what-it-means-workers" className="text-blue-700 underline underline-offset-2">What it means for H-1B workers</a></li>
+          <li><a href="#what-it-means-employers" className="text-blue-700 underline underline-offset-2">What it means for employers and PERM sponsors</a></li>
+          <li><a href="#still-unknown" className="text-blue-700 underline underline-offset-2">What we still don&apos;t know</a></li>
+          <li><a href="#related-separate" className="text-blue-700 underline underline-offset-2">Related, but separate: the $100,000 fee, the PERM proposal, and the prevailing-wage rule</a></li>
+          <li><a href="#faq" className="text-blue-700 underline underline-offset-2">Frequently asked questions</a></li>
+          <li><a href="#sources" className="text-blue-700 underline underline-offset-2">Sources &amp; methodology</a></li>
+          <li><a href="#related-guides" className="text-blue-700 underline underline-offset-2">Related guides</a></li>
+        </ul>
       </div>
 
       <h2 id="what-happened">What Happened on December 2 and December 4</h2>
@@ -123,7 +121,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.oig.dol.gov/public/oaprojects/H1-B%20PERM%20Engagement%20Memorandum%20120226.pdf"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           Evaluation of the Employment and Training Administration&apos;s
           H-1B and Permanent Labor Certification Programs, Project No.
           06-P26-002-03-321
@@ -136,7 +134,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           &quot;DOL OIG Launches Aggressive Foreign Labor Visa Fraud
           Audit—Targeting H-1B and PERM Applications&quot;
         </a>
@@ -304,7 +302,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.ecfr.gov/current/title-20/section-656.10#p-656.10(f)"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           20 CFR 656.10(f)
         </a>
         , an employer must retain the PERM application and all supporting
@@ -332,12 +330,13 @@ export default function DolOigH1bPermAuditContent() {
         2026, and each step raised the stakes for the next. The timeline
         below is the whole story in one place.
       </p>
+      <div className="overflow-x-auto">
       <table>
         <thead>
           <tr>
-            <th>Date</th>
-            <th>Event</th>
-            <th>Why it matters</th>
+            <th scope="col">Date</th>
+            <th scope="col">Event</th>
+            <th scope="col">Why it matters</th>
           </tr>
         </thead>
         <tbody>
@@ -499,8 +498,52 @@ export default function DolOigH1bPermAuditContent() {
             </td>
             <td>The audit becomes public, in the strongest possible terms.</td>
           </tr>
+          <tr>
+            <td>Dec 10, 2026</td>
+            <td>
+              DOL suspends PERM processing for <strong>The Kroger Co.</strong>{" "}
+              amid ongoing investigations into wage payments and potential
+              misrepresentations, fraud, and abuse in its use of foreign
+              labor programs (DOL release ETA 2026-12-10). DOL cited
+              potential inconsistencies: 2025 corporate, technology, and
+              data-analytics layoffs, followed by PERM filings for software
+              development, infrastructure engineering, and application
+              performance optimization roles attesting that no relevant
+              layoffs of similarly employed U.S. workers had occurred, plus
+              hundreds of H-1B Labor Condition Applications and new layoffs
+              beginning in November 2026.
+            </td>
+            <td>
+              The first PERM suspension in this campaign aimed at an
+              employer outside tech and IT services — and a separate action
+              from the December 2 audit, which names no employer. Some
+              outlets reported the announcement on December 11; the DOL
+              release itself is dated December 10, 2026.
+            </td>
+          </tr>
+          <tr>
+            <td>Dec 11, 2026</td>
+            <td>
+              Kroger gives its first public response, reported by Cincinnati
+              stations WLWT and WXIX: it takes its obligations under U.S.
+              labor and immigration law seriously and is cooperating fully
+              with DOL. The same day, Inspector General D&apos;Esposito told
+              Newsmax he is leading the Kroger investigation and examining
+              whether the company fraudulently used foreign labor
+              certification and visa programs. No primary Kroger statement
+              or OIG release on the December 11 remarks was located as of
+              December 26, 2026, so both points are labeled here as
+              reported, not independently verified.
+            </td>
+            <td>
+              The investigation track, not the audit, is what examines
+              Kroger. A suspension is not a finding that Kroger broke the
+              law, and no charges were announced.
+            </td>
+          </tr>
         </tbody>
       </table>
+      </div>
 
       <h2 id="eight-firms">The Eight Suspended Employers — and Why Some Reports Say Ten</h2>
       <p>
@@ -516,11 +559,12 @@ export default function DolOigH1bPermAuditContent() {
         permanent labor certification applications involving these
         companies.&quot;
       </p>
+      <div className="overflow-x-auto">
       <table>
         <thead>
           <tr>
-            <th>Employer</th>
-            <th>What was said about them on October 8</th>
+            <th scope="col">Employer</th>
+            <th scope="col">What was said about them on October 8</th>
           </tr>
         </thead>
         <tbody>
@@ -645,6 +689,7 @@ export default function DolOigH1bPermAuditContent() {
           </tr>
         </tbody>
       </table>
+      </div>
       <p>
         Three things about the suspensions deserve emphasis, because they
         are widely misreported. First, the number is eight, not ten — see
@@ -684,9 +729,70 @@ export default function DolOigH1bPermAuditContent() {
           <strong>Instacart</strong>, which settled on
           October 20 and was never suspended from PERM at all. Correct
           statement: <strong>eight employers were suspended on October
-          8</strong>.
+          8</strong>. None of the ten in that alert is an &quot;audit
+          target&quot; — the December 2 audit documents name no employer at
+          all. Do not confuse that set with a different count that became
+          true later: as of December 26, 2026, ten distinct employers have
+          faced a PERM suspension in 2026 — the October 8 eight
+          (Microsoft, Adobe, Cognizant, Infosys, Tata Consultancy Services,
+          Wipro, HCL, and Capgemini), plus Cloudera (May 12) and Kroger
+          (December 10). Instacart is in the law-firm alert&apos;s ten but
+          was never suspended; Kroger is in the ten actually suspended but
+          was not in that alert. Same number, different companies.
         </p>
       </div>
+
+      <h2 id="kroger">Kroger: the December 10 Suspension and December 11 Response</h2>
+      <p>
+        On December 10, 2026, DOL suspended processing of Permanent Labor
+        Certification applications for The Kroger Co. amid ongoing
+        investigations related to wage payments and potential
+        misrepresentations, fraud, and abuse involving Kroger&apos;s use of
+        foreign labor programs, in coordination with the White House Task
+        Force to Eliminate Fraud. Unlike the October 8 action, this one
+        came with a written DOL release, and its stated basis is specific.
+        DOL said Kroger conducted multiple rounds of layoffs in 2025 across
+        its corporate, technology, and data analytics operations, then filed
+        PERM applications for software development, infrastructure
+        engineering, and application performance optimization positions while
+        attesting that no relevant layoffs of similarly employed U.S.
+        workers had occurred, and continued to file hundreds of Labor
+        Condition Applications for H-1B visas. DOL also said Kroger began
+        new layoffs in November 2026 after announcing plans to shift
+        capabilities overseas — a reduction of 3,000 workers over three
+        years — while continuing to file PERM applications through FY 2026.
+        The department&apos;s review, it said, identified potential
+        inconsistencies raising questions about whether Kroger accurately
+        disclosed layoffs, properly recruited and considered qualified
+        American workers, accurately classified sponsored positions,
+        complied with Labor Condition Application requirements, and paid
+        legally required wages. Secretary Sonderling said: &quot;Today, I
+        ordered the Department of Labor to suspend PERM processing for
+        Kroger and investigate potential wage and labor violations, as well
+        as fraud and abuse.&quot;
+      </p>
+      <p>
+        On December 11, 2026, Kroger responded publicly for the first time.
+        As reported by Cincinnati stations WLWT and WXIX, Kroger said it
+        takes its obligations under U.S. labor and immigration law seriously
+        and is cooperating fully with the Department of Labor. The same
+        day, Inspector General D&apos;Esposito told Newsmax that he is
+        leading the Kroger investigation and is examining whether the
+        company fraudulently used foreign labor certification and visa
+        programs; secondary coverage also reported him describing Kroger on
+        X as suspended from PERM processing and under criminal
+        investigation. This guide could not locate a primary Kroger
+        statement or an OIG release containing those December 11 remarks as
+        of December 26, 2026, so they are reported here with their sources
+        labeled, not as independently verified facts. What is verified from
+        DOL&apos;s own December 10 release is narrower: the OIG &quot;will
+        continue to pursue criminal investigations&quot; into H-1B and PERM
+        exploitation generally. A suspension is an administrative hold
+        while an investigation runs; it is not a finding that Kroger broke
+        the law, it does not by itself cancel any worker&apos;s status, and
+        no end date for the Kroger suspension had been published as of
+        December 26, 2026.
+      </p>
 
       <h2 id="what-suspension-means">What a PERM Suspension Actually Means</h2>
       <p>
@@ -713,9 +819,9 @@ export default function DolOigH1bPermAuditContent() {
       <p>
         The provision law firms identify as the likely legal basis is{" "}
         <a
-          href="https://www.law.cornell.edu/cfr/text/20/656.31"
+          href="https://www.ecfr.gov/current/title-20/section-656.31"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           20 CFR 656.31(b)
         </a>
         . It provides that if DOL learns an employer, attorney, or agent is
@@ -738,7 +844,7 @@ export default function DolOigH1bPermAuditContent() {
       <p>
         Two caveats. First, <strong>DOL has not cited 656.31(b) — or any
         authority — in writing for the October 8 action.</strong> As of
-        December 5, 2026, DOL had posted no news release, OFLC announcement,
+        December 26, 2026, DOL had posted no news release, OFLC announcement,
         or Federal Register notice about October 8, so the scope of the
         action rests on press-conference statements as reported. Second,
         656.31(b) on its face covers suspending <em>processing</em>, not
@@ -751,16 +857,19 @@ export default function DolOigH1bPermAuditContent() {
         A certified PERM expires if no I-140 is filed within 180 calendar
         days of approval under{" "}
         <a
-          href="https://www.law.cornell.edu/cfr/text/20/656.30"
+          href="https://www.ecfr.gov/current/title-20/section-656.30"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           20 CFR 656.30(b)(1)
         </a>
         , and that clock reportedly keeps running during a suspension. A
         frozen PERM can also block H-1B extensions beyond six years and
         spousal work authorization that depend on a pending or approved
         PERM. No end date or reinstatement process for the October 8
-        suspensions had been published as of December 5, 2026.
+        suspensions had been published as of December 26, 2026. If the
+        180-day initial period in 20 CFR 656.31(b) applies, an early
+        April 2027 endpoint is a calculated date, not a DOL-published
+        end date.
       </p>
 
       <h2 id="cloudera">The Cloudera Case, in Detail</h2>
@@ -807,7 +916,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.justice.gov/opa/pr/us-departments-justice-and-labor-secure-settlement-cloudera-enforce-two-year-perm-debarment"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           Cloudera will be barred from participating in the PERM program
           for two years
         </a>
@@ -843,7 +952,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.eeoc.gov/newsroom/civil-rights-division-and-equal-employment-opportunity-commission-secure-5000000-joint"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           $5 million joint settlement with Maplebear Inc., doing business
           as Instacart
         </a>
@@ -874,7 +983,7 @@ export default function DolOigH1bPermAuditContent() {
         apply for. The lesson for employers is not that PERM is now
         dangerous in general — it is that the specific, mundane mechanics
         of recruitment (where the job is posted, whether the application
-        channel works, whether résumés are actually reviewed) are now the
+        channel works, whether resumes are actually reviewed) are now the
         most heavily scrutinized part of the process.
       </p>
 
@@ -904,9 +1013,9 @@ export default function DolOigH1bPermAuditContent() {
           documents name no employer.
         </li>
         <li>
-          <strong>No visa was cancelled and no petition revoked.</strong>{" "}
+          <strong>No visa was canceled and no petition revoked.</strong>{" "}
           An audit does not cancel status, revoke an approved petition, or
-          pause PERM for employers that were not named on October 8.
+          pause PERM for employers that were not named in a suspension.
         </li>
         <li>
           <strong>No deadline was set.</strong> The engagement memorandum
@@ -928,14 +1037,15 @@ export default function DolOigH1bPermAuditContent() {
         evaluation of the program, not an action against individual
         workers; it announces no visa revocations, no status changes, and
         no processing pause for anyone other than the employers already
-        suspended in May, September, and October.
+        suspended in May, September, October, and — for Kroger — on
+        December 10, 2026.
       </p>
       <p>
         For workers at the eight October 8 employers, the practical effect
         — per law-firm analysis, not DOL — is a frozen green-card step:
         pending PERMs on hold, no new PERMs, with knock-on risk to I-140
         timing and H-1B extensions beyond six years — while H-1B status
-        itself is not cancelled by a PERM suspension. Workers at Cognizant
+        itself is not canceled by a PERM suspension. Workers at Cognizant
         and Cloudera face the same uncertainty, compounded by the
         unclarified scope of the September 8 and September 18
         &quot;visa applications&quot; suspension. No official source tells
@@ -961,7 +1071,7 @@ export default function DolOigH1bPermAuditContent() {
           question ever touches your case.
         </li>
         <li>
-          <strong>If your PERM is with one of the eight suspended firms,
+          <strong>If your PERM is with a suspended employer,
           get advice — don&apos;t guess.</strong> A suspended PERM means
           the green-card path through that employer is paused with no
           announced end date. Alternatives exist for some workers — a
@@ -991,7 +1101,7 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://oig.dol.gov/hotlinecontact.htm"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           OIG Hotline
         </a>{" "}
         at (800) 347-3756. The
@@ -1013,7 +1123,7 @@ export default function DolOigH1bPermAuditContent() {
           <strong>Audit your own recruitment mechanics.</strong> For every
           PERM job: was it on your public careers site? Did the
           application channel actually work — did external emails arrive,
-          did the apply button function? Were U.S. résumés reviewed, and
+          did the apply button function? Were U.S. resumes reviewed, and
           are the lawful, job-related reasons for each rejection written
           down? Cloudera and Instacart both turned on mechanics this
           basic.
@@ -1083,20 +1193,21 @@ export default function DolOigH1bPermAuditContent() {
           180 days or lifted.</strong> The initial period would run to
           about early April 2027 if 20 CFR 656.31(b) applies from October
           8. No end date or reinstatement process had been published as of
-          December 5, 2026.
+          December 26, 2026.
         </li>
         <li>
-          <strong>Whether more employers will be added.</strong> The
-          Inspector General and the Vice President have signalled more
-          could follow — that is a signal, not a fact. Any new suspension
+          <strong>Whether more employers will be added.</strong> Kroger
+          was added on December 10, 2026, six days after the audit
+        announcement. The Inspector General and the Vice President have
+        signaled more could follow — that is a signal, not a fact. Any new suspension
           will presumably be announced publicly, and without advance
           warning.
         </li>
       </ul>
 
-      <h2 id="related-separate">Related, but Separate: the $100,000 Fee and the PERM Proposal</h2>
+      <h2 id="related-separate">Related, but Separate: the $100,000 Fee, the PERM Proposal, and the Prevailing-Wage Rule</h2>
       <p>
-        Two other stories are easy to confuse with the audit. They are not
+        Three other stories are easy to confuse with the audit. They are not
         part of it — but readers will ask, so here is the short version.
       </p>
       <p>
@@ -1115,7 +1226,18 @@ export default function DolOigH1bPermAuditContent() {
         not the September 30 California order — says DHS &quot;will comply
         with the court&apos;s order while DHS considers next steps,&quot;
         and that if the order is later lifted, DHS still plans to collect
-        the payment. A separate DHS proposal for a $103,265 fee on
+        the payment. Read that carefully: collection could resume only if{" "}
+        <strong>both</strong> blocking orders are lifted — the District of
+        Massachusetts vacatur <em>and</em> the Northern District of
+        California injunction. Lifting only one would leave the other in
+        place, so the fee would still not be collectible. Our{" "}
+        <Link
+          href="/blog/h1b-100k-fee-status"
+          className="font-semibold text-blue-700 hover:underline"
+        >
+          H-1B $100,000 fee status guide
+        </Link>{" "}
+        tracks both orders. A separate DHS proposal for a $103,265 fee on
         cap-subject H-1B petitions (proposed August 25, 2026; comments
         closed September 24, 2026) has no final rule and is not in effect.
         The December 4 audit announces <strong>no fee</strong>.
@@ -1127,6 +1249,25 @@ export default function DolOigH1bPermAuditContent() {
         the PERM Immigrant Visa Program&quot; (91 FR 73916, docket
         ETA-2026-0133), with comments due January 19, 2027. Nothing changes
         unless a final rule issues. Do not present it as part of the audit.
+      </p>
+
+      <p>
+        <strong>The prevailing-wage final rule is separate too.</strong>{" "}
+        DOL published it on December 11, 2026 (
+        <a
+          href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm"
+          className="text-blue-700 underline underline-offset-2"
+         target="_blank" rel="noopener noreferrer">
+          91 FR 82032
+        </a>
+        ), effective
+        February 9, 2027. It raises the four OEWS wage-level percentiles
+        for PERM and H-1B, H-1B1, and E-3 LCAs submitted on or after that
+        date. It does not change the OIG audit&apos;s scope. See our{" "}
+        <Link href="/blog/dol-prevailing-wage-rule-2026" className="text-blue-700 underline underline-offset-2">
+          DOL prevailing-wage rule guide
+        </Link>
+        .
       </p>
 
       <h2 id="faq">DOL OIG H-1B and PERM Audit: Frequently Asked Questions</h2>
@@ -1161,13 +1302,36 @@ export default function DolOigH1bPermAuditContent() {
         Cognizant, Infosys, Tata Consultancy Services, Wipro, HCL, and
         Capgemini — were named in a separate action, not in the audit. The
         audit evaluates the program; the investigation track is what
-        examines companies.
+        examines companies. Separately, DOL suspended PERM processing for
+        The Kroger Co. on December 10, 2026 — also not an audit action.
+      </p>
+      <h3>What happened with Kroger on December 10 and 11, 2026?</h3>
+      <p>
+        On December 10, 2026, DOL suspended PERM processing for The Kroger
+        Co. amid investigations into wage payments and potential
+        misrepresentations, fraud, and abuse, citing potential
+        inconsistencies between Kroger&apos;s 2025 and November 2026 layoffs
+        and its PERM filings attesting that no relevant layoffs of similarly
+        employed U.S. workers had occurred. On December 11, 2026, Kroger
+        said — as reported by Cincinnati stations WLWT and WXIX — that it
+        takes its legal obligations seriously and is cooperating fully with
+        DOL, and Inspector General D&apos;Esposito told Newsmax he is
+        leading the Kroger investigation. Those December 11 points are
+        secondary reporting, labeled as such; no primary Kroger statement
+        or OIG release on them was located as of December 26, 2026. The
+        suspension is not a finding of wrongdoing and is separate from the
+        December 2 audit. See the{" "}
+        <a href="#kroger" className="text-blue-700 underline underline-offset-2">
+          Kroger section
+        </a>
+        .
       </p>
       <h3>Does the audit affect my H-1B status or my PERM case?</h3>
       <p>
         Not by itself. The audit does not cancel visas, revoke approved
-        petitions, or pause PERM for employers that were not named on
-        October 8. If your PERM is with one of the eight suspended firms,
+        petitions, or pause PERM for employers that were not named in a
+        suspension. If your PERM is with one of the eight October 8 firms,
+        Cloudera, or Kroger (suspended December 10, 2026),
         that suspension — not the audit — is what pauses your case, and you
         should speak to an immigration attorney.
       </p>
@@ -1232,7 +1396,7 @@ export default function DolOigH1bPermAuditContent() {
           DOL Office of Inspector General, &quot;DOL OIG Launches
           Aggressive Foreign Labor Visa Fraud Audit—Targeting H-1B and
           PERM Applications&quot; (Dec. 4, 2026) —{" "}
-          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov
           </a>
         </li>
@@ -1241,13 +1405,13 @@ export default function DolOigH1bPermAuditContent() {
           Evaluation of the Employment and Training Administration&apos;s
           H-1B and Permanent Labor Certification Programs, Project No.
           06-P26-002-03-321 (Dec. 2, 2026) —{" "}
-          <a href="https://www.oig.dol.gov/public/oaprojects/H1-B%20PERM%20Engagement%20Memorandum%20120226.pdf" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.oig.dol.gov/public/oaprojects/H1-B%20PERM%20Engagement%20Memorandum%20120226.pdf" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov (PDF)
           </a>
         </li>
         <li>
           DOL Office of Inspector General, Recently Announced Projects —{" "}
-          <a href="https://www.oig.dol.gov/auditprojects.htm" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.oig.dol.gov/auditprojects.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov
           </a>{" "}
           — lists the Dec. 2, 2026 evaluation and the July 14, 2026 PERM
@@ -1256,14 +1420,14 @@ export default function DolOigH1bPermAuditContent() {
         <li>
           DOL Office of Inspector General, H-1B/PERM investigation launch
           (July 8, 2026) —{" "}
-          <a href="https://oig.dol.gov/public/Press%20Releases/OIG-Press-Release-070826.htm" className="text-blue-700 underline underline-offset-2">
+          <a href="https://oig.dol.gov/public/Press%20Releases/OIG-Press-Release-070826.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov
           </a>
         </li>
         <li>
           DOL Office of Inspector General, Dallas on-the-ground H-1B
           crackdown (Aug. 13, 2026) —{" "}
-          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-081326.htm" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-081326.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov
           </a>
         </li>
@@ -1271,7 +1435,7 @@ export default function DolOigH1bPermAuditContent() {
           DOL Office of Inspector General, &quot;President Trump Takes
           Historic Action to Combat Foreign Labor Fraud&quot; (Sept. 18,
           2026) —{" "}
-          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-091826.htm" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-091826.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             oig.dol.gov
           </a>
         </li>
@@ -1279,7 +1443,7 @@ export default function DolOigH1bPermAuditContent() {
           DOL, &quot;Department of Labor suspends processing of all
           Cloudera permanent labor certification applications&quot; (May
           12, 2026) —{" "}
-          <a href="https://www.dol.gov/index.php/newsroom/releases/eta/eta20260512" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.dol.gov/index.php/newsroom/releases/eta/eta20260512" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             dol.gov
           </a>
         </li>
@@ -1287,14 +1451,14 @@ export default function DolOigH1bPermAuditContent() {
           U.S. Department of Justice, &quot;U.S. Departments of Justice
           and Labor Secure Settlement with Cloudera, Enforce Two-Year
           PERM Debarment &amp; Back Pay&quot; (Oct. 16, 2026) —{" "}
-          <a href="https://www.justice.gov/opa/pr/us-departments-justice-and-labor-secure-settlement-cloudera-enforce-two-year-perm-debarment" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.justice.gov/opa/pr/us-departments-justice-and-labor-secure-settlement-cloudera-enforce-two-year-perm-debarment" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             justice.gov
           </a>
         </li>
         <li>
           U.S. Department of Justice, Civil Rights Division, Settlement
           Agreement — Cloudera (effective Oct. 13, 2026) —{" "}
-          <a href="https://www.justice.gov/crt/media/1465571/dl" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.justice.gov/crt/media/1465571/dl" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             justice.gov (PDF)
           </a>{" "}
           — the email-account detail, the PERM withdrawal requirement,
@@ -1304,95 +1468,58 @@ export default function DolOigH1bPermAuditContent() {
           U.S. Department of Justice / EEOC, &quot;Civil Rights Division
           and Equal Employment Opportunity Commission Secure $5,000,000
           Joint Settlement with Instacart&quot; (Oct. 20, 2026) —{" "}
-          <a href="https://www.eeoc.gov/newsroom/civil-rights-division-and-equal-employment-opportunity-commission-secure-5000000-joint" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.eeoc.gov/newsroom/civil-rights-division-and-equal-employment-opportunity-commission-secure-5000000-joint" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             eeoc.gov
           </a>
         </li>
         <li>
           20 CFR 656.10(f) (five-year retention) —{" "}
-          <a href="https://www.ecfr.gov/current/title-20/section-656.10" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.ecfr.gov/current/title-20/section-656.10" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             eCFR
           </a>
           ; 20 CFR 656.30(b)(1) (180-day PERM validity) —{" "}
-          <a href="https://www.law.cornell.edu/cfr/text/20/656.30" className="text-blue-700 underline underline-offset-2">
-            law.cornell.edu
+          <a href="https://www.ecfr.gov/current/title-20/section-656.30" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+            eCFR
           </a>
           ; 20 CFR 656.31(b) and (f) (suspension and debarment) —{" "}
-          <a href="https://www.law.cornell.edu/cfr/text/20/656.31" className="text-blue-700 underline underline-offset-2">
-            law.cornell.edu
+          <a href="https://www.ecfr.gov/current/title-20/section-656.31" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+            eCFR
           </a>
         </li>
         <li>
           DOL, PERM modernization NPRM, 91 FR 73916 (Nov. 17, 2026),
           docket ETA-2026-0133 —{" "}
-          <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             Federal Register
           </a>
         </li>
       </ul>
       <h3>Methodology and practitioner sources</h3>
       <p>
-        The October 8 suspensions have no written DOL release, OFLC
-        announcement, or Federal Register notice as of December 5, 2026
-        (re-checked that day: no written notice had appeared, and no
-        suspension had been reported lifted, extended, or added to — the
-        latest independent check, Dec. 1, 2026, found the same), so
+        The October 8 suspensions had no written DOL release, OFLC
+        announcement, or Federal Register notice as of December 26, 2026.
+        A separate December 10, 2026 DOL release then announced the
+        Kroger PERM suspension; that release does not supply a written
+        basis or end date for the October 8 group, so
         that section rests on press-conference statements as reported by
         law firms and the press — principally{" "}
-        <a
-          href="https://www.willkie.com/publications/2026/10/federal-government-suspends-microsoft-adobe-and-six-it-outsourcing-firms-from-perm"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          Willkie Farr &amp; Gallagher, &quot;Federal Government Suspends
+        Willkie Farr &amp; Gallagher, &quot;Federal Government Suspends
           Microsoft, Adobe, and Six IT Outsourcing Firms From PERM Labor
-          Certification&quot; (Oct. 19, 2026)
-        </a>{" "}
+          Certification&quot; (Oct. 19, 2026){" "}
         and{" "}
-        <a
-          href="https://www.ashoorilaw.com/blog/dol-perm-suspension/"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          Ashoori Law, &quot;DOL PERM Suspension&quot;
-        </a>
-        . The &quot;ten companies&quot; error is traced to a law-firm
+        Ashoori Law, &quot;DOL PERM Suspension&quot;. The &quot;ten companies&quot; error is traced to a law-firm
         alert that is internally inconsistent (title says nine, body says
         ten, next section says eight). The September 8 Cognizant and
         Cloudera suspensions are reported only via secondary coverage of
         the Inspector General&apos;s X posts —{" "}
-        <a
-          href="https://www.financialexpress.com/immigration/what-does-cognizants-perm-suspension-mean-for-indian-tech-workers-in-the-us/4334912/"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          Financial Express (Sept. 9, 2026)
-        </a>{" "}
+        Financial Express (Sept. 9, 2026){" "}
         and{" "}
-        <a
-          href="https://www.tryalma.com/learn/cognizant-cloudera-hit-with-perm-and-h-1b-suspension"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          Alma
-        </a>{" "}
+        Alma{" "}
         — and no written DOL or OIG release confirms an H-1B processing
         suspension for either company. The Fox News interview wording in
-        this guide is corroborated by two secondary reports of the
-        segment —{" "}
-        <a
-          href="https://immigration-analytics.com/2026/12/04/h-1b-audit-labor-inspector-general-fox-claims/"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          Immigration Analytics, &quot;H-1B Audit: Labor IG&apos;s Fraud
-          Claims vs. the Record&quot; (Dec. 4, 2026)
-        </a>{" "}
-        and{" "}
-        <a
-          href="https://updatefoxnews.com/news/2171/labor-department-launches-nationwide-audit-into-h-1b-visa-programs?sec=1"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          VideoFoxNews (a Fox News Clips mirror), &quot;Labor Department
-          Launches Nationwide Audit Into H-1B Visa Programs&quot; (Dec. 4,
-          2026)
-        </a>
-        , both quoting the same wording; the Fox video page itself carries
+        this guide is corroborated by secondary reporting of the segment —{" "}
+        Immigration Analytics, &quot;H-1B Audit: Labor IG&apos;s Fraud
+          Claims vs. the Record&quot; (Dec. 4, 2026); the Fox video page itself carries
         no transcript, and the clip was not watched first-hand. The
         interview quotes in this guide are therefore attributed to what
         D&apos;Esposito told Fox News&apos;s <em>The Ingraham Angle</em>,
@@ -1401,35 +1528,59 @@ export default function DolOigH1bPermAuditContent() {
         <a
           href="https://www.uscis.gov/i-129"
           className="text-blue-700 underline underline-offset-2"
-        >
+         target="_blank" rel="noopener noreferrer">
           I-129 page alert
         </a>
         ) and law-firm trackers (Ahluwalia, Samper, Blasingame). The &quot;what it means for you&quot; practical steps
-        are law-firm guidance, labelled as such in the text — they are not
+        are law-firm guidance, labeled as such in the text — they are not
         OIG instructions; the only official instruction in the OIG releases
         is to report suspected wrongdoing to the OIG Hotline at (800)
         347-3756. Employers and workers with cases affected by the
         suspensions or the audit should consult an immigration attorney.
-        VisaTalentUSA is
-        a{" "}
-        <a
-          href="https://hireskys.com"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          HireSkys
-        </a>{" "}
-        company.
       </p>
+      <h3>December 2026 update sources</h3>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>U.S. Department of Labor, December 10, 2026 release on the Kroger PERM suspension — <a href="https://www.dol.gov/index.php/newsroom/releases/eta/eta20261210-0" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">dol.gov</a>.</li>
+        <li>U.S. Department of Labor, December 10, 2026 prevailing-wage final-rule release — <a href="https://www.dol.gov/index.php/newsroom/releases/eta/eta20261210-1" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">dol.gov</a>.</li>
+        <li>
+          DOL, &quot;Improving Wage Protections for the Temporary and
+          Permanent Employment of Certain Foreign Nationals in the United
+          States,&quot; final rule, 91 FR 82032 (Dec. 11, 2026), effective
+          February 9, 2027 —{" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+            govinfo.gov
+          </a>
+        </li>
+        <li>
+          Kroger December 11, 2026 response as reported by WLWT and WXIX,
+          and Inspector General D&apos;Esposito&apos;s December 11, 2026
+          Newsmax remarks — secondary reporting, labeled as such in the
+          text; no primary Kroger statement or OIG release on those
+          remarks was located as of December 26, 2026.
+        </li>
+      </ul>
       <h3>Media coverage</h3>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           Fox News, <em>The Ingraham Angle</em>, interview with Inspector
           General Anthony P. D&apos;Esposito (Dec. 4, 2026) —{" "}
-          <a href="https://www.fox.com/watch/clip/6409242370112/labor-department-launches-nationwide-audit-into-h-1b-visas" className="text-blue-700 underline underline-offset-2">
+          <a href="https://www.fox.com/watch/clip/6409242370112/labor-department-launches-nationwide-audit-into-h-1b-visas" className="text-blue-700 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
             fox.com (video, 4m 10s; no transcript)
           </a>
         </li>
       </ul>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is general information
+          only, not legal or tax advice, and has not been reviewed by an
+          attorney. VisaTalentUSA is operated by HireSkys. See our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation. Published
+          December 5, 2026. Status last checked December 26, 2026.
+        </p>
+      </div>
 
       <h2 id="related-guides">Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
@@ -1445,61 +1596,21 @@ export default function DolOigH1bPermAuditContent() {
         </li>
         <li>
           <Link
-            href="/blog/perm-processing-time"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            PERM Processing Time 2026
-          </Link>{" "}
-          — how long each PERM stage takes, including the DOL audit queue.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-to-green-card"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B to Green Card: The Complete 2026 Guide
-          </Link>{" "}
-          — the full EB-2/EB-3 path, including PERM, I-140, and adjustment
-          of status.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-lca"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B LCA Guide 2026
-          </Link>{" "}
-          — the Labor Condition Application, and how LCA mismatches become
-          compliance problems.
-        </li>
-        <li>
-          <Link
             href="/blog/h1b-100k-fee-status"
             className="font-semibold text-blue-700 hover:underline"
           >
             H-1B $100,000 Fee Status 2026
           </Link>{" "}
-          — the fee&apos;s court history, and whether it is being
-          collected.
+          — the fee&apos;s court history, and why collection resumes only
+          if both the Massachusetts vacatur and the California injunction
+          are lifted.
         </li>
         <li>
-          <Link
-            href="/blog/h1b-visa-cost"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Visa Cost 2026: Complete Fee Breakdown
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">
+            DOL Prevailing Wage Rule 2026
           </Link>{" "}
-          — every government fee on the H-1B path.
-        </li>
-        <li>
-          <Link
-            href="/sponsors"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Sponsor Database
-          </Link>{" "}
-          — LCA filings, certification rates, and median wages for 1,065
-          sponsors, from real DOL disclosure data.
+          — the December 11 final rule raising PERM and LCA wage floors
+          from February 9, 2027.
         </li>
       </ul>
     </>

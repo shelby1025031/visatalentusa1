@@ -23,7 +23,7 @@ export default function PERMOverhaul2026Content() {
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          PERM Overhaul: Key Facts (November 17, 2026)
+          PERM Overhaul: Key Facts (checked December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -44,7 +44,8 @@ export default function PERMOverhaul2026Content() {
           </li>
           <li>
             <strong>Comment deadline:</strong> January 19, 2027, via
-            regulations.gov (docket ETA-2026-0133).
+            regulations.gov (docket{" "}
+            <a href="https://www.regulations.gov/docket/ETA-2026-0133" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">ETA-2026-0133</a>).
           </li>
           <li>
             <strong>Biggest changes (proposed):</strong> Schedule A would be
@@ -60,8 +61,13 @@ export default function PERMOverhaul2026Content() {
           </li>
           <li>
             <strong>What it does NOT change:</strong> prevailing-wage levels
-            and methodology, the 180-day PERM validity window, or the
-            national-interest-waiver exemption from labor certification.
+            and methodology <em>in this proposal</em>, the 180-day PERM
+            validity window, or the national-interest-waiver exemption from
+            labor certification. Separately, the DOL wage-levels rulemaking
+            (RIN 1205-AC30) became a final rule on December 11, 2026
+            (<a href="https://www.federalregister.gov/d/2026-25225" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>),
+            effective February 9, 2027, for prevailing-wage requests submitted
+            on or after that date.
           </li>
         </ul>
       </div>
@@ -168,8 +174,8 @@ export default function PERMOverhaul2026Content() {
       </p>
       <p>
         The enforcement backdrop matters too. DOL cites its September 2025
-        &ldquo;Project Firewall&rdquo; enforcement initiative, a July 2026
-        DOL-OIG investigation into H-1B fraud, and the September 2026
+        &ldquo;Project Firewall&rdquo; enforcement initiative, a July 2026{" "}
+        <Link href="/blog/dol-oig-h1b-perm-audit" className="font-semibold text-blue-700 hover:underline">DOL-OIG investigation into H-1B and PERM programs</Link>, and the September 2026
         suspension of Cognizant&apos;s PERM filings. DOL also notes that about
         60% of PERM applications are filed for individuals currently in H-1B
         status, and about 73% for workers on temporary nonimmigrant visas —
@@ -189,9 +195,9 @@ export default function PERMOverhaul2026Content() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Change</th>
-              <th className="py-2 pr-4">Today</th>
-              <th className="py-2">Proposed</th>
+              <th scope="col" className="py-2 pr-4">Change</th>
+              <th scope="col" className="py-2 pr-4">Today</th>
+              <th scope="col" className="py-2">Proposed</th>
             </tr>
           </thead>
           <tbody>
@@ -338,8 +344,8 @@ export default function PERMOverhaul2026Content() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Step</th>
-              <th className="py-2">What the proposal requires</th>
+              <th scope="col" className="py-2 pr-4">Step</th>
+              <th scope="col" className="py-2">What the proposal requires</th>
             </tr>
           </thead>
           <tbody>
@@ -513,11 +519,18 @@ export default function PERMOverhaul2026Content() {
         This point is easy to confuse with a separate rulemaking, so it
         deserves its own section. The proposal changes how prevailing wage determinations
         (PWDs) are processed, but it does <strong>not</strong> change wage
-        levels or the wage methodology. The OEWS-based levels stay exactly
-        where they are. The separate DOL proposal that would raise the four
-        wage levels (Level I from the 17th to the 34th percentile, and so on)
-        is a different rulemaking — RIN 1205-AC30, currently at the Office of
-        Information and Regulatory Affairs — and it is not part of this rule.
+        levels or the wage methodology, and the OEWS-based levels stay
+        exactly where they are under this proposal. The separate DOL
+        wage-levels rulemaking (RIN 1205-AC30), which raises the four wage
+        levels (Level I from the 17th to the 34th percentile, and so on), is
+        not part of this rule: DOL published it as a final rule on
+        December 11, 2026 (<a href="https://www.federalregister.gov/d/2026-25225" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>),
+        effective February 9, 2027, with the higher levels applying to
+        prevailing-wage requests submitted on or after that date. See our{" "}
+        <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">
+          DOL prevailing-wage rule guide
+        </Link>
+        .
       </p>
       <p>
         What the proposal does change on wages is process. Electronic filing
@@ -594,7 +607,8 @@ export default function PERMOverhaul2026Content() {
         Saturday, and January 18 is Martin Luther King Jr. Day, a federal
         holiday — so the Federal Register rolled the deadline to the next
         business day, Tuesday, January 19. Comments go to regulations.gov
-        under docket ETA-2026-0133.
+        under docket{" "}
+        <a href="https://www.regulations.gov/docket/ETA-2026-0133" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">ETA-2026-0133</a>.
       </p>
       <p>
         After comments close, DOL must read them and decide whether to issue
@@ -659,8 +673,10 @@ export default function PERMOverhaul2026Content() {
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <strong>Prevailing-wage levels and methodology</strong> — unchanged
-          by this rule. The separate wage-levels proposal (RIN 1205-AC30) is a
-          different rulemaking.
+          by this proposal. The separate wage-levels rulemaking (RIN
+          1205-AC30) became a final rule on December 11, 2026
+          (<a href="https://www.federalregister.gov/d/2026-25225" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>),
+          effective February 9, 2027; see the prevailing-wage section above.
         </li>
         <li>
           <strong>The 180-day PERM validity window</strong> — the I-140 must
@@ -700,8 +716,8 @@ export default function PERMOverhaul2026Content() {
         January 19, 2027. Sixty days after the November 17 publication is
         January 16, a Saturday, and January 18 is Martin Luther King Jr. Day,
         so the Federal Register rolled the deadline to the next business day,
-        Tuesday, January 19. Comments go to regulations.gov under docket
-        ETA-2026-0133.
+        Tuesday, January 19. Comments go to regulations.gov under docket{" "}
+        <a href="https://www.regulations.gov/docket/ETA-2026-0133" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">ETA-2026-0133</a>.
       </p>
       <h3>What happens to Schedule A nurses and physical therapists?</h3>
       <p>
@@ -755,7 +771,11 @@ export default function PERMOverhaul2026Content() {
         No. Wage levels and the OEWS-based methodology are unchanged by this
         proposal. It only changes PWD processing — electronic filing, the PWD
         before recruitment, no redetermination step. The wage-levels increase
-        is a separate DOL proposal (RIN 1205-AC30) still under review.
+        was a separate DOL rulemaking (RIN 1205-AC30) that became a final
+        rule on December 11, 2026
+        (<a href="https://www.federalregister.gov/d/2026-25225" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>),
+        effective February 9, 2027, for prevailing-wage requests submitted on
+        or after that date.
       </p>
       <h3>When would the new PERM rules take effect?</h3>
       <p>
@@ -795,41 +815,51 @@ export default function PERMOverhaul2026Content() {
         </a>{" "}
         for FY2021–FY2025, and unemployment-duration figures come from the
         Bureau of Labor Statistics&apos; October 2026 Employment Situation
-        report. Key sections cited: §656.3 (definitions, including
+        report. The separate prevailing-wage final rule is{" "}
+        <a href="https://www.federalregister.gov/d/2026-25225" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>{" "}
+        (FR Doc. 2026-25225). Current PERM regulations are at{" "}
+        <a href="https://www.ecfr.gov/current/title-20/chapter-V/part-656" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">20 CFR Part 656 on eCFR</a>.
+        Key sections cited: §656.3 (definitions, including
         &ldquo;layoff&rdquo;), §656.7 (transition), §656.13 (assurances and the
         layoff bar), §656.14 (notice of filing), §656.17 (recruitment), and
-        §656.40 (prevailing wage). Comments are submitted at{" "}
-        <a
-          href="https://www.regulations.gov"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-semibold text-blue-700 hover:underline"
-        >
-          regulations.gov
-        </a>{" "}
-        under docket ETA-2026-0133. This guide was published on the day the
+        §656.40 (prevailing wage). Comments are submitted at regulations.gov
+        under docket{" "}
+        <a href="https://www.regulations.gov/docket/ETA-2026-0133" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">ETA-2026-0133</a>. This guide was published on the day the
         proposal appeared in the Federal Register; DOL may revise the proposal
         in response to comments, so verify the current status at the Federal
         Register document linked above before making case decisions.
       </p>
 
+      <p className="text-sm text-slate-500">
+        <em>Published: November 17, 2026. Status last checked: December 26, 2026.</em>
+      </p>
+
       <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
         <p>
           <strong>Disclaimer:</strong> This guide is for informational
-          purposes only and is not legal advice. Immigration rules change
-          frequently — consult a qualified immigration attorney for advice
-          about your specific situation. VisaTalentUSA is a{" "}
+          purposes only and is not legal or tax advice, and has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
           <a
-            href="https://hireskys.com"
+            href="https://www.hireskys.com"
             className="text-blue-700 underline underline-offset-2"
           >
             HireSkys
-          </a>{" "}
-          company.
+          </a>
+          .
         </p>
       </div>
 
-      <h2 id="related-guides">Related Guides</h2>
+      <h2>Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <Link
@@ -860,16 +890,6 @@ export default function PERMOverhaul2026Content() {
           </Link>{" "}
           — what happens after PERM certification, including premium
           processing.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-visa-cost"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Visa Cost 2026: Complete Fee Breakdown
-          </Link>{" "}
-          — every government fee on the H-1B and green card path, verified
-          from official sources.
         </li>
       </ul>
     </>
