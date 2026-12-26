@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | VisaTalentUSA",
   },
   description:
-    "Search 1,670 top U.S. employers that sponsor H-1B visas. Salaries, LCA certification rates, and lottery odds from official Department of Labor disclosure data.",
+    "Search 1,680 U.S. employers that sponsor H-1B visas. Salaries, LCA certification rates, and lottery odds from official Department of Labor disclosure data.",
   metadataBase: new URL("https://visatalentusa.com"),
   alternates: {
     canonical: "https://visatalentusa.com/",
@@ -108,6 +108,16 @@ function Footer() {
               <li>
                 <Link href="/about" className="hover:text-blue-700">
                   About
+                </Link>
+              </li>
+              <li>
+                <Link href="/editorial-policy" className="hover:text-blue-700">
+                  Editorial Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/methodology" className="hover:text-blue-700">
+                  Methodology
                 </Link>
               </li>
               <li>
@@ -222,6 +232,31 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7375069227835841"
           crossOrigin="anonymous"
           strategy="afterInteractive"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "VisaTalentUSA",
+              url: "https://visatalentusa.com",
+              publishingPrinciples:
+                "https://visatalentusa.com/editorial-policy",
+              correctionsPolicy:
+                "https://visatalentusa.com/editorial-policy",
+              founder: {
+                "@type": "Person",
+                name: "Muhammad Talha",
+                url: "https://visatalentusa.com/author/muhammad-talha",
+              },
+              parentOrganization: {
+                "@type": "Organization",
+                name: "HireSkys",
+                url: "https://www.hireskys.com",
+              },
+            }),
+          }}
         />
         <RouteProgress />
         <Header />

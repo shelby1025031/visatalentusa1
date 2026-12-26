@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { displayEmployerName } from "@/lib/format";
 
 interface IndexEntry {
   slug: string;
@@ -21,7 +22,12 @@ export default function SearchBox() {
   useEffect(() => {
     fetch("/search-index.json")
       .then((r) => r.json())
-      .then((d) => setIndex(d))
+      // search-index.json is written at prebuild straight from Supabase
+      // display_name, bypassing lib/data — normalize casing on load so
+      // suggestions show "UL"/"CGI", not "Ul"/"Cgi". Slugs untouched.
+      .then((d: IndexEntry[]) =>
+        setIndex(d.map((e) => ({ ...e, name: displayEmployerName(e.name) })))
+      )
       .catch(() => {});
   }, []);
 
@@ -76,6 +82,13 @@ export default function SearchBox() {
 
   return (
     <div ref={boxRef} className="relative mx-auto w-full max-w-xl">
+      <span aria-live="polite" className="sr-only">
+        {showDropdown
+          ? results.length > 0
+            ? `${results.length} ${results.length === 1 ? "company" : "companies"} found`
+            : "No companies found"
+          : ""}
+      </span>
       <input
         value={q}
         onChange={(e) => {
@@ -88,14 +101,31 @@ export default function SearchBox() {
         placeholder="Search a company — e.g. Amazon, Google, Infosys…"
         className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-slate-900 shadow-sm outline-none placeholder:text-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
         role="combobox"
+        aria-label="Search a company"
         aria-expanded={showDropdown}
+        aria-controls="company-search-listbox"
+        aria-activedescendant={
+          showDropdown && results.length > 0
+            ? `company-search-option-${results[highlight]?.slug ?? results[0].slug}`
+            : undefined
+        }
         aria-autocomplete="list"
       />
       {showDropdown && (
-        <ul className="absolute z-10 mt-1 w-full overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
+        <ul
+          id="company-search-listbox"
+          role="listbox"
+          aria-label="Company suggestions"
+          className="absolute z-10 mt-1 w-full overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg"
+        >
           {results.length > 0 ? (
             results.map((r, i) => (
-              <li key={r.slug}>
+              <li
+                key={r.slug}
+                id={`company-search-option-${r.slug}`}
+                role="option"
+                aria-selected={i === highlight}
+              >
                 <Link
                   href={`/sponsors/${r.slug}`}
                   onClick={() => setOpen(false)}
@@ -112,7 +142,7 @@ export default function SearchBox() {
               </li>
             ))
           ) : (
-            <li className="px-4 py-3 text-sm text-slate-500">
+            <li role="option" aria-selected="false" aria-disabled="true" className="px-4 py-3 text-sm text-slate-500">
               No companies found for “{q.trim()}”. Try another name.
             </li>
           )}

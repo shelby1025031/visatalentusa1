@@ -65,6 +65,7 @@ export default function SponsorMatchSearch({
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<TitleEntry | null>(null);
   const [open, setOpen] = useState(false);
+  const [highlight, setHighlight] = useState(0);
   const boxRef = useRef<HTMLDivElement>(null);
 
   const suggestions = useMemo(() => {
@@ -77,6 +78,24 @@ export default function SponsorMatchSearch({
       .slice(0, 8)
       .map((x) => x.t);
   }, [query, titles]);
+
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setOpen(true);
+      setHighlight((h) => Math.min(h + 1, suggestions.length - 1));
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setHighlight((h) => Math.max(h - 1, 0));
+    } else if (e.key === "Enter") {
+      if (open && suggestions.length > 0) {
+        e.preventDefault();
+        pick(suggestions[highlight] ?? suggestions[0]);
+      }
+    } else if (e.key === "Escape") {
+      setOpen(false);
+    }
+  };
 
   const pick = (t: TitleEntry) => {
     setSelected(t);
@@ -100,22 +119,47 @@ export default function SponsorMatchSearch({
             setQuery(e.target.value);
             setSelected(null);
             setOpen(true);
+            setHighlight(0);
           }}
           onFocus={() => setOpen(true)}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
+          onKeyDown={onKeyDown}
+          role="combobox"
+          aria-expanded={open && query.trim().length >= 2}
+          aria-controls="sponsor-match-listbox"
+          aria-activedescendant={
+            open && suggestions.length > 0
+              ? `sponsor-match-option-${(suggestions[highlight] ?? suggestions[0]).slug}`
+              : undefined
+          }
+          aria-autocomplete="list"
           placeholder="e.g. Software Engineer, Data Analyst, Accountant…"
           autoComplete="off"
           className="mt-2 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-100"
         />
         {open && suggestions.length > 0 && (
-          <ul className="absolute z-10 mt-1 max-h-72 w-full overflow-auto rounded-lg border border-slate-200 bg-white shadow-lg">
-            {suggestions.map((t) => (
-              <li key={t.slug}>
+          <ul
+            id="sponsor-match-listbox"
+            role="listbox"
+            aria-label="Job title suggestions"
+            className="absolute z-10 mt-1 max-h-72 w-full overflow-auto rounded-lg border border-slate-200 bg-white shadow-lg"
+          >
+            {suggestions.map((t, i) => (
+              <li
+                key={t.slug}
+                id={`sponsor-match-option-${t.slug}`}
+                role="option"
+                aria-selected={i === highlight}
+              >
                 <button
                   type="button"
+                  tabIndex={-1}
                   onMouseDown={(e) => e.preventDefault()}
+                  onMouseEnter={() => setHighlight(i)}
                   onClick={() => pick(t)}
-                  className="flex w-full items-center justify-between px-4 py-2.5 text-left hover:bg-blue-50"
+                  className={`flex w-full items-center justify-between px-4 py-2.5 text-left hover:bg-blue-50 ${
+                    i === highlight ? "bg-blue-50" : ""
+                  }`}
                 >
                   <span className="font-medium text-slate-800">{t.title}</span>
                   <span className="text-xs text-slate-500">
@@ -175,9 +219,9 @@ export default function SponsorMatchSearch({
             <table className="w-full text-sm">
               <thead>
                 <tr className="bg-slate-50 text-left text-xs uppercase tracking-wide text-slate-500">
-                  <th className="px-4 py-2.5">#</th>
-                  <th className="px-4 py-2.5">Company</th>
-                  <th className="px-4 py-2.5 text-right">H-1B filings</th>
+                  <th scope="col" className="px-4 py-2.5">#</th>
+                  <th scope="col" className="px-4 py-2.5">Company</th>
+                  <th scope="col" className="px-4 py-2.5 text-right">H-1B filings</th>
                 </tr>
               </thead>
               <tbody>

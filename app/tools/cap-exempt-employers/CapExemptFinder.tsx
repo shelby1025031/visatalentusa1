@@ -178,7 +178,7 @@ export default function CapExemptFinder({
       </div>
 
       <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
-        <p className="text-sm text-slate-600">
+        <p aria-live="polite" aria-atomic="true" className="text-sm text-slate-600">
           Showing{" "}
           <strong className="text-slate-900">
             {Math.min(shown, results.length)}

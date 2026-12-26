@@ -2,18 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getTitles, getSiteStats, getSponsorSlugMap, slugifyEmployerName, type TitleEntry } from "@/lib/data";
-import { formatNum, formatUSD } from "@/lib/format";
+import { formatNum, formatUSD, isJunkTitleSlug, isDelistedTitleSlug } from "@/lib/format";
 
 const BASE = "https://visatalentusa.com";
 
 // Job-title pages that are code artifacts or meaningless generics — served
-// with noindex (see generateMetadata) and kept out of the sitemap.
-const JUNK_TITLES = new Set([
-  "ii", "ui", "ar", "avp", "systems", "software", "leader", "staff", "tiktok-shop",
-]);
-function isJunkTitle(slug: string): boolean {
-  return JUNK_TITLES.has(slug) || /-jc\d+/.test(slug);
-}
+// with per-page noindex (see generateMetadata) and kept out of the sitemap.
+// Set lives in lib/format.ts (isJunkTitleSlug); "mgr"/"lead" joined it
+// 2026-12-26 (Group C). The section itself stays indexable, and the URLs
+// keep returning 200 so no existing link breaks.
 
 export async function generateStaticParams() {
   const titles = await getTitles();
@@ -36,7 +33,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    ...(isJunkTitle(slug) ? { robots: { index: false, follow: true } } : {}),
+    ...(isJunkTitleSlug(slug) ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: url },
     openGraph: {
       images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
@@ -269,16 +266,24 @@ function buildFaqs(t: TitleEntry, ctx: TitleContext): { q: string; a: string }[]
   ];
 }
 
-/** 4 nearest-neighbor titles by FY2026 filing volume (similar-scale roles). */
+/** 4 nearest-neighbor titles by FY2026 filing volume (similar-scale roles).
+ * Delisted junk titles ("mgr"/"lead") are never suggested as related. */
 function relatedTitles(t: TitleEntry, titles: TitleEntry[]): TitleEntry[] {
+  // Neighbors are picked from the full ranked list (so a delisted title's
+  // own page still gets similar-scale neighbors), but delisted titles
+  // themselves are never suggested.
   const sorted = [...titles].sort((a, b) => b.total_cases - a.total_cases);
   const i = sorted.findIndex((x) => x.slug === t.slug);
   const out: TitleEntry[] = [];
   for (let off = 1; out.length < 4 && (i - off >= 0 || i + off < sorted.length); off++) {
-    if (i - off >= 0) out.push(sorted[i - off]);
-    if (out.length < 4 && i + off < sorted.length) out.push(sorted[i + off]);
+    if (i - off >= 0 && !isDelistedTitleSlug(sorted[i - off].slug)) {
+      out.push(sorted[i - off]);
+    }
+    if (out.length < 4 && i + off < sorted.length && !isDelistedTitleSlug(sorted[i + off].slug)) {
+      out.push(sorted[i + off]);
+    }
   }
-  return out;
+  return out.slice(0, 4);
 }
 
 /** Employer name in the top-10 table: a link only when the sponsor has a

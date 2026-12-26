@@ -46,14 +46,20 @@ export default function SponsorsClient({ sponsors }: { sponsors: IndexEntry[] })
   }
 
   const th = (label: string, key: SortKey, align = "text-right") => (
-    <th className={`px-4 py-3 font-semibold ${align}`}>
+    <th
+      scope="col"
+      aria-sort={
+        sortKey === key ? (sortDir === -1 ? "descending" : "ascending") : undefined
+      }
+      className={`px-4 py-3 font-semibold ${align}`}
+    >
       <button
         onClick={() => toggleSort(key)}
         className="inline-flex items-center gap-1 hover:text-blue-700"
       >
         {label}
         {sortKey === key && (
-          <span className="text-blue-700">{sortDir === -1 ? "↓" : "↑"}</span>
+          <span aria-hidden="true" className="text-blue-700">{sortDir === -1 ? "↓" : "↑"}</span>
         )}
       </button>
     </th>
@@ -74,7 +80,7 @@ export default function SponsorsClient({ sponsors }: { sponsors: IndexEntry[] })
           className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none sm:max-w-md"
           aria-label="Filter sponsors"
         />
-        <p className="text-sm text-slate-500">
+        <p aria-live="polite" aria-atomic="true" className="text-sm text-slate-500">
           Showing {formatNum(shown.length)} of {formatNum(filtered.length)} sponsors
         </p>
       </div>
@@ -84,15 +90,25 @@ export default function SponsorsClient({ sponsors }: { sponsors: IndexEntry[] })
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-600">
             <tr>
-              <th className="px-4 py-3 font-semibold">#</th>
-              <th className="px-4 py-3 font-semibold text-left">
+              <th scope="col" className="px-4 py-3 font-semibold">#</th>
+              <th
+                scope="col"
+                aria-sort={
+                  sortKey === "name"
+                    ? sortDir === -1
+                      ? "descending"
+                      : "ascending"
+                    : undefined
+                }
+                className="px-4 py-3 font-semibold text-left"
+              >
                 <button
                   onClick={() => toggleSort("name")}
                   className="inline-flex items-center gap-1 hover:text-blue-700"
                 >
                   Employer
                   {sortKey === "name" && (
-                    <span className="text-blue-700">{sortDir === -1 ? "↓" : "↑"}</span>
+                    <span aria-hidden="true" className="text-blue-700">{sortDir === -1 ? "↓" : "↑"}</span>
                   )}
                 </button>
               </th>

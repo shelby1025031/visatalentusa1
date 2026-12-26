@@ -76,6 +76,24 @@ export default function AboutPage() {
           to a single profile; minor attribution quirks are possible in a
           dataset of this size.
         </p>
+        <p>
+          How the database is built — coverage, employer grouping, and how
+          every statistic is defined — is documented on our{" "}
+          <Link
+            href="/methodology"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            methodology page
+          </Link>
+          . How we fact-check, update, and correct our guides is in our{" "}
+          <Link
+            href="/editorial-policy"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            editorial policy
+          </Link>
+          .
+        </p>
       </div>
     </div>
   );

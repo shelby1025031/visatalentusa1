@@ -263,14 +263,14 @@ export default async function SponsorPage({
             <table className="w-full text-left text-sm">
               <thead className="bg-slate-50 text-slate-600">
                 <tr>
-                  <th className="px-4 py-3 font-semibold">Wage level</th>
-                  <th className="px-4 py-3 font-semibold text-right">
+                  <th scope="col" className="px-4 py-3 font-semibold">Wage level</th>
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">
                     Filings
                   </th>
-                  <th className="px-4 py-3 font-semibold text-right">
+                  <th scope="col" className="px-4 py-3 font-semibold text-right">
                     Share of reported
                   </th>
-                  <th className="px-4 py-3 font-semibold">Distribution</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Distribution</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
@@ -342,9 +342,9 @@ export default async function SponsorPage({
         <table className="w-full text-left text-sm">
           <thead className="bg-slate-50 text-slate-600">
             <tr>
-              <th className="px-4 py-3 font-semibold">Job title</th>
-              <th className="px-4 py-3 font-semibold text-right">Filings</th>
-              <th className="px-4 py-3 font-semibold text-right">Avg. salary</th>
+              <th scope="col" className="px-4 py-3 font-semibold">Job title</th>
+              <th scope="col" className="px-4 py-3 font-semibold text-right">Filings</th>
+              <th scope="col" className="px-4 py-3 font-semibold text-right">Avg. salary</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100">

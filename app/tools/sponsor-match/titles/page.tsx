@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getTitles } from "@/lib/data";
+import { getTitles, isDelistedTitleSlug } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Browse All H-1B Job Titles A-Z | VisaTalentUSA",
   description:
-    "Browse the 500 most-filed FY2026 H-1B job titles A-Z with real sponsor data: total filings, median salaries, and DOL LCA certification rates from 1.6M+ official Department of Labor records.",
+    "Browse the most-filed FY2026 H-1B job titles A-Z with real sponsor data: total filings, median salaries, and DOL LCA certification rates from 1.6M+ official Department of Labor records.",
   keywords: [
     "h1b job titles",
     "h1b job titles list",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
     title: "Browse All H-1B Job Titles A-Z | VisaTalentUSA",
     description:
-      "The A-Z directory of the 500 most-filed FY2026 H-1B job titles, with real filing counts, median salaries, and sponsor data from official DOL records.",
+      "The A-Z directory of the most-filed FY2026 H-1B job titles, with real filing counts, median salaries, and sponsor data from official DOL records.",
     url: "https://visatalentusa.com/tools/sponsor-match/titles",
     type: "website",
     siteName: "VisaTalentUSA",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Browse All H-1B Job Titles A-Z",
     description:
-      "500 H-1B job titles with real sponsor data — filings, salaries, and certification rates. Free.",
+      "H-1B job titles with real sponsor data — filings, salaries, and certification rates. Free.",
   },
   robots: {
     index: true,
@@ -48,7 +48,12 @@ export default async function TitlesHubPage() {
   // busts the prerender cache. The assertion below makes any future
   // partial render fail the build loudly instead of shipping silently.
   const titles = await getTitles();
-  const sorted = [...titles].sort((a, b) => b.total_cases - a.total_cases);
+  // Delisted junk titles ("mgr"/"lead", Group C 2026-12-26) stay tracked
+  // (their pages serve noindex) but come off this directory. Every other
+  // tracked title is still listed; the heading/intro count is dynamic.
+  const sorted = titles
+    .filter((t) => !isDelistedTitleSlug(t.slug))
+    .sort((a, b) => b.total_cases - a.total_cases);
 
   const groups = new Map<string, typeof sorted>();
   for (const t of sorted) {
@@ -118,7 +123,7 @@ export default async function TitlesHubPage() {
         Browse All {sorted.length} H-1B Job Titles A-Z
       </h1>
       <p className="mt-4 text-lg text-slate-600">
-        The {sorted.length} most-filed FY2026 job titles in our H-1B
+        {sorted.length} of the 500 most-filed FY2026 job titles in our H-1B
         database, grouped alphabetically ({groupedCount} titles in{" "}
         {letters.length} letter groups). Click any title for the full sponsor
         report: total filings (all case statuses), median offered salary, DOL

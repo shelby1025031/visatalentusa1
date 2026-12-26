@@ -440,7 +440,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "How to read any H-1B salary database properly: what an LCA wage really is, what wage levels I–IV mean, step-by-step searches by company, job title and state, and how to compare two offers — all from real DOL LCA records, with worked examples from Amazon and Software Engineer.",
     datePublished: "2026-10-28T00:00:00+00:00",
-    dateModified: "2026-10-28T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 14,
     tags: ["H-1B Salary Database", "H-1B Salaries", "Guides", "H-1B Guides"],
     faqs: [
@@ -462,7 +462,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How do I find salaries at a specific company?",
-        answer: "Open the company's sponsor profile from the list of 1,670 grouped H-1B sponsors. Amazon's profile, for example, shows 25,214 full-year FY2026 filings, a $162,600 median offered salary, a 99.94% LCA certification rate, and breakdowns by top titles and worksite states.",
+        answer: "Open the company's sponsor profile from the list of 1,680 grouped H-1B sponsors (as of December 26, 2026). Amazon's profile, for example, shows 25,214 full-year FY2026 filings, a $162,600 median offered salary, a 99.94% LCA certification rate, and breakdowns by top titles and worksite states.",
       },
       {
         question: "Can I compare two job offers with this data?",

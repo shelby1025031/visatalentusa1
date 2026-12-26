@@ -4,9 +4,9 @@ import H1BTransferTool from "./H1BTransferTool";
 
 export const metadata: Metadata = {
   title:
-    "H-1B Transfer Guide 2026: Fees & Timeline Checker",
+    "H-1B Transfer Calculator 2026: Fees, Timeline & Eligibility",
   description:
-    "Free H-1B transfer tool: calculate petition fees, estimate your transfer timeline, check eligibility, and track your document checklist. Everything about changing H-1B employers in one place.",
+    "Free H-1B transfer calculator: calculate petition fees, estimate your transfer timeline, check eligibility, and track your document checklist. Everything about changing H-1B employers in one place.",
   keywords: [
     "h1b transfer",
     "h1b transfer fee",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://visatalentusa.com/tools/h1b-transfer" },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "VisaTalentUSA — H-1B Sponsor Database" }],
-    title: "H-1B Transfer Guide 2026: Fees & Timeline",
+    title: "H-1B Transfer Calculator 2026: Fees, Timeline & Eligibility",
     description:
       "Calculate H-1B transfer fees, estimate timelines, check eligibility, and track documents. Free interactive tool.",
     url: "https://visatalentusa.com/tools/h1b-transfer",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "H-1B Transfer Guide — Fees, Timeline & Eligibility Checker",
+    title: "H-1B Transfer Calculator — Fees, Timeline & Eligibility",
     description:
       "Free tool: H-1B transfer fee calculator, timeline estimator, eligibility quiz, and document checklist.",
   },
@@ -84,7 +84,7 @@ export default function H1BTransferPage() {
     "@graph": [
       {
         "@type": "WebApplication",
-        name: "H-1B Transfer Guide — Fees, Timeline & Eligibility Checker",
+        name: "H-1B Transfer Calculator — Fees, Timeline & Eligibility",
         description:
           "Free interactive H-1B transfer tool: fee calculator with USCIS fee breakdown, regular vs premium timeline estimator with AC21 portability guidance, 5-question eligibility checker, and a document checklist with progress tracking.",
         url: "https://visatalentusa.com/tools/h1b-transfer",

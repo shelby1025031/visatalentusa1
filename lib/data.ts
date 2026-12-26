@@ -14,6 +14,7 @@ import indexJson from "../.build-data/index.json";
 import titlesJson from "../.build-data/titles.json";
 import capExemptJson from "../.build-data/cap-exempt.json";
 import statsJson from "../.build-data/stats.json";
+import { displayEmployerName, displayJobTitle } from "./format";
 
 export interface TitleStat {
   title: string;
@@ -74,7 +75,14 @@ function readJson<T>(filename: string): T {
 }
 
 export async function getSearchIndex(): Promise<IndexEntry[]> {
-  return indexJson as unknown as IndexEntry[];
+  // Display-layer name normalization (lib/format.ts): casing only, slugs and
+  // counts untouched. Mapped to new objects so the imported JSON is never
+  // mutated. Every consumer (sponsors hub, A-Z index, search, related
+  // sponsors, sponsor-match employer links) gets the fixed name for free.
+  return (indexJson as unknown as IndexEntry[]).map((e) => ({
+    ...e,
+    name: displayEmployerName(e.name),
+  }));
 }
 
 /** Slugify an employer display name (same rule title pages used to build links). */
@@ -108,7 +116,20 @@ export async function getSponsorSlugMap(): Promise<Record<string, string>> {
 
 export async function getSponsor(slug: string): Promise<Sponsor | null> {
   try {
-    return readJson<Sponsor>(`${slug}.json`);
+    const sponsor = readJson<Sponsor>(`${slug}.json`);
+    // Display-layer normalization: employer name + per-year top job titles.
+    // lib/analysis.ts intro/FAQ copy and the sponsor page table all read
+    // these fields, so "Sw Engineer" / "Ul" are fixed everywhere at once.
+    sponsor.display_name = displayEmployerName(sponsor.display_name);
+    for (const year of Object.values(sponsor.years)) {
+      if (Array.isArray(year.top_titles)) {
+        year.top_titles = year.top_titles.map((t) => ({
+          ...t,
+          title: displayJobTitle(t.title),
+        }));
+      }
+    }
+    return sponsor;
   } catch {
     return null;
   }
@@ -125,11 +146,26 @@ export interface TitleEntry {
 }
 
 export async function getSiteStats(): Promise<SiteStats> {
-  return statsJson as unknown as SiteStats;
+  const stats = statsJson as unknown as SiteStats;
+  return {
+    ...stats,
+    top50: stats.top50.map((e) => ({ ...e, name: displayEmployerName(e.name) })),
+  };
 }
 
 export async function getTitles(): Promise<TitleEntry[]> {
-  return titlesJson as unknown as TitleEntry[];
+  // Display-layer normalization: title casing + top-employer names. Slugs
+  // are untouched, so title URLs, ranks and the 500-title list do not move.
+  // Employer-link resolution slugifies the name (lowercase), so casing
+  // fixes cannot change which sponsor page a name links to.
+  return (titlesJson as unknown as TitleEntry[]).map((t) => ({
+    ...t,
+    title: displayJobTitle(t.title),
+    top_employers: (t.top_employers ?? []).map((e) => ({
+      ...e,
+      employer: displayEmployerName(e.employer),
+    })),
+  }));
 }
 
 export interface CapExemptEmployer {
@@ -147,9 +183,24 @@ export interface CapExemptEmployer {
 }
 
 export async function getCapExemptEmployers(): Promise<CapExemptEmployer[]> {
-  return capExemptJson as unknown as CapExemptEmployer[];
+  return (capExemptJson as unknown as CapExemptEmployer[]).map((e) => ({
+    ...e,
+    name: displayEmployerName(e.name),
+    top_titles: (e.top_titles ?? []).map((t) => ({
+      ...t,
+      title: displayJobTitle(t.title),
+    })),
+  }));
 }
 
 // Formatting helpers live in the client-safe "./format" module.
 // Re-exported here so existing "@/lib/data" imports keep working.
-export { formatNum, formatUSD, formatPct } from "./format";
+export {
+  formatNum,
+  formatUSD,
+  formatPct,
+  displayEmployerName,
+  displayJobTitle,
+  isJunkTitleSlug,
+  isDelistedTitleSlug,
+} from "./format";

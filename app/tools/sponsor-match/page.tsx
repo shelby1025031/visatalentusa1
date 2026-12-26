@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getTitles, getSponsorSlugMap, getSearchIndex } from "@/lib/data";
+import { getTitles, getSponsorSlugMap, getSearchIndex, isDelistedTitleSlug } from "@/lib/data";
 import SponsorMatchSearch from "./SponsorMatchSearch";
 
 export const metadata: Metadata = {
@@ -165,7 +165,12 @@ export default async function SponsorMatchPage() {
       </div>
 
       <div className="mt-8">
-        <SponsorMatchSearch titles={sorted} sponsorSlugs={sponsorSlugs} />
+        {/* Delisted junk titles ("mgr"/"lead") are not suggested in search;
+            sorted itself is untouched so counts/popular titles do not move. */}
+        <SponsorMatchSearch
+          titles={sorted.filter((t) => !isDelistedTitleSlug(t.slug))}
+          sponsorSlugs={sponsorSlugs}
+        />
       </div>
 
       {/* Popular titles - internal links to SEO pages */}

@@ -22,8 +22,8 @@ export default function H1BSalaryDatabaseContent() {
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
           <li>
             <strong>Source:</strong> U.S. Department of Labor LCA disclosure
-            data — 1,532,089 H-1B records across FY2024–FY2026, normalized
-            through an open-source pipeline.
+            data — 1,644,807 H-1B records across FY2024–FY2026 (FY2026
+            full year), normalized through an open-source pipeline.
           </li>
           <li>
             <strong>What the wage means:</strong> the offered annual wage
@@ -31,13 +31,14 @@ export default function H1BSalaryDatabaseContent() {
             of what you will personally earn.
           </li>
           <li>
-            <strong>National median offered salary shown on
-            VisaTalentUSA:</strong> $120,973.
+            <strong>National median offered salary (full-year FY2026,
+            all filings):</strong> $126,447 ($126,818 across the
+            certified set).
           </li>
           <li>
-            <strong>FY2026 figures are labelled &ldquo;through
-            Q3&rdquo;:</strong> FY2026 data covers decisions through June 30,
-            2026, so it is a partial year, not a full year.
+            <strong>FY2026 figures are full-year:</strong> FY2026 data
+            covers the full fiscal year (October 1, 2025 – September 30,
+            2026), not a partial year.
           </li>
           <li>
             <strong>Certification rate is not an approval rate:</strong> the
@@ -75,8 +76,8 @@ export default function H1BSalaryDatabaseContent() {
         Two things follow from this. First, a salary database shows offered
         wages, not payroll data — nobody&apos;s payslip is in it. Second,
         filing counts are counts of applications, not counts of people: a
-        single LCA can cover more than one worker, so &ldquo;19,937
-        filings&rdquo; does not mean 19,937 individual people.
+        single LCA can cover more than one worker, so &ldquo;25,214
+        filings&rdquo; does not mean 25,214 individual people.
       </p>
 
       <h2>Where the data comes from</h2>
@@ -84,19 +85,20 @@ export default function H1BSalaryDatabaseContent() {
         The source is the Department of Labor&apos;s Employment and
         Training Administration, which publishes LCA disclosure files for
         every fiscal year. VisaTalentUSA normalizes those files through an
-        open-source pipeline into a searchable database: 1,532,089 H-1B
-        records across FY2024–FY2026. Employer names and job titles are
-        grouped and normalized — for example, &ldquo;Sr. Software
+        open-source pipeline into a searchable database: 1,644,807 H-1B
+        records across FY2024–FY2026 (FY2026 full year). Employer names
+        and job titles are grouped and normalized — for example, &ldquo;Sr. Software
         Engineer&rdquo; rolls into &ldquo;Software Engineer&rdquo; — so
         counts reflect real demand, not spelling variants.
       </p>
       <p>
-        The sponsor side of the site covers the Top 1,000 employers — the
-        largest H-1B filers, which is the most useful slice for job
-        targeting, not an exhaustive list of every filer. New employer
-        records are added daily, so published totals move slightly over
-        time; the worked examples in this guide are FY2026 figures through
-        Q3, checked on October 28, 2026. The title side covers hundreds of
+        The sponsor side of the site covers 1,680 grouped employer
+        profiles (as of December 26, 2026) — the largest H-1B filers,
+        which is the most useful slice for job targeting, not an
+        exhaustive list of every filer. New employer records are added
+        daily, so published totals move slightly over time; the worked
+        examples in this guide are full-year FY2026 figures, checked on
+        December 26, 2026. The title side covers hundreds of
         job titles, each with its own filing count, median offered salary,
         and top employers.
       </p>
@@ -209,47 +211,46 @@ export default function H1BSalaryDatabaseContent() {
         .
       </p>
       <p>
-        A real example makes the mix concrete. Amazon&apos;s FY2026
-        (through Q3) filings show the following wage-level mix, among the
-        15,250 cases that carry a wage level on file:
+        The national mix makes this concrete. Among the 472,223
+        certified full-year FY2026 filings that carry a wage level,
+        Level II is the modal filing:
       </p>
       <table>
         <thead>
           <tr>
             <th>Wage level</th>
-            <th>Amazon cases</th>
+            <th>Certified FY2026 filings</th>
             <th>Share of levelled cases</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Level I</td>
-            <td>3,649</td>
-            <td>23.9%</td>
+            <td>89,233</td>
+            <td>18.9%</td>
           </tr>
           <tr>
             <td>Level II</td>
-            <td>7,055</td>
-            <td>46.3%</td>
+            <td>189,089</td>
+            <td>40.0%</td>
           </tr>
           <tr>
             <td>Level III</td>
-            <td>2,570</td>
-            <td>16.9%</td>
+            <td>95,433</td>
+            <td>20.2%</td>
           </tr>
           <tr>
             <td>Level IV</td>
-            <td>1,976</td>
-            <td>13.0%</td>
+            <td>98,468</td>
+            <td>20.9%</td>
           </tr>
         </tbody>
       </table>
       <p>
-        Note the denominator: 4,687 of Amazon&apos;s 19,937 FY2026 (through
-        Q3) cases carry no wage level in the record, so the shares above
-        describe only the 15,250 cases with a level on file. That is normal
-        in LCA data — a missing field is reported as missing, never filled
-        in with a guess.
+        Note the denominator: the shares describe only certified filings
+        with a level on file (472,223 of 528,265 certified filings).
+        That is normal in LCA data — a missing field is reported as
+        missing, never filled in with a guess.
       </p>
 
       <h2>Step by step: search by company</h2>
@@ -262,7 +263,8 @@ export default function H1BSalaryDatabaseContent() {
         <li>
           <strong>Open the sponsor profile.</strong> From the{" "}
           <Link href="/sponsors" className="underline text-blue-600">
-            Top 1,000 sponsor list
+            sponsor list (1,680 grouped employer profiles as of December 26,
+          2026)
           </Link>
           , open{" "}
           <Link href="/sponsors/amazon" className="underline text-blue-600">
@@ -271,20 +273,18 @@ export default function H1BSalaryDatabaseContent() {
           .
         </li>
         <li>
-          <strong>Read the three headline numbers.</strong> For FY2026
-          (through Q3), Amazon filed 19,937 LCAs, of which 19,933 were
-          certified — an LCA certification rate of 99.98% — with a median
-          offered salary of $158,000 and an average of $159,696. Volume
-          tells you the program is real; the certification rate tells you
-          the filings are clean; the median tells you the market level.
+          <strong>Read the three headline numbers.</strong> For full-year
+          FY2026, Amazon filed 25,214 LCAs across its grouped employer
+          family, with an LCA certification rate of 99.94% and a median
+          offered salary of $162,600. Volume tells you the program is
+          real; the certification rate tells you the filings are clean;
+          the median tells you the market level.
         </li>
         <li>
-          <strong>Read the top titles.</strong> Amazon&apos;s largest
-          FY2026 (through Q3) title groups are Software Dev Engineer
-          (6,137 filings, $163,834 average), Software Development Engineer
-          (2,459 filings, $168,352 average), and Manager (1,091 filings,
-          $202,650 average). If your title is not in the top list, the
-          company may still sponsor for it — check the title search
+          <strong>Read the top titles.</strong> The profile lists the
+          employer&apos;s largest title groups with filing counts and
+          average offered wages. If your title is not in the top list,
+          the company may still sponsor for it — check the title search
           instead.
         </li>
         <li>
@@ -318,17 +318,14 @@ export default function H1BSalaryDatabaseContent() {
         </li>
         <li>
           <strong>Read the snapshot.</strong> For Software Engineer in
-          FY2026 (through Q3): 40,003 filings, a median offered salary of
-          $151,000, and 39,360 certified cases — an LCA certification rate
-          of 98.4%. The filing count is your demand signal; the median is
+          full-year FY2026: 50,632 filings and a median offered salary of
+          $151,000. The filing count is your demand signal; the median is
           your negotiation benchmark.
         </li>
         <li>
-          <strong>Read the top employers.</strong> For Software Engineer,
-          the largest FY2026 (through Q3) filers are Google (4,779),
-          Meta (Facebook) (2,439), Walmart (892), LinkedIn (795), and
-          PayPal (651). Those are the companies with proven, active
-          programs for your exact title.
+          <strong>Read the top employers.</strong> The snapshot ranks the
+          largest filers for your exact title — the companies with
+          proven, active programs for that title.
         </li>
         <li>
           <strong>Open the full title report.</strong> Every title has a
@@ -356,12 +353,13 @@ export default function H1BSalaryDatabaseContent() {
         by worksite state.
       </p>
       <p>
-        Amazon again, FY2026 (through Q3): 10,310 of its 19,937 filings
-        (51.7%) list Washington as the worksite state, followed by
-        California (2,995), Texas (2,123), New York (1,242), and Virginia
-        (1,154). So &ldquo;what does Amazon pay in Texas?&rdquo; is a
-        meaningful question — but &ldquo;what does Texas pay?&rdquo; is
-        not, until you fix the employer and the title too.
+        Nationally, worksite state is concentrated: in the certified
+        full-year FY2026 set, California accounts for 103,214 filings
+        (19.5% of 528,265) at a $167,369 median offered wage, and Texas
+        for 78,769 (14.9%) at a $115,752 median. So &ldquo;what does
+        this employer pay in Texas?&rdquo; is a meaningful question —
+        but &ldquo;what does Texas pay?&rdquo; is not, until you fix the
+        employer and the title too.
       </p>
       <p>
         Two cautions for state numbers. First, worksite state is where the
@@ -378,79 +376,79 @@ export default function H1BSalaryDatabaseContent() {
         The only rule that matters: compare the same metric, in the same
         year, from the same source. A title median is not comparable to an
         employer median, and a full-year figure is not comparable to a
-        through-Q3 figure. With that rule, two tables do most of the work.
+        partial-year figure. With that rule, two tables do most of the work.
       </p>
       <p>
-        First, employers — FY2026 (through Q3) median offered salary,
-        all titles:
+        First, employers — full-year FY2026 median offered salary,
+        grouped employer families, all titles:
       </p>
       <table>
         <thead>
           <tr>
             <th>Employer</th>
-            <th>FY2026 (through Q3) filings</th>
+            <th>Full-year FY2026 filings</th>
             <th>Median offered salary</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Google</td>
-            <td>7,389</td>
-            <td>$193,000</td>
+            <td>8,979</td>
+            <td>$197,000</td>
           </tr>
           <tr>
             <td>Apple</td>
-            <td>5,633</td>
-            <td>$171,600</td>
+            <td>7,362</td>
+            <td>$175,892</td>
           </tr>
           <tr>
             <td>Amazon</td>
-            <td>19,937</td>
-            <td>$158,000</td>
+            <td>25,214</td>
+            <td>$162,600</td>
           </tr>
           <tr>
             <td>EY (Ernst &amp; Young)</td>
-            <td>5,403</td>
-            <td>$155,468</td>
+            <td>6,661</td>
+            <td>$160,121</td>
           </tr>
           <tr>
             <td>Cognizant</td>
-            <td>5,799</td>
-            <td>$111,030</td>
+            <td>7,076</td>
+            <td>$113,630</td>
           </tr>
         </tbody>
       </table>
       <p>
-        Second, job titles — FY2026 (through Q3) median offered salary,
-        all employers:
+        Second, job titles — full-year FY2026 median offered salary,
+        certified set, all employers:
       </p>
       <table>
         <thead>
           <tr>
             <th>Job title</th>
-            <th>FY2026 (through Q3) filings</th>
+            <th>Full-year FY2026 certified filings</th>
             <th>Median offered salary</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>Manager</td>
-            <td>9,167</td>
-            <td>$168,842</td>
+            <td>12,061</td>
+            <td>$169,770</td>
           </tr>
           <tr>
             <td>Software Engineer</td>
-            <td>40,003</td>
+            <td>49,812</td>
             <td>$151,000</td>
           </tr>
           <tr>
             <td>Data Engineer</td>
-            <td>6,793</td>
-            <td>$124,000</td>
+            <td>8,799</td>
+            <td>$125,400</td>
           </tr>
           <tr>
             <td>Software Developer</td>
-            <td>15,125</td>
+            <td>19,226</td>
             <td>$112,923</td>
           </tr>
         </tbody>
@@ -458,9 +456,9 @@ export default function H1BSalaryDatabaseContent() {
       <p>
         Use the tables like this. If you hold an offer from Cognizant at
         $115,000, the employer table tells you that sits just above
-        Cognizant&apos;s own $111,030 median — a fair offer by that
+        Cognizant&apos;s own $113,630 median — a fair offer by that
         company&apos;s own market, even though it trails Google&apos;s
-        $193,000. If you hold a Software Engineer offer at $140,000, the
+        $197,000. If you hold a Software Engineer offer at $140,000, the
         title table tells you it trails the $151,000 title median — a
         real, citable data point for negotiation. Neither table promises
         you a number; both tell you where your number stands.
@@ -473,10 +471,11 @@ export default function H1BSalaryDatabaseContent() {
       </p>
       <ul className="list-disc space-y-1 pl-5">
         <li>
-          <strong>FY2026 is partial.</strong> All FY2026 figures here are
-          through Q3 (data ends June 30, 2026). Never compare a through-Q3
-          figure with a full-year figure, and only compare year-on-year
-          for the same period.
+          <strong>FY2026 here is full-year.</strong> All FY2026 figures
+          in this guide cover the full fiscal year (October 1, 2025 –
+          September 30, 2026). Never compare a partial-year figure from
+          another source with a full-year figure, and only compare
+          year-on-year for the same period.
         </li>
         <li>
           <strong>Certified - Withdrawn counts as certified.</strong>{" "}
@@ -493,8 +492,10 @@ export default function H1BSalaryDatabaseContent() {
           total pay.
         </li>
         <li>
-          <strong>Top 1,000 is a slice, not the whole market.</strong>{" "}
-          The sponsor ranking covers the largest filers. Smaller sponsors
+          <strong>The sponsor list is a slice, not the whole
+          market.</strong>{" "}
+          The ranking covers 1,680 grouped employer profiles (as of
+          December 26, 2026) — the largest filers. Smaller sponsors
           with a handful of filings exist in the full DOL files but are
           not the focus of the ranking.
         </li>
@@ -518,9 +519,9 @@ export default function H1BSalaryDatabaseContent() {
       <p>
         Yes — when the database cites the Department of Labor. Every
         figure in this guide comes from DOL Labor Condition Application
-        disclosure data: 1,532,089 H-1B records across FY2024–FY2026,
-        normalized through an open-source pipeline. If a salary site
-        cannot name its source, treat its numbers as marketing, not data.
+        disclosure data: 1,644,807 H-1B records across FY2024–FY2026
+        (FY2026 full year), normalized through an open-source pipeline. If
+        a salary site cannot name its source, treat its numbers as marketing, not data.
       </p>
 
       <h3>What is the difference between LCA wage and actual salary?</h3>
@@ -551,25 +552,26 @@ export default function H1BSalaryDatabaseContent() {
         <Link href="/tools/sponsor-match" className="underline text-blue-600">
           Sponsor Match Finder
         </Link>
-        : type your title and read the snapshot — total FY2026 (through
-        Q3) filings, median offered salary, and LCA certification rate —
+        : type your title and read the snapshot — total full-year FY2026
+        filings, median offered salary, and LCA certification rate —
         plus the ranked list of top sponsoring employers for that exact
-        title. For Software Engineer, that snapshot is 40,003 filings and
-        a $151,000 median.
+        title. For Software Engineer, that snapshot is 50,632 filings
+        and a $151,000 median.
       </p>
 
       <h3>How do I find salaries at a specific company?</h3>
       <p>
         Open the company&apos;s sponsor profile from the{" "}
         <Link href="/sponsors" className="underline text-blue-600">
-          Top 1,000 sponsor list
+          sponsor list (1,680 grouped employer profiles as of December
+          26, 2026)
         </Link>
         . For example,{" "}
         <Link href="/sponsors/amazon" className="underline text-blue-600">
           Amazon&apos;s profile
         </Link>{" "}
-        shows 19,937 FY2026 (through Q3) filings, a $158,000 median offered
-        salary, a 99.98% LCA certification rate, and breakdowns by top
+        shows 25,214 full-year FY2026 filings, a $162,600 median offered
+        salary, a 99.94% LCA certification rate, and breakdowns by top
         titles and worksite states.
       </p>
 
@@ -577,10 +579,10 @@ export default function H1BSalaryDatabaseContent() {
       <p>
         Yes, if you compare the same metric in the same year: employer
         medians against employer medians, or title medians against title
-        medians, all FY2026 (through Q3). An offer above the matching
+        medians, all full-year FY2026. An offer above the matching
         median is strong; an offer well below it is a citable negotiation
-        point. Never compare a title median with an employer median, and
-        never compare a through-Q3 figure with a full-year figure.
+        point. Never compare a title median with an employer median, or
+        a partial-year figure with a full-year figure.
       </p>
 
       <h3>Is the median salary a guaranteed salary?</h3>
@@ -634,10 +636,11 @@ export default function H1BSalaryDatabaseContent() {
       </ul>
 
       <p className="text-sm text-slate-500">
-        Published October 28, 2026. All salary figures are FY2026 (through
-        Q3) medians and counts from U.S. Department of Labor LCA disclosure
-        data via VisaTalentUSA&apos;s database, checked October 28, 2026.
-        Figures move slightly as new employer records are added daily.
+        Published October 28, 2026; updated December 26, 2026. All salary
+        figures are full-year FY2026 medians and counts from U.S.
+        Department of Labor LCA disclosure data via VisaTalentUSA&apos;s
+        database, checked December 26, 2026. Figures move slightly as new
+        employer records are added daily.
       </p>
     </>
   );

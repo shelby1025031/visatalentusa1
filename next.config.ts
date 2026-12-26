@@ -27,6 +27,11 @@ const nextConfig: NextConfig = {
       "ibm-corporation": "ibm",
       "capgemini-america": "capgemini",
       "mount-sinai-hospital": "mount-sinai",
+      // Added 26 Dec 2026 (23 Dec GSC 404 match, live-verified same-entity):
+      "citi": "citi-2",
+      "louisiana-state-university-and-a-m-college":
+        "louisiana-state-university-and-a-m-college-2",
+      "macys-systems-technology": "macys-systems-and-technology",
     };
     return Object.entries(sponsorRenames).map(([from, to]) => ({
       source: `/sponsors/${from}`,

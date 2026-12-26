@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { blogPosts, AUTHOR } from "@/lib/blog";
+import { getSearchIndex } from "@/lib/data";
 
 const BASE = "https://visatalentusa.com";
 
@@ -26,21 +27,50 @@ export const metadata: Metadata = {
   },
 };
 
-export default function AuthorPage() {
-  const jsonLd = {
+export default async function AuthorPage() {
+  const sponsors = await getSearchIndex();
+  const employerCount = sponsors.length.toLocaleString("en-US");
+  const jsonLd = [
+    {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: AUTHOR.name,
-    url: `${BASE}${AUTHOR.path}`,
-    image: `${BASE}${AUTHOR.image}`,
-    jobTitle: "Founder",
-    worksFor: {
-      "@type": "Organization",
-      name: "HireSkys",
-      url: "https://www.hireskys.com",
+    "@type": "ProfilePage",
+    mainEntity: {
+      "@type": "Person",
+      name: AUTHOR.name,
+      url: `${BASE}${AUTHOR.path}`,
+      image: `${BASE}${AUTHOR.image}`,
+      jobTitle: "Founder",
+      description:
+        "Founder of HireSkys and author of VisaTalentUSA's H-1B guides, built on official U.S. Department of Labor LCA disclosure data. Not an immigration attorney; guides are not attorney-reviewed.",
+      worksFor: [
+        {
+          "@type": "Organization",
+          name: "HireSkys",
+          url: "https://www.hireskys.com",
+        },
+        {
+          "@type": "Organization",
+          name: "VisaTalentUSA",
+          url: BASE,
+        },
+      ],
+      knowsAbout: [
+        "H-1B sponsorship data",
+        "Department of Labor LCA disclosure data",
+        "Remote jobs",
+        "Software development",
+      ],
     },
-    sameAs: AUTHOR.sameAs,
-  };
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: BASE },
+        { "@type": "ListItem", position: 2, name: "Muhammad Talha", item: `${BASE}${AUTHOR.path}` },
+      ],
+    },
+  ];
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -48,12 +78,15 @@ export default function AuthorPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <p className="text-sm text-slate-500">
+      <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
         <Link href="/" className="hover:text-blue-700">
           Home
         </Link>{" "}
-        / Author
-      </p>
+        /{" "}
+        <span aria-current="page" className="font-medium text-slate-700">
+          Muhammad Talha
+        </span>
+      </nav>
 
       <div className="mt-6 flex flex-col gap-6 sm:flex-row sm:items-start">
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -86,6 +119,59 @@ export default function AuthorPage() {
         {AUTHOR.bioLong.map((para) => (
           <p key={para.slice(0, 24)}>{para}</p>
         ))}
+        <h2 className="pt-4 text-xl font-bold text-slate-900">
+          What he works on
+        </h2>
+        <p>
+          Muhammad Talha is a software developer who founded{" "}
+          <a href="https://www.hireskys.com" className="font-semibold text-blue-700 hover:underline">
+            HireSkys
+          </a>
+          , a remote-jobs platform, and built VisaTalentUSA as its H-1B
+          research project — including the data pipeline that turns the
+          Department of Labor&apos;s quarterly LCA disclosure files
+          (1,644,807 records across FY2024–FY2026, as of December 26, 2026)
+          into{" "}
+          <Link href="/sponsors" className="font-semibold text-blue-700 hover:underline">
+            {employerCount} searchable employer profiles
+          </Link>
+          , salary statistics, and 11 interactive tools covering the lottery,
+          wage levels, sponsor matching, and processing times.
+        </p>
+        <p>
+          He has written {blogPosts.length} guides on this site, each checked
+          against primary sources — USCIS, the Department of State, the
+          Department of Labor, the Federal Register, the Treasury and IRS
+          for tax rules, Congress.gov for legislation, and court dockets
+          for litigation — before publication. The{" "}
+          <Link href="/tools" className="font-semibold text-blue-700 hover:underline">
+            interactive tools
+          </Link>{" "}
+          run on the same official datasets.
+          How the data is built is documented on the{" "}
+          <Link
+            href="/methodology"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            methodology page
+          </Link>
+          ; how content is fact-checked and corrected is in the{" "}
+          <Link
+            href="/editorial-policy"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            editorial policy
+          </Link>
+          .
+        </p>
+        <p>
+          He is not an immigration attorney, these guides are not reviewed
+          by an attorney, and nothing here is legal or tax advice.
+          VisaTalentUSA is operated by HireSkys. What he offers instead is the filing record itself: which
+          employers actually sponsor, what they offer, and how policy changes
+          show up in real filings — so readers can judge claims against data
+          rather than rumors.
+        </p>
         <p>
           Questions or a data correction? Write to{" "}
           <a
@@ -118,7 +204,14 @@ export default function AuthorPage() {
                   year: "numeric",
                   month: "long",
                   day: "numeric",
-                })}{" "}
+                })}
+                {p.dateModified &&
+                new Date(p.dateModified) > new Date(p.datePublished)
+                  ? ` · Updated ${new Date(p.dateModified).toLocaleDateString(
+                      "en-US",
+                      { year: "numeric", month: "long", day: "numeric" },
+                    )}`
+                  : ""}{" "}
                 · {p.readingMinutes} min read
               </p>
             </Link>

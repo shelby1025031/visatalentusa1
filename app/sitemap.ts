@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getSearchIndex, getTitles } from "@/lib/data";
+import { getSearchIndex, getTitles, isJunkTitleSlug } from "@/lib/data";
 import { blogPosts } from "@/lib/blog";
 
 const BASE = "https://visatalentusa.com";
@@ -8,14 +8,9 @@ const BASE = "https://visatalentusa.com";
 // A trailing slash on these routes returns 308, so the sitemap must use the
 // canonical non-slash form.
 // Job-title pages that are code artifacts or meaningless generics — noindex
-// in the title template, and excluded here. Must mirror isJunkTitle in the
-// title page.
-const JUNK_TITLES = new Set([
-  "ii", "ui", "ar", "avp", "systems", "software", "leader", "staff", "tiktok-shop",
-]);
-function isJunkTitle(slug: string): boolean {
-  return JUNK_TITLES.has(slug) || /-jc\d+/.test(slug);
-}
+// in the title template, and excluded here. The set lives in lib/format.ts
+// (isJunkTitleSlug) so sitemap and title page can never drift apart; it
+// includes "mgr" and "lead" since 2026-12-26 (Group C).
 
 function cleanUrl(path: string): string {
   const noSlash = path.endsWith("/") && path !== "/" ? path.slice(0, -1) : path;
@@ -25,12 +20,12 @@ function cleanUrl(path: string): string {
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const index = await getSearchIndex();
   // lastmod is per section and must stay truthful (not build date):
-  // sponsors = last daily-loader run known at edit time (2026-12-19,
-  // DB groups 1,610); titles = FY2026 full-year reload (2026-12-15).
+  // sponsors = last daily-loader run known at edit time (2026-12-26,
+  // DB groups 1,680); titles = FY2026 full-year reload (2026-12-15).
   // PUSH-TIME CHECK: if the loader ran after 2026-12-19, bump SPONSOR_DATE
   // to that run's date before pushing. Genuinely dynamic pages use `now`.
   const now = new Date();
-  const SPONSOR_DATE = new Date("2026-12-20T00:00:00+00:00");
+  const SPONSOR_DATE = new Date("2026-12-26T00:00:00+00:00");
   const TITLE_DATE = new Date("2026-12-15T00:00:00+00:00");
 
   const seen = new Set<string>();
@@ -69,10 +64,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (!t.slug || typeof t.slug !== "string") continue;
     const slug = t.slug.trim().toLowerCase();
     if (!slug || !/^[a-z0-9-]+$/.test(slug)) continue;
-    if (isJunkTitle(slug)) continue;
+    if (isJunkTitleSlug(slug)) continue;
     add(cleanUrl(`/tools/sponsor-match/${slug}`), TITLE_DATE, "monthly", 0.7);
   }
   add(cleanUrl("/about"), now, "monthly", 0.5);
+  add(cleanUrl("/editorial-policy"), now, "monthly", 0.5);
+  add(cleanUrl("/methodology"), now, "monthly", 0.5);
   add(cleanUrl("/contact"), now, "yearly", 0.3);
   add(cleanUrl("/privacy"), now, "yearly", 0.3);
   add(cleanUrl("/disclaimer"), now, "yearly", 0.3);

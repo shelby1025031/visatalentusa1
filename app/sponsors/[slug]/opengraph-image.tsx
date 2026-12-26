@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import indexData from "@/public/data/index.json";
+import { displayEmployerName } from "@/lib/format";
 
 export const alt = "H-1B Visa Sponsorship Data";
 export const size = { width: 1200, height: 630 };
@@ -23,7 +24,9 @@ export default async function Image({
   const entries = indexData as IndexEntry[];
   const e = entries.find((x) => x.slug === slug);
 
-  const name = e?.name ?? "H-1B Sponsor";
+  // This route reads public/data/index.json directly (not lib/data), so it
+  // applies the same display-name normalization itself: "Ul" -> "UL".
+  const name = e ? displayEmployerName(e.name) : "H-1B Sponsor";
   const filings = e?.cases?.toLocaleString() ?? "—";
   const approval =
     e?.approval_rate != null ? `${(e.approval_rate * 100).toFixed(1)}%` : "—";

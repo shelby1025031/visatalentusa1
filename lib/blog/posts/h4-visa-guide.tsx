@@ -123,9 +123,9 @@ export default function H4VisaGuideContent() {
           <text x="360" y="130" textAnchor="middle" fontSize="20" fontWeight="700" fill="#1d4ed8">→</text>
           <rect x="370" y="70" width="155" height="110" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <text x="382" y="100" fontSize="14" fontWeight="700" fill="#0f172a">3. Interview</text>
-          <text x="382" y="122" fontSize="12" fill="#334155">Or dropbox if</text>
-          <text x="382" y="140" fontSize="12" fill="#334155">eligible for the</text>
-          <text x="382" y="158" fontSize="12" fill="#334155">interview waiver</text>
+          <text x="382" y="122" fontSize="12" fill="#334155">In-person generally</text>
+          <text x="382" y="140" fontSize="12" fill="#334155">required since</text>
+          <text x="382" y="158" fontSize="12" fill="#334155">Oct 1, 2025 policy</text>
           <text x="535" y="130" textAnchor="middle" fontSize="20" fontWeight="700" fill="#1d4ed8">→</text>
           <rect x="545" y="70" width="155" height="110" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <text x="557" y="100" fontSize="14" fontWeight="700" fill="#0f172a">4. Stamp + I-94</text>

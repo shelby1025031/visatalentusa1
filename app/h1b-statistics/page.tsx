@@ -23,6 +23,24 @@ export const metadata: Metadata = {
 const jsonLd = [
   {
     "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://visatalentusa.com/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "H-1B Statistics FY2026",
+        item: "https://visatalentusa.com/h1b-statistics",
+      },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Dataset",
     name: "H-1B Statistics FY2026 (VisaTalentUSA)",
     description:

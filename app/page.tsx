@@ -119,11 +119,11 @@ export default async function Home() {
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-slate-600">
               <tr>
-                <th className="px-4 py-3 font-semibold">#</th>
-                <th className="px-4 py-3 font-semibold">Employer</th>
-                <th className="px-4 py-3 font-semibold text-right">Filings</th>
-                <th className="px-4 py-3 font-semibold text-right">DOL certified %</th>
-                <th className="px-4 py-3 font-semibold text-right">
+                <th scope="col" className="px-4 py-3 font-semibold">#</th>
+                <th scope="col" className="px-4 py-3 font-semibold">Employer</th>
+                <th scope="col" className="px-4 py-3 font-semibold text-right">Filings</th>
+                <th scope="col" className="px-4 py-3 font-semibold text-right">DOL certified %</th>
+                <th scope="col" className="px-4 py-3 font-semibold text-right">
                   Median salary
                 </th>
               </tr>
