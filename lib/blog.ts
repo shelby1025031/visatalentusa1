@@ -94,19 +94,19 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-visa-stamping",
     title: "H-1B Visa Stamping 2026: Process, Documents & Interview Guide",
     excerpt:
-      "Complete H-1B visa stamping guide for 2026: the step-by-step process, full document checklist, interview questions, 221(g) recovery playbook, and timeline planner. Dropbox (interview waiver) is closed for H-1B and H-4 — an in-person interview is generally required, including for renewals.",
+      "Complete H-1B visa stamping guide for 2026: the step-by-step process, full document checklist, interview questions, 221(g) recovery playbook, and timeline planner. Dropbox (interview waiver) is closed for H-1B and H-4 — an in-person interview is generally required, including for renewals. Updated December 26, 2026: petition-based waits in India run 1–7 months by post (December 18, 2026 edition), first-time H/L interviews are principally centralized in Hyderabad, and the $250 Visa Integrity Fee is budgeted with collection unverified.",
     datePublished: "2026-10-13T00:00:00+00:00",
-    dateModified: "2026-12-25T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 20,
     tags: ["H-1B Visa", "Guides", "Visa Stamping", "H-1B Stamping", "H-1B Guides"],
     faqs: [
       {
         question: "How long does H-1B visa stamping take in India?",
-        answer: "From VAC biometrics to passport return, plan for 2–4 weeks in normal season and 4–6 weeks in December–January. A 221(g) can add 1–8+ weeks. Slot-booking wait before you start is separate — in peak season it can take weeks of daily checking to find an interview slot.",
+        answer: "Separate the two clocks. Pre-travel, petition-based next-available waits run 1–7 months across India's five posts (State Department, December 18, 2026 edition). In-country, from VAC biometrics to passport return, plan for 2–4 weeks in normal season and 4–6 weeks in December–January. A 221(g) can add 1–8+ weeks.",
       },
       {
         question: "How do I find H-1B visa stamping slots in India?",
-        answer: "Check ustraveldocs.com/in daily, early morning India time, across all five posts (New Delhi, Mumbai, Chennai, Hyderabad, Kolkata). Book 6–8 weeks before December travel. There is no Dropbox alternative for H-1B or H-4 — the in-person interview slot is the appointment to secure. See our H-1B visa slots in India guide for current wait times by post.",
+        answer: "Start from the Embassy visas page and the official portal (ustraveldocs.com/in, with account support via usvisascheduling.com). First-time H/L interviews are principally centralized in Hyderabad; renewals can generally use any of the five posts. Petition-based next-available waits run 1–7 months by post (December 18, 2026 edition), so book as early as your travel plans allow — that pre-travel booking wait is separate from the 2–4 week in-country VAC-to-passport-return duration. There is no Dropbox alternative for H-1B or H-4 — the in-person interview slot is the appointment to secure. See our H-1B visa slots in India guide for current wait times by post.",
       },
       {
         question: "Can I get H-1B stamping without an interview in 2026?",
@@ -758,21 +758,21 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-visa-slots-india",
     title: "H-1B Visa Slots in India 2026: Current Wait Times, Why Appointments Vanished, and What to Do",
     excerpt:
-      "H-1B visa slots in India are scarce, but the picture is more complicated than the headlines: the official forecast says 1 to 6.5 months by consulate, while the live booking calendar often shows nothing at all. This guide covers the current wait times, the dated timeline of why slots vanished, how booking works now, emergency appointments, and what to do — and what not to do — while you wait.",
+      "H-1B visa slots in India are scarce, but the picture is more complicated than the headlines: the official forecast says 1 to 7 months by consulate (December 18, 2026 edition), while the live booking calendar often shows nothing at all. This guide covers the current wait times, the dated timeline of why slots vanished, how booking works now, emergency appointments, and what to do — and what not to do — while you wait.",
     datePublished: "2026-11-07T00:00:00+00:00",
-    dateModified: "2026-11-07T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 26,
     tags: ["H-1B Visa Slots", "H-1B Stamping", "India", "H-1B Visa", "Visa Stamping", "H-1B Guides"],
     faqs: [
       {
         question: "Are H-1B visa slots available in India right now?",
         answer:
-          "The official forecast says the next petition-based appointment is 1 to 6.5 months away by post, but the live booking calendar often shows no bookable H-1B interview date. There is no official H-1B-only wait time. Book any date you can, then reschedule into cancellations — but remember you get one free reschedule, so check the rescheduling allowance shown in your account before changing an appointment.",
+          "The official forecast (December 18, 2026 edition) says the next petition-based appointment is 1 to 7 months away by post, but the live booking calendar often shows no bookable H-1B interview date. There is no official H-1B-only wait time. Book any date you can, then reschedule into cancellations — but remember you get one free reschedule, so check the rescheduling allowance shown in your account before changing an appointment.",
       },
       {
         question: "When will H-1B visa slots open in India?",
         answer:
-          "Nobody knows, and no official reopening date exists. The State Department says posts release additional slots regularly, but no weekday pattern has been found and releases are irregular. Check the official portal yourself, at different times of day.",
+          "Nobody knows, and no reopening date had been announced in sources reviewed as of December 26, 2026. The State Department says posts release additional slots regularly, but no weekday pattern has been found and releases are irregular. Check the official portal yourself, at different times of day.",
       },
       {
         question: "How do I check H-1B visa slot availability in India?",
@@ -787,7 +787,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Is Dropbox available for H-1B visa stamping in India?",
         answer:
-          "No. Dropbox is the interview-waiver process, and it ended for H-1B and H-4 effective September 2, 2025. Every H-1B renewal now needs an in-person interview, regardless of prior visa history or how recently the last visa expired.",
+          "No. Dropbox is the interview-waiver process, and it ended for H-1B and H-4 effective September 2, 2025. H-1B renewals now generally need an in-person interview, regardless of prior visa history or how recently the last visa expired.",
       },
       {
         question: "Can I get my H-1B stamped in another country?",
@@ -1722,9 +1722,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-wage-level-salary-2027",
     title: "H-1B Wage Level Salary 2027: What Each Level Pays in Real FY 2026 Filings — and the February 9 Shift",
     excerpt:
-      "Data study of 472,223 certified FY 2026 H-1B LCAs with a reported wage level: 58.9% sit at Level I-II, median offers run $86,154 (Level I) to $169,100 (Level IV), and Software Developer is 65.7% Level II. What the February 9, 2027 prevailing-wage floors would change if they take effect as scheduled — and the drop-a-level number nobody can honestly compute yet.",
+      "Data study of 472,223 certified FY 2026 H-1B LCAs with a reported wage level: 58.9% sit at Level I-II, median offers run $86,154 (Level I) to $169,100 (Level IV), and Software Developer is 65.7% Level II. The LCA pool includes extensions, transfers, and cap-exempt filings, not cap registrations only. What the February 9, 2027 prevailing-wage floors would change if they take effect as scheduled — and the drop-a-level number nobody can honestly compute yet.",
     datePublished: "2026-12-19T00:00:00+00:00",
-    dateModified: "2026-12-19T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 11,
     tags: ["Prevailing Wage", "H-1B Salaries", "H-1B Lottery", "H-1B Odds"],
     faqs: [
@@ -1741,12 +1741,12 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How does wage level affect H-1B lottery odds?",
         answer:
-          "Under the DHS wage-weighted selection rule (90 FR 60864, effective February 27, 2026), each registration is entered once at Level I, twice at Level II, three times at Level III, and four times at Level IV. DHS modeled selection chances of 15.29%, 30.58%, 45.87%, and 61.16% respectively, against 29.59% under the old random draw. These are modeled estimates, not observed FY 2028 odds.",
+          "Under the DHS wage-weighted selection rule (90 FR 60864, effective February 27, 2026), each registration is entered once at Level I, twice at Level II, three times at Level III, and four times at Level IV. DHS modeled selection chances of 15.29%, 30.58%, 45.87%, and 61.16% respectively, against 29.59% under the old random draw. These are DHS modeled estimates, not official selection rates — USCIS has not published FY 2027 selection rates by wage level.",
       },
       {
         question: "What share of H-1B filings are wage level 1?",
         answer:
-          "In FY 2026, 89,233 of 472,223 certified H-1B LCAs with a reported wage level were Level I — 18.9%. Level II was 40.0%, Level III 20.2%, and Level IV 20.9%. Filings without a reported level (10.6% of certified cases) are excluded from these shares.",
+          "In FY 2026, 89,233 of 472,223 certified H-1B LCAs with a reported wage level were Level I — 18.9%. Level II was 40.0%, Level III 20.2%, and Level IV 20.9%. Filings without a reported level (10.6% of certified cases) are excluded from these shares. The pool includes extensions, amendments, transfers, and cap-exempt filings, so it is broader and more experienced than a cap-registration cohort.",
       },
       {
         question: "Will my salary drop a wage level on February 9, 2027?",
@@ -1756,7 +1756,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "When is FY 2028 H-1B registration?",
         answer:
-          "USCIS had not announced FY 2028 registration dates as of December 19, 2026. Registration is expected in March 2027 based on prior seasons, and USCIS must announce the period at least 30 days before it opens and keep it open at least 14 days. Any specific March date circulating online is an expectation, not an announcement.",
+          "USCIS had not announced FY 2028 registration dates as of December 26, 2026. Registration is expected in March 2027 based on prior seasons; under 8 CFR 214.2(h)(8)(iii)(A)(3), USCIS must announce the period at least 30 days before it opens and keep it open at least 14 days. Any specific March date circulating online is an expectation, not an announcement.",
       },
       {
         question: "Which job titles are most exposed to the wage-level shift?",

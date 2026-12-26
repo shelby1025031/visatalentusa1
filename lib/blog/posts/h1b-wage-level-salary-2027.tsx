@@ -7,7 +7,11 @@ export default function H1bWageLevelSalary2027Content() {
         Your H-1B wage level is about to matter twice as much. Under the
         wage-weighted lottery, a Level I offer gets one entry and a Level
         IV offer gets four — DHS modeled selection chances of about{" "}
-        <strong>15.29% at Level I versus 61.16% at Level IV</strong>. And
+        <strong>15.29% at Level I versus 61.16% at Level IV</strong>.
+        Those percentages are modeled estimates from the DHS rule, not
+        official selection rates: USCIS has not published FY 2027
+        selection rates by wage level (or an overall FY 2027 selection
+        rate), so no official per-level rate exists to quote. And
         if the Department of Labor&apos;s prevailing-wage final rule takes
         effect as scheduled on <strong>February 9, 2027</strong>, every
         level&apos;s salary floor jumps weeks before FY 2028 registration
@@ -43,11 +47,19 @@ export default function H1bWageLevelSalary2027Content() {
           ) was published December 11, 2026 and is scheduled to take effect{" "}
           <strong>February 9, 2027</strong>, applying to prevailing wage
           requests and LCAs submitted on or after that date. It could
-          still be paused by a court — the 2020 attempt to raise these
-          same levels was struck down — so every &ldquo;after February
+          still be paused by a court — the last attempt never took
+          lasting effect: DOL&apos;s October 8, 2020 interim final rule
+          raising these levels (85 FR 63872) was set aside on procedural
+          grounds, including by the U.S. District Court for the Northern
+          District of California on December 1, 2020 in{" "}
+          <em>Chamber of Commerce v. Department of Homeland Security</em>,
+          and DOL&apos;s January 14, 2021 final rule (86 FR 3608) was
+          vacated and remanded by that court on June 23, 2021, before it
+          took effect, and withdrawn that December — so every
+          &ldquo;after February
           9&rdquo; statement in this article is conditional. USCIS has{" "}
           <strong>not announced FY 2028 registration dates</strong> as of
-          December 19, 2026; March 2027 is an expectation based on prior
+          December 26, 2026; March 2027 is an expectation based on prior
           seasons, not an announcement, and USCIS has not separately
           confirmed how the new DOL levels will be described on the
           FY 2028 registration form. For the rule itself, see our{" "}
@@ -120,13 +132,18 @@ export default function H1bWageLevelSalary2027Content() {
         lottery: since the FY 2027 season, each registration is entered
         once at Level I, twice at Level II, three times at Level III,
         and four times at Level IV, based on the highest OEWS level the
-        offered wage equals or exceeds for the occupation and area. DHS
+        offered wage equals or exceeds for the occupation and area —
+        the registration wage-level definition in 8 CFR
+        214.2(h)(8)(iii)(A)(4)(i). DHS
         modeled the result at 15.29% selection probability for Level I,
         30.58% for Level II, 45.87% for Level III, and 61.16% for Level
         IV, against 29.59% for everyone under the old random draw. Those
         are <strong>modeled estimates from the DHS rule</strong>, built
-        from past petitions — not results from a lottery that has run,
-        and not a promise for FY 2028.
+        from past petitions — not official selection rates. The FY 2027
+        weighted lottery has run, but USCIS has not published FY 2027
+        selection rates by wage level, so these modeled figures cannot
+        be checked against an official per-level rate and are not a
+        promise for FY 2028.
       </p>
 
       <h2>H-1B wage level distribution: where FY 2026 offers actually sit</h2>
@@ -137,19 +154,26 @@ export default function H1bWageLevelSalary2027Content() {
         <strong>472,223 (89.4%) reported a wage level</strong>; every
         share and median in this section uses that set, and only that
         set. Filings without a reported level are excluded, not assumed
-        to be Level I.
+        to be Level I. One composition caveat matters for every figure
+        that follows: LCA disclosure data is not cap registrations
+        only. It also includes extensions, amendments, transfers
+        (change of employer), and cap-exempt filings, so the level mix
+        describes the whole certified LCA population — a broader and
+        more experienced pool than a single cap-registration cohort —
+        and should not be read as the wage-level distribution of cap
+        registrations.
       </p>
 
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
             <tr>
-              <th className="text-left">Wage level</th>
-              <th className="text-left">Certified filings</th>
-              <th className="text-left">Share</th>
-              <th className="text-left">Median offered salary</th>
-              <th className="text-left">Median prevailing wage</th>
-              <th className="text-left">Modeled lottery chance</th>
+              <th scope="col" className="text-left">Wage level</th>
+              <th scope="col" className="text-left">Certified filings</th>
+              <th scope="col" className="text-left">Share</th>
+              <th scope="col" className="text-left">Median offered salary</th>
+              <th scope="col" className="text-left">Median prevailing wage</th>
+              <th scope="col" className="text-left">Modeled lottery chance</th>
             </tr>
           </thead>
           <tbody>
@@ -190,8 +214,11 @@ export default function H1bWageLevelSalary2027Content() {
       </div>
       <p className="text-sm text-slate-600">
         Set: certified and certified-withdrawn FY 2026 H-1B LCAs with a
-        reported wage level (472,223). Lottery chances are DHS modeled
-        estimates, not observed FY 2028 odds.
+        reported wage level (472,223), including extensions, transfers,
+        and cap-exempt filings — not cap registrations only. Lottery
+        chances are DHS modeled estimates, not official rates: USCIS
+        has not published FY 2027 selection rates by wage level, and
+        these are not observed FY 2028 odds.
       </p>
 
       <p>
@@ -208,12 +235,22 @@ export default function H1bWageLevelSalary2027Content() {
         Level II is exactly what a percentile shift squeezes.
       </p>
 
-      <div
-        className="mt-4 overflow-x-auto"
-        role="img"
-        aria-label="Share of certified FY 2026 H-1B filings by wage level: Level I 18.9 percent, Level II 40.0 percent, Level III 20.2 percent, Level IV 20.9 percent"
-      >
-        <svg viewBox="0 0 720 190" className="min-w-[640px] w-full">
+      <div className="mt-4 overflow-x-auto">
+        <svg
+          viewBox="0 0 720 190"
+          className="min-w-[640px] w-full"
+          role="img"
+          aria-label="Bar chart: share of certified FY 2026 H-1B filings by wage level — Level I 18.9 percent, Level II 40.0 percent, Level III 20.2 percent, Level IV 20.9 percent"
+        >
+          <title>
+            Share of certified FY 2026 H-1B filings by wage level
+          </title>
+          <desc>
+            Level I 18.9 percent, Level II 40.0 percent, Level III 20.2
+            percent, Level IV 20.9 percent, among certified and
+            certified-withdrawn FY 2026 H-1B LCAs with a reported wage
+            level (472,223).
+          </desc>
           <text x="0" y="18" fontSize="15" fontWeight="700">
             Share of certified FY 2026 H-1B filings by wage level
           </text>
@@ -253,21 +290,34 @@ export default function H1bWageLevelSalary2027Content() {
         the same certified-with-reported-level set, grouped by our
         normalized job-title groups. Read it as &ldquo;what employers
         actually offered at each level in FY 2026&rdquo; — not as the
-        prevailing wage for your occupation and area, which only the DOL
-        wage search for your SOC code and worksite can give you.
+        prevailing wage for your occupation and area, which only the{" "}
+        <a
+          href="https://flag.dol.gov/wage-data/wage-search"
+          className="font-semibold underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          DOL FLAG wage search
+        </a>{" "}
+        for your SOC code and worksite can give you. To estimate where
+        your own offer sits, use our{" "}
+        <Link href="/tools/wage-level" className="font-semibold underline">
+          H-1B wage level checker
+        </Link>
+        .
       </p>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
             <tr>
-              <th className="text-left">Job title group</th>
-              <th className="text-left">Filings</th>
-              <th className="text-left">Level I share</th>
-              <th className="text-left">Level II share</th>
-              <th className="text-left">Median, Level I</th>
-              <th className="text-left">Median, Level II</th>
-              <th className="text-left">Median, Level III</th>
-              <th className="text-left">Median, Level IV</th>
+              <th scope="col" className="text-left">Job title group</th>
+              <th scope="col" className="text-left">Filings</th>
+              <th scope="col" className="text-left">Level I share</th>
+              <th scope="col" className="text-left">Level II share</th>
+              <th scope="col" className="text-left">Median, Level I</th>
+              <th scope="col" className="text-left">Median, Level II</th>
+              <th scope="col" className="text-left">Median, Level III</th>
+              <th scope="col" className="text-left">Median, Level IV</th>
             </tr>
           </thead>
           <tbody>
@@ -338,11 +388,13 @@ export default function H1bWageLevelSalary2027Content() {
           </Link>{" "}
           to estimate which level your offer meets today and the salary
           distance to the next level up — the step that roughly doubles
-          modeled lottery entries. Honest note: the checker still uses
-          the pre-February 9 percentile structure (17th/34th/50th/67th),
-          so treat its output as a current-rules estimate until the
-          February 9, 2027 rule question is settled, and confirm your
-          floor in the{" "}
+          modeled lottery entries. The checker now has a February 9,
+          2027 toggle: the default view uses today&apos;s percentile
+          structure (17th/34th/50th/67th), and the toggle previews the
+          same salary under the scheduled 34th/about-52nd/about-70th/88th
+          structure if the rule takes effect as scheduled. Both views
+          are estimates from FY 2026 title medians, not an official DOL
+          determination — confirm your floor in the{" "}
           <a
             href="https://flag.dol.gov/wage-data/wage-search"
             className="font-semibold underline"
@@ -370,13 +422,13 @@ export default function H1bWageLevelSalary2027Content() {
         <table className="w-full text-sm">
           <thead>
             <tr>
-              <th className="text-left">Worksite state</th>
-              <th className="text-left">Filings</th>
-              <th className="text-left">Median offered salary</th>
-              <th className="text-left">Level I</th>
-              <th className="text-left">Level II</th>
-              <th className="text-left">Level III</th>
-              <th className="text-left">Level IV</th>
+              <th scope="col" className="text-left">Worksite state</th>
+              <th scope="col" className="text-left">Filings</th>
+              <th scope="col" className="text-left">Median offered salary</th>
+              <th scope="col" className="text-left">Level I</th>
+              <th scope="col" className="text-left">Level II</th>
+              <th scope="col" className="text-left">Level III</th>
+              <th scope="col" className="text-left">Level IV</th>
             </tr>
           </thead>
           <tbody>
@@ -490,10 +542,9 @@ export default function H1bWageLevelSalary2027Content() {
           H-1B wage level checker
         </Link>{" "}
         estimates your level and the salary distance to the next one from
-        FY 2026 title medians — note that it still uses today&apos;s
-        percentile structure (17th/34th/50th/67th), so treat its output
-        as a current-rules estimate until the February 9 question is
-        settled. For the lottery mechanics themselves, see our{" "}
+        FY 2026 title medians (its February 9, 2027 toggle is explained
+        in the checker box above). Treat it as a planning estimate until
+        DOL determines the prevailing wage for your occupation and area. For the lottery mechanics themselves, see our{" "}
         <Link href="/blog/h1b-lottery-2028" className="font-semibold underline">
           FY 2028 lottery guide
         </Link>{" "}
@@ -514,17 +565,18 @@ export default function H1bWageLevelSalary2027Content() {
         </li>
         <li>
           <strong>Price the next level before March.</strong> On DHS
-          modeled odds, Level I to II roughly doubles selection
-          probability (15.29% to 30.58%) and II to III adds about 15
-          points. Whether a raise is possible is an employer conversation
+          modeled odds — modeled estimates, not official rates, since
+          USCIS has not published FY 2027 selection rates by wage level
+          — Level I to II roughly doubles modeled selection probability
+          (15.29% to 30.58%) and II to III adds about 15 points. Whether a raise is possible is an employer conversation
           to have in January, not registration week.
         </li>
         <li>
           <strong>Watch two dates, not one.</strong> February 9, 2027 for
           the DOL rule (and any court order pausing it), and the USCIS
           FY 2028 registration announcement, which had not been published
-          as of December 19, 2026 and must come at least 30 days before
-          registration opens.
+          as of December 26, 2026 and must come at least 30 days before
+          registration opens under 8 CFR 214.2(h)(8)(iii)(A)(3).
         </li>
         <li>
           <strong>Do not file early to dodge the rule on a cap case.</strong>{" "}
@@ -540,14 +592,6 @@ export default function H1bWageLevelSalary2027Content() {
           and take advice on your own case.
         </li>
       </ul>
-      <p>
-        This article is general information from public DOL disclosure
-        data, not legal advice. Wage-level classification for a specific
-        job is a legal determination your employer and attorney make
-        against the OEWS data for that occupation and area.
-      </p>
-
-
       <h2>Frequently asked questions</h2>
       <h3>What is an H-1B wage level?</h3>
       <p>
@@ -575,17 +619,23 @@ export default function H1bWageLevelSalary2027Content() {
         Under the DHS wage-weighted selection rule (90 FR 60864,
         effective February 27, 2026), each registration is entered once
         at Level I, twice at Level II, three times at Level III, and
-        four times at Level IV. DHS modeled selection chances of 15.29%,
-        30.58%, 45.87%, and 61.16% respectively, against 29.59% under
-        the old random draw. These are modeled estimates, not observed
-        FY 2028 odds.
+        four times at Level IV, under the registration wage-level
+        definition in 8 CFR 214.2(h)(8)(iii)(A)(4)(i) (the highest OEWS
+        level the offered wage equals or exceeds for the occupation and
+        area). DHS modeled selection chances of 15.29%, 30.58%, 45.87%,
+        and 61.16% respectively, against 29.59% under the old random
+        draw. These are modeled estimates, not official selection
+        rates: USCIS has not published FY 2027 selection rates by wage
+        level, and they are not observed FY 2028 odds.
       </p>
       <h3>What share of H-1B filings are wage level 1?</h3>
       <p>
         In FY 2026, 89,233 of 472,223 certified H-1B LCAs with a
         reported wage level were Level I — 18.9%. Level II was 40.0%,
         Level III 20.2%, and Level IV 20.9%. Filings without a reported
-        level (10.6% of certified cases) are excluded from these shares.
+        level (10.6% of certified cases) are excluded from these shares,
+        and the set includes extensions, transfers, and cap-exempt
+        filings — it is not cap registrations only.
       </p>
       <h3>Will my salary drop a wage level on February 9, 2027?</h3>
       <p>
@@ -596,14 +646,19 @@ export default function H1bWageLevelSalary2027Content() {
         percentile. The exact share of offers that would drop cannot be
         computed from LCA data alone, because reclassification needs the
         full OEWS distribution for each SOC code and area. A court could
-        also pause the rule, as happened to the 2020 attempt.
+        also pause the rule: DOL&apos;s October 2020 interim final rule
+        raising the levels (85 FR 63872) was set aside on procedural
+        grounds in December 2020, and its January 2021 final rule
+        (86 FR 3608) was vacated and remanded by the Northern District
+        of California on June 23, 2021, before taking effect.
       </p>
       <h3>When is FY 2028 H-1B registration?</h3>
       <p>
         USCIS had not announced FY 2028 registration dates as of December
-        19, 2026. Registration is expected in March 2027 based on prior
-        seasons, and USCIS must announce the period at least 30 days
-        before it opens and keep it open at least 14 days. Any specific
+        26, 2026. Registration is expected in March 2027 based on prior
+        seasons; under 8 CFR 214.2(h)(8)(iii)(A)(3), USCIS must announce
+        the period at least 30 days before it opens and keep it open at
+        least 14 days. Any specific
         March date circulating online is an expectation, not an
         announcement.
       </p>
@@ -626,21 +681,50 @@ export default function H1bWageLevelSalary2027Content() {
       </p>
       <h3>How can I check my own wage level?</h3>
       <p>
-        Your level is stated on the LCA, and the DOL wage search shows
-        prevailing wages by occupation and area. Our wage level checker
+        Your level is stated on the LCA, and the{" "}
+        <a
+          href="https://flag.dol.gov/wage-data/wage-search"
+          className="font-semibold underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          DOL FLAG wage search
+        </a>{" "}
+        shows prevailing wages by occupation and area. Our{" "}
+        <Link href="/tools/wage-level" className="font-semibold underline">
+          H-1B wage level checker
+        </Link>{" "}
         estimates your level and the salary distance to the next level
-        from FY 2026 title medians, using today&apos;s percentile
-        structure — treat it as a current-rules estimate until the
-        February 9, 2027 question is settled.
+        from FY 2026 title medians (February 9, 2027 toggle explained
+        above) — a planning estimate, not the official DOL
+        determination for your SOC code and area.
       </p>
 
       <h2>Sources and method</h2>
       <p>
         Filing counts, level shares, and medians are VisaTalentUSA
-        analysis of DOL LCA disclosure data for FY 2026 (539,670 H-1B
+        analysis of{" "}
+        <a
+          href="https://www.dol.gov/agencies/eta/foreign-labor/performance"
+          className="font-semibold underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          DOL LCA disclosure data
+        </a>{" "}
+        for FY 2026 (539,670 H-1B
         cases; 528,265 Certified or Certified-Withdrawn; 472,223 with a
         reported wage level). Shares use only filings with a reported
-        level. Salaries are annualized offered wages as disclosed.
+        level. The LCA set includes extensions, amendments, transfers,
+        and cap-exempt filings alongside cap-subject cases; it is not a
+        cap-registration cohort, so its level mix should not be read as
+        the distribution of cap registrations. Salaries are annualized
+        offered wages as disclosed. How we build and label these
+        datasets is described in our{" "}
+        <Link href="/methodology" className="font-semibold underline">
+          methodology
+        </Link>
+        .
         Regulatory facts: DOL prevailing-wage final rule, RIN 1205-AC30,{" "}
         <a
           href="https://www.federalregister.gov/d/2026-25225"
@@ -661,7 +745,26 @@ export default function H1bWageLevelSalary2027Content() {
           90 FR 60864
         </a>{" "}
         (December 29, 2025), effective February 27, 2026, including its
-        modeled selection probabilities. Prevailing wages by occupation
+        modeled selection probabilities and the registration wage-level
+        definition at 8 CFR 214.2(h)(8)(iii)(A)(4)(i); USCIS has not
+        published FY 2027 selection rates by wage level, so those
+        modeled figures are not official rates. The 2020–21 history:
+        DOL interim final rule, 85 FR 63872 (October 8, 2020), set aside
+        on procedural grounds in December 2020 (including{" "}
+        <em>Chamber of Commerce v. Department of Homeland Security</em>,
+        N.D. Cal., December 1, 2020); DOL final rule, 86 FR 3608
+        (January 14, 2021), vacated and remanded by the Northern
+        District of California on June 23, 2021 before taking effect and
+        withdrawn December 13, 2021 (see{" "}
+        <a
+          href="https://www.federalregister.gov/d/2021-26660"
+          className="font-semibold underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          the December 13, 2021 withdrawal rule (86 FR 70729)
+        </a>
+        ). Prevailing wages by occupation
         and area:{" "}
         <a
           href="https://flag.dol.gov/wage-data/wage-search"
@@ -672,13 +775,72 @@ export default function H1bWageLevelSalary2027Content() {
           DOL FLAG wage search
         </a>
         . FY 2028 registration dates had
-        not been announced by USCIS as of December 19, 2026. Explore the
+        not been announced by USCIS as of December 26, 2026. The{" "}
+        <Link href="/tools/wage-level" className="font-semibold underline">
+          wage level checker
+        </Link>
+        &apos;s February 9, 2027 toggle was live when this
+        article was last updated on December 26, 2026. Explore the
         underlying employer and title data in our{" "}
         <Link href="/blog/h1b-salary-database" className="font-semibold underline">
           H-1B salary database guide
         </Link>
         .
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Salary medians and wage-level estimates
+          in this article are not prevailing-wage determinations: the
+          prevailing wage for a specific job is determined under DOL
+          rules for that occupation (SOC code) and worksite area, and the
+          required wage is the higher of that prevailing wage and the
+          employer&apos;s actual wage for similarly employed workers —
+          confirm the figure for your case in the DOL FLAG wage search
+          and on the certified LCA, not from the medians above. Immigration and prevailing-wage rules
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">
+            DOL Prevailing Wage Rule 2026
+          </Link>{" "}
+          — the February 9, 2027 rule behind the new floors.
+        </li>
+        <li>
+          <Link href="/blog/h1b-lottery-2028" className="font-semibold text-blue-700 hover:underline">
+            H-1B Lottery 2028
+          </Link>{" "}
+          — how wage level weights FY 2028 registration entries.
+        </li>
+        <li>
+          <Link href="/blog/h1b-salary-database" className="font-semibold text-blue-700 hover:underline">
+            H-1B Salary Database
+          </Link>{" "}
+          — the employer and title salary data underneath this study.
+        </li>
+      </ul>
     </>
   );
 }
