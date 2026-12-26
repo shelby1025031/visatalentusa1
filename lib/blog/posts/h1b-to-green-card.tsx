@@ -8,9 +8,10 @@ export default function H1BToGreenCardContent() {
         lead to one — but only through a separate, employer-driven process
         that usually takes years: a prevailing wage determination, a PERM
         labor certification, an I-140 immigrant petition, and then a wait for your priority date to become current in the Visa Bulletin before you can file Form I-485. When the date is already current, the I-485 can instead be filed together with the I-140, or while the I-140 is still pending. This guide walks through every
-        stage in order, with the real 2026 fees from the USCIS fee
-        schedule, the real processing times from the Department of Labor,
-        the November 2026 Visa Bulletin dates, and the AC21 rules that
+        stage in order, with the current fees from the USCIS fee
+        schedule (Form G-1055, Edition 11/30/26, checked December 26,
+        2026), the real processing times from the Department of Labor,
+        the January 2027 Visa Bulletin dates, and the AC21 rules that
         let you stay and work in the United States while you wait.
       </p>
 
@@ -18,9 +19,9 @@ export default function H1BToGreenCardContent() {
         <p className="font-semibold text-amber-900">
           The single most important fact in this guide: for workers born
           in India, the employment-based queue is measured in years, not
-          months. In the November 2026 Visa Bulletin, the EB-2 final
-          action date for India is November 1, 2013, and EB-3 is January
-          22, 2014. Everything in this guide — the stages, the fees, the
+          months. In the January 2027 Visa Bulletin (released December 22,
+          2026; cutoffs apply January 1, 2027), the EB-2 final action date
+          for India is March 1, 2014, and EB-3 is May 22, 2014. Everything in this guide — the stages, the fees, the
           AC21 extensions — exists because of that wait.
         </p>
       </div>
@@ -88,8 +89,8 @@ export default function H1BToGreenCardContent() {
             </a>
           </li>
           <li>
-            <a href="#2026-changes" className="underline text-blue-600">
-              Do the 2026 changes affect your green card?
+            <a href="#recent-changes" className="underline text-blue-600">
+              Do recent changes affect your green card?
             </a>
           </li>
           <li>
@@ -268,6 +269,21 @@ export default function H1BToGreenCardContent() {
         PERM. A certified PERM is valid for 180 days: the I-140 must be
         filed within 180 days of certification, or the PERM expires.
       </p>
+      <p>
+        <strong>Proposal to watch:</strong> DOL&rsquo;s PERM overhaul
+        proposal, &ldquo;Modernizing the Labor Market Test and Improving
+        Protections for U.S. Workers in the PERM Immigrant Visa
+        Program&rdquo; (
+        <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">91 FR 73916</a>
+        , published November 17, 2026; comments due January 19, 2027),
+        would rewrite PERM recruitment and eliminate Schedule A. It is a
+        proposal only — the current rules at 20 CFR part 656 still apply
+        as of December 26, 2026. See our{" "}
+        <Link href="/blog/perm-overhaul-2026" className="underline text-blue-600">
+          PERM overhaul guide
+        </Link>
+        .
+      </p>
 
       <h3>Stage 4 — Form I-140</h3>
       <p>
@@ -286,8 +302,8 @@ export default function H1BToGreenCardContent() {
         Bulletin every month with two charts — Final Action Dates and
         Dates for Filing — and your date must be earlier than the listed
         cutoff. For workers born in India or China, this is the longest
-        stage by far: the November 2026 bulletin shows EB-2 India at
-        November 1, 2013. The bulletin is explained in full in{" "}
+        stage by far: the January 2027 bulletin shows EB-2 India at
+        March 1, 2014. The bulletin is explained in full in{" "}
         <a href="#visa-bulletin" className="underline text-blue-600">
           The Visa Bulletin and your priority date
         </a>
@@ -315,13 +331,13 @@ export default function H1BToGreenCardContent() {
         different agencies and the bulletin wait depends on your country
         of birth. What can be stated precisely is how long each stage
         takes right now, from the agencies&rsquo; own figures. The
-        table below is current as of October 31, 2026.
+        table below is current as of November 30, 2026.
       </p>
 
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <caption className="sr-only">
-            Current processing times by stage, as of October 31, 2026
+            Current processing times by stage, as of November 30, 2026
           </caption>
           <thead>
             <tr>
@@ -337,7 +353,7 @@ export default function H1BToGreenCardContent() {
                 DOL was processing PERM PWD requests received in August
                 2026 (OEWS survey) and July 2026 (non-OEWS)
               </td>
-              <td>DOL FLAG, Oct 31, 2026</td>
+              <td>DOL FLAG, Nov 30, 2026</td>
             </tr>
             <tr>
               <td>PERM analyst review (ETA-9089)</td>
@@ -345,7 +361,7 @@ export default function H1BToGreenCardContent() {
                 300 calendar days (cases decided in the last 30 days);
                 315 days (last 90 days); 360 days (last 180 days)
               </td>
-              <td>DOL FLAG, Oct 31, 2026</td>
+              <td>DOL FLAG, Nov 30, 2026</td>
             </tr>
             <tr>
               <td>Recruitment</td>
@@ -400,7 +416,17 @@ export default function H1BToGreenCardContent() {
         or a Notice of Intent to Deny — not an approval. Second, an RFE
         or NOID stops the clock, and a new full period starts when USCIS
         receives the response. Premium processing buys speed, not a
-        result. For the bulletin wait itself, no processing time applies
+        result. DHS has also proposed changing premium processing
+        itself (&ldquo;Amending the Premium Processing Timeframe,&rdquo;{" "}
+        <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">91 FR 82691</a>
+        , December 15, 2026; comments due February 16, 2027): EB-1A and
+        EB-1B I-140s would move from 15 to 30 business days (EB-1C and
+        NIW would stay at 45), the clock would start only once all
+        prerequisites are in, and USCIS could retain the fee without
+        acting or notifying the filer in certain investigation, audit,
+        prosecution, or civil-action situations. That is a proposal
+        only — the current 8 CFR 106.4 timeframes above apply as of
+        December 26, 2026. For the bulletin wait itself, no processing time applies
         at all — the wait is set by the Visa Bulletin, covered in{" "}
         <a href="#visa-bulletin" className="underline text-blue-600">
           The Visa Bulletin and your priority date
@@ -411,7 +437,7 @@ export default function H1BToGreenCardContent() {
       <h2 id="cost">What does it cost?</h2>
       <p>
         Every fee below is from the USCIS Fee Schedule (Form G-1055,
-        last updated October 28, 2026) and the regulation behind it, 8
+        Edition 11/30/26, checked December 26, 2026; the H-1B/EB core fees in this guide are unchanged in that edition) and the regulation behind it, 8
         CFR 106.2. Paper fees are verified in the eCFR; online fees were
         verified directly on the USCIS fee schedule. PWD and PERM have
         no government fee at all — the employer&rsquo;s cost there is
@@ -457,7 +483,7 @@ export default function H1BToGreenCardContent() {
               <td>$600 / $0 / $300</td>
               <td>
                 $600 regular petitioner; $0 nonprofit; $300 small
-                employer (25 or fewer employees) or self-petitioner
+                employer (25 or fewer full-time equivalent (FTE) employees) or self-petitioner
               </td>
             </tr>
             <tr>
@@ -604,7 +630,7 @@ export default function H1BToGreenCardContent() {
                 years)
               </td>
               <td>U.S. employer</td>
-              <td>Generally yes — Schedule A occupations (physical therapists, professional nurses) are pre-certified by DOL and skip the ordinary PERM process</td>
+              <td>Generally yes — Schedule A Group I occupations (physical therapists, professional nurses) are pre-certified by DOL and skip PERM recruitment, but a prevailing wage determination is still required: the Schedule A application must include a PWD under 20 CFR 656.40 and 656.41 (20 CFR 656.15(b)(1)), plus notice of filing, and the uncertified ETA-9089 is filed with USCIS with the I-140, not with DOL. DOL&rsquo;s November 17, 2026 proposal (91 FR 73916) would eliminate Schedule A; it remains in force as of December 26, 2026 — see our <Link href="/blog/perm-overhaul-2026" className="underline text-blue-600">PERM overhaul guide</Link></td>
               <td>No</td>
             </tr>
             <tr>
@@ -666,9 +692,9 @@ export default function H1BToGreenCardContent() {
         The point most often missed: <strong>skipping the PERM does not
         skip the Visa Bulletin queue.</strong> An NIW is still an EB-2
         petition, so an Indian-born NIW beneficiary waits in the same
-        EB-2 India line (final action date November 1, 2013). The real
-        queue advantage is EB-1: in November 2026, EB-1 India stands at
-        February 1, 2023, EB-1 China at August 1, 2023, and EB-1 for the
+        EB-2 India line (final action date March 1, 2014). The real
+        queue advantage is EB-1: in January 2027, EB-1 India stands at
+        June 1, 2023, EB-1 China at October 1, 2023, and EB-1 for the
         rest of the world is current. That is why EB-1A and EB-1C are
         worth understanding even if you start in EB-2 or EB-3 — and why
         they are hard to qualify for.
@@ -695,7 +721,7 @@ export default function H1BToGreenCardContent() {
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <caption className="sr-only">
-            Final Action Dates, Visa Bulletin for November 2026
+            Final Action Dates, Visa Bulletin for January 2027
           </caption>
           <thead>
             <tr>
@@ -709,26 +735,26 @@ export default function H1BToGreenCardContent() {
             <tr>
               <td>EB-1</td>
               <td>Current</td>
-              <td>Aug 1, 2023</td>
-              <td>Feb 1, 2023</td>
+              <td>Oct 1, 2023</td>
+              <td>Jun 1, 2023</td>
             </tr>
             <tr>
               <td>EB-2</td>
-              <td>Apr 1, 2025</td>
-              <td>Oct 1, 2021</td>
-              <td>Nov 1, 2013</td>
+              <td>Jan 1, 2026</td>
+              <td>Apr 1, 2022</td>
+              <td>Mar 1, 2014</td>
             </tr>
             <tr>
               <td>EB-3</td>
-              <td>Jun 15, 2024</td>
-              <td>Jan 22, 2022</td>
-              <td>Jan 22, 2014</td>
+              <td>Aug 15, 2024</td>
+              <td>Jun 22, 2023</td>
+              <td>May 22, 2014</td>
             </tr>
             <tr>
               <td>EB-3 Other Workers</td>
               <td>Jun 1, 2022</td>
               <td>Oct 1, 2019</td>
-              <td>Jan 22, 2014</td>
+              <td>May 22, 2014</td>
             </tr>
           </tbody>
         </table>
@@ -737,7 +763,7 @@ export default function H1BToGreenCardContent() {
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <caption className="sr-only">
-            Dates for Filing, Visa Bulletin for November 2026
+            Dates for Filing, Visa Bulletin for January 2027
           </caption>
           <thead>
             <tr>
@@ -756,19 +782,19 @@ export default function H1BToGreenCardContent() {
             </tr>
             <tr>
               <td>EB-2</td>
-              <td>Mar 15, 2026</td>
+              <td>Aug 15, 2026</td>
               <td>Jan 1, 2023</td>
               <td>Jan 15, 2015</td>
             </tr>
             <tr>
               <td>EB-3</td>
-              <td>Aug 1, 2024</td>
+              <td>Nov 1, 2024</td>
               <td>Apr 1, 2024</td>
               <td>Jan 15, 2015</td>
             </tr>
             <tr>
               <td>EB-3 Other Workers</td>
-              <td>Jul 1, 2022</td>
+              <td>Sep 1, 2022</td>
               <td>Oct 1, 2020</td>
               <td>Jan 15, 2015</td>
             </tr>
@@ -777,28 +803,42 @@ export default function H1BToGreenCardContent() {
       </div>
 
       <p>
-        <strong>Movement in November 2026:</strong> EB-2 India held at
-        November 1, 2013. EB-3 India advanced 21 days, from January 1
-        to <strong>January 22, 2014</strong> — which means EB-3 India is
-        now <em>later</em> than EB-2 India, a detail that matters for
-        workers considering an EB-2 to EB-3 downgrade (a second I-140 in
-        EB-3 while keeping the earlier priority date). EB-2 for the rest
-        of the world advanced three months (January 1 to April 1, 2025);
-        EB-3 for the rest of the world advanced one month; EB-3 China
-        advanced two weeks. No employment-based category retrogressed in
-        November.
+        <strong>Movement in January 2027 (Final Action Dates, December
+        2026 to January 2027):</strong> after a December 2026 bulletin
+        in which EB-1, EB-2, and EB-3 final action dates did not move,
+        January advanced most — but not every — line in the table above.
+        EB-1 India advanced four months to <strong>June 1, 2023</strong>{" "}
+        and EB-1 China two months to <strong>October 1, 2023</strong>{" "}
+        (rest of world stayed current). EB-2 India advanced four months,
+        from November 1, 2013 to <strong>March 1, 2014</strong>; EB-2
+        China advanced six months to <strong>April 1, 2022</strong>; and
+        EB-2 rest of world advanced nine months to{" "}
+        <strong>January 1, 2026</strong>. EB-3 India advanced four
+        months, from January 22, 2014 to <strong>May 22, 2014</strong>;
+        EB-3 China advanced 17 months to <strong>June 22, 2023</strong>;
+        and EB-3 rest of world advanced two months to{" "}
+        <strong>August 15, 2024</strong>. EB-3 Other Workers India also
+        advanced to <strong>May 22, 2014</strong>, while its China
+        (October 1, 2019) and rest-of-world (June 1, 2022) final action
+        dates were unchanged. On the separate{" "}
+        <strong>Dates for Filing</strong> chart, India&rsquo;s EB-1,
+        EB-2, EB-3, and Other Workers cutoffs were unchanged in January
+        (EB-2 and EB-3 both January 15, 2015), while rest-of-world EB-2
+        advanced to August 15, 2026 and EB-3 to November 1, 2024. EB-3
+        India&rsquo;s final action date remains <em>later</em> than
+        EB-2 India&rsquo;s, a detail that matters for workers
+        considering an EB-2 to EB-3 downgrade (a second I-140 in EB-3
+        while keeping the earlier priority date).
       </p>
       <p>
-        <strong>Which chart do you use to file I-485 in November
-        2026?</strong> USCIS directs applicants in all family-sponsored
-        and all employment-based preference categories to use the{" "}
-        <strong>Dates for Filing</strong> chart for November 2026. That
-        instruction comes from the USCIS Adjustment of Status Filing
-        Charts page, as reported in multiple summaries of the page; the
-        page itself could not be read directly during our research, so
-        confirm the current month&rsquo;s chart on uscis.gov
-        /visabulletininfo before filing. The bulletin itself states the
-        default is Final Action Dates unless USCIS indicates otherwise.
+        <strong>Which chart do you use to file I-485 in January
+        2027?</strong> USCIS directs employment-based applicants to use
+        the <strong>Dates for Filing</strong> chart for January 2027
+        (USCIS Adjustment of Status Filing Charts page, confirmed
+        December 23, 2026). The bulletin itself states the default is
+        Final Action Dates unless USCIS indicates otherwise — confirm
+        the current month&apos;s chart on uscis.gov/visabulletininfo
+        before filing.
       </p>
       <p>
         <strong>Why the wait is so long for India and China:</strong>{" "}
@@ -822,13 +862,43 @@ export default function H1BToGreenCardContent() {
         </Link>{" "}
         and read the month-by-month breakdown in our{" "}
         <Link
-          href="/blog/november-2026-visa-bulletin"
+          href="/blog/january-2027-visa-bulletin"
           className="underline text-blue-600"
         >
-          November 2026 Visa Bulletin guide
+          January 2027 Visa Bulletin guide
         </Link>
         .
       </p>
+
+      
+      <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
+        <p className="font-semibold text-amber-900">
+          December 2026 updates — wage levels and screening
+        </p>
+        <p className="mt-2 text-sm text-amber-900">
+          <strong>Prevailing-wage final rule:</strong> DOL published the
+          final rule on December 11, 2026 (91 FR 82032), effective{" "}
+          <strong>February 9, 2027</strong>. Wage-level percentiles rise
+          (Level I 17th→34th, II 34th→52nd, III 50th→70th, IV
+          67th→88th) for PWD requests submitted on or after that date and
+          covered LCAs filed on or after that date; previously approved
+          PWDs, PERMs and LCAs are not reopened.{" "}
+          <strong>Screening order:</strong> Executive Order 14442
+          (“Protecting Americans from Foreign Extremism,” signed December
+          9, 2026;{" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm" target="_blank" rel="noopener noreferrer" className="underline">91 FR 82959</a>
+          , December 15, 2026) adds an “animus” consideration for immigrant visas
+          (Section 3(b)) and directs USCIS to adjust adjustment-of-status
+          guidance under INA sections 103(a)(3) and 245(a) (Section 4).
+          As of December 26, 2026, our searches of state.gov and
+          uscis.gov found no implementing guidance under the order; see
+          our{" "}
+          <Link href="/blog/h1b-visa-screening-executive-order-2026" className="underline">
+            screening-order guide
+          </Link>
+          .
+        </p>
+      </div>
 
       <h2 id="ac21">AC21: staying in the U.S. while you wait</h2>
       <p>
@@ -940,7 +1010,7 @@ export default function H1BToGreenCardContent() {
           </caption>
           <thead>
             <tr>
-              <th scope="col"></th>
+              <th scope="col">Aspect</th>
               <th scope="col">Form I-485 (adjustment of status)</th>
               <th scope="col">Consular processing</th>
             </tr>
@@ -999,7 +1069,7 @@ export default function H1BToGreenCardContent() {
         <strong>Concurrent filing</strong> — filing the I-140 and the
         I-485 together — is only possible when the priority date is
         current under the chart USCIS designates for that month (for
-        November 2026, the Dates for Filing chart). For most Indian- and
+        January 2027, the Dates for Filing chart). For most Indian- and
         Chinese-born EB-2 and EB-3 workers, the date is not current at
         I-140 time, so concurrent filing is usually unavailable until
         years later. It is routinely available for rest-of-world EB-2 and
@@ -1051,12 +1121,23 @@ export default function H1BToGreenCardContent() {
         or change employers on the EAD, H-1B status is lost.
       </p>
       <p>
-        One newer cost to know: the USCIS fee schedule lists an
-        additional <strong>$1,050 Immigration Parole Fee</strong> (Pub.
-        L. 119-21), collected by U.S. Customs and Border Protection each
-        time you seek parole at a port of entry, unless CBP determines
-        you qualify for an exception. Budget for it before traveling on
-        Advance Parole.
+        One newer fee to understand correctly: the Immigration Parole
+        Fee under Pub. L. 119-21 — a statutory $1,000 base amount,
+        inflation-adjusted to <strong>$1,050</strong> on the current
+        USCIS fee schedule (Form G-1055, Edition 11/30/26) — is
+        collected by U.S. Customs and Border Protection (CBP) each time
+        a person is paroled at a port of entry, <em>unless</em> CBP
+        determines an exception applies. <strong>Exception 7</strong>{" "}
+        covers exactly the typical reader of this guide: a person who
+        &ldquo;is a lawful applicant for adjustment of status under INA
+        245; and is returning to the United States after temporary
+        travel abroad&rdquo; (8 U.S.C. 1804(b)(7), as listed on Form
+        G-1055). So a pending-I-485 applicant returning on Advance
+        Parole after a temporary trip should not owe the $1,050 if CBP
+        finds Exception 7 applies — but CBP makes that determination at
+        the port of entry, so carry your Advance Parole document and
+        I-485 receipt notice, and do not assume the exception covers
+        parole granted for other reasons.
       </p>
       <p>
         A further caution from 2026: on August 13, 2026, the Board of
@@ -1175,11 +1256,15 @@ export default function H1BToGreenCardContent() {
         </table>
       </div>
 
-      <h2 id="2026-changes">Do the 2026 changes affect your green card?</h2>
+      <h2 id="recent-changes">Do recent changes affect your green card?</h2>
       <p>
-        Three 2026 developments touch the H-1B world. None of them
-        changes a green-card step today — but one of them could make the
-        AC21 extensions harder, and one could raise future PERM wages.
+        Six recent developments touch the H-1B world: the $100,000
+        H-1B payment, the deference proposal, the prevailing-wage final
+        rule, the PERM overhaul proposal, the premium-processing
+        proposal, and the grace-period elimination proposal. None of
+        them changes a green-card step today — but some could make AC21
+        extensions harder, raise future PERM wages, or change how PERM
+        recruitment and premium processing work.
       </p>
 
       <h3>The $100,000 H-1B fee — no effect on the green-card path</h3>
@@ -1193,7 +1278,12 @@ export default function H1BToGreenCardContent() {
         Massachusetts vacated the implementing guidance on June 8, 2026, the
         First Circuit denied a stay on July 24, 2026, and the Northern
         District of California blocked implementation policies on
-        September 30, 2026, with appeals pending. It is not a fee on
+        September 30, 2026, with appeals pending. As of December 26,
+        2026, <strong>both blocking orders must lift before collection
+        could resume</strong> — the District of Massachusetts vacatur
+        and the Northern District of California injunction/vacatur —
+        because each independently blocks the implementing policies. It
+        is not a fee on
         PERM, I-140, I-485, extensions, amendments, or change-of-employer
         petitions for workers already in the United States, and it does
         not change any green-card step. The full status is tracked on our{" "}
@@ -1203,9 +1293,7 @@ export default function H1BToGreenCardContent() {
         >
           $100K fee status page
         </Link>
-        . The court and proclamation details in this paragraph are drawn
-        from secondary sources citing USCIS, White House, and court
-        records.
+        .
       </p>
 
       <h3>The deference proposal — the one to watch</h3>
@@ -1234,31 +1322,78 @@ export default function H1BToGreenCardContent() {
         .
       </p>
 
-      <h3>The prevailing-wage final rule — not in effect</h3>
+      <h3>The prevailing-wage final rule — effective February 9, 2027</h3>
       <p>
         The Department of Labor&rsquo;s prevailing-wage final rule,
         &ldquo;Improving Wage Protections for the Temporary and Permanent
         Employment of Certain Foreign Nationals in the United
-        States&rdquo; (RIN 1205-AC30), was submitted to White House OIRA
-        review as a final rule on November 6, 2026. It is{" "}
-        <strong>not published, not effective, and its final text is not
-        public</strong>. The proposed version (91 FR 15454, March 27,
-        2026) would raise wage levels for H-1B, H-1B1, E-3, and PERM:
+        States&rdquo; (RIN 1205-AC30), was published December 11, 2026
+        (91 FR 82032) and takes effect <strong>February 9, 2027</strong>.
+        It raises wage-level percentiles for H-1B, H-1B1, E-3, and PERM:
         Level I from the 17th to the 34th percentile, Level II from the
         34th to the 52nd, Level III from the 50th to the 70th, and Level
-        IV from the 67th to the 88th. The final percentiles may differ.
-        As proposed, the rule would apply to wage requests pending on the
-        effective date and to new requests and LCAs filed on or after it
-        — not to previously issued determinations, certified PERMs, or
-        filed LCAs. Its effect on the green-card path today is none:
-        current PWDs are still issued under 20 CFR 656.40. If finalized
-        as proposed, future PERM cases would face higher offered-wage
-        requirements. Separately, DOL&rsquo;s PERM labor-market-test
-        proposal (RIN 1205-AC29) cleared OIRA review on October 23,
-        2026, but is unpublished; the current recruitment rules at 20 CFR
-        656.17 still apply. The OIRA status in this paragraph is as
-        reported by APLU (November 11, 2026) and Immigration Analytics
-        (November 9, 2026), citing reginfo.gov.
+        IV from the 67th to the 88th. It applies prospectively — to PWD
+        requests submitted on or after February 9, 2027 and covered LCAs
+        filed on or after that date; previously approved PWDs, certified
+        PERMs and filed LCAs are not reopened. Until then, PWDs are
+        issued under the current levels at 20 CFR 656.40.
+      </p>
+
+      <h3>The PERM overhaul proposal — comments due January 19, 2027</h3>
+      <p>
+        DOL&rsquo;s PERM overhaul proposal (RIN 1205-AC29), &ldquo;Modernizing
+        the Labor Market Test and Improving Protections for U.S. Workers
+        in the PERM Immigrant Visa Program,&rdquo; was published on
+        November 17, 2026 (
+        <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">91 FR 73916</a>
+        ), with comments due <strong>January 19, 2027</strong>. It would
+        rewrite PERM recruitment (including a longer recruitment
+        period), eliminate Schedule A, and add other employer
+        obligations. It is a <strong>proposal only</strong>: as of
+        December 26, 2026, the current recruitment rules at 20 CFR
+        656.17 and Schedule A at 20 CFR 656.5 still apply. Full
+        breakdown in our{" "}
+        <Link href="/blog/perm-overhaul-2026" className="underline text-blue-600">
+          PERM overhaul guide
+        </Link>
+        .
+      </p>
+
+      <h3>The premium-processing proposal — EB-1 I-140s would slow</h3>
+      <p>
+        DHS&rsquo;s premium-processing proposal, &ldquo;Amending the
+        Premium Processing Timeframe&rdquo; (
+        <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">91 FR 82691</a>
+        , December 15, 2026; comments due{" "}
+        <strong>February 16, 2027</strong>), would extend the premium
+        timeframe for EB-1A and EB-1B I-140 petitions from 15 to 30
+        business days, while EB-1C and NIW petitions would stay at 45
+        business days and PERM-based EB-2/EB-3 timeframes would not
+        lengthen. It would also delay when the clock starts, expand
+        when it stops and restarts, and let USCIS retain the premium fee
+        without acting or notifying the filer in certain investigation,
+        audit, prosecution, or civil-action situations. It is a{" "}
+        <strong>proposal only</strong> — current timeframes and the
+        $2,965 fee apply as of December 26, 2026.
+      </p>
+
+      <h3>The grace-period elimination proposal — 60 days still in force</h3>
+      <p>
+        DHS has proposed eliminating the discretionary up-to-60-day
+        grace period after H-1B employment ends (&ldquo;Eliminating the
+        Discretionary 60-Day Grace Period,&rdquo;{" "}
+        <a href="https://www.federalregister.gov/documents/2026/09/11/2026-18631/eliminating-the-discretionary-60-day-grace-period" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">91 FR 57807</a>
+        ). Comments closed on <strong>November 10, 2026</strong>, and
+        no final rule had been published as of December 26, 2026 — so
+        the grace period at 8 CFR 214.1(l)(2) remains in force today.
+        If finalized as proposed, a worker whose H-1B employment ends
+        could fall out of status the next day instead of having up to
+        60 days to find a new sponsor, change status, or depart. See
+        our{" "}
+        <Link href="/blog/h1b-grace-period" className="underline text-blue-600">
+          60-day grace period guide
+        </Link>
+        .
       </p>
 
       <h2 id="checklist">Your checklist</h2>
@@ -1290,8 +1425,10 @@ export default function H1BToGreenCardContent() {
           <strong>Get Advance Parole before any trip abroad</strong>{" "}
           while an I-485 is pending — unless you will re-enter on a
           valid H-1B visa to the same employer — and prefer re-entry on
-          your H-1B visa. Budget for the $1,050 CBP parole fee if you
-          travel on Advance Parole.
+          your H-1B visa. Carry your I-485 receipt notice: Exception 7
+          to the $1,050 Immigration Parole Fee covers a lawful INA 245
+          adjustment applicant returning after temporary travel abroad,
+          as CBP determines at the port of entry.
         </li>
         <li>
           <strong>Keep copies of every filing</strong> — the PERM, the
@@ -1312,7 +1449,9 @@ export default function H1BToGreenCardContent() {
         <li>
           <strong>If your employer ends sponsorship</strong>, know your
           options before you act: an H-1B transfer to a new employer, an
-          EB-1A or NIW self-petition, or the 60-day grace period — see
+          EB-1A or NIW self-petition, or the 60-day grace period (still
+          in force; DHS&rsquo;s elimination proposal at 91 FR 57807 had
+          no final rule as of December 26, 2026) — see
           our{" "}
           <Link
             href="/blog/h1b-grace-period"
@@ -1325,8 +1464,7 @@ export default function H1BToGreenCardContent() {
         <li>
           <strong>Talk to an immigration attorney</strong> before any
           job change, before traveling with any unlawful-presence
-          history, or if your I-140 is withdrawn. This guide is
-          information, not legal advice.
+          history, or if your I-140 is withdrawn.
         </li>
       </ul>
 
@@ -1344,7 +1482,7 @@ export default function H1BToGreenCardContent() {
 
       <h3>How long does it take from H-1B to green card?</h3>
       <p>
-        There is no single official figure. The PWD, recruitment, PERM and I-140 processing — about three months in the PWD queue, one to three months of recruitment, about ten to twelve months of PERM review, and fifteen business days for a premium-processed I-140 — adds up to roughly a year and a half from the agencies&rsquo; own figures. But that is not a separate wait followed by another wait: the priority-date queue runs from PERM acceptance, so the processing and the queue overlap — while the PERM and I-140 are being processed, the queue is already moving. The bulletin wait then dominates: in November 2026, EB-2 India stands at November 1, 2013 and EB-3 India at January 22, 2014.
+        There is no single official figure. The PWD, recruitment, PERM and I-140 processing — about three months in the PWD queue, one to three months of recruitment, about ten to twelve months of PERM review, and fifteen business days for a premium-processed I-140 — adds up to roughly a year and a half from the agencies&rsquo; own figures. But that is not a separate wait followed by another wait: the priority-date queue runs from PERM acceptance, so the processing and the queue overlap — while the PERM and I-140 are being processed, the queue is already moving. The bulletin wait then dominates: in January 2027, EB-2 India stands at March 1, 2014 and EB-3 India at May 22, 2014.
       </p>
 
       <h3>How much does a green card cost from H-1B?</h3>
@@ -1372,7 +1510,7 @@ export default function H1BToGreenCardContent() {
 
       <h3>What happens if I lose my job during the process?</h3>
       <p>
-        On H-1B, the 60-day grace period may apply — up to 60 consecutive days, or until the end of your authorized validity period, whichever is shorter, once per authorized validity period, at DHS&rsquo;s discretion — giving you time to find a new sponsor or another status. If your I-140 is already approved, your priority date is retained — a new employer files a new PERM and I-140 to use it, unless you port under INA 204(j) after the I-485 has been pending 180 days. If the I-140 is approved and your date is backlogged,
+        On H-1B, the 60-day grace period may apply — up to 60 consecutive days, or until the end of your authorized validity period, whichever is shorter, once per authorized validity period, at DHS&rsquo;s discretion — giving you time to find a new sponsor or another status. DHS has proposed eliminating it (91 FR 57807; comments closed November 10, 2026), but no final rule had been published as of December 26, 2026, so it remains in force. If your I-140 is already approved, your priority date is retained — a new employer files a new PERM and I-140 to use it, unless you port under INA 204(j) after the I-485 has been pending 180 days. If the I-140 is approved and your date is backlogged,
         AC21 three-year H-1B extensions can keep you in status while a
         new employer starts the process.
       </p>
@@ -1382,8 +1520,13 @@ export default function H1BToGreenCardContent() {
         Only with Advance Parole ($630 paper / $580 online), or under
         the H-1B exception — valid H-1B status, a valid visa, and a
         return to the same employer. Departing without Advance Parole is deemed abandonment of the I-485, unless an applicable exception applies (for example, the H-1B/L-1 exception above). If you travel on Advance
-        Parole, CBP may also collect a $1,050 Immigration Parole Fee at
-        the port of entry.
+        Parole, note the $1,050 Immigration Parole Fee (Pub. L. 119-21;
+        statutory $1,000 base, inflation-adjusted): Exception 7 covers
+        a lawful applicant for adjustment of status under INA 245 who
+        is returning after temporary travel abroad, so a pending-I-485
+        traveler should not owe it if CBP finds the exception applies
+        at the port of entry — carry your Advance Parole document and
+        I-485 receipt notice.
       </p>
 
       <h3>
@@ -1394,7 +1537,7 @@ export default function H1BToGreenCardContent() {
         Final Action Dates decide when a visa number is actually
         available and a green card can be approved. Dates for Filing are
         an earlier cutoff that lets applicants file Form I-485 sooner
-        when USCIS allows it. For November 2026, USCIS directs applicants to use the Dates for Filing chart. For consular processing, Final Action Dates govern when the visa can be issued — but Dates for Filing govern when the National Visa Center starts collecting documents.
+        when USCIS allows it. For January 2027, USCIS directs employment-based applicants to use the Dates for Filing chart. For consular processing, Final Action Dates govern when the visa can be issued — but Dates for Filing govern when the National Visa Center starts collecting documents.
       </p>
 
       <h3>Can my spouse and children get green cards too?</h3>
@@ -1417,28 +1560,26 @@ export default function H1BToGreenCardContent() {
 
       <h3>Does the $100,000 H-1B fee affect my green card?</h3>
       <p>
-        No. The $100,000 payment is blocked by court order and is not
-        being collected, and it was never a fee on PERM, I-140, I-485,
-        H-1B extensions, or change-of-employer petitions. It does not
-        change any green-card step.
+        No. As of December 26, 2026, the $100,000 payment is not being
+        collected: the District of Massachusetts vacated the
+        implementing guidance and the Northern District of California
+        separately blocked the implementing policies, and both blocking
+        orders must lift before collection could resume. It was never a
+        fee on PERM, I-140, I-485, H-1B extensions, or
+        change-of-employer petitions, and it does not change any
+        green-card step.
       </p>
 
       <h3>Do I need premium processing for the I-140?</h3>
       <p>
-        No — it is optional and costs $2,965. It guarantees an action within 15 business days for most covered I-140 classifications — 45 business days for EB-1C and EB-2 NIW — (approval, denial, RFE, or Notice of Intent to Deny), not an approval. It is useful when you need the I-140 approved quickly, which makes the priority date retainable sooner, or to get AC21 one-year extensions moving, but it does not change the outcome or the bulletin wait.
+        No — it is optional and costs $2,965. It guarantees an action within 15 business days for most covered I-140 classifications — 45 business days for EB-1C and EB-2 NIW — (approval, denial, RFE, or Notice of Intent to Deny), not an approval. It is useful when you need the I-140 approved quickly, which makes the priority date retainable sooner, or to get AC21 one-year extensions moving, but it does not change the outcome or the bulletin wait. Note the December 15, 2026 proposal (91 FR 82691; comments due February 16, 2027) would extend EB-1A and EB-1B premium timeframes to 30 business days — it is not in effect as of December 26, 2026.
       </p>
 
       <h2 id="sources">Sources</h2>
       <ul>
         <li>
-          <a
-            href="https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_November2026.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline text-blue-600"
-          >
-            U.S. Department of State — Visa Bulletin for November 2026
-            (Final Action Dates and Dates for Filing, EB-1 / EB-2 / EB-3)
+          <a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            U.S. Department of State — Visa Bulletin for January 2027 (Bulletin No. 22, Vol. XI; released December 22, 2026; Final Action Dates and Dates for Filing, EB-1 / EB-2 / EB-3; December 2026 bulletin for movement comparison)
           </a>
         </li>
         <li>
@@ -1448,9 +1589,10 @@ export default function H1BToGreenCardContent() {
             rel="noopener noreferrer"
             className="underline text-blue-600"
           >
-            USCIS — Fee Schedule (Form G-1055), last updated October 28,
-            2026 (I-140, I-485, I-765, I-131, Supplement J, USCIS
-            Immigrant Fee)
+            USCIS — Fee Schedule (Form G-1055), Edition 11/30/26,
+            checked December 26, 2026 (I-140, I-485, I-765, I-131,
+            Supplement J, USCIS Immigrant Fee, $1,050 Immigration Parole
+            Fee and Exception 7)
           </a>
         </li>
         <li>
@@ -1472,7 +1614,7 @@ export default function H1BToGreenCardContent() {
             className="underline text-blue-600"
           >
             U.S. Department of Labor, FLAG — Processing Times (PERM
-            analyst review and PWD queue, as of October 31, 2026)
+            analyst review and PWD queue, as of November 30, 2026)
           </a>
         </li>
         <li>
@@ -1488,12 +1630,12 @@ export default function H1BToGreenCardContent() {
         </li>
         <li>
           <a
-            href="https://www.law.cornell.edu/cfr/text/8/204.5"
+            href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204/section-204.5"
             target="_blank"
             rel="noopener noreferrer"
             className="underline text-blue-600"
           >
-            LII / eCFR — 8 CFR 204.5(d) and (e), priority dates and
+            eCFR — 8 CFR 204.5(d) and (e), priority dates and
             retention of priority date
           </a>
         </li>
@@ -1510,7 +1652,7 @@ export default function H1BToGreenCardContent() {
         </li>
         <li>
           <a
-            href="https://www.justice.gov/eoir/media/1457741/dl?inline=&ref=immprof.com"
+            href="https://www.justice.gov/eoir/media/1457741/dl"
             target="_blank"
             rel="noopener noreferrer"
             className="underline text-blue-600"
@@ -1522,38 +1664,90 @@ export default function H1BToGreenCardContent() {
           </a>
         </li>
         <li>
-          Federal Register — premium processing fee, 91 FR 1059
-          (effective March 1, 2026, $2,965).
+          <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106/section-106.4" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            eCFR — 8 CFR 106.4, premium processing (current timeframes;
+            $2,965 fee effective March 1, 2026, 91 FR 1059)
+          </a>
         </li>
         <li>
-          Federal Register — deference proposal, 91 FR 65119 (October
-          14, 2026), docket USCIS-2026-0529 (comments closed November 13,
-          2026).
+          <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — premium-processing proposal, 91 FR 82691
+            (December 15, 2026; comments due February 16, 2027; EB-1A /
+            EB-1B would move to 30 business days)
+          </a>
         </li>
         <li>
-          Federal Register — prevailing-wage proposal, 91 FR 15454
-          (March 27, 2026), RIN 1205-AC30 (final rule submitted to OIRA
-          November 6, 2026; unpublished, not in effect).
+          <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — PERM overhaul proposal, 91 FR 73916
+            (November 17, 2026; comments due January 19, 2027; RIN
+            1205-AC29)
+          </a>
         </li>
         <li>
-          eCFR — 20 CFR 656.17 (recruitment), 20 CFR 656.40 (prevailing
-          wage), 20 CFR 656.12(b) (employer pays PERM costs); 8 CFR
-          245.2(a)(4)(ii) (travel while I-485 pending); 8 CFR 245.25
-          (portability); 8 CFR 205.1 (automatic revocation); INA
-          203(b) and 202 (140,000 annual limit, 7% per-country cap); INA
-          204(j) (portability); INA 212(a)(5)(A) (labor certification).
+          <a href="https://www.federalregister.gov/documents/2026/09/11/2026-18631/eliminating-the-discretionary-60-day-grace-period" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — grace-period elimination proposal, 91 FR
+            57807 (comments closed November 10, 2026; no final rule as of
+            December 26, 2026)
+          </a>
+        </li>
+        <li>
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — Executive Order 14442, 91 FR 82959
+            (signed December 9, 2026; published December 15, 2026)
+          </a>
+        </li>
+        <li>
+          <a href="https://uscode.house.gov/us/usc/t8/s1804/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 U.S.C. 1804 — Immigration parole fee (statutory $1,000 base;
+            Exception 7 for lawful INA 245 adjustment applicants
+            returning after temporary travel abroad)
+          </a>
+        </li>
+        <li>
+          <a href="https://www.federalregister.gov/d/2026-20941" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — deference proposal, 91 FR 65119 (October
+            14, 2026), docket USCIS-2026-0529 (comments closed November
+            13, 2026)
+          </a>
+        </li>
+        <li>
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — prevailing-wage final rule, 91 FR 82032
+            (December 11, 2026), RIN 1205-AC30, effective February 9, 2027
+          </a>
+        </li>
+        <li>
+          <a href="https://www.ecfr.gov/current/title-20/chapter-V/part-656" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            eCFR — 20 CFR part 656: 656.5 (Schedule A), 656.12(b)
+            (employer pays PERM costs), 656.15(b)(1) (Schedule A PWD
+            requirement), 656.17 (recruitment), 656.40 (prevailing wage)
+          </a>
+        </li>
+        <li>
+          <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-245" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            eCFR — 8 CFR 245.2(a)(4)(ii) (travel while I-485 pending) and
+            245.25 (portability); 8 CFR 205.1 (automatic revocation)
+          </a>
+          ; INA 203(b) and 202 (140,000 annual limit, 7% per-country
+          cap); INA 204(j) (portability); INA 212(a)(5)(A) (labor
+          certification).
         </li>
       </ul>
       <p>
         Background referenced in the text: Proclamation 10973 (September
         19, 2025) and Proclamation 11069 (September 18, 2026) on the
         $100,000 H-1B payment; the $100,000 fee&rsquo;s blocked status
-        in the District of Massachusetts, the First Circuit, and the
-        Northern District of California; the DOL PERM labor-market-test
-        proposal (RIN 1205-AC29) clearing OIRA review on October 23,
-        2026, unpublished; the November 2026 chart instruction (Dates
-        for Filing) from the USCIS Adjustment of Status Filing Charts
-        page, as reported in multiple summaries; the immigrant visa fee
+        as of December 26, 2026 (District of Massachusetts vacatur and
+        Northern District of California injunction/vacatur — both
+        blocking orders must lift before collection could resume;
+        First Circuit stay denied); the DOL PERM labor-market-test
+        proposal (RIN 1205-AC29), 91 FR 73916 (November 17, 2026;
+        comments due January 19, 2027); the premium-processing proposal,
+        91 FR 82691 (December 15, 2026; comments due February 16, 2027);
+        the grace-period elimination proposal, 91 FR 57807 (comments
+        closed November 10, 2026; no final rule as of December 26,
+        2026); Executive Order 14442, 91 FR 82959 (December 15, 2026);
+        the January 2027 chart instruction (Dates for Filing) from the USCIS Adjustment of Status Filing Charts page; the immigrant visa fee
         of $345 (22 CFR 22.1, item 32(b)); and <em>Matter of Delcarmen-Lara</em>, 29 I&N Dec. 830 (BIA 2026), Interim Decision #4233, holding and prospective application verified against the official decision, Section II.B.
       </p>
 
@@ -1568,7 +1762,7 @@ export default function H1BToGreenCardContent() {
           The fees, processing times, and bulletin dates in this guide
           are from USCIS, the Department of Labor, and the State
           Department, as cited above. Fees are from the USCIS Fee
-          Schedule (Form G-1055), last updated October 28, 2026, and the
+          Schedule (Form G-1055), Edition 11/30/26, checked December 26, 2026 (H-1B/EB core fees in this guide unchanged in that edition), and the
           eCFR; the online amounts were verified directly on the USCIS
           fee schedule.
         </em>
@@ -1576,11 +1770,47 @@ export default function H1BToGreenCardContent() {
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 13, 2026. Status last checked: November
-          13, 2026. Visa Bulletin dates change every month and fees can
+          Published: November 13, 2026. Status last checked: December
+          26, 2026. Visa Bulletin dates change every month and fees can
           change by rulemaking — confirm the current bulletin and the
-          current fee schedule before filing. Not legal advice — consult
-          an immigration attorney for your case.
+          current fee schedule before filing.
+        </em>
+      </p>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/perm-processing-time" className="font-semibold text-blue-700 hover:underline">
+            PERM Processing Time 2026
+          </Link>{" "}
+          — current DOL queues for the labor-certification stage.
+        </li>
+        <li>
+          <Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">
+            January 2027 Visa Bulletin
+          </Link>{" "}
+          — the month-by-month cutoff breakdown behind the tables above.
+        </li>
+        <li>
+          <Link href="/blog/h1b-visa-screening-executive-order-2026" className="font-semibold text-blue-700 hover:underline">
+            H-1B Visa Screening 2026: Executive Order 14442
+          </Link>{" "}
+          — the December 2026 screening order and its immigrant-visa test.
+        </li>
+      </ul>
+
+      <p className="text-sm text-slate-500">
+        <em>
+          VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" target="_blank" rel="noopener noreferrer" className="underline">
+            HireSkys
+          </a>{" "}
+          (www.hireskys.com). This guide is general information, not
+          legal or tax advice, and has not been reviewed by an attorney.
+          See our{" "}
+          <Link href="/editorial-policy" className="underline">editorial policy</Link>{" "}
+          for how we source and update guides. Published: November 13,
+          2026. Status last checked: December 26, 2026.
         </em>
       </p>
     </>

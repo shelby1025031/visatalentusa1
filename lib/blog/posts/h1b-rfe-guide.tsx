@@ -8,12 +8,12 @@ export default function H1BRfeGuideContent() {
         wants to receive — and the letter most of them misunderstand. An RFE
         is <strong>not a denial</strong>. It is USCIS saying the record does
         not yet show eligibility, and listing exactly what it wants to see.
-        In the first three quarters of fiscal year 2026, USCIS issued an RFE
-        on <strong>8.5% of H-1B petitions decided</strong>, and{" "}
-        <strong>81.7% of the petitions that drew one were still approved</strong>
-        . But the RFE stage is also where cases are lost:{" "}
-        <strong>52.3% of H-1B denials in fiscal year 2026 so far followed an
-        RFE</strong>. And since August 5, 2026, the rules have changed —
+        In fiscal year 2026 as a whole (FY2026 Q4 workbook, published December 16, 2026), USCIS issued an RFE
+        on <strong>9.2% of H-1B petitions decided</strong>, and{" "}
+        <strong>82.7% of the petitions that drew one were still approved</strong>
+        (percentages calculated from USCIS counts). But the RFE stage is also where cases are lost:{" "}
+        <strong>54.3% of H-1B denials in fiscal year 2026 followed an
+        RFE</strong> (FY2026 Q4 workbook; calculated). And since August 5, 2026, the rules have changed —
         USCIS may now deny a petition <strong>without issuing an RFE at
         all</strong> when the record does not establish eligibility. This
         guide explains what an RFE is, how often USCIS issues one, how long
@@ -25,7 +25,7 @@ export default function H1BRfeGuideContent() {
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          H-1B RFE: Key Facts (December 1, 2026)
+          H-1B RFE: Key Facts (December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -36,22 +36,27 @@ export default function H1BRfeGuideContent() {
           </li>
           <li>
             <strong>How often:</strong> 8.5% of H-1B petitions decided in
-            fiscal year 2025 drew an RFE, and 8.5% again in the first three
-            quarters of fiscal year 2026 (October 1, 2025 – June 30, 2026).
-            That is far below the fiscal year 2019 peak of 40.1%. There is no
-            2026 RFE surge in the data.
+            fiscal year 2025 drew an RFE, and 9.2% in fiscal year 2026 as a
+            whole (37,605 of 407,171 completions; calculated from USCIS,
+            Nonimmigrant Worker Petitions by Case Status and Request for
+            Evidence (RFE) (Fiscal Year 2026, Quarter 4), published
+            December 16, 2026). The quarterly
+            rate jumped to 10.9% in Q4. That is still far below the fiscal
+            year 2019 peak of 40.1%.
           </li>
           <li>
-            <strong>Your odds after an RFE:</strong> 81.7% of H-1B petitions
-            that drew an RFE in fiscal year 2026 so far were approved, down
-            from 86.0% in fiscal year 2025. Petitions that drew no RFE were
-            approved about 98.5% of the time.
+            <strong>Your odds after an RFE:</strong> 82.7% of H-1B petitions
+            that drew an RFE in fiscal year 2026 were approved (31,086 of
+            37,605; FY2026 Q4 workbook, calculated), down from 86.0% in
+            fiscal year 2025.
+            Petitions that drew no RFE were approved about 98.5% of the
+            time (calculated).
           </li>
           <li>
             <strong>Deadline:</strong> the response period printed on the RFE
-            controls, up to a legal maximum of 12 weeks (84 days). Mailed
-            RFEs get 3 extra days. No extensions are possible — not even by a
-            day.
+            controls, up to a legal maximum of 12 weeks (84 days); USCIS may
+            set a shorter window. Mailed RFEs get 3 extra days. No
+            extensions are possible — not even by a day.
           </li>
           <li>
             <strong>The 2026 change that matters most:</strong> since August
@@ -140,10 +145,12 @@ export default function H1BRfeGuideContent() {
         <a href="https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data" className="text-blue-700 underline underline-offset-2">
           Immigration and Citizenship Data
         </a>{" "}
-        library — the fiscal year 2026 figures from the{" "}
-        <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q3_v1.xlsx" className="text-blue-700 underline underline-offset-2">
-          third-quarter workbook (XLSX)
+        library — the fiscal year 2026 figures from{" "}
+        <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q4_v1.xlsx" className="text-blue-700 underline underline-offset-2">
+          Nonimmigrant Worker Petitions by Case Status and Request for
+          Evidence (RFE) (Fiscal Year 2026, Quarter 4) (XLSX)
         </a>{" "}
+        (published December 16, 2026){" "}
         and the fiscal year 2025 figures from the{" "}
         <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2025_q4_v1.xlsx" className="text-blue-700 underline underline-offset-2">
           fourth-quarter workbook (XLSX)
@@ -159,11 +166,11 @@ export default function H1BRfeGuideContent() {
       <table>
         <thead>
           <tr>
-            <th>Fiscal year</th>
-            <th>Decided</th>
-            <th>With RFE</th>
-            <th>RFE rate</th>
-            <th>Approved after RFE</th>
+            <th scope="col">Fiscal year</th>
+            <th scope="col">Decided</th>
+            <th scope="col">With RFE</th>
+            <th scope="col">RFE rate</th>
+            <th scope="col">Approved after RFE</th>
           </tr>
         </thead>
         <tbody>
@@ -231,76 +238,91 @@ export default function H1BRfeGuideContent() {
             <td>86.0%</td>
           </tr>
           <tr>
-            <td>FY2026 (through Q3)</td>
-            <td>278,650</td>
-            <td>23,554</td>
-            <td>8.5%</td>
-            <td>81.7%</td>
+            <td>FY2026 full year (Q4 workbook)</td>
+            <td>407,171</td>
+            <td>37,605</td>
+            <td>9.2%</td>
+            <td>82.7%</td>
           </tr>
         </tbody>
       </table>
       <p className="text-sm text-slate-600">
         Source: USCIS, Nonimmigrant Worker Petitions by Case Status and
-        Request for Evidence (RFE), quarterly workbooks. FY2026 covers
-        October 1, 2025 – June 30, 2026. Counts cover initial and extension
+        Request for Evidence (RFE), quarterly workbooks. FY2026 Q4 workbook
+        figures cover
+        October 1, 2025 – September 30, 2026 (Q4 workbook published
+        December 16, 2026); FY2026 Q4 percentages are calculated from the
+        workbook counts. Counts cover initial and extension
         filings, first decisions only; a petition with several RFEs is counted
         once.
       </p>
 
-      <h3 id="no-surge">There is no 2026 RFE surge — but the odds after an RFE have slipped</h3>
+      <h3 id="no-surge">The FY2026 RFE rate rose late — but it is still far below the 2019 peak</h3>
       <p>
-        Two things are true at once, and both matter. First, the RFE rate has
-        not risen. It was 8.2% in fiscal year 2024, 8.5% in fiscal year 2025,
-        and 8.5% in the first three quarters of fiscal year 2026. That is a
-        long way from the fiscal year 2019 peak, when two petitions in five
-        drew an RFE. Any claim that H-1B RFEs have surged in 2026 is not
-        supported by USCIS&apos;s own data. Second, what has moved is the
-        outcome once an RFE arrives. In fiscal year 2025, 86.0% of petitions
-        that drew an RFE were approved. In the first three quarters of fiscal
-        year 2026, that share fell to 81.7%. The overall denial rate has risen
-        with it — from about 2.1% in fiscal year 2025 to about 3.0% so far in
-        fiscal year 2026.
+        Two things are true at once, and both matter. First, the full-year
+        RFE rate rose: 8.2% in fiscal year 2024, 8.5% in fiscal year 2025,
+        and 9.2% in fiscal year 2026 (FY2026 Q4 workbook; calculated from
+        USCIS counts), with
+        the quarterly rate reaching 10.9% in Q4 (July–September 2026).
+        That is still a long way from the fiscal year 2019 peak of 40.1%,
+        when two petitions in five drew an RFE — so “surge” claims need
+        that context. Second, the outcome once an RFE arrives has slipped.
+        In fiscal year 2025, 86.0% of petitions that drew an RFE were
+        approved. In fiscal year 2026, that share was 82.7% (FY2026 Q4 workbook;
+        calculated).
+        The overall approval rate was 97.1% (395,176 of 407,171;
+        calculated).
       </p>
       <p>
-        The practical message is in the denials. In the first three quarters
-        of fiscal year 2026, USCIS denied 8,231 H-1B petitions. Of those,
-        4,303 — 52.3% — came after an RFE. So the RFE stage is where roughly
-        half of denied petitions are lost. It deserves the same planning as
-        the original filing, not a last-minute scramble. And the gap between
-        the two outcomes is wide: petitions that drew no RFE in fiscal year
-        2026 so far were approved about 98.5% of the time, against 81.7% for
+        The practical message is in the denials. In fiscal year 2026
+        (FY2026 Q4 workbook), USCIS
+        denied 11,995 H-1B petitions. Of those, 6,519 — 54.3%, calculated
+        from the workbook counts — came after an RFE. So the RFE stage is
+        where more than half of denied petitions are lost. It deserves the
+        same planning as the original filing, not a last-minute scramble.
+        And the gap between the two outcomes is wide: petitions that drew
+        no RFE in fiscal year 2026 were approved about 98.5% of the time
+        (FY2026 Q4 workbook; calculated), against 82.7% for
         petitions that drew one. An RFE does not doom a case — four in five
         still succeed — but it moves the case into a much harder bracket.
       </p>
 
-      <h3 id="fy2026-detail">Fiscal year 2026 so far, in detail</h3>
+      <h3 id="fy2026-detail">Fiscal year 2026, in detail</h3>
       <p>
-        The fiscal year 2026 third-quarter workbook (data through June 30,
-        2026) gives the fullest current picture. USCIS received 312,830 H-1B
-        petitions, approved 270,419, denied 8,231, and had 156,404 still
-        pending at June 30, 2026. The overall approval rate was 97.0%. Of the
-        23,554 completions with an RFE, 19,251 were approved — the 81.7%
-        figure above. One trap in reading the workbook: USCIS&apos;s own
-        &ldquo;Approved with RFE (%)&rdquo; column divides approved-with-RFE
-        by <em>all</em> completions, not by completions with an RFE, so it
-        shows 6.9% for fiscal year 2026. That is not the approval rate after
-        an RFE. Always divide by the RFE completions.
+        The FY2026 Q4 workbook — Nonimmigrant Worker Petitions by Case
+        Status and Request for Evidence (RFE) (Fiscal Year 2026, Quarter 4)
+        (data through
+        September 30, 2026; published December 16, 2026) gives the
+        full-year picture. USCIS received 404,539 H-1B petitions,
+        completed 407,171, approved 395,176, denied 11,995, and had
+        121,892 still pending at September 30, 2026. The overall approval
+        rate was 97.1% (calculated). Of the 37,605 completions with an
+        RFE, 31,086 were approved — the 82.7% figure above (calculated).
+        One trap in reading the workbook: USCIS&apos;s own
+        &ldquo;Approved with RFE (%)&rdquo; column divides
+        approved-with-RFE by <em>all</em> completions, not by completions
+        with an RFE. That is not the approval rate after an RFE. Always
+        divide by the RFE completions.
       </p>
       <p>
-        Within the year, the RFE rate ran 9.0% in the first quarter (October–
-        December 2025), 8.7% in the second (January–March 2026), and 7.8% in
-        the third (April–June 2026). June 2026 saw the lowest monthly rate,
-        6.7%, in the same month USCIS received 95,322 petitions — the cap-season
-        flood — and completed 41,022. The pending pile of 156,404 petitions at
-        June 30 is the number to watch into the autumn: it is the backlog
-        that decides how fast the next RFE answers come back.
+        Within the year, the RFE rate ran 9.0% in the first quarter
+        (October–December 2025), 8.7% in the second (January–March 2026),
+        7.8% in the third (April–June 2026), and 10.9% in the fourth
+        (July–September 2026) — quarterly rates calculated from the
+        workbook rows. The Q4 jump is why the full-year rate (9.2%) sits
+        above the first-three-quarters rate (8.5%) this guide previously
+        reported.
       </p>
 
       <h3 id="initial-vs-extension">New petitions draw RFEs far more often than extensions</h3>
       <p>
         The quarterly RFE workbook does not split initial employment from
-        continuing employment, but USCIS&apos;s separate annual report to
-        Congress does. In fiscal year 2024, the overall RFE rate was about
+        continuing employment, but USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/sites/default/files/document/legal-docs/ola_signed_fy2024_h1b_petitions.pdf" className="text-blue-700 underline underline-offset-2">
+          Characteristics of H-1B Specialty Occupation Workers, Fiscal
+          Year 2024 Annual Report to Congress
+        </a>{" "}
+        does. In fiscal year 2024, the overall RFE rate was about
         8%, but it was about 13% for initial employment and about 6% for
         continuing employment. A net-new filing and a transfer or extension
         do not carry the same RFE risk, and an employer budgeting for a
@@ -340,7 +362,12 @@ export default function H1BRfeGuideContent() {
         of filing.
       </p>
       <p>
-        Three consequences follow. First, the scope is <strong>all benefit
+        Read together with the deadline rules below, the position is:
+        where USCIS does issue an RFE, the response period is capped at
+        12 weeks and USCIS may set a shorter window; and where required
+        initial evidence is missing or eligibility is not demonstrated,
+        USCIS may deny without issuing an RFE or NOID at all. Three
+        consequences follow. First, the scope is <strong>all benefit
         requests</strong> — there is no carve-out for Form I-129 or for H-1B
         petitions. Second, the policy applies to cases already pending on
         August 5, 2026, not only to new filings. Third, receiving an RFE is
@@ -356,7 +383,7 @@ export default function H1BRfeGuideContent() {
         University Professors v. Mullin</em>, No. 1:26-cv-14527 (D. Mass.),
         filed October 5, 2026 — but that case primarily challenges
         adjustment-of-status policies, and it has produced no H-1B injunction
-        and no ruling on the merits as of late November 2026. For Form I-129
+        and no ruling on the merits as of December 26, 2026. For Form I-129
         filings, PA-2026-05 is active law. Do not plan a filing around the
         lawsuit succeeding.
       </p>
@@ -516,7 +543,7 @@ export default function H1BRfeGuideContent() {
       <h2 id="evidence">Which Issues Do H-1B RFEs Raise, and What Evidence Answers Each One?</h2>
       <p>
         The table below maps the recurring H-1B RFE themes to the rule behind
-        each one and to the evidence that speaks directly to it. One labelling
+        each one and to the evidence that speaks directly to it. One labeling
         rule matters here: USCIS guidance states the <em>standard</em> for
         each issue, and the Policy Manual requires an RFE to give examples of
         evidence that could fill the gap. But USCIS does not publish an
@@ -529,9 +556,9 @@ export default function H1BRfeGuideContent() {
       <table>
         <thead>
           <tr>
-            <th>RFE issue</th>
-            <th>What USCIS is asking</th>
-            <th>Evidence that answers it</th>
+            <th scope="col">RFE issue</th>
+            <th scope="col">What USCIS is asking</th>
+            <th scope="col">Evidence that answers it</th>
           </tr>
         </thead>
         <tbody>
@@ -582,6 +609,23 @@ export default function H1BRfeGuideContent() {
           </tr>
         </tbody>
       </table>
+
+      <p>
+        <strong>Prevailing-wage note (checked December 26, 2026):</strong>{" "}
+        the Department of Labor&apos;s prevailing-wage final rule,{" "}
+        <a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" className="text-blue-700 underline underline-offset-2">
+          Improving Wage Protections for the Temporary and Permanent
+          Employment of Certain Foreign Nationals in the United States
+          (91 FR 82032, December 11, 2026)
+        </a>
+        , takes effect February 9, 2027 and resets the four OEWS wage
+        levels to the 34th, 52nd, 70th, and 88th percentiles for Levels I
+        through IV. For a wage-level RFE, first establish which wage
+        methodology governed the LCA and filing date in your case — the
+        new percentiles do not rewrite an LCA that was already certified
+        under the earlier methodology, and, as noted above, a new LCA
+        cannot simply be swapped into an RFE response.
+      </p>
 
       <h2 id="response-process">How to Respond to an H-1B RFE: Six Steps</h2>
       <p>
@@ -664,6 +708,19 @@ export default function H1BRfeGuideContent() {
         Do not assume an online response is available for a paper-filed I-129 —
         USCIS has not confirmed that, and its own guidance says to follow the
         instructions on the receipt notice, case transfer notice, or RFE.
+      </p>
+      <p>
+        <strong>Filing-location note (checked December 26, 2026):</strong>{" "}
+        USCIS{" "}
+        <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" className="text-blue-700 underline underline-offset-2">
+          changed the paper filing location for Form I-129 on December 1,
+          2026
+        </a>
+        , with a grace period for forms sent to a prior filing location
+        and postmarked on or before January 4, 2027. That grace period is
+        about where a new Form I-129 is filed; it does not move an RFE
+        deadline. For an RFE response, the address and instructions on
+        the RFE notice itself control.
       </p>
 
       <h2 id="response-packet">The RFE Response Packet — and the Pre-Filing Checklist That Prevents the Next One</h2>
@@ -801,6 +858,19 @@ export default function H1BRfeGuideContent() {
         refund rules and the cases where it is worth the money.
       </p>
 
+      <p>
+        <strong>Proposal to watch (checked December 26, 2026):</strong>{" "}
+        DHS has proposed amending the premium-processing timeframe in{" "}
+        <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" className="text-blue-700 underline underline-offset-2">
+          Amending the Premium Processing Timeframe (91 FR 82691,
+          December 15, 2026)
+        </a>
+        , including when the clock starts and stops and when USCIS may
+        retain the fee. It is a proposal only — comments are due
+        February 16, 2027 — so the current 15-business-day rule above is
+        the one that governs an H-1B petition filed today.
+      </p>
+
       <h2 id="after-response">What Happens After You Respond?</h2>
       <p>
         Four outcomes are possible. The petition is approved. It is denied.
@@ -826,7 +896,8 @@ export default function H1BRfeGuideContent() {
         <a href="https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf" className="text-blue-700 underline underline-offset-2">
           USCIS Fee Schedule G-1055
         </a>
-        , edition 11/30/26). General filing — certain exempt categories, such
+        , Edition 11/30/26, checked December 26, 2026 — check the current
+        G-1055 schedule before filing, as editions change). General filing — certain exempt categories, such
         as SIJ, T and U nonimmigrants and VAWA self-petitioners, pay $0. A denial for
         abandonment — failure to respond to the RFE at all — cannot be
         appealed, though a motion to reopen is possible. Filing an I-290B
@@ -865,15 +936,31 @@ export default function H1BRfeGuideContent() {
       <h2 id="complications">Five Situations That Complicate an RFE</h2>
       <h3 id="cap-gap">F-1 cap-gap: the RFE does not end your work authorization</h3>
       <p>
-        If you are an F-1 student on OPT and your employer timely filed a
-        cap-subject H-1B petition with a change of status, your F-1 status
-        and OPT work authorization are automatically extended until October 1
-        — or until the petition is denied or withdrawn — under 8 CFR
-        214.2(f)(5)(vi). While the petition is pending, including during an
-        RFE, cap-gap continues. If the petition is denied, cap-gap ends and
-        the 60-day grace period begins. Travelling abroad during cap-gap
-        abandons the change of status. The RFE itself does not stop cap-gap;
-        the denial would.
+        If you are an F-1 student and your employer timely filed a
+        nonfrivolous cap-subject H-1B petition requesting a change of
+        status, the H-1B modernization rule (89 FR 103054) extended
+        cap-gap beyond the old October 1 end date: under 8 CFR
+        214.2(f)(5)(vi), as explained on USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students" className="text-blue-700 underline underline-offset-2">
+          cap-gap page
+        </a>
+        , the extension runs until April 1 of the fiscal year for which
+        H-1B status is being requested, or until the validity start date
+        of the approved petition, whichever is earlier — and it
+        terminates earlier if the petition is denied, withdrawn, revoked,
+        rejected, or not selected, or if the change-of-status request is
+        denied or withdrawn. While the petition is pending, including
+        during an RFE, cap-gap continues; the RFE itself does not stop
+        it. Two distinctions matter. First, cap-gap extends F-1{" "}
+        <em>status</em> for an eligible student, but it extends{" "}
+        <em>employment authorization</em> only where the student held
+        post-completion OPT or STEM OPT authorization to extend — a
+        student without OPT does not gain work authorization from
+        cap-gap alone. Second, the standard 60-day grace period after
+        cap-gap terminates does not apply where the change-of-status
+        request is denied or revoked due to a status violation,
+        misrepresentation, or fraud. Traveling abroad during cap-gap
+        abandons the change of status.
       </p>
       <h3 id="amended-petitions">Material changes need an amended petition first</h3>
       <p>
@@ -927,14 +1014,14 @@ export default function H1BRfeGuideContent() {
 
       <h2 id="travel-stamping-job-changes">Travel, Visa Stamping, and Job Changes During an RFE</h2>
       <p>
-        Three situations make an RFE urgent in a different way: travelling
+        Three situations make an RFE urgent in a different way: traveling
         while an RFE is pending, getting a visa stamp while a petition is
         under RFE, and changing employer while an RFE is pending. The rules
         below are the ones our other guides already establish — they are
         collected here because an RFE makes each of them time-sensitive.
       </p>
       <p>
-        <strong>Travelling while an RFE is pending.</strong> If you leave the
+        <strong>Traveling while an RFE is pending.</strong> If you leave the
         United States while an extension of stay is pending, the extension-of-stay
         request is generally abandoned — the petition itself survives as a
         consular-notification petition, but you will need a visa stamp to
@@ -950,7 +1037,7 @@ export default function H1BRfeGuideContent() {
         petition does not by itself block a visa interview, but a visa cannot
         issue on a denied petition. If the petition is denied while you are
         abroad, the visa application fails with it. The safer sequence is to
-        wait for the RFE response to be decided before travelling for
+        wait for the RFE response to be decided before traveling for
         stamping, unless the travel is unavoidable and your attorney has
         assessed the risk.
       </p>
@@ -1002,11 +1089,12 @@ export default function H1BRfeGuideContent() {
       </p>
       <h3>Does an RFE mean my H-1B will be denied?</h3>
       <p>
-        No. In the first three quarters of fiscal year 2026, 81.7% of H-1B
-        petitions that drew an RFE were approved. But the odds are worse than
-        without an RFE — petitions with no RFE were approved about 98.5% of
-        the time — and 52.3% of H-1B denials in fiscal year 2026 so far
-        followed an RFE. An RFE means the case is winnable but no longer
+        No. In fiscal year 2026, 82.7% of H-1B petitions that drew an RFE
+        were approved (FY2026 Q4 workbook; calculated from USCIS counts). But the odds are
+        worse than without an RFE — petitions with no RFE were approved
+        about 98.5% of the time (calculated) — and 54.3% of H-1B denials
+        in fiscal year 2026 followed an RFE (FY2026 Q4 workbook;
+        calculated). An RFE means the case is winnable but no longer
         routine.
       </p>
       <h3>How long do I have to respond to an H-1B RFE?</h3>
@@ -1023,11 +1111,12 @@ export default function H1BRfeGuideContent() {
       </p>
       <h3>What is the H-1B RFE rate in 2026?</h3>
       <p>
-        8.5% of H-1B petitions decided in the first three quarters of fiscal
-        year 2026 (October 1, 2025 – June 30, 2026) drew an RFE — 23,554 of
-        278,650 completions. The rate was 8.5% in fiscal year 2025 and 8.2% in
-        fiscal year 2024, far below the fiscal year 2019 peak of 40.1%. There
-        is no 2026 RFE surge in USCIS data. See the full table in the{" "}
+        9.2% of H-1B petitions decided in fiscal year 2026 (October 1, 2025 –
+        September 30, 2026; FY2026 Q4 workbook, published December 16,
+        2026) drew an RFE — 37,605 of 407,171 completions (percentage
+        calculated). The rate was 8.5% in fiscal year 2025 and
+        8.2% in fiscal year 2024, far below the fiscal year 2019 peak of
+        40.1%. The quarterly rate did jump to 10.9% in FY2026 Q4 (calculated). See the full table in the{" "}
         <a href="#rfe-rates" className="text-blue-700 underline underline-offset-2">
           RFE rates section
         </a>{" "}
@@ -1095,18 +1184,21 @@ export default function H1BRfeGuideContent() {
       <p>
         Every claim in this guide carries its source. Official government
         sources are listed first; practitioner and third-party material is
-        labelled as such and kept separate.
+        labeled as such and kept separate.
       </p>
       <h3>Official government sources</h3>
       <ul className="list-disc space-y-2 pl-5">
         <li>
-          USCIS, I-129 RFE workbook, fiscal year 2026 third quarter (XLSX) —{" "}
-          <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q3_v1.xlsx" className="text-blue-700 underline underline-offset-2">
+          USCIS, Nonimmigrant Worker Petitions by Case Status and Request
+          for Evidence (RFE) (Fiscal Year 2026, Quarter 4), published
+          December 16, 2026 (XLSX) —{" "}
+          <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q4_v1.xlsx" className="text-blue-700 underline underline-offset-2">
             uscis.gov
           </a>
         </li>
         <li>
-          USCIS, I-129 RFE workbook, fiscal year 2025 fourth quarter (XLSX) —{" "}
+          USCIS, Nonimmigrant Worker Petitions by Case Status and Request
+          for Evidence (RFE) (Fiscal Year 2025, Quarter 4) (XLSX) —{" "}
           <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2025_q4_v1.xlsx" className="text-blue-700 underline underline-offset-2">
             uscis.gov
           </a>
@@ -1187,7 +1279,49 @@ export default function H1BRfeGuideContent() {
           </a>{" "}
           and USCIS Fee Schedule G-1055 —{" "}
           <a href="https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf" className="text-blue-700 underline underline-offset-2">
+            uscis.gov (PDF; Edition 11/30/26, checked December 26, 2026 —
+            check the current schedule before filing)
+          </a>
+        </li>
+        <li>
+          USCIS, Characteristics of H-1B Specialty Occupation Workers,
+          Fiscal Year 2024 Annual Report to Congress —{" "}
+          <a href="https://www.uscis.gov/sites/default/files/document/legal-docs/ola_signed_fy2024_h1b_petitions.pdf" className="text-blue-700 underline underline-offset-2">
             uscis.gov (PDF)
+          </a>
+        </li>
+        <li>
+          USCIS, Extension of Post-Completion Optional Practical Training
+          (OPT) and F-1 Status for Eligible Students under the H-1B
+          Cap-Gap Regulations —{" "}
+          <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students" className="text-blue-700 underline underline-offset-2">
+            uscis.gov
+          </a>
+        </li>
+        <li>
+          DHS, Amending the Premium Processing Timeframe, proposed rule,
+          91 FR 82691 (December 15, 2026; comments due February 16, 2027)
+          —{" "}
+          <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" className="text-blue-700 underline underline-offset-2">
+            Federal Register
+          </a>
+        </li>
+        <li>
+          DOL, Improving Wage Protections for the Temporary and Permanent
+          Employment of Certain Foreign Nationals in the United States,
+          final rule, 91 FR 82032 (December 11, 2026; effective
+          February 9, 2027) —{" "}
+          <a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" className="text-blue-700 underline underline-offset-2">
+            Federal Register
+          </a>
+        </li>
+        <li>
+          USCIS, Filing Locations and Online Filing Options Updates
+          (Form I-129 filing-location change, December 1, 2026; prior
+          locations accepted if postmarked on or before January 4, 2027)
+          —{" "}
+          <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" className="text-blue-700 underline underline-offset-2">
+            uscis.gov
           </a>
         </li>
       </ul>
@@ -1197,8 +1331,7 @@ export default function H1BRfeGuideContent() {
         The approval-after-RFE rate is petitions approved with an RFE divided
         by completions with an RFE. Note that USCIS&apos;s own &ldquo;Approved
         with RFE (%)&rdquo; column divides by all completions instead, so it
-        shows 6.9% for fiscal year 2026 and must not be quoted as the
-        approval rate after an RFE. Fiscal year 2017–2024 figures are
+        must not be quoted as the approval rate after an RFE. Fiscal year 2017–2024 figures are
         recomputations from the same USCIS workbooks by immigration analysts,
         and small differences of a few dozen petitions exist between workbook
         versions. The approval rate without an RFE (about 98.5%) is arithmetic
@@ -1208,97 +1341,49 @@ export default function H1BRfeGuideContent() {
         separate USCIS figures. The evidence
         mapping, the six-step response process, the response-packet structure,
         and the pre-filing checklist are practitioner synthesis from
-        immigration attorneys&apos; published guidance, labelled as such in
+        immigration attorneys&apos; published guidance, labeled as such in
         the text — they are not USCIS instructions. The 30-day RFE windows
         reported in practice are attorney-reported, with no USCIS-published
         data. The <em>AAUP v. Mullin</em> litigation note is reported by law
         firms and has not been verified on an official source; the case
-        primarily challenges adjustment-of-status policies. This guide is for
-        information purposes only and is not legal advice. Immigration rules
-        change frequently — consult a qualified immigration attorney for
-        advice about your specific situation. VisaTalentUSA is a{" "}
-        <a
-          href="https://hireskys.com"
-          className="text-blue-700 underline underline-offset-2"
-        >
-          HireSkys
-        </a>{" "}
-        company.
+        primarily challenges adjustment-of-status policies.
       </p>
-
       <h2 id="related-guides">Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
-          <Link
-            href="/blog/h1b-change-of-status"
-            className="font-semibold text-blue-700 hover:underline"
-          >
+          <Link href="/blog/h1b-change-of-status" className="font-semibold text-blue-700 hover:underline">
             H-1B Change of Status 2026
           </Link>{" "}
-          — how change of status works, and the full RFE triggers checklist
-          with the mistakes to avoid.
+          — how change of status works, and the RFE triggers to avoid.
         </li>
         <li>
-          <Link
-            href="/blog/h1b-visa-cost"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Visa Cost 2026: Complete Fee Breakdown
-          </Link>{" "}
-          — every government fee on the H-1B path, including premium
-          processing fees and refunds.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-extension-process-2026-changes"
-            className="font-semibold text-blue-700 hover:underline"
-          >
+          <Link href="/blog/h1b-extension-process-2026-changes" className="font-semibold text-blue-700 hover:underline">
             H-1B Extension Process 2026: Deference Changes
           </Link>{" "}
-          — the deference proposal, its history, and what workers and
-          employers should do about it.
+          — the deference proposal and what it would mean for extension RFEs.
         </li>
         <li>
-          <Link
-            href="/blog/uscis-filing-deadline-rule-2026"
-            className="font-semibold text-blue-700 hover:underline"
-          >
+          <Link href="/blog/uscis-filing-deadline-rule-2026" className="font-semibold text-blue-700 hover:underline">
             USCIS Filing Deadline Rule 2026
           </Link>{" "}
-          — PA-2026-15 and the weekend rules for RFE and NOID response
-          deadlines, in full.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-lca"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B LCA Guide 2026
-          </Link>{" "}
-          — the Labor Condition Application, and how LCA mismatches become
-          RFEs.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-to-green-card"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B to Green Card: The Complete 2026 Guide
-          </Link>{" "}
-          — the full EB-2/EB-3 path, including PERM, I-140, and adjustment of
-          status.
-        </li>
-        <li>
-          <Link
-            href="/tools/h1b-transfer"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Transfer Guide 2026: Fees &amp; Timeline Checker
-          </Link>{" "}
-          — transfer fees, timelines, and AC21 portability, including what
-          happens to an RFE when you change employer.
+          — the weekend rules for RFE and NOID response deadlines.
         </li>
       </ul>
+
+
+      <p className="text-sm text-slate-500">
+        <em>
+          VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" target="_blank" rel="noopener noreferrer" className="underline">
+            HireSkys
+          </a>{" "}
+          (www.hireskys.com). This guide is general information, not legal
+          or tax advice, and has not been reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy" className="underline">editorial policy</Link>{" "}
+          for how we source and update guides. Published: December 1, 2026.
+          Updated: December 26, 2026.
+        </em>
+      </p>
     </>
   );
 }

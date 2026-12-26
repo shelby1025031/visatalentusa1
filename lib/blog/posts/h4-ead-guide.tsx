@@ -7,17 +7,18 @@ export default function H4EADGuideContent() {
         An H-4 EAD is the work permit that lets certain spouses of H-1B
         workers work legally in the United States — for any employer, without
         sponsorship. But H-4 status alone does <strong>not</strong> authorize
-        work, only spouses (never children) can apply, and one rule changed
-        everything about renewals in 2026: the automatic extension is gone.
+        work, only spouses (never children) can apply, and — as of
+        December 26, 2026 — the renewal safety net is gone: DHS made the
+        removal of automatic extensions final on October 14, 2026.
         This guide covers who qualifies, how to apply step by step with Form
         I-765, the real fee, honest processing times, and how to renew
         without a work gap — with every rule tied to its USCIS source or
-        Federal Register document.
+        Federal Register document, checked as of December 26, 2026.
       </p>
 
       <div className="rounded-lg border border-green-300 bg-green-50 p-5">
         <p className="font-semibold text-green-900">
-          PROGRAM STATUS — ACTIVE (as of October 27, 2026)
+          PROGRAM STATUS — ACTIVE (as of December 26, 2026)
         </p>
         <p className="mt-2 text-sm text-green-900">
           The H-4 EAD program itself is <strong>still in effect</strong>. What
@@ -49,7 +50,8 @@ export default function H4EADGuideContent() {
             Authorization, eligibility category (c)(26).
           </li>
           <li>
-            <strong>Fee:</strong> $520 paper filing. As of October 2026,
+            <strong>Fee:</strong> $520 paper filing (Form G-1055 fee
+            schedule, edition 11/30/26). As of December 26, 2026,
             category (c)(26) is not accepted online, so the $470 online
             price does not apply to H-4 EAD.
           </li>
@@ -103,9 +105,9 @@ export default function H4EADGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Path</th>
-              <th>Rule</th>
-              <th>Evidence USCIS wants</th>
+              <th scope="col">Path</th>
+              <th scope="col">Rule</th>
+              <th scope="col">Evidence USCIS wants</th>
             </tr>
           </thead>
           <tbody>
@@ -172,21 +174,64 @@ export default function H4EADGuideContent() {
         explain the two stages that create Path 1 and the Path 2 basis.
       </p>
 
+      <p>
+        <strong>The 180-day I-140 rule, stated precisely.</strong> Path 1
+        opens as soon as the I-140 is approved — you do not wait 180 days
+        to become eligible. The 180 days matter if the employer later
+        withdraws the petition. Under{" "}
+        <a
+          href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-205/section-205.1"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          8 CFR 205.1(a)(3)(iii)(C)
+        </a>
+        , a withdrawal filed less than 180 days after approval (with no
+        associated Form I-485 pending 180 days or more) automatically
+        revokes the approval, so that I-140 can no longer support Path 1.
+        A withdrawal filed 180 days or more after approval — or 180 days
+        or more after an associated I-485 was filed — leaves the petition
+        approved unless USCIS revokes it on other grounds, so the Path 1
+        basis for an H-4 EAD survives the withdrawal. Priority-date
+        retention is separate: under 8 CFR 204.5(e), the priority date is
+        generally retained for a later petition even after an early
+        withdrawal, subject to exceptions such as fraud, willful
+        misrepresentation, material error, or revocation or invalidation
+        of the underlying labor certification. Keeping the priority date
+        does not by itself keep H-4 EAD eligibility — that follows
+        whether the I-140 approval itself survives.
+      </p>
+
       <h2>How to apply, step by step</h2>
       <p>
         <strong>Step 1 — Confirm your path and gather documents.</strong>{" "}
         USCIS publishes an evidence chart for this category. File
-        everything on it the first time; incomplete evidence is the most
-        common reason USCIS issues a Request for Evidence, and an RFE costs
-        months.
+        everything on it the first time. Since USCIS Policy Alert
+        PA-2026-05 (August 5, 2026), an officer may deny a benefit
+        request without first issuing a Request for Evidence (RFE) or a
+        Notice of Intent to Deny (NOID) when required initial evidence
+        is missing or the record does not establish eligibility — so for
+        an H-4 EAD filing, do not count on an RFE to fix an incomplete
+        packet. If USCIS does issue an RFE on the Form I-765, the
+        response period is whatever the notice states, up to a maximum
+        of 12 weeks (8 CFR 103.2(b)(8)(iv)); it is a ceiling, not a
+        standard grant, and no additional time may be granted. Secondary
+        reporting on the Policy Manual table puts the maximum for an RFE
+        on a bundled Form I-539 at 30 days, so read the deadline printed
+        on your own notice. (Primary source: USCIS Policy Alert
+        PA-2026-05, August 5, 2026, updating Volume 1, Part E of the
+        USCIS Policy Manual; the I-539 30-day table figure is labeled
+        secondary because we could not pull the Policy Manual table
+        itself.)
       </p>
 
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <thead>
             <tr>
-              <th>Evidence of…</th>
-              <th>Submit…</th>
+              <th scope="col">Evidence of</th>
+              <th scope="col">Submit</th>
             </tr>
           </thead>
           <tbody>
@@ -235,8 +280,19 @@ export default function H4EADGuideContent() {
       </p>
       <p>
         <strong>Step 2 — Complete Form I-765, category (c)(26).</strong>{" "}
-        Use the newest version on the USCIS I-765 page; an unaccepted
-        edition gets rejected. And watch the category trap: if you are
+        Use the edition USCIS currently accepts on its I-765 page. As
+        of December 26, 2026 that is the 08/21/25 edition: after the
+        U.S. District Court for the District of Massachusetts vacated a
+        separate student/media final rule on November 16, 2026 in{" "}
+        <em>
+          Presidents&apos; Alliance on Higher Education and Immigration
+          v. DHS
+        </em>
+        , No. 1:26-cv-13799 (D. Mass.), USCIS said it continues to
+        accept the
+        08/21/25 Form I-765 (and the 08/28/24 Form I-539) and is not
+        accepting the 09/15/26 editions until further notice. An
+        unaccepted edition gets rejected. And watch the category trap: if you are
         filing Form I-765 together with Form I-485 (adjustment of status),
         your category is (c)(9), <em>not</em> (c)(26) — and filing at the
         (c)(26) address with an I-485 gets the I-485 rejected. This guide
@@ -246,21 +302,41 @@ export default function H4EADGuideContent() {
         <strong>Step 3 — Pay the correct fee and sign.</strong> USCIS
         rejects applications without the proper fee or signature. The fee
         is covered in detail below; the short version is $520 on paper.
-        Since October 2025, USCIS generally no longer accepts personal
+        Since October 28, 2025, USCIS no longer accepts personal
         checks, cashier&apos;s checks, or money orders for paper filings
-        unless you qualify for an exemption — pay by card (Form G-1450)
-        or ACH transfer (Form G-1650) exactly as the current I-765
-        instructions specify.
+        as a routine payment method. Pay by card with Form G-1450,
+        Authorization for Credit Card Transactions, or by ACH debit
+        from a U.S. bank account with Form G-1650, Authorization for ACH
+        Transactions, exactly as the current I-765 instructions
+        specify. Form G-1651 is not a third payment form: it is the
+        Exemption for Paper Fee Payment, filed with the benefit request
+        and the paper payment only if you can certify that electronic
+        payment is not possible and you meet a listed exemption (for
+        example, no access to banking services or electronic payment
+        systems, or undue hardship under 31 CFR Part 208). Without an
+        approved G-1651 exemption, a check or money order in the packet
+        risks rejection of the filing.
       </p>
       <p>
-        <strong>Step 4 — File at the right address.</strong> A standalone
-        I-765, or one filed together with Form I-539 (H-4 extension or
-        change of status), goes to the Lockbox address on USCIS&apos;s
-        Direct Filing Addresses for Form I-765 page. Filed together with
-        Form I-129 (the spouse&apos;s H-1B petition) plus I-539, it goes
-        to the Service Center with jurisdiction over the I-129. Do not
-        copy lockbox addresses from old guides: USCIS changed the I-765
-        filing-addresses page on October 7, 2026. One more sequencing
+        <strong>Step 4 — File at the right address.</strong> For a
+        standalone (c)(26) I-765, USCIS&apos;s Direct Filing Addresses
+        page routes by the receipt-number prefix on the H-1B
+        spouse&apos;s most recent Form I-797 for Form I-129: Dallas
+        Lockbox if it begins with EAC, LIN, or MCT, Phoenix Lockbox if
+        it begins with WAC, SRC, or IOE. An I-765 filed together with
+        Form I-539 (H-4 extension or change of status) goes to the
+        location specified for the I-539 — the I-539 addresses page
+        lists the same Dallas/Phoenix split for an H-4 spouse filing
+        separately from the principal or concurrently with a (c)(26)
+        I-765. Filed together with Form I-129 plus I-539, follow the
+        I-129 direct filing addresses. Do not copy lockbox addresses
+        from old guides: USCIS changed filing locations for Forms
+        I-765 and I-539 again on December 1, 2026 (after an earlier
+        October 7, 2026 I-765 change), with a 30-day grace period —
+        USCIS accepts forms sent to a prior filing location if
+        postmarked on or before January 4, 2027. After that date, use
+        only the current address on the USCIS pages linked in Sources
+        below, checked on the day you mail. One more sequencing
         fact: USCIS decides the I-539 (and I-129, if filed){" "}
         <em>before</em> the I-765, so a bundled filing is not decided
         simultaneously — and the settlement that once required
@@ -293,9 +369,9 @@ export default function H4EADGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Filing</th>
-              <th>Fee</th>
-              <th>Note</th>
+              <th scope="col">Filing</th>
+              <th scope="col">Fee</th>
+              <th scope="col">Note</th>
             </tr>
           </thead>
           <tbody>
@@ -308,8 +384,8 @@ export default function H4EADGuideContent() {
               <td>Form I-765, standalone, online</td>
               <td>$470</td>
               <td>
-                Does not apply to (c)(26): as of October 2026, this
-                category is not accepted online
+                Does not apply to (c)(26): as of December 26, 2026,
+                this category is not accepted online
               </td>
             </tr>
             <tr>
@@ -337,9 +413,10 @@ export default function H4EADGuideContent() {
         with the $520 / $470 structure, and folded the old separate $85
         biometric fee into the base fee for most applicants. The $380
         figure is not the I-765 fee at all. Because a wrong fee means
-        rejection, verify the amount on the USCIS G-1055 fee schedule on
-        the day you file — fees change, and this article cannot change
-        with them.
+        rejection, verify the amount on the USCIS Form G-1055 fee
+        schedule (edition 11/30/26 as of December 26, 2026) on the day
+        you file — fees change, and this article cannot change with
+        them.
       </p>
 
       <h2>Processing time — what to really expect</h2>
@@ -347,16 +424,22 @@ export default function H4EADGuideContent() {
         There is no single honest number for H-4 EAD processing time, and
         any guide giving you one is hiding the variable that matters
         most: whether you filed the I-765 alone or together with an H-4
-        extension. USCIS figures reported in October 2026 show how wide
-        the gap is:
+        extension. The labeled snapshot below — Form I-765, category
+        (c)(26), Service Center Operations (SCOPS), USCIS
+        processing-times tool read in October 2026, showing the time
+        within which 80% of cases were completed — shows how wide the
+        gap is:
       </p>
 
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <thead>
             <tr>
-              <th>Filing type</th>
-              <th>USCIS figure (October 2026 snapshot)</th>
+              <th scope="col">Filing type</th>
+              <th scope="col">
+                USCIS 80% figure — I-765 (c)(26), SCOPS, October 2026
+                snapshot
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -370,8 +453,8 @@ export default function H4EADGuideContent() {
             </tr>
             <tr>
               <td>
-                Median for the I-765 group including H-4 spouses
-                (April–June 2026)
+                Median for the broader I-765 group that includes H-4
+                spouses — not a (c)(26)-only figure (April–June 2026)
               </td>
               <td>3.3 months</td>
             </tr>
@@ -386,8 +469,19 @@ export default function H4EADGuideContent() {
         standalone cases sit in a longer queue. Your own case lives in
         exactly one of those buckets, so check the USCIS processing-times
         tool for your category and center instead of trusting any
-        guide&apos;s average — including this one&apos;s snapshot, which
-        will age.
+        guide&apos;s average — including this one&apos;s October 2026
+        SCOPS snapshot, which will age. Use the USCIS processing-times
+        tool at{" "}
+        <a
+          href="https://egov.uscis.gov/processing-times"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          egov.uscis.gov/processing-times
+        </a>{" "}
+        and select Form I-765, category (c)(26), and your filing type
+        (with I-539 or standalone) for the current figure.
       </p>
       <p>
         If your case passes its posted processing time, the escalation
@@ -414,8 +508,8 @@ export default function H4EADGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Renewal filed…</th>
-              <th>Automatic extension</th>
+              <th scope="col">Renewal filed…</th>
+              <th scope="col">Automatic extension</th>
             </tr>
           </thead>
           <tbody>
@@ -437,9 +531,12 @@ export default function H4EADGuideContent() {
       </div>
       <p>
         The timeline: an interim final rule on October 30, 2025 (90 FR
-        48799) removed the automatic extension, and a DHS final rule
-        published October 14, 2026 (91 FR 65306) adopted that interim
-        rule without substantive change, effective immediately. USCIS
+        48799) removed the automatic extension, and a DHS final rule,
+        Removal of Automatic Extensions for Certain Employment
+        Authorization Documents, published October 14, 2026 (91 FR
+        65306; RIN 1615-AD05; DHS Docket No. USCIS-2025-0271; FR Doc.
+        2026-20955) adopted that interim rule without change, effective
+        on publication. USCIS
         has archived its earlier automatic-extension guidance. For
         renewals in the new period, an expired EAD plus a receipt notice
         is <strong>no longer valid I-9 documentation</strong> — there is
@@ -454,7 +551,11 @@ export default function H4EADGuideContent() {
         processing runs long. Tell your employer early and plan for a
         gap as a contingency, not as a surprise. DHS estimated that
         20,000 to 33,000 EADs could lapse in an 18-month window starting
-        May 2027 as workers hit gaps between expiry and approval — the
+        May 2027 as workers hit gaps between expiry and approval —
+        that estimate covers <strong>all</strong> EAD categories
+        affected by the rule (including (c)(9) adjustment applicants
+        and (c)(8) asylum applicants), not H-4 spouses alone, so do
+        not read it as an H-4-only count. The
         background to that estimate is in our{" "}
         <Link
           href="/blog/h1b-extension-process-2026-changes"
@@ -465,10 +566,13 @@ export default function H4EADGuideContent() {
         .
       </p>
       <p>
-        One false hope to close: on September 11, 2026, a federal court
-        in California ruled for seven H-4 spouses who challenged the
-        interim rule. That relief covers those seven named plaintiffs
-        only. It is not nationwide and does not restore automatic
+        One false hope to close: in{" "}
+        <em>Jane Doe 1 v. U.S. Department of Homeland Security</em>,
+        No. 8:26-cv-00060-DOC-KES (C.D. Cal.), the court signed a
+        preliminary-injunction order on September 10, 2026 (entered
+        September 11, 2026) setting the interim rule aside for seven
+        H-4 spouses who challenged it. That relief covers those seven
+        named plaintiffs only. It is not nationwide and does not restore automatic
         extensions for anyone else. And the groups <em>not</em> affected
         the same way: E and L spouses, who are work-authorized incident
         to status, and F-1 STEM OPT holders, who keep a separate
@@ -502,14 +606,16 @@ export default function H4EADGuideContent() {
       <p>
         No. The rule at 8 CFR 274a.12(c)(26) remains in effect, and no
         rescission rule has been published. The legal challenge is
-        closed: in Save Jobs USA v. DHS, the D.C. Circuit upheld the
-        rule, and the Supreme Court denied review on October 14, 2025
-        (No. 24-923). An earlier rescission proposal from 2019 was
+        closed: in <em>Save Jobs USA v. Department of Homeland
+        Security</em>, the D.C. Circuit upheld the rule, and the
+        Supreme Court denied review on October 14, 2025 (No. 24-923). An earlier rescission proposal from 2019 was
         withdrawn in January 2021. What changed in 2025–2026 is renewal
         mechanics, not the program&apos;s existence. Future rulemaking
         is always possible, which is why this guide dates its status
-        checks — but as of October 27, 2026, the program is active and
-        the risk is a renewal gap, not abolition.
+        checks — but as of December 26, 2026, the program is active and
+        the risk is a renewal gap, not abolition. (This guide was first
+        published October 27, 2026; the status check was refreshed
+        December 26, 2026.)
       </p>
 
       <h2>Mistakes that get applications rejected or delayed</h2>
@@ -525,14 +631,25 @@ export default function H4EADGuideContent() {
           for the difference.
         </li>
         <li>
-          <strong>Missing evidence:</strong> an incomplete filing does
-          not get fixed for free — it gets an RFE, and an RFE costs
-          months.
+          <strong>Paper check without an exemption:</strong> since
+          October 28, 2025, a check or money order needs an approved
+          Form G-1651 exemption in the packet; otherwise pay with Form
+          G-1450 (card) or Form G-1650 (ACH).
         </li>
         <li>
-          <strong>Stale filing address:</strong> USCIS changed the
-          I-765 filing-addresses page on October 7, 2026. Old guides
-          point to old addresses.
+          <strong>Missing evidence:</strong> since Policy Alert
+          PA-2026-05 (August 5, 2026), USCIS may deny an H-4 EAD filing
+          that is missing required initial evidence without first
+          issuing an RFE or NOID. File complete; do not plan on a
+          second chance to supply the evidence chart.
+        </li>
+        <li>
+          <strong>Stale filing address:</strong> USCIS changed filing
+          locations for Forms I-765 and I-539 on December 1, 2026,
+          with prior addresses accepted only if postmarked on or
+          before January 4, 2027. Old guides point to old addresses —
+          check the USCIS I-765 and I-539 address pages on the day you
+          mail.
         </li>
         <li>
           <strong>Late renewal:</strong> filing inside the 180-day
@@ -572,6 +689,19 @@ export default function H4EADGuideContent() {
           </Link>{" "}
           — the stage before the I-140, and the basis for many Path 2
           extensions
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/i-765"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Form I-765
+          </a>{" "}
+          — accepted edition (08/21/25 as of December 26, 2026; the
+          09/15/26 edition is not being accepted until further notice
+          after the November 16, 2026 court order).
         </li>
         <li>
           <Link
@@ -625,27 +755,30 @@ export default function H4EADGuideContent() {
 
       <h3>How much does the H-4 EAD cost?</h3>
       <p>
-        $520 for a paper Form I-765 filing. As of October 2026, category
-        (c)(26) is not accepted online, so the $470 online price does
-        not apply to H-4 EAD. The $410 figure still seen online is the
+        $520 for a paper Form I-765 filing (Form G-1055, edition
+        11/30/26). As of December 26, 2026, category (c)(26) is not
+        accepted online, so the $470 online price does not apply to
+        H-4 EAD. The $410 figure still seen online is the
         pre-April-2024 fee — confirm the current fee on the USCIS
         G-1055 fee schedule before filing.
       </p>
 
       <h3>How long does H-4 EAD processing take?</h3>
       <p>
-        It varies sharply by filing type. USCIS figures reported in
-        October 2026 put category (c)(26) at about 6.5 months when filed
-        with an H-4 extension and about 17.5 months for a standalone
-        I-765. Check the live USCIS processing-times tool for your
-        category and service center — no guide&apos;s average replaces
-        it.
+        It varies sharply by filing type. The USCIS processing-times
+        snapshot read in October 2026 for Form I-765 category (c)(26)
+        at Service Center Operations (SCOPS) — the time within which
+        80% of cases were completed — was about 6.5 months when filed
+        with a Form I-539 H-4 extension and about 17.5 months for a
+        standalone I-765. Check the live tool at
+        egov.uscis.gov/processing-times for your category and filing
+        type — no guide&apos;s average replaces it.
       </p>
 
       <h3>Can I keep working while my H-4 EAD renewal is pending?</h3>
       <p>
         Not for renewals filed on or after October 30, 2025. A DHS final
-        rule (October 14, 2026, 91 FR 65306) permanently ended the
+        rule (October 14, 2026, 91 FR 65306; RIN 1615-AD05) ended the
         automatic extension for those renewals: work authorization ends
         the day after the card expires and resumes only when the new
         card is approved. Renewals filed before October 30, 2025 keep up
@@ -666,6 +799,24 @@ export default function H4EADGuideContent() {
         category.
       </p>
 
+      <h3>What if my H-4 EAD filing is missing a document?</h3>
+      <p>
+        Since USCIS Policy Alert PA-2026-05 (August 5, 2026), USCIS may
+        deny a filing that is missing required initial evidence without
+        first issuing an RFE or NOID. If an RFE is issued on the Form
+        I-765, the response period is the one printed on the notice, up
+        to a maximum of 12 weeks, with no extensions. File the full
+        evidence chart the first time.
+      </p>
+
+      <h3>How many EADs does DHS expect to lapse?</h3>
+      <p>
+        DHS estimated 20,000 to 33,000 EADs could lapse in an 18-month
+        window starting May 2027. That estimate covers all EAD
+        categories affected by the automatic-extension removal, not
+        H-4 spouses alone.
+      </p>
+
       <h3>Is the H-4 EAD program ending?</h3>
       <p>
         No. The rule at 8 CFR 274a.12(c)(26) remains in effect, and the
@@ -678,10 +829,46 @@ export default function H4EADGuideContent() {
       <h2>Sources</h2>
       <ul>
         <li>
-          USCIS — Employment Authorization for Certain H-4 Dependent
-          Spouses (eligibility paths, evidence chart, filing tips, and
-          validity rules). Page title cited; confirm the current
-          edition on the USCIS site before filing.
+          <a
+            href="https://www.uscis.gov/i-765"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Form I-765, Application for Employment Authorization
+          </a>{" "}
+          — accepted edition 08/21/25 as of December 26, 2026; the
+          09/15/26 edition is not being accepted until further notice
+          after the November 16, 2026 order in{" "}
+          <em>
+            Presidents&apos; Alliance on Higher Education and
+            Immigration v. DHS
+          </em>
+          , No. 1:26-cv-13799 (D. Mass.).
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/i-765-addresses"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Direct Filing Addresses for Form I-765
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://www.uscis.gov/i-539-addresses"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Filing Addresses for Form I-539
+          </a>{" "}
+          — (c)(26) and H-4 I-539 routing by the H-1B principal&apos;s
+          I-797 receipt-number prefix (Dallas for EAC/LIN/MCT, Phoenix
+          for WAC/SRC/IOE); filing locations changed December 1, 2026,
+          prior locations accepted if postmarked on or before January
+          4, 2027. Check both pages on the day you mail.
         </li>
         <li>
           <a
@@ -692,19 +879,82 @@ export default function H4EADGuideContent() {
           >
             USCIS — Form G-1055, Fee Schedule
           </a>{" "}
-          — Form I-765 standalone fee: $520 paper, $470 online.
+          (edition 11/30/26) — Form I-765 standalone fee: $520 paper,
+          $470 online; (c)(26) is not accepted online as of December
+          26, 2026.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/g-1651"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Form G-1651, Exemption for Paper Fee Payment
+          </a>{" "}
+          — since October 28, 2025, paper checks and money orders are
+          accepted only with this exemption; otherwise pay by card
+          (Form G-1450) or ACH debit (Form G-1650).
+        </li>
+        <li>
+          USCIS Policy Alert PA-2026-05, Evidence, Requests for
+          Evidence, and Notices of Intent to Deny (August 5, 2026),
+          updating Volume 1, Part E of the USCIS Policy Manual —
+          denial without an RFE or NOID when required initial evidence
+          is missing; RFE response periods capped at 12 weeks under 8
+          CFR 103.2(b)(8)(iv), with the actual deadline printed on the
+          notice.
         </li>
         <li>
           DHS final rule, Removal of Automatic Extensions for Certain
           Employment Authorization Documents, 91 FR 65306 (October 14,
-          2026), adopting the October 30, 2025 interim final rule (90 FR
-          48799).
+          2026; RIN 1615-AD05; DHS Docket No. USCIS-2025-0271; FR Doc.
+          2026-20955), adopting the October 30, 2025 interim final rule
+          (90 FR 48799) without change — including the DHS estimate of
+          20,000 to 33,000 lapsed EADs across all affected categories
+          in an 18-month window starting May 2027.
         </li>
         <li>
-          USCIS — Form I-765 instructions and Direct Filing Addresses
-          for Form I-765 (check the current edition and current
-          addresses before filing; the addresses page changed October 7,
-          2026).
+          <a
+            href="https://egov.uscis.gov/processing-times"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Case Processing Times
+          </a>{" "}
+          — select Form I-765, category (c)(26), and filing type; the
+          6.5-month (with I-539) and 17.5-month (standalone) figures in
+          this guide are the October 2026 SCOPS 80% snapshot, not a
+          current promise.
+        </li>
+        <li>
+          <a
+            href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-205/section-205.1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            8 CFR 205.1 — Automatic revocation
+          </a>{" "}
+          — the 180-day I-140 withdrawal rule; priority-date retention
+          under 8 CFR 204.5(e) is separate from whether the approval
+          survives.
+        </li>
+        <li>
+          <a
+            href="https://www.supremecourt.gov/docket/docketfiles/html/public/24-923.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Supreme Court docket No. 24-923
+          </a>{" "}
+          — <em>Save Jobs USA v. Department of Homeland Security</em>,
+          petition denied October 14, 2025. The seven-plaintiff order
+          is <em>Jane Doe 1 v. U.S. Department of Homeland Security</em>
+          , No. 8:26-cv-00060-DOC-KES (C.D. Cal.), signed September 10,
+          2026 and entered September 11, 2026.
         </li>
         <li>
           <Link
@@ -713,19 +963,64 @@ export default function H4EADGuideContent() {
           >
             VisaTalentUSA — H-1B extension process and 2026 changes
           </Link>{" "}
-          — automatic-extension background and the DHS lapse estimate.
+          — automatic-extension background.
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: October 27, 2026. Status last checked: October 27,
+          Published: October 27, 2026. Status last checked: December 26,
           2026. Fees, filing addresses, and processing times change —
-          confirm them on the linked USCIS pages before filing. Not
-          legal advice — consult a qualified immigration attorney for
-          your specific situation.
+          confirm them on the linked USCIS pages before filing.
         </em>
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h4-visa-guide" className="font-semibold text-blue-700 hover:underline">
+            H-4 Visa Guide 2026
+          </Link>{" "}
+          — stamping, status, and the age-21 playbook for the whole family.
+        </li>
+        <li>
+          <Link href="/blog/i140-processing-time" className="font-semibold text-blue-700 hover:underline">
+            I-140 Processing Time 2026
+          </Link>{" "}
+          — the approved petition that opens Path 1 to this EAD.
+        </li>
+        <li>
+          <Link href="/blog/h1b-extension-process-2026-changes" className="font-semibold text-blue-700 hover:underline">
+            H-1B Extension Process and 2026 Changes
+          </Link>{" "}
+          — AC21 extensions beyond six years and the renewal safety-net removal.
+        </li>
+      </ul>
     </>
   );
 }

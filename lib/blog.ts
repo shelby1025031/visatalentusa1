@@ -394,9 +394,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h4-ead-guide",
     title: "H-4 EAD Guide 2026: Who Qualifies, How to Apply, Fee & Renewal Rules",
     excerpt:
-      "Complete H-4 EAD guide for H-1B spouses: the two eligibility paths (approved I-140 or AC21 extension), step-by-step Form I-765 application, the $520 paper fee, honest processing times, and renewal now that automatic extensions are gone — sourced to USCIS.",
+      "Complete H-4 EAD guide for H-1B spouses, checked December 26, 2026: the two eligibility paths (approved I-140 or AC21 extension), step-by-step Form I-765 application, the $520 paper fee, labeled processing-time snapshot, denial risk for incomplete evidence under Policy Alert PA-2026-05, and renewal now that automatic extensions are gone — sourced to USCIS.",
     datePublished: "2026-10-27T00:00:00+00:00",
-    dateModified: "2026-10-27T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 16,
     tags: ["H-4 EAD", "H-1B Spouses", "Guides", "H-4 Visa", "H-1B Guides"],
     faqs: [
@@ -410,15 +410,15 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How much does the H-4 EAD cost?",
-        answer: "$520 for a paper Form I-765 filing. As of October 2026, category (c)(26) is not accepted online, so the $470 online price does not apply to H-4 EAD. The $410 figure still seen online is the pre-April-2024 fee — confirm the current fee on the USCIS G-1055 fee schedule before filing.",
+        answer: "$520 for a paper Form I-765 filing. As of December 26, 2026 (Form G-1055, Edition 11/30/26), category (c)(26) is not accepted online, so the $470 online price does not apply to H-4 EAD. The $410 figure still seen online is the pre-April-2024 fee — confirm the current fee on the USCIS G-1055 fee schedule before filing.",
       },
       {
         question: "How long does H-4 EAD processing take?",
-        answer: "It varies sharply by filing type: USCIS figures reported in October 2026 put category (c)(26) at about 6.5 months when filed with an H-4 extension and about 17.5 months for a standalone I-765. Check the live USCIS processing-times tool for your category and center.",
+        answer: "It varies sharply by filing type. The USCIS processing-times snapshot read in October 2026 for Form I-765 category (c)(26) at Service Center Operations (SCOPS) — the time within which 80% of cases were completed — was about 6.5 months when filed with a Form I-539 H-4 extension and about 17.5 months for a standalone I-765. Check egov.uscis.gov/processing-times for the current figure.",
       },
       {
         question: "Can I keep working while my H-4 EAD renewal is pending?",
-        answer: "Not for renewals filed on or after October 30, 2025. A DHS final rule (October 14, 2026, 91 FR 65306) permanently ended the automatic extension for those renewals — work authorization ends the day after the card expires and resumes only when the new card is approved. Renewals filed before October 30, 2025 keep up to 540 days.",
+        answer: "Not for renewals filed on or after October 30, 2025. A DHS final rule (October 14, 2026, 91 FR 65306; RIN 1615-AD05) permanently ended the automatic extension for those renewals — work authorization ends the day after the card expires and resumes only when the new card is approved. Renewals filed before October 30, 2025 keep up to 540 days.",
       },
       {
         question: "Is premium processing available for the H-4 EAD?",
@@ -1027,9 +1027,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-to-green-card",
     title: "H-1B to Green Card: The Complete Pathway Guide (2026)",
     excerpt:
-      "The full H-1B to green card pathway — PERM, I-140, priority dates, I-485, fees, timelines, and AC21 rules — with November 2026 Visa Bulletin dates and USCIS fees verified from official sources.",
+      "The full H-1B to green card pathway — PERM, I-140, priority dates, I-485, fees, timelines, and AC21 rules — with January 2027 Visa Bulletin dates and USCIS fees (Form G-1055, Edition 11/30/26) verified from official sources, checked December 26, 2026.",
     datePublished: "2026-11-13T00:00:00+00:00",
-    dateModified: "2026-11-13T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 36,
     tags: ["H-1B to Green Card", "Green Card", "H-1B Guides"],
     faqs: [
@@ -1039,7 +1039,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How long does it take from H-1B to green card?",
-        answer: "There is no single official figure. The PWD, recruitment, PERM and I-140 processing — about three months in the PWD queue, one to three months of recruitment, about ten to twelve months of PERM review, and fifteen business days for a premium-processed I-140 — adds up to roughly a year and a half from the agencies' own figures. But that is not a separate wait followed by another wait: the priority-date queue runs from PERM acceptance, so the processing and the queue overlap — while the PERM and I-140 are being processed, the queue is already moving. The bulletin wait then dominates: in November 2026, EB-2 India stands at November 1, 2013 and EB-3 India at January 22, 2014.",
+        answer: "There is no single official figure. The PWD, recruitment, PERM and I-140 processing — about three months in the PWD queue, one to three months of recruitment, about ten to twelve months of PERM review, and fifteen business days for a premium-processed I-140 — adds up to roughly a year and a half from the agencies' own figures. But that is not a separate wait followed by another wait: the priority-date queue runs from PERM acceptance, so the processing and the queue overlap — while the PERM and I-140 are being processed, the queue is already moving. The bulletin wait then dominates: in January 2027, EB-2 India Final Action stands at March 1, 2014 and EB-3 India at May 22, 2014.",
       },
       {
         question: "How much does a green card cost from H-1B?",
@@ -1055,15 +1055,15 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What happens if I lose my job during the process?",
-        answer: "On H-1B, the 60-day grace period may apply — up to 60 consecutive days, or until the end of your authorized validity period, whichever is shorter, once per authorized validity period, at DHS's discretion — giving you time to find a new sponsor or another status. If your I-140 is already approved, your priority date is retained — a new employer files a new PERM and I-140 to use it, unless you port under INA 204(j) after the I-485 has been pending 180 days. If the I-140 is approved and your date is backlogged, AC21 three-year H-1B extensions can keep you in status while a new employer starts the process.",
+        answer: "On H-1B, the 60-day grace period may apply — up to 60 consecutive days, or until the end of your authorized validity period, whichever is shorter, once per authorized validity period, at DHS's discretion — giving you time to find a new sponsor or another status. If your I-140 is already approved, your priority date is retained — a new employer files a new PERM and I-140 to use it, unless you port under INA 204(j) after the I-485 has been pending 180 days. If the I-140 is approved and your date is backlogged, AC21 three-year H-1B extensions can keep you in status while a new employer starts the process. DHS has proposed eliminating the 60-day grace period (91 FR 57807; comments closed November 10, 2026), but no final rule had been published as of December 26, 2026, so it remains in force.",
       },
       {
         question: "Can I travel while my I-485 is pending?",
-        answer: "Only with Advance Parole ($630 paper / $580 online), or under the H-1B exception — valid H-1B status, a valid visa, and a return to the same employer. Departing without Advance Parole is deemed abandonment of the I-485, unless an applicable exception applies (for example, the H-1B/L-1 exception above). If you travel on Advance Parole, CBP may also collect a $1,050 Immigration Parole Fee at the port of entry.",
+        answer: "Only with Advance Parole ($630 paper / $580 online), or under the H-1B exception — valid H-1B status, a valid visa, and a return to the same employer. Departing without Advance Parole is deemed abandonment of the I-485, unless an applicable exception applies (for example, the H-1B/L-1 exception above). Note the $1,050 Immigration Parole Fee (statutory $1,000 base, inflation-adjusted): Exception 7 covers a lawful applicant for adjustment of status under INA 245 who is returning after temporary travel abroad, so a pending-I-485 traveler should not owe it if CBP finds the exception applies at the port of entry — carry your Advance Parole document and I-485 receipt notice.",
       },
       {
         question: "What is the difference between Final Action Dates and Dates for Filing?",
-        answer: "Final Action Dates decide when a visa number is actually available and a green card can be approved. Dates for Filing are an earlier cutoff that lets applicants file Form I-485 sooner when USCIS allows it. For November 2026, USCIS directs applicants to use the Dates for Filing chart. For consular processing, Final Action Dates govern when the visa can be issued — but Dates for Filing govern when the National Visa Center starts collecting documents.",
+        answer: "Final Action Dates decide when a visa number is actually available and a green card can be approved. Dates for Filing are an earlier cutoff that lets applicants file Form I-485 sooner when USCIS allows it. For January 2027, USCIS directs applicants to use the Dates for Filing chart. For consular processing, Final Action Dates govern when the visa can be issued — but Dates for Filing govern when the National Visa Center starts collecting documents.",
       },
       {
         question: "Can my spouse and children get green cards too?",
@@ -1075,11 +1075,11 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Does the $100,000 H-1B fee affect my green card?",
-        answer: "No. The $100,000 payment is blocked by court order and is not being collected, and it was never a fee on PERM, I-140, I-485, H-1B extensions, or change-of-employer petitions. It does not change any green-card step.",
+        answer: "No. As of December 26, 2026, the $100,000 payment is not being collected: the District of Massachusetts vacated the implementing guidance and the Northern District of California separately blocked the implementing policies, and both blocking orders must lift before collection could resume. It was never a fee on PERM, I-140, I-485, H-1B extensions, or change-of-employer petitions, and it does not change any green-card step.",
       },
       {
         question: "Do I need premium processing for the I-140?",
-        answer: "No — it is optional and costs $2,965. It guarantees an action within 15 business days for most covered I-140 classifications — 45 business days for EB-1C and EB-2 NIW — (approval, denial, RFE, or Notice of Intent to Deny), not an approval. It is useful when you need the I-140 approved quickly, which makes the priority date retainable sooner, or to get AC21 one-year extensions moving, but it does not change the outcome or the bulletin wait.",
+        answer: "No — it is optional and costs $2,965. It guarantees an action within 15 business days for most covered I-140 classifications — 45 business days for EB-1C and EB-2 NIW — (approval, denial, RFE, or Notice of Intent to Deny), not an approval. It is useful when you need the I-140 approved quickly, which makes the priority date retainable sooner, or to get AC21 one-year extensions moving, but it does not change the outcome or the bulletin wait. Note the December 15, 2026 proposal (91 FR 82691; comments due February 16, 2027) would extend EB-1A and EB-1B premium timeframes to 30 business days — it is not in effect as of December 26, 2026.",
       },
     ],
   },
@@ -1384,9 +1384,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-rfe-guide",
     title: "H-1B RFE Guide 2026: How to Respond, Deadlines & Rates",
     excerpt:
-      "Complete H-1B RFE guide: what a Request for Evidence means, the 8.5% RFE rate and 81.7% approval after an RFE, the 84-day deadline rules, the PA-2026-05 deny-without-RFE change, and a 6-step response process — verified against USCIS data and the regulation.",
+      "In fiscal year 2026 (FY2026 Q4 workbook), USCIS issued an RFE on 9.2% of H-1B petitions decided, and 82.7% of petitions that drew one were still approved — but since August 5, 2026, USCIS may deny without an RFE at all.",
     datePublished: "2026-12-01T00:00:00+00:00",
-    dateModified: "2026-12-01T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 29,
     tags: ["H-1B RFE", "Guides", "USCIS", "H-1B Guides"],
     faqs: [
@@ -1398,7 +1398,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Does an RFE mean my H-1B will be denied?",
         answer:
-          "No. In the first three quarters of fiscal year 2026, 81.7% of H-1B petitions that drew an RFE were approved. But the odds are worse than without an RFE — petitions with no RFE were approved about 98.5% of the time — and 52.3% of H-1B denials in fiscal year 2026 so far followed an RFE.",
+          "No. In fiscal year 2026, 82.7% of H-1B petitions that drew an RFE were approved (FY2026 Q4 workbook; calculated from USCIS counts). But the odds are worse than without an RFE — petitions with no RFE were approved about 98.5% of the time — and 54.3% of H-1B denials in fiscal year 2026 followed an RFE (FY2026 Q4 workbook; calculated).",
       },
       {
         question: "How long do I have to respond to an H-1B RFE?",
@@ -1408,7 +1408,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "What is the H-1B RFE rate in 2026?",
         answer:
-          "8.5% of H-1B petitions decided in the first three quarters of fiscal year 2026 (October 1, 2025 – June 30, 2026) drew an RFE — 23,554 of 278,650 completions. The rate was 8.5% in fiscal year 2025 and 8.2% in fiscal year 2024, far below the fiscal year 2019 peak of 40.1%.",
+          "9.2% of H-1B petitions decided in fiscal year 2026 (October 1, 2025 – September 30, 2026; FY2026 Q4 workbook, published December 16, 2026) drew an RFE — 37,605 of 407,171 completions, and the quarterly rate did jump to 10.9% in FY2026 Q4 (calculated). The rate was 8.5% in fiscal year 2025 and 8.2% in fiscal year 2024, far below the fiscal year 2019 peak of 40.1%.",
       },
       {
         question: "Can USCIS deny my petition without issuing an RFE?",
