@@ -6,7 +6,7 @@ export default function H1BGracePeriodContent() {
       <p className="lead">
         If your H-1B job ends — layoff, termination, or resignation — you do
         not lose lawful status the next morning. Under{" "}
-        <strong>8 CFR 214.1(l)(2)</strong>, you get a discretionary period of
+        <strong><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">8 CFR 214.1(l)(2)</a></strong>, you get a discretionary period of
         up to <strong>60 consecutive calendar days</strong>, or until your
         authorized validity period (your I-94) ends, <strong>whichever is
         shorter</strong>, once per authorized validity period. During it you
@@ -19,22 +19,23 @@ export default function H1BGracePeriodContent() {
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
-        <p className="font-semibold text-amber-900">Update — November 11, 2026: comments closed, DHS reviewing</p>
+        <p className="font-semibold text-amber-900">Status as of December 26, 2026: proposal only — grace period still in effect</p>
         <p className="mt-2 text-sm text-amber-900">
-          Public comments on DHS&apos;s proposal to eliminate the 60-day grace period closed on November 10, 2026, at 11:59 p.m. Eastern Time. DHS is now reviewing the comments. The grace period described in this guide is still in effect — nothing changes until DHS publishes a final rule. You can read the proposal on the{" "}
+          Public comments on DHS&apos;s proposal to eliminate the 60-day grace period closed on November 10, 2026, at 11:59 p.m. Eastern Time. As of December 26, 2026, no final rule and no effective date had been published. The grace period described in this guide is still in effect — nothing changes until DHS publishes a final rule with its own effective date. You can read the proposal on the{" "}
           <a href="https://www.regulations.gov/docket/USCIS-2026-0364" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Federal eRulemaking Portal (docket USCIS-2026-0364)</a>.
         </p>
       </div>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
-        <p className="font-semibold text-amber-900">Key facts (last checked October 30, 2026)</p>
+        <p className="font-semibold text-amber-900">Key facts (last checked December 26, 2026)</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
           <li><strong>Rule:</strong> 8 CFR 214.1(l)(2) — up to 60 consecutive calendar days or until I-94 expiry, whichever is shorter, once per authorized validity period</li>
           <li><strong>Discretionary, not guaranteed:</strong> DHS may shorten or eliminate it case by case; there is no form to apply for it — USCIS decides when adjudicating your later filing</li>
           <li><strong>No work during the grace period</strong> unless a separate authorization applies — H-1B portability begins when USCIS <em>receives</em> a new nonfrivolous I-129, not on approval</li>
           <li><strong>Clock start:</strong> the day after termination, typically the last day for which a salary or wage is paid — severance paid after your last working day does not automatically move it</li>
           <li><strong>Who it covers:</strong> E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1, and TN workers and their dependents</li>
-          <li><strong>2026 proposal (NOT law):</strong> DHS proposes deleting 214.1(l)(2) — 91 FR 57807, September 11, 2026, docket USCIS-2026-0364, comments closed November 10, 2026; DHS reviewing</li>
+          <li><strong>DHS proposal (NOT law):</strong> DHS proposes deleting 214.1(l)(2) — 91 FR 57807, September 11, 2026, docket USCIS-2026-0364, comments closed November 10, 2026; DHS reviewing</li>
+          <li><strong>B-2 bridge warning:</strong> if you change to B-2 (or have a B-2 change pending), H-1B portability does <em>not</em> let you start work on the new employer&apos;s I-129 receipt — you must wait until USCIS approves the change of status back to H-1B. Portability on receipt is only for workers in valid H-1B status</li>
           <li><strong>H-4 spouses:</strong> an H-4 EAD remains valid <em>during</em> the grace period, per USCIS — but not after it ends without a new basis</li>
         </ul>
       </div>
@@ -67,8 +68,8 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th>Element</th>
-              <th>What it means for you</th>
+              <th scope="col">Element</th>
+              <th scope="col">What it means for you</th>
             </tr>
           </thead>
           <tbody>
@@ -86,7 +87,7 @@ export default function H1BGracePeriodContent() {
       <p>
         The rule dates to the January 2017 high-skilled workers regulation (81
         FR 82398, effective January 17, 2017). Before 2016 there was no such
-        grace period at all — which is exactly what the 2026 proposal would
+        grace period at all — which is exactly what the current DHS proposal would
         return to.
       </p>
 
@@ -100,9 +101,9 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th></th>
-              <th>60-day period — 8 CFR 214.1(l)(2)</th>
-              <th>10-day period — 8 CFR 214.1(l)(1) / 214.2(h)(13)(i)(A)</th>
+              <th scope="col">Question</th>
+              <th scope="col">60-day period — 8 CFR 214.1(l)(2)</th>
+              <th scope="col">10-day period — 8 CFR 214.1(l)(1) / 214.2(h)(13)(i)(A)</th>
             </tr>
           </thead>
           <tbody>
@@ -140,15 +141,15 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th>Situation</th>
-              <th>What happens to the clock</th>
-              <th>Document that proves it</th>
+              <th scope="col">Situation</th>
+              <th scope="col">What happens to the clock</th>
+              <th scope="col">Document that proves it</th>
             </tr>
           </thead>
           <tbody>
             <tr><td>Immediate termination, no severance</td><td>Clock starts the day after your last working day.</td><td>Termination letter with the last working day stated.</td></tr>
             <tr><td>Lump-sum severance or PTO payout after your last working day</td><td>Does <em>not</em> automatically move the clock. Severance is generally compensation for job loss, not payment for services rendered.</td><td>Severance agreement showing the payment is post-employment compensation, plus your final pay stub.</td></tr>
-            <tr><td>Garden leave / formal notice period, still an active paid W-2 employee</td><td>Fact-dependent: if you remain an active, paid employee with the petition and LCA intact, cessation may be later — but this is scrutinized in 2026 adjudication. Do not assume it; get it confirmed.</td><td>Written confirmation that you remain employed, paid, and in the same role, with petition and LCA unwithdrawn.</td></tr>
+            <tr><td>Garden leave / formal notice period, still an active paid W-2 employee</td><td>Fact-dependent: if you remain an active, paid employee with the petition and LCA intact, cessation may be later — but this is scrutinized in current adjudication. Do not assume it; get it confirmed.</td><td>Written confirmation that you remain employed, paid, and in the same role, with petition and LCA unwithdrawn.</td></tr>
             <tr><td>Salary continuation on payroll</td><td>Same principle as garden leave: what matters is whether you are still an active, paid employee — not what the payment is called.</td><td>Payroll records and a written statement of your employment status during the continuation period.</td></tr>
             <tr><td>WARN notice / notice of future termination</td><td>The notice paper alone does not decide it. What matters is when employment actually ceases under the test above.</td><td>The notice plus the actual last day of paid employment.</td></tr>
             <tr><td>Resignation</td><td>Clock starts the day after your last day of employment, same as a layoff. Voluntary cessation counts.</td><td>Resignation acceptance stating your last working day.</td></tr>
@@ -173,9 +174,9 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th>Last day of paid employment</th>
-              <th>I-94 expiry</th>
-              <th>Your real deadline</th>
+              <th scope="col">Last day of paid employment</th>
+              <th scope="col">I-94 expiry</th>
+              <th scope="col">Your real deadline</th>
             </tr>
           </thead>
           <tbody>
@@ -240,7 +241,13 @@ export default function H1BGracePeriodContent() {
         Application (LCA) from DOL — USCIS notes this generally takes about 7
         working days — <em>before</em> it can file your I-129. That lead time
         comes out of your 60 days, which is why Week 1 matters more than
-        Week 8.</li>
+        Week 8. Wage-floor warning: DOL&apos;s prevailing-wage final rule
+        (91 FR 82032, published December 11, 2026) raises the OEWS wage
+        levels to the 34th / about 52nd / about 70th / 88th percentiles
+        for prevailing-wage requests and LCAs filed on or after{" "}
+        <strong>February 9, 2027</strong> — a new employer filing your LCA
+        on or after that date must meet the higher wage floor, if the rule
+        takes effect as scheduled.</li>
         <li>Decide your ranked paths (below) with your attorney. Do not wait
         for one path to fail before starting the next.</li>
       </ul>
@@ -295,9 +302,14 @@ export default function H1BGracePeriodContent() {
         petition must be nonfrivolous and filed before your authorized stay
         expires, and you must not have worked without authorization since your
         last admission. If the petition is denied, portability work
-        authorization ends. Premium processing is available on Form I-907
-        (15 business days for I-129 petitions) — check the current USCIS fee
-        schedule before filing, as fees change.
+        authorization ends. Premium processing is available on Form I-907 for{" "}
+        <strong>$2,965</strong> (15 business days for I-129 petitions; the
+        fee for requests postmarked on or after March 1, 2026; see our{" "}
+        <Link href="/blog/h1b-visa-cost" className="text-blue-700 underline underline-offset-2">H-1B visa cost guide</Link>{" "}
+        for the full fee picture) — verify the
+        amount on the current USCIS fee schedule,{" "}
+        <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline underline-offset-2">Form G-1055</a>,
+        before filing, as fees change.
       </p>
       <p>
         Two more points practitioners flag: if your former employer has not
@@ -309,9 +321,9 @@ export default function H1BGracePeriodContent() {
         outside the annual cap at any time, which can matter when the clock
         is short. Our{" "}
         <Link href="/tools/h1b-transfer" className="text-blue-700 underline underline-offset-2">
-          H-1B transfer guide
+          H-1B transfer calculator
         </Link>{" "}
-        walks through fees, timeline, and eligibility in detail.
+        walks through fees, timeline, and eligibility in detail — the fee calculator is at the top of that page.
       </p>
 
       <h2>Path 2 — Change to B-2 Visitor Status (the Bridge)</h2>
@@ -327,13 +339,29 @@ export default function H1BGracePeriodContent() {
       <p>
         B-2 does not permit work — B-2 visitors are barred from skilled and
         unskilled labor — but job search and interviews are permissible
-        visitor activities. Expect scrutiny in 2026: a B-2 request whose only
+        visitor activities. Expect scrutiny: a B-2 request whose only
         visible purpose is open-ended job hunting draws more questions than
         one showing temporary intent, funds, and a departure plan. If a new
-        employer later files an I-129, USCIS generally processes the pending
-        I-539 together with it. Do not file B-2 as a stalling tactic with no
+        employer later files an I-129, USCIS may process the pending I-539 alongside it, but concurrent adjudication is not guaranteed. Do not file B-2 as a stalling tactic with no
         plan behind it.
       </p>
+      <div className="rounded-lg border border-red-200 bg-red-50 p-5">
+        <p className="font-semibold text-red-900">Warning: the B-2 bridge costs you portability</p>
+        <p className="mt-2 text-sm text-red-900">
+          Once you are in B-2 status — or relying on a pending B-2 change of
+          status — you <strong>cannot start work when the new employer&apos;s
+          H-1B I-129 is received</strong>. H-1B portability (starting work on
+          receipt of a nonfrivolous petition) is only for workers in valid
+          H-1B status. From B-2, work may begin only after USCIS{" "}
+          <strong>approves</strong> the I-129 with the change of status back
+          to H-1B and that H-1B status takes effect. Budget for that gap —
+          premium processing ($2,965, 15 business days) is often what makes
+          the bridge survivable — but premium processing on the I-129 does
+          not guarantee USCIS decides the pending B-2 I-539 at the same
+          time or approves the change of status back to H-1B, so do not
+          let an employer put you on payroll on the receipt notice alone.
+        </p>
+      </div>
 
       <h2>Path 3 — Change to Dependent Status (H-4, L-2, and Others)</h2>
       <p>
@@ -427,7 +455,8 @@ export default function H1BGracePeriodContent() {
       <p>
         Do not confuse this with a different, already-final change: the{" "}
         <em>automatic extension</em> of H-4 EADs while a renewal is pending
-        has ended under a separate final rule. That is about renewals, not
+        has ended under a separate final rule (91 FR 65306, for renewals
+        filed on or after October 30, 2025). That is about renewals, not
         about validity during the grace period. Our{" "}
         <Link href="/blog/h1b-extension-process-2026-changes" className="text-blue-700 underline underline-offset-2">
           H-1B extension guide
@@ -460,12 +489,27 @@ export default function H1BGracePeriodContent() {
         rules decide what survives:
       </p>
       <ul>
-        <li><strong>I-140 priority date:</strong> your priority date is
-        generally retained even if the employer later withdraws the I-140.
-        But the <em>beyond-six-year H-1B extension benefit</em> is lost if
-        the I-140 is withdrawn within 180 days of its approval. That 180-day
-        line is the single most valuable date in this section — know where
-        you stand against it.</li>
+        <li><strong>I-140 priority date:</strong> under 8 CFR 204.5(e), the
+        priority date of an approved EB-1, EB-2, or EB-3 I-140 is generally
+        retained for a later petition in those categories even if the
+        employer later withdraws the I-140 — withdrawal is not one of the
+        grounds that costs you the date (revocation for fraud or willful
+        misrepresentation, DOL revocation or invalidation of the labor
+        certification, or material error can). If you have more than one
+        approved petition, you generally get the earliest priority date.
+        You will still need a new I-140 from a new employer to use it.</li>
+        <li><strong>The 180-day approval-protection line:</strong> under
+        8 CFR 205.1(a)(3)(iii)(C), an I-140 withdrawn 180 days or more
+        after its approval — or 180 days or more after the associated
+        I-485 was filed — <em>remains approved</em> unless revoked on other
+        grounds, so it can still support beyond-six-year H-1B extensions
+        and, where eligible, a compelling-circumstances EAD. Withdrawn
+        before that line, the approval is automatically revoked and those
+        benefits are lost — including the approved-I-140 basis for a
+        spouse&apos;s H-4 EAD, which then cannot be renewed on that
+        petition — even though the priority date itself generally
+        survives. That 180-day line is the single most valuable date in
+        this section — know where you stand against it.</li>
         <li><strong>Pending I-485:</strong> portability under INA 204(j)
         (with Supplement J) can let you change employers on a pending
         adjustment case, under conditions your attorney must confirm. Do not
@@ -510,7 +554,7 @@ export default function H1BGracePeriodContent() {
         guide deliberately does not state a national rule on this point.
       </p>
 
-      <h2>The 2026 Proposal to Eliminate the Grace Period — What It Is, and Is Not</h2>
+      <h2>The Proposal to Eliminate the Grace Period — What It Is, and Is Not</h2>
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">Proposal citation box (proposal only — not law)</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
@@ -519,7 +563,7 @@ export default function H1BGracePeriodContent() {
           <li><strong>Docket:</strong> USCIS-2026-0364; RIN 1615-AD22; 8 CFR Parts 204 and 214</li>
           <li><strong>Comments closed:</strong> November 10, 2026, 11:59 p.m. Eastern Time.</li>
           <li><strong>What it would delete:</strong> 8 CFR 214.1(l)(2) — the up-to-60-day discretionary grace period — restoring the pre-2017 policy of no grace period</li>
-          <li><strong>Status as of October 30, 2026:</strong> proposal only. No final rule, no effective date. The current rule remains in effect.</li>
+          <li><strong>Status as of December 26, 2026:</strong> proposal only. Comments closed November 10, 2026; no final rule and no effective date had been published as of this check. The current rule remains in effect.</li>
         </ul>
       </div>
       <p>
@@ -543,13 +587,12 @@ export default function H1BGracePeriodContent() {
         <li>Track the docket on regulations.gov and watch for a final rule —
         a final rule would set its own effective date, and controversial
         rules routinely take many months and face litigation.</li>
-        <li>Re-check this guide after November 10, 2026. Anything written
-        before the comment deadline is, by definition, written before the
-        story ends.</li>
+        <li>Re-check this guide if a final rule publishes — until then,
+        the current 60-day rule is the rule to plan around.</li>
       </ul>
       <p>
-        Never write or repeat this as "the grace period has been eliminated."
-        Until a final rule publishes, that sentence is false.
+        Be wary of any headline saying "the grace period has been
+        eliminated." Until a final rule publishes, that claim is false.
       </p>
 
       <h2>Misconceptions Corrected</h2>
@@ -557,8 +600,8 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th>Myth</th>
-              <th>Correction</th>
+              <th scope="col">Myth</th>
+              <th scope="col">Correction</th>
             </tr>
           </thead>
           <tbody>
@@ -569,7 +612,7 @@ export default function H1BGracePeriodContent() {
             <tr><td>There's a 90-day / 120-day / 180-day grace period.</td><td>No. Those figures come from old confusion and an unimplemented recommendation. The regulation says 60.</td></tr>
             <tr><td>The 10-day period covers my layoff.</td><td>No. The 10-day period attaches to the edges of a completed validity period, not to a mid-petition termination — and it cannot be stacked onto the 60 days.</td></tr>
             <tr><td>I can travel and come back on my grace period.</td><td>No. Departure ends the grace period immediately; it cannot be recaptured. Re-entry needs a new status basis and CBP admission.</td></tr>
-            <tr><td>The grace period has already been eliminated (2026 proposal).</td><td>No. Proposal only, comments closed November 10, 2026, no final rule. The current rule still applies.</td></tr>
+            <tr><td>The grace period has already been eliminated (the DHS proposal).</td><td>No. Proposal only, comments closed November 10, 2026, no final rule. The current rule still applies.</td></tr>
             <tr><td>Filing I-539 gives me the new status.</td><td>No. A timely, nonfrivolous filing gives a period of authorized stay while pending; the status itself requires approval.</td></tr>
             <tr><td>If I miss Day 60 by one day I'm automatically barred for 3 years.</td><td>No. Bars attach on departure after unlawful presence accrues (more than 180 days → 3-year bar; one year or more → 10-year bar). A timely filing pending past Day 60 means authorized stay, not unlawful presence.</td></tr>
           </tbody>
@@ -631,9 +674,9 @@ export default function H1BGracePeriodContent() {
         <table>
           <thead>
             <tr>
-              <th>Form</th>
-              <th>Who files it</th>
-              <th>What it is for</th>
+              <th scope="col">Form</th>
+              <th scope="col">Who files it</th>
+              <th scope="col">What it is for</th>
             </tr>
           </thead>
           <tbody>
@@ -641,7 +684,7 @@ export default function H1BGracePeriodContent() {
             <tr><td>I-539</td><td>You (or your spouse, for dependent status)</td><td>Change to B-2, H-4, L-2, F-1, or another nonimmigrant status</td></tr>
             <tr><td>I-765</td><td>You / your spouse</td><td>Employment authorization — H-4 EAD or compelling circumstances EAD</td></tr>
             <tr><td>I-485</td><td>You</td><td>Adjustment of status, if eligible and a visa number is available</td></tr>
-            <tr><td>I-907</td><td>Employer (or you, where applicable)</td><td>Premium processing request — 15 business days for I-129 petitions</td></tr>
+            <tr><td>I-907</td><td>Employer (or you, where applicable)</td><td>Premium processing request — $2,965, 15 business days for I-129 petitions (verify on Form G-1055)</td></tr>
           </tbody>
         </table>
       </div>
@@ -692,6 +735,16 @@ export default function H1BGracePeriodContent() {
         not the receipt notice (though many attorneys advise waiting for the
         notice as a safety practice). If the petition is denied, portability
         work authorization ends.
+      </p>
+
+      <h3>If I change to B-2, can I start work when a new employer files my H-1B petition?</h3>
+      <p>
+        No. H-1B portability — starting work on receipt of a nonfrivolous
+        I-129 — is only for workers in valid H-1B status. If you are in B-2
+        status, or relying on a pending B-2 change of status, you cannot
+        start work on the receipt; you must wait until USCIS approves the
+        I-129 with the change of status back to H-1B and that status takes
+        effect. Starting earlier is unauthorized employment.
       </p>
 
       <h3>What happens if I don't find a job within 60 days?</h3>
@@ -774,7 +827,7 @@ export default function H1BGracePeriodContent() {
         mid-petition layoff, and it cannot be stacked onto the 60 days.
       </p>
 
-      <h3>Has the 60-day grace period been eliminated in 2026?</h3>
+      <h3>Has the 60-day grace period been eliminated?</h3>
       <p>
         No. DHS has only proposed eliminating it (91 FR 57807, September 11,
         2026, docket USCIS-2026-0364, comments closed November 10, 2026). The
@@ -784,19 +837,34 @@ export default function H1BGracePeriodContent() {
 
       <h2>Sources</h2>
       <ul>
-        <li><a href="https://www.uscis.gov/archive/options-for-nonimmigrant-workers-following-termination-of-employment-0" className="text-blue-700 underline underline-offset-2">U.S. Citizenship and Immigration Services — Options for Nonimmigrant Workers Following Termination of Employment (archived page, as cited in research)</a></li>
-        <li><a href="https://www.law.cornell.edu/cfr/text/8/214.1" className="text-blue-700 underline underline-offset-2">Cornell Legal Information Institute — 8 CFR 214.1 (regulation text, including (l)(1) and (l)(2))</a></li>
-        <li><a href="https://regulations.justia.com/regulations/fedreg/2026/09/11/2026-18631.html" className="text-blue-700 underline underline-offset-2">Federal Register via Justia — "Eliminating the Discretionary 60-Day Grace Period," 91 FR 57807, September 11, 2026 (FR Doc. 2026-18631)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214" className="text-blue-700 underline underline-offset-2">eCFR — 8 CFR Part 214, including 214.1(l)(1)–(2) (10-day and 60-day grace periods) and 214.2(h) (H-1B, portability, return transportation)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204" className="text-blue-700 underline underline-offset-2">eCFR — 8 CFR Part 204, including 204.5(e) (I-140 priority-date retention)</a></li>
+        <li><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-205" className="text-blue-700 underline underline-offset-2">eCFR — 8 CFR Part 205, including 205.1(a)(3)(iii)(C) (approved I-140 withdrawn 180 days or more after approval remains approved)</a></li>
+        <li><a href="https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm" className="text-blue-700 underline underline-offset-2">Federal Register (govinfo) — "Eliminating the Discretionary 60-Day Grace Period," 91 FR 57807, September 11, 2026 (FR Doc. 2026-18631; proposal only)</a></li>
         <li><a href="https://www.regulations.gov/docket/USCIS-2026-0364" className="text-blue-700 underline underline-offset-2">Federal eRulemaking Portal (regulations.gov) — Docket USCIS-2026-0364 (comments closed November 10, 2026)</a></li>
+        <li><a href="https://www.uscis.gov/archive/options-for-nonimmigrant-workers-following-termination-of-employment-0" className="text-blue-700 underline underline-offset-2">U.S. Citizenship and Immigration Services — Options for Nonimmigrant Workers Following Termination of Employment (archived guidance; the regulation text above controls)</a></li>
+        <li><a href="https://www.uscis.gov/g-1055" className="text-blue-700 underline underline-offset-2">U.S. Citizenship and Immigration Services — Form G-1055, Fee Schedule (premium processing $2,965 for I-129 H-1B petitions)</a></li>
+        <li><a href="https://www.federalregister.gov/d/2026-25225" className="text-blue-700 underline underline-offset-2">Federal Register — DOL prevailing-wage final rule, 91 FR 82032, December 11, 2026 (higher wage levels for filings on or after February 9, 2027)</a></li>
+        <li><a href="https://www.federalregister.gov/d/2026-20955" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Federal Register — DHS, &quot;Removal of Automatic Extensions for Certain Employment Authorization Documents,&quot; final rule, 91 FR 65306 (October 14, 2026; renewals filed on or after October 30, 2025)</a></li>
+        <li><a href="https://www.federalregister.gov/citation/81-FR-82398" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Federal Register — DHS high-skilled workers final rule, 81 FR 82398 (November 18, 2016; effective January 17, 2017)</a> — created the 60-day grace period at 8 CFR 214.1(l)(2)</li>
         <li><a href="https://i94.cbp.dhs.gov" className="text-blue-700 underline underline-offset-2">U.S. Customs and Border Protection — I-94 website (retrieve your most recent I-94 record)</a></li>
+      </ul>
+
+      <h2>Related guides</h2>
+      <ul>
+          <li><Link href="/blog/h1b-extension-process-2026-changes">H-1B extension process guide</Link></li>
+          <li><Link href="/blog/h4-ead-guide">H-4 EAD guide</Link></li>
+          <li><Link href="/blog/i140-processing-time">I-140 processing time guide</Link></li>
       </ul>
 
       <p className="text-sm text-slate-500">
         <em>
-          Last checked: November 11, 2026. Comments closed November 10, 2026; DHS
-          is reviewing. Re-check if a final rule publishes. This is general
-          information, not legal advice — consult a qualified immigration
-          attorney for your specific situation.
+          VisaTalentUSA is operated by HireSkys (
+          <a href="https://www.hireskys.com">www.hireskys.com</a>). This
+          guide is general information, not legal or tax advice, and has not been
+          reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy">editorial policy</Link> for how we
+          source and update guides. Last checked December 26, 2026.
         </em>
       </p>
     </>

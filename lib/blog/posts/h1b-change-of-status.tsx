@@ -13,10 +13,11 @@ export default function H1BChangeOfStatusContent() {
         notice. No consulate visit, no visa stamp, no flight home.
         This guide covers the whole process: who can change status to
         H-1B and who cannot, the F-1 to H-1B journey step by step,
-        the cap-gap rule that bridges OPT to October 1, every fee for
-        2026, processing times, the travel rule that can destroy a
+        the cap-gap rule that bridges OPT to the October 1 H-1B start
+        (cap-gap itself now runs to April 1), every fee,
+        processing times, the travel rule that can destroy a
         pending request, what happens if the request is denied, and
-        the 2026 changes that are in effect, blocked, or only proposed.
+        the recent changes that are in effect, blocked, or only proposed.
         This guide links to relevant government rules and guidance.
       </p>
 
@@ -55,7 +56,10 @@ export default function H1BChangeOfStatusContent() {
             It does apply if USCIS finds the worker ineligible for
             change of status, or if the worker departs before
             adjudication. It is not currently being collected at all,
-            because of court orders.
+            because two court orders block it — collection could
+            resume only if both blocking orders are lifted; lifting
+            only one would not restart collection while the other
+            stands.
           </li>
           <li>
             <strong>There is no appeal</strong> from a denied change
@@ -64,7 +68,7 @@ export default function H1BChangeOfStatusContent() {
           </li>
           <li>
             <strong>Figures source:</strong> USCIS Form G-1055, Fee
-            Schedule, edition 10/26/26; 8 CFR Part 248; 8 CFR
+            Schedule, edition 11/30/26; 8 CFR Part 248; 8 CFR
             214.2(f)(5)(vi); 89 FR 103054; 90 FR 60864. All totals
             below are computed from those figures, with the arithmetic
             shown.
@@ -257,24 +261,29 @@ export default function H1BChangeOfStatusContent() {
         own projections in the rule put selection chances at roughly
         61% for Level IV, 46% for Level III, 31% for Level II and
         15% for Level I. Those are regulatory-impact projections,
-        not FY2027 results — USCIS had not published FY2027
-        selection counts as of late September 2026.
+        not FY2027 results. USCIS later announced the FY2027 cap was
+        reached on July 17, 2026, but its registration page still lists
+        historical registration/selection counts only through FY2026;
+        no FY2027 selection-count table was verified for this
+        December 26, 2026 update.
       </p>
       <p>
-        Our own data shows why the weighting matters. In our FY2026
-        LCA dataset (through Q3), only 16.6% of LCA records with a
-        reported wage level were Level I — the group that gets a
-        single lottery entry — while 83.4% were Level II or higher.
-        The figures come from 207,777 LCA records with a reported
-        wage level across 1,063 sponsors in our{" "}
+        Our own data shows why the weighting matters. In full-year
+        FY2026, among 472,223 certified or certified-withdrawn H-1B
+        LCAs with a reported wage level, 18.9% were Level I — the group
+        that gets a single lottery entry — while 81.1% were Level II or
+        higher (Level II 40.0%, Level III 20.2%, Level IV 20.9%). See
+        our{" "}
         <Link
           href="/blog/h1b-salary-database"
           className="underline text-blue-600"
         >
           H-1B salary database
         </Link>
-        . These figures describe our LCA dataset, not the FY2027
-        lottery applicant pool or actual selection outcomes.
+        . These shares use only the certified-with-reported-level set
+        named above; they do not describe the FY2027 lottery applicant
+        pool or actual selection outcomes. Full method: our{" "}
+        <Link href="/blog/h1b-wage-level-salary-2027" className="underline text-blue-600">FY2026 wage-level study</Link>.
       </p>
       <p>
         <strong>Step 4 — The petition.</strong> USCIS sent
@@ -518,13 +527,22 @@ export default function H1BChangeOfStatusContent() {
         status.</strong> The employer files the petition with the
         certified LCA, marking Part 2 to change the status of a
         beneficiary now in the United States. The petition must use
-        the current form edition — USCIS accepted only the
-        02/27/26 edition of Form I-129 from April 1, 2026 for
-        FY2027 cap petitions — and every fee must be exactly right.
-        Since September 9, 2026, the current edition is 09/09/26.
-        Use an edition currently accepted by USCIS — check the
-        Form I-129 page for the edition date and any transition
-        deadline before filing. A wrong fee or wrong edition means
+        the current form edition and every fee must be exactly
+        right. Since November 9, 2026, USCIS accepts only the
+        09/09/26 edition of Form I-129 — a petition on the older
+        02/27/26 edition postmarked or electronically submitted on
+        or after that date is rejected. (For the FY2027 cap season
+        itself, USCIS required the 02/27/26 edition from April 1,
+        2026; that edition is no longer accepted.) USCIS also
+        changed the Form I-129 filing location on December 1,
+        2026: paper filers must use the current{" "}
+        <a href="https://www.uscis.gov/i-129-addresses" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Direct Filing Addresses for Form I-129</a>{" "}
+        page for the correct lockbox, with a 30-day
+        grace period — forms sent to a prior filing location are
+        accepted if postmarked on or before January 4, 2027. The
+        grace period covers the address only, not the form
+        edition, fees, or filing deadlines. A wrong fee, wrong
+        edition, or wrong address after the grace period means
         the whole package is rejected and returned, and the filing
         date is lost.
       </p>
@@ -537,9 +555,13 @@ export default function H1BChangeOfStatusContent() {
       </p>
       <p>
         <strong>7. Respond to any RFE, then wait for the
-        decision.</strong> If USCIS needs more evidence it issues a
-        Request for Evidence. The response deadline is set in the
-        RFE itself. If approved, USCIS issues Form I-797A with a
+        decision.</strong> If USCIS needs more evidence it may
+        issue a Request for Evidence — but since August 5, 2026 it
+        may instead deny a filing that is missing required initial
+        evidence without first issuing an RFE (Policy Alert
+        PA-2026-05; see the RFE section below), so the petition
+        must be complete when filed. The response deadline is set
+        in the RFE itself. If approved, USCIS issues Form I-797A with a
         new I-94 attached — that I-94 is what actually changes the
         worker&apos;s status, effective on the validity start date
         printed on it (October 1 for cap cases).
@@ -573,8 +595,14 @@ export default function H1BChangeOfStatusContent() {
           degree&apos;s link to the duties
         </li>
         <li>
-          Proof the employer can pay the offered wage: tax returns,
-          audited financials, or other business records
+          Employer-viability and bona fide position evidence: tax
+          returns, audited financials, contracts, statements of
+          work, or other business records showing a real operating
+          employer with a bona fide specialty-occupation position.
+          This is not an I-140-style ability-to-pay test — H-1B
+          petitions do not carry the ability-to-pay requirement
+          that applies to immigrant petitions under 8 CFR
+          204.5(g)(2)
         </li>
         <li>
           The worker&apos;s status evidence: passport, visa, I-94,
@@ -599,13 +627,13 @@ export default function H1BChangeOfStatusContent() {
         before filing, not after an RFE arrives.
       </p>
 
-      <h2>Fees: what a change of status costs in 2026</h2>
+      <h2>Fees: what a change of status costs</h2>
       <p>
         A change-of-status petition costs exactly the same as any
         other H-1B petition. There is no separate change-of-status
         fee and no discount for filing inside the US rather than
         abroad. The figures below are from USCIS Form G-1055, Fee
-        Schedule, edition 10/26/26, with the arithmetic shown. Our{" "}
+        Schedule, edition 11/30/26, with the arithmetic shown. Our{" "}
         <Link
           href="/blog/h1b-visa-cost"
           className="underline text-blue-600"
@@ -617,7 +645,7 @@ export default function H1BChangeOfStatusContent() {
       </p>
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
-          <caption className="sr-only">USCIS fees for a cap-subject H-1B change-of-status petition, 2026</caption>
+          <caption className="sr-only">USCIS fees for a cap-subject H-1B change-of-status petition</caption>
           <thead>
             <tr>
               <th scope="col">Fee</th>
@@ -633,7 +661,7 @@ export default function H1BChangeOfStatusContent() {
             </tr>
             <tr>
               <td>Form I-129 base fee</td>
-              <td>$780 paper / $730 online; $460 for a small employer (25 or fewer full-time employees) or a nonprofit</td>
+              <td>$780 paper / $730 online; $460 for a small employer (25 or fewer full-time equivalent (FTE) employees in the United States, including affiliates and subsidiaries) or a nonprofit</td>
               <td>Employer</td>
             </tr>
             <tr>
@@ -648,7 +676,7 @@ export default function H1BChangeOfStatusContent() {
             </tr>
             <tr>
               <td>ACWIA training fee</td>
-              <td>$1,500 (more than 25 full-time employees) / $750 (25 or fewer); some universities, research organizations and nonprofits are exempt</td>
+              <td>$1,500 (more than 25 full-time equivalent employees) / $750 (25 or fewer FTE); some universities, research organizations and nonprofits are exempt</td>
               <td>Employer — never the worker</td>
             </tr>
             <tr>
@@ -668,7 +696,7 @@ export default function H1BChangeOfStatusContent() {
         The totals work out as follows, for a new cap-subject
         petition filed online. A regular employer pays $215
         registration + $730 base fee + $600 Asylum Program Fee +
-        $1,500 ACWIA + $500 fraud fee = <strong>$3,545</strong>
+        $1,500 ACWIA + $500 fraud fee = <strong>$3,545</strong>{" "}
         ($3,595 on paper). With premium processing that becomes{" "}
         <strong>$6,510</strong>. A small for-profit employer pays
         $215 + $460 + $300 + $750 + $500 ={" "}
@@ -696,8 +724,8 @@ export default function H1BChangeOfStatusContent() {
         Two fees that are not in these totals. The $100,000
         proclamation payment does not apply to a change of status
         USCIS grants for a worker inside the US, and it is not
-        currently being collected at all — see the 2026 updates
-        section. The proposed $103,265 fee would apply to
+        currently being collected at all — see the updates
+        section below. The proposed $103,265 fee would apply to
         cap-subject change-of-status petitions if it is finalized,
         but it is only a proposal and nothing is owed.
       </p>
@@ -728,10 +756,10 @@ export default function H1BChangeOfStatusContent() {
         tool, the time within which it completed 80% of adjudicated
         cases over the prior six months. That is a look-back
         estimate, not a guarantee, and it varies by I-129 subtype
-        and office. As of November 6, 2026, the tool showed{" "}
-        <strong>10 months</strong> for Form I-129, H-1B change of
+        and office. In USCIS&apos;s December 15, 2026 update, the tool showed{" "}
+        <strong>6 months</strong> for Form I-129, H-1B change of
         status in the US, at Service Center Operations (SCOPS) —
-        80% of cases completed within 10 months. The practical
+        80% of cases completed within 6 months. The practical
         consequence for F-1 students is that cap-gap, not regular
         processing speed, is what carries them to October 1 — which
         is why the cap-gap section matters more than the processing
@@ -783,8 +811,10 @@ export default function H1BChangeOfStatusContent() {
         status can therefore turn a case that owed nothing into a
         case that owes $100,000, on top of losing the
         change-of-status path itself — if the payment is ever
-        collected. As of November 2026 it is not being collected at
-        all, because court orders block it.
+        collected. As of December 26, 2026 it is not being
+        collected at all, because two court orders block it, and
+        collection could resume only if both blocking orders are
+        lifted.
       </p>
       <p>
         Travel after approval is different. If the petition and the
@@ -919,8 +949,15 @@ export default function H1BChangeOfStatusContent() {
         covers H-4 status itself. One change to note: the
         up-to-540-day automatic extension of employment
         authorization no longer applies to (c)(26) renewals filed
-        on or after October 30, 2025, so H-4 spouses should file
-        renewals early — no more than 180 days before expiry.
+        on or after October 30, 2025. That removal, first made by
+        an interim final rule effective October 30, 2025 (90 FR
+        48799), was adopted without change as a final rule on
+        October 14, 2026 (91 FR 65306), so it is now final, not
+        interim; qualifying renewals filed before October 30, 2025
+        keep their automatic extension. H-4 spouses should file
+        renewals early — no more than 180 days before expiry —
+        because a pending renewal filed on or after October 30,
+        2025 does not extend the expiring card.
       </p>
 
       <h2>If the change of status is denied</h2>
@@ -972,20 +1009,22 @@ export default function H1BChangeOfStatusContent() {
         One proposal to watch: the Department of Homeland Security
         proposed a rule, &ldquo;Eliminating the Discretionary
         60-Day Grace Period&rdquo; (91 FR 57807, September 11,
-        2026, Docket USCIS-2026-0364), with comments due November
-        10, 2026. It is a proposal only, not in force. The 60-day
-        grace period still applies as of the date of this guide.
+        2026, Docket USCIS-2026-0364), with comments closed November
+        10, 2026. It is a proposal only, not in force; no final rule
+        had been published as of December 26, 2026. The 60-day
+        grace period still applies as of December 26, 2026.
       </p>
 
-      <h2>2026 updates: in effect, blocked, or only proposed</h2>
+      <h2>Recent updates: in effect, blocked, or only proposed</h2>
       <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
         <p className="font-semibold text-slate-900">
-          2026 at a glance
+          Updates at a glance
         </p>
         <p className="mt-2 text-sm text-slate-700">
-          Four 2026 developments touch change of status directly.
-          They are not equal: one is in effect, one is blocked by
-          courts, and two are only proposals.
+          Six recent developments touch change of status directly.
+          They are not equal: two are final rules with future or past
+          effective dates, one payment is blocked by courts, and three
+          are only proposals.
         </p>
       </div>
       <p>
@@ -1002,7 +1041,7 @@ export default function H1BChangeOfStatusContent() {
       </p>
       <p>
         <strong>Blocked — the $100,000 payment.</strong>{" "}
-        Proclamation 10973 (September 19, 2025, 90 FR 46027)
+        <a href="https://www.federalregister.gov/d/2025-18473" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Proclamation 10973 (September 19, 2025, 90 FR 46027)</a>{" "}
         imposed a $100,000 payment on certain new H-1B petitions
         for beneficiaries outside the United States, effective
         September 21, 2025. Proclamation 11069 (September 18,
@@ -1023,7 +1062,13 @@ export default function H1BChangeOfStatusContent() {
         A Washington, D.C. court upheld the proclamation on
         December 23, 2025 (Chamber of Commerce v. DHS), so the
         courts are split and the status can change on appeal or
-        after rulemaking. The full timeline is on our{" "}
+        after rulemaking. Because two separate orders block
+        collection — the Massachusetts vacatur and the California
+        order — collection could resume only if both blocking
+        orders are lifted; lifting only one would not restart
+        collection while the other stands (the California order
+        also bars enforcement until notice-and-comment rulemaking
+        is completed). The full timeline is on our{" "}
         <Link
           href="/blog/h1b-100k-fee-status"
           className="underline text-blue-600"
@@ -1054,20 +1099,54 @@ export default function H1BChangeOfStatusContent() {
         designated school official recommends the student for OPT
         in SEVIS — not by the student directly — and USCIS would
         not approve work authorization if the school had not paid.
-        Comments are due November 9, 2026. The proposal is not in
-        effect, nothing is charged, and if finalized it would take
+        Main comments closed November 9, 2026 and Paperwork
+        Reduction Act comments closed December 7, 2026; no final rule
+        had been published as of December 26, 2026. The proposal is not
+        in effect, nothing is charged, and if finalized it would take
         effect 60 days after publication of the final rule. It
         covers pre-completion, post-completion and STEM OPT, but
         not CPT.
       </p>
 
+      <p>
+        <strong>Final rule, future effective date — prevailing wages.</strong>{" "}
+        DOL published its prevailing-wage final rule on December 11,
+        2026 (91 FR 82032), effective February 9, 2027. For LCAs
+        submitted on or after that date, the four wage-level percentiles
+        rise from 17/34/50/67 to 34/52/70/88. That raises the wage floor
+        behind later change-of-status petitions; it does not reopen
+        earlier LCAs. See our{" "}
+        <Link href="/blog/dol-prevailing-wage-rule-2026" className="underline text-blue-600">prevailing-wage rule guide</Link>.
+      </p>
+      <p>
+        <strong>Proposed only — premium-processing clock.</strong> DHS
+        proposed premium-processing changes on December 15, 2026 (91 FR
+        82691; comments due February 16, 2027). The H-1B timeframe would
+        stay at 15 business days, but clock-start, stop/restart, and
+        fee-retention rules would change if finalized. Nothing in the
+        proposal is in effect.
+      </p>
+
       <h2>What triggers a Request for Evidence — and the mistakes to avoid</h2>
       <p>
         USCIS publishes no official list of what triggers a Request
-        for Evidence in change-of-status cases, so everything in
-        this section is what immigration practitioners report seeing
-        most often — not a USCIS publication. Treat it as a
+        for Evidence in change-of-status cases, so the trigger list
+        in this section is what immigration practitioners report
+        seeing most often — not a USCIS publication. Treat it as a
         checklist of weak spots, not as a rulebook.
+      </p>
+      <p>
+        One official change does govern every filing: Policy Alert
+        PA-2026-05 (August 5, 2026). USCIS restored officers&apos;
+        full discretion to deny a benefit request without first
+        issuing an RFE or a Notice of Intent to Deny where the
+        filing fails to provide all required initial evidence or
+        otherwise fails to establish eligibility at filing. The
+        policy took effect immediately and applies to requests
+        pending or filed on or after August 5, 2026. USCIS may
+        still issue an RFE, but no filer can count on getting one
+        to fix a gap — eligibility must be established, with all
+        required initial evidence, in the petition as filed.
       </p>
       <ul>
         <li>
@@ -1133,8 +1212,12 @@ export default function H1BChangeOfStatusContent() {
         date; assuming a granted change of status removes the need
         for a visa stamp for future travel; and not getting an
         updated cap-gap I-20 from the DSO. The RFE response deadline
-        is set in the RFE itself — commonly up to 84 days plus
-        mailing time — and a late or missing response means denial.
+        is set in the RFE itself — 12 weeks is the regulatory
+        maximum, not a guaranteed default, and officers may set a
+        shorter deadline — and a late or missing response means
+        denial. Under PA-2026-05 a partial response is treated as
+        a request for a decision on the record as it stands, so
+        respond completely, by the date on the notice.
       </p>
 
       <h2>Frequently Asked Questions</h2>
@@ -1204,10 +1287,10 @@ export default function H1BChangeOfStatusContent() {
         USCIS approves the petition in April or May. USCIS
         adjudication of the I-129 itself has no fixed timeline;
         premium processing guarantees an action within 15 business
-        days for $2,965. As of November 6, 2026, the USCIS Case
-        Processing Times tool showed 10 months for Form I-129,
+        days for $2,965. In USCIS&apos;s December 15, 2026 update, the Case
+        Processing Times tool showed 6 months for Form I-129,
         H-1B change of status in the US, at Service Center
-        Operations (SCOPS) — 80% of cases completed within 10
+        Operations (SCOPS) — 80% of cases completed within 6
         months.
       </p>
 
@@ -1269,10 +1352,11 @@ export default function H1BChangeOfStatusContent() {
         inside the United States. It does apply if USCIS finds the
         worker ineligible for change of status, or if the worker
         departs before adjudication. And in practice it is not
-        being collected at all as of November 2026, because a
+        being collected at all as of December 26, 2026, because a
         Massachusetts court vacated the implementing guidance and a
         California court enjoined enforcement under both
-        proclamations, while the government appeals. The
+        proclamations, while the government appeals. Collection
+        could resume only if both blocking orders are lifted. The
         proclamations run to September 21, 2027, so the status can
         change.
       </p>
@@ -1378,7 +1462,7 @@ export default function H1BChangeOfStatusContent() {
         </li>
         <li>
           <a
-            href="https://public-inspection.federalregister.gov/2024-29354.pdf"
+            href="https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
             target="_blank"
             rel="noopener noreferrer"
             className="underline text-blue-600"
@@ -1412,10 +1496,9 @@ export default function H1BChangeOfStatusContent() {
           >
             USCIS — Form G-1055, Fee Schedule
           </a>{" "}
-          (edition 10/26/26) — registration, I-129 base and
+          (edition 11/30/26) — registration, I-129 base and
           small/nonprofit rates, Asylum Program Fee, ACWIA and fraud
-          fees, premium processing, and I-539 amounts. Every figure
-          verified live on the G-1055 page on November 6, 2026. The
+          fees, premium processing, and I-539 amounts. Every figure rechecked against G-1055 edition 11/30/26 on December 26, 2026. The
           primary source for every fee figure in this guide.
         </li>
         <li>
@@ -1483,26 +1566,59 @@ export default function H1BChangeOfStatusContent() {
             ICEB-2026-0100)
           </a>{" "}
           — the proposed $70,000 initial and $30,000 subsequent OPT
-          fees, paid by the school, comments due November 9, 2026.
+          fees, paid by the school; main comments closed November 9, 2026 and Paperwork Reduction Act comments closed December 7, 2026; no final rule as of December 26, 2026.
         </li>
         <li>
-          Federal Register — Fee for Certain H-1B Petitions, notice
-          of proposed rulemaking (91 FR 54817, Docket
-          USCIS-2026-0298, August 25, 2026; comments closed
-          September 24, 2026) — the $103,265 proposal. No final
-          rule has been published.
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Fee for Certain H-1B Petitions, notice
+            of proposed rulemaking (91 FR 54817, Docket
+            USCIS-2026-0298, August 25, 2026; comments closed
+            September 24, 2026)
+          </a>{" "}
+          — the $103,265 proposal. No final rule had been published
+          as of December 26, 2026.
         </li>
         <li>
-          Federal Register — Eliminating the Discretionary 60-Day
-          Grace Period, proposed rule (91 FR 57807, September 11,
-          2026, Docket USCIS-2026-0364; comments due November 10,
-          2026) — a proposal only, not in force.
+          <a
+            href="https://www.federalregister.gov/documents/2026/09/11/2026-18631/eliminating-the-discretionary-60-day-grace-period"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Eliminating the Discretionary 60-Day
+            Grace Period, proposed rule (91 FR 57807, September 11,
+            2026, Docket USCIS-2026-0364; comments closed November
+            10, 2026)
+          </a>{" "}
+          — a proposal only, not in force; no final rule as of
+          December 26, 2026.
         </li>
         <li>
-          Proclamation 10973 (September 19, 2025, 90 FR 46027) and
-          Proclamation 11069 (September 18, 2026) — the $100,000
-          payment and its extension to September 21, 2027. Full
-          court timeline on our{" "}
+          <a href="https://www.federalregister.gov/d/2025-18473" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">Proclamation 10973 (September 19, 2025, 90 FR 46027)</a> and{" "}
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-09-23/pdf/2026-19554.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Proclamation 11069 (September 18, 2026, 91 FR 60497)
+          </a>{" "}
+          — the $100,000 payment and its extension to September 21,
+          2027; see also the{" "}
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/presidential-proclamation-on-restriction-on-entry-of-certain-nonimmigrant-workers"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS proclamation alert
+          </a>
+          . Full court timeline on our{" "}
           <Link
             href="/blog/h1b-100k-fee-status"
             className="underline text-blue-600"
@@ -1525,23 +1641,172 @@ export default function H1BChangeOfStatusContent() {
           notices by March 31, 2026.
         </li>
         <li>
-          US Department of Labor — Fact Sheet 62H (prohibited and
-          authorized wage deductions) — the rule that the ACWIA and
+          <a
+            href="https://www.dol.gov/agencies/whd/fact-sheets/62h-h1b-pay-deductions"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of Labor — Fact Sheet 62H (prohibited and
+            authorized wage deductions)
+          </a>{" "}
+          — the rule that the ACWIA and
           fraud fees can never be charged to the worker, and that
           petition costs cannot be shifted to the worker if they
           would push pay below the required wage.
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Improving Wage Protections for the
+            Temporary and Permanent Employment of Certain Foreign
+            Nationals in the United States, final rule (91 FR 82032,
+            December 11, 2026, effective February 9, 2027)
+          </a>{" "}
+          — wage-level percentiles rise from 17/34/50/67 to
+          34/52/70/88 for LCAs submitted on or after the effective
+          date.
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25482.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Amending the Premium Processing
+            Timeframe, proposed rule (91 FR 82691, December 15, 2026,
+            Docket USCIS-2026-0562; comments due February 16, 2027)
+          </a>{" "}
+          — a proposal only; the H-1B timeframe would stay at 15
+          business days.
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/pdf/2026-20955.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Removal of Automatic Extensions for
+            Certain Employment Authorization Documents, final rule
+            (91 FR 65306, October 14, 2026)
+          </a>{" "}
+          — adopts the October 30, 2025 interim final rule (90 FR
+          48799) without change; no automatic extension for EAD
+          renewals, including H-4 (c)(26), filed on or after
+          October 30, 2025.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Policy Alert PA-2026-05, Evidence, Requests for
+            Evidence, and Notices of Intent to Deny (August 5, 2026)
+          </a>{" "}
+          — officers may deny a request missing required initial
+          evidence, or failing to establish eligibility, without
+          first issuing an RFE or NOID; applies to requests pending
+          or filed on or after August 5, 2026.
+        </li>
+        <li>
+          <a
+            href="https://egov.uscis.gov/processing-times"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Check Case Processing Times
+          </a>{" "}
+          — Form I-129, H-1B change of status in the US, at Service
+          Center Operations (SCOPS): 6 months in USCIS&apos;s
+          December 15, 2026 update (80% of cases completed within
+          that time).
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/fy-2027-h-1b-initial-registration-selection-process-completed"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — FY 2027 H-1B Initial Registration Selection
+            Process Completed (March 31, 2026)
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/uscis-reaches-fiscal-year-2027-h-1b-cap"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS Reaches Fiscal Year 2027 H-1B Cap (July 17, 2026)
+          </a>{" "}
+          — selection notices and the FY2027 cap being reached.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Filing Locations and Online Filing Options
+            Updates
+          </a>{" "}
+          — Form I-129 filing location changed December 1, 2026,
+          with forms sent to a prior location accepted if
+          postmarked on or before January 4, 2027; only the
+          09/09/26 edition of Form I-129 is accepted from
+          November 9, 2026.
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 6, 2026. Status last checked: November
-          6, 2026. Fees, filing addresses, and processing times
+          Published: November 6, 2026. Status last checked: December
+          26, 2026. Fees, filing addresses, and processing times
           change — confirm them on the linked USCIS pages before
-          filing. Not legal advice — consult an immigration attorney
-          for your case.
+          filing.
         </em>
       </p>
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is general information
+          only and is not legal or tax advice. It has not been
+          reviewed by an attorney. VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" className="text-blue-700 underline underline-offset-2">HireSkys</a>.
+          See our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation.
+        </p>
+      </div>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/duration-of-status" className="font-semibold text-blue-700 hover:underline">Duration of Status (D/S) Guide 2026: What It Is, the Vacated Rule, and What to Do Now</Link>{" "}
+          — F-1 status, grace periods, and the vacated fixed-admission rule.
+        </li>
+        <li>
+          <Link href="/blog/stem-opt" className="font-semibold text-blue-700 hover:underline">STEM OPT Guide 2026: The 24-Month Extension, How to Apply, and What&apos;s Actually Changing</Link>{" "}
+          — the OPT stage before H-1B change of status.
+        </li>
+        <li>
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">DOL Prevailing Wage Rule 2026</Link>{" "}
+          — the February 9, 2027 LCA wage-floor change.
+        </li>
+      </ul>
+
+
     </>
   );
 }

@@ -138,15 +138,15 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-extension-process-2026-changes",
     title: "H-1B Extension Deference Ending: What Changes (Oct 2026)",
     excerpt:
-      "BREAKING: DHS proposed ending deference to prior H-1B approvals on extensions (Federal Register, Oct 14, 2026). Step-by-step guide to what changes in the H-1B extension process, the H-4 EAD final rule, which employers face the most re-scrutiny — backed by real DOL data.",
+      "DHS has proposed ending deference to prior H-1B approvals on extensions; as of December 26, 2026 it remains a proposal. What changes in the extension process, the EAD auto-extension final rule, the December 2026 filing updates, and which employers face the most re-scrutiny — backed by full-year FY2026 DOL data.",
     datePublished: "2026-10-14T00:00:00+00:00",
-    dateModified: "2026-10-14T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 14,
     tags: ["H-1B Extension", "Policy News", "H-1B Guides"],
     faqs: [
       {
         question: "Has USCIS already ended deference on H-1B extensions?",
-        answer: "No. As of October 14, 2026, DHS has only proposed removing the deference regulation (docket USCIS-2026-0529). The current policy remains in effect until a final rule is published.",
+        answer: "No. As of December 26, 2026, DHS has only proposed removing the deference regulation (docket USCIS-2026-0529); no final rule has been published. The current policy remains in effect until a final rule is published.",
       },
       {
         question: "How does the H-1B extension process work right now?",
@@ -162,11 +162,11 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What happened to H-4 EAD automatic renewals?",
-        answer: "They have ended under a separate final rule effective immediately. H-4 spouses must hold a valid, unexpired EAD to work. DHS estimates 20,000–33,000 EADs could lapse in an 18-month window starting May 2027.",
+        answer: "Automatic extensions ended for renewal applications filed on or after October 30, 2025, across previously eligible categories including H-4 (c)(26); a final rule adopted that change without change on October 14, 2026. H-4 spouses must hold a valid, unexpired EAD to work. DHS estimates 20,000–33,000 EADs across categories could lapse in an 18-month window.",
       },
       {
         question: "Which employers will feel the H-1B extension change most?",
-        answer: "Employers with the largest H-1B workforces — Amazon (~19,900 FY2026 LCA filings), Google, Cognizant, Apple, and EY lead by filing volume. IT services firms faced the heaviest scrutiny during the last no-deference period (2017–2021).",
+        answer: "Employers with the largest H-1B workforces — Amazon (25,214 FY2026 H-1B LCA filings, full year), Google, Cognizant, Apple, and EY lead by filing volume. IT services firms faced the heaviest scrutiny during the last no-deference period (2017–2021).",
       },
       {
         question: "Should I file my H-1B extension earlier than planned?",
@@ -482,9 +482,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-grace-period",
     title: "H-1B Grace Period After Layoff: The 60-Day Rule, Day-by-Day Plan & the 2026 Elimination Proposal",
     excerpt:
-      "Laid off on H-1B? You have up to 60 consecutive calendar days — or until your I-94 ends, whichever is shorter — under 8 CFR 214.1(l)(2). The exact rule, when the clock starts, the four paths (new employer, B-2, dependent status, departure), H-4 EAD during the grace period, and the DHS proposal to eliminate it (comments due November 10, 2026).",
+      "Laid off on H-1B? You have up to 60 consecutive calendar days — or until your I-94 ends, whichever is shorter — under 8 CFR 214.1(l)(2). The exact rule, when the clock starts, the four paths (new employer, B-2, dependent status, departure), H-4 EAD during the grace period, and the DHS proposal to eliminate it — still only a proposal as of December 26, 2026, so the grace period remains in effect.",
     datePublished: "2026-10-30T00:00:00+00:00",
-    dateModified: "2026-10-30T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 16,
     tags: ["H-1B Grace Period", "H-1B Layoff", "Guides", "H-1B Guides"],
     faqs: [
@@ -526,7 +526,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Can I change to B-2, H-4, or F-1 status during the grace period?",
-        answer: "Yes, by filing Form I-539 before the grace period ends. A timely, nonfrivolous filing gives you a period of authorized stay while it is pending, but the new status itself requires approval. B-2 does not permit work; H-4 work requires a separate approved H-4 EAD.",
+        answer: "Yes, by filing Form I-539 before the grace period ends. A timely, nonfrivolous filing gives you a period of authorized stay while it is pending, but the new status itself requires approval. B-2 does not permit work; H-4 work requires a separate approved H-4 EAD. If you later move from B-2 back to H-1B, you cannot start work on the I-129 receipt notice — portability is only for people in valid H-1B status, so the change of status must be approved and effective first.",
       },
       {
         question: "Is the grace period automatic, or can USCIS deny or shorten it?",
@@ -688,7 +688,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "H-1B change of status, start to finish: who can change status to H-1B and who cannot, the F-1 to H-1B journey, cap-gap to April 1, every 2026 fee with the arithmetic, processing times, the travel rule, H-4 dependents, what happens if the request is denied, and the 2026 changes that are in effect, blocked, or only proposed.",
     datePublished: "2026-11-06T00:00:00+00:00",
-    dateModified: "2026-11-06T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 38,
     tags: ["H-1B Change of Status", "H-1B Guides", "Guides"],
     faqs: [
@@ -715,7 +715,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How long does H-1B change of status take?",
         answer:
-          "The calendar for a cap-subject F-1 to H-1B case is about seven months from March registration to the October 1 start date, and the start date cannot be moved earlier even if USCIS approves the petition in April or May. USCIS adjudication of the I-129 itself has no fixed timeline; premium processing guarantees an action within 15 business days for $2,965. As of November 6, 2026, the USCIS Case Processing Times tool showed 10 months for Form I-129, H-1B change of status in the US, at Service Center Operations (SCOPS) — 80% of cases completed within 10 months.",
+          "The calendar for a cap-subject F-1 to H-1B case is about seven months from March registration to the October 1 start date, and the start date cannot be moved earlier even if USCIS approves the petition in April or May. USCIS adjudication of the I-129 itself has no fixed timeline; premium processing guarantees an action within 15 business days for $2,965. As of December 26, 2026, check the USCIS Case Processing Times tool for the current figure; it previously showed 10 months for Form I-129, H-1B change of status in the US, at Service Center Operations (SCOPS) — 80% of cases completed within 10 months.",
       },
       {
         question: "Can I travel while my change of status is pending?",
@@ -740,7 +740,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Does the $100,000 fee apply to change of status?",
         answer:
-          "No, not to a change of status USCIS grants for a worker inside the United States. It does apply if USCIS finds the worker ineligible for change of status, or if the worker departs before adjudication. And in practice it is not being collected at all as of November 2026, because a Massachusetts court vacated the implementing guidance and a California court enjoined enforcement under both proclamations, while the government appeals. The proclamations run to September 21, 2027, so the status can change.",
+          "No, not to a change of status USCIS grants for a worker inside the United States. It does apply if USCIS finds the worker ineligible for change of status, or if the worker departs before adjudication. And in practice it is not being collected at all as of December 26, 2026, because a Massachusetts court vacated the implementing guidance and a California court enjoined enforcement under both proclamations, while the government appeals; collection could resume only if both blocking orders are lifted. The proclamations run to September 21, 2027, so the status can change.",
       },
       {
         question: "Can a B-1/B-2 visitor change status to H-1B?",
