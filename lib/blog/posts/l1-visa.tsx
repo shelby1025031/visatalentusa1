@@ -1,4 +1,3 @@
-// Deploy trigger (2026-11-21): Git reconnect — no content change.
 import Link from "next/link";
 
 export default function L1VisaContent() {
@@ -11,8 +10,8 @@ export default function L1VisaContent() {
         labor certification, and no prevailing-wage requirement</strong>. In
         fiscal year 2024, the State Department issued{" "}
         <strong>71,799 L-1 visas</strong>, and USCIS approved more than 91%
-        of the L-1A and L-1B petitions it decided in the first three quarters
-        of fiscal year 2026. For companies that already operate on both sides
+        of the L-1A and L-1B petitions it decided in fiscal year 2026
+        (October 1, 2025 to September 30, 2026). For companies that already operate on both sides
         of a border, it can offer a practical alternative to cap-subject H-1B sponsorship for qualifying intracompany transfers — and for L-1A managers and executives, the EB-1C category offers a green-card path with no PERM labor certification. This guide explains who qualifies, what it costs, how
         long it takes, and where petitions most often run into trouble, with
         every figure verified against USCIS, the State Department, and the
@@ -21,7 +20,7 @@ export default function L1VisaContent() {
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          L-1 Visa: Key Facts (November 21, 2026)
+          L-1 Visa: Key Facts (December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -57,9 +56,10 @@ export default function L1VisaContent() {
             employer; $1,195 for a nonprofit. Premium processing is $2,965 for an adjudicative action within 15 business days — not guaranteed approval or a final decision.
           </li>
           <li>
-            <strong>Approval rates (USCIS, FY2026 Q1–Q3):</strong> L-1A 91.2%
-            approved with a 25.9% RFE rate; L-1B 91.3% approved with a 29.4%
-            RFE rate. These are petition approval rates — the L-1 has no
+            <strong>Approval rates (USCIS, fiscal year 2026):</strong> L-1A
+            91.8% approved (24,775 of 26,974 decided) with a 24.5% RFE rate;
+            L-1B 91.7% approved (13,306 of 14,514 decided) with a 28.7% RFE
+            rate. These are petition approval rates — the L-1 has no
             labor certification, so there is no certification rate to quote.
           </li>
           <li>
@@ -73,7 +73,7 @@ export default function L1VisaContent() {
             through EB-2 or EB-3 with PERM.
           </li>
           <li>
-            <strong>2026 fee change:</strong> since September 9, 2026, covered
+            <strong>Fee change in effect:</strong> since September 9, 2026, covered
             employers (50+ U.S. employees, more than half in H-1B or L-1
             status) also pay the $4,500 9-11 Biometric Fee on L-1 extensions,
             not just initial petitions.
@@ -126,7 +126,7 @@ export default function L1VisaContent() {
           </li>
           <li>
             <a href="#fees" className="font-semibold text-blue-700 hover:underline">
-              Every L-1 fee in 2026, with worked totals
+              Every L-1 fee, with worked totals
             </a>
           </li>
           <li>
@@ -172,6 +172,11 @@ export default function L1VisaContent() {
           <li>
             <a href="#l1-vs-h1b" className="font-semibold text-blue-700 hover:underline">
               L-1 vs H-1B: which fits your situation
+            </a>
+          </li>
+          <li>
+            <a href="#rule-changes" className="font-semibold text-blue-700 hover:underline">
+              Rule changes and proposals to watch
             </a>
           </li>
           <li>
@@ -234,9 +239,9 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4"></th>
-              <th className="py-2 pr-4">L-1A</th>
-              <th className="py-2">L-1B</th>
+              <th scope="col" className="py-2 pr-4">Aspect</th>
+              <th scope="col" className="py-2 pr-4">L-1A</th>
+              <th scope="col" className="py-2">L-1B</th>
             </tr>
           </thead>
           <tbody>
@@ -271,14 +276,14 @@ export default function L1VisaContent() {
               <td className="py-2">EB-2 or EB-3 with PERM — or potentially EB-1C, if all requirements—including qualifying foreign employment and a managerial or executive U.S. position—are met</td>
             </tr>
             <tr className="border-b border-slate-100">
-              <td className="py-2 pr-4 font-semibold">USCIS approval rate (FY2026 Q1–Q3)</td>
-              <td className="py-2 pr-4">91.2%</td>
-              <td className="py-2">91.3%</td>
+              <td className="py-2 pr-4 font-semibold">USCIS approval rate (fiscal year 2026)</td>
+              <td className="py-2 pr-4">91.8%</td>
+              <td className="py-2">91.7%</td>
             </tr>
             <tr className="border-b border-slate-100">
-              <td className="py-2 pr-4 font-semibold">RFE rate (FY2026 Q1–Q3)</td>
-              <td className="py-2 pr-4">25.9%</td>
-              <td className="py-2">29.4% — the highest of the group</td>
+              <td className="py-2 pr-4 font-semibold">RFE rate (fiscal year 2026)</td>
+              <td className="py-2 pr-4">24.5%</td>
+              <td className="py-2">28.7% — the highest of the group</td>
             </tr>
             <tr className="border-b border-slate-100">
               <td className="py-2 pr-4 font-semibold">Blanket eligible</td>
@@ -329,8 +334,8 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Relationship</th>
-              <th className="py-2">What it means</th>
+              <th scope="col" className="py-2 pr-4">Relationship</th>
+              <th scope="col" className="py-2">What it means</th>
             </tr>
           </thead>
           <tbody>
@@ -393,7 +398,7 @@ export default function L1VisaContent() {
         A <strong>personnel manager</strong> supervises and controls the work
         of other supervisory, professional, or managerial employees — or
         manages an essential function — and has authority to hire and fire
-        (or recommend hiring and firing). A <strong>function manager</strong>
+        (or recommend hiring and firing). A <strong>function manager</strong>{" "}
         manages an essential function of the organization at a senior level,
         even without directly supervising a large team.
       </p>
@@ -455,9 +460,9 @@ export default function L1VisaContent() {
       </p>
       <p>
         That narrow reading shows up in the numbers. L-1B had the highest
-        RFE rate of any major I-129 classification in the first three
-        quarters of fiscal year 2026 — 29.4%, against 25.9% for L-1A and
-        8.5% for H-1B. The specialized-knowledge showing is the weak point
+        RFE rate of any classification in USCIS&apos;s fiscal year 2026
+        I-129 dataset — 28.7% of decided petitions (4,162 of 14,514),
+        against 24.5% for L-1A and 9.2% for H-1B. The specialized-knowledge showing is the weak point
         to guard: demonstrate that the knowledge is special or advanced, with
         specifics,
         not adjectives.
@@ -490,8 +495,8 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Test</th>
-              <th className="py-2">Threshold</th>
+              <th scope="col" className="py-2 pr-4">Test</th>
+              <th scope="col" className="py-2">Threshold</th>
             </tr>
           </thead>
           <tbody>
@@ -598,6 +603,24 @@ export default function L1VisaContent() {
         2026, L-1A, L-1B, and blanket L petitions can also be filed online
         by PDF upload.
       </p>
+      <p>
+        <strong>Form edition and filing location.</strong> The current
+        edition of Form I-129 is 09/09/26, and since November 9, 2026,
+        USCIS accepts only the 09/09/26 edition — a petition on the older
+        02/27/26 edition postmarked or filed electronically on or after
+        that date is rejected. USCIS also changed the filing location for
+        Form I-129 on December 1, 2026, with a 30-day grace period: forms
+        sent to a prior filing location are accepted if postmarked on or
+        before January 4, 2027. After that date, use the current lockbox
+        address for your classification and reason for filing on
+        USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/i-129-addresses" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Direct Filing Addresses for Form I-129</a>{" "}
+        page — check it on the day you mail, not from a saved address. The
+        grace period covers only the mailing location; it does not extend
+        status or any other deadline. See USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">filing-location updates page</a>
+        .
+      </p>
       <h3>Route 2: Blanket petition (Form I-129S at the consulate)</h3>
       <p>
         If the employer holds an approved blanket petition, there is no
@@ -627,20 +650,26 @@ export default function L1VisaContent() {
         their own L-1 petition — there is no self-petition option.
       </p>
 
-      <h2 id="fees">Every L-1 Fee in 2026, With Worked Totals</h2>
+      <h2 id="fees">Every L-1 Fee, With Worked Totals</h2>
       <p>
         All USCIS petition fees are paid by the employer at filing. The
-        figures below are from USCIS&apos;s fee schedule (Form G-1055) and
-        the State Department&apos;s fee schedule, current as of November
-        2026. Fees change — verify the current schedule before filing.
+        figures below are from USCIS&apos;s fee schedule,{" "}
+        <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form G-1055, edition 11/30/26</a>{" "}
+        (checked December 26, 2026), and the State Department&apos;s{" "}
+        <a href="https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Fees for Visa Services</a>{" "}
+        schedule. Fees change — verify the current schedule before filing.
       </p>
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-sm">
+          <caption className="py-2 text-left text-sm font-semibold text-slate-700">
+            L-1 government filing fees (Form G-1055, edition 11/30/26, checked
+            December 26, 2026)
+          </caption>
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Fee</th>
-              <th className="py-2 pr-4">Amount</th>
-              <th className="py-2">When it applies</th>
+              <th scope="col" className="py-2 pr-4">Fee</th>
+              <th scope="col" className="py-2 pr-4">Amount</th>
+              <th scope="col" className="py-2">When it applies</th>
             </tr>
           </thead>
           <tbody>
@@ -687,9 +716,9 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Employer type</th>
-              <th className="py-2 pr-4">I-129 + Asylum + Fraud fee</th>
-              <th className="py-2">Total</th>
+              <th scope="col" className="py-2 pr-4">Employer type</th>
+              <th scope="col" className="py-2 pr-4">I-129 + Asylum + Fraud fee</th>
+              <th scope="col" className="py-2">Total</th>
             </tr>
           </thead>
           <tbody>
@@ -723,12 +752,14 @@ export default function L1VisaContent() {
         same-employer extension drops the $500 fraud fee, so a regular
         employer&apos;s extension costs $1,985 before premium processing.
       </p>
-      <h3>The 2026 change to the $4,500 fee</h3>
+      <h3>The change to the $4,500 fee</h3>
       <p>
         The 9-11 Response and Biometric Entry-Exit Fee — created by section
         411 of Public Law 114-113 — used to apply mainly to initial L-1
         petitions and change-of-employer filings by covered employers. A DHS
-        final rule published August 10, 2026 (91 FR 51360), effective
+        final rule published August 10, 2026 (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16231.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 51360</a>
+        ), effective
         September 9, 2026, expanded it to <strong>all</strong> H-1B and L-1
         petitions filed by covered employers, including extensions of stay
         with the same employer. The one carve-out: amended petitions that do
@@ -743,12 +774,21 @@ export default function L1VisaContent() {
       <p>
         First, the <strong>$100,000 H-1B payment</strong> that dominated
         headlines in 2025 and 2026 was an H-1B-only measure. It never applied
-        to L-1 petitions, and a federal court vacated the agency guidance
-        implementing it on June 8, 2026. Second, the <strong>Visa Integrity
+        to L-1 petitions. For H-1B, collection is blocked by two court
+        orders — a Massachusetts vacatur of the implementing guidance
+        (June 8, 2026) and a California preliminary injunction
+        (September 30, 2026) — and it is not being collected as of
+        December 26, 2026. Collection could resume only if{" "}
+        <strong>both</strong> blocking orders are lifted or reversed;
+        lifting one alone leaves the other blocking collection. See our{" "}
+        <Link href="/blog/h1b-100k-fee-status" className="font-semibold text-blue-700 hover:underline">
+          $100,000 H-1B fee status tracker
+        </Link>{" "}
+        for the current status. Second, the <strong>Visa Integrity
         Fee</strong> of at least $250 per visa, written into law in 2025,
-        does not appear on the State Department&apos;s fee schedule as of
-        October 2026 and is not being collected. Check the fee schedule
-        before you pay — either could change.
+        does not appear on the State Department&apos;s fee schedule,
+        checked December 26, 2026, and is not being collected. Check the
+        fee schedule before you pay — either could change.
       </p>
 
       <h2 id="premium-processing">Premium Processing: $2,965 for 15 Business Days</h2>
@@ -769,6 +809,34 @@ export default function L1VisaContent() {
         be filed together with the I-129 or added to a pending petition.
       </p>
       <p>
+        Filing-location alert: USCIS changed the mailing location for
+        Form I-907 (and Form I-129) on December 1, 2026, with a 30-day
+        grace period accepting forms postmarked on or before January 4,
+        2027 at prior locations — check the Where to File section on the
+        USCIS{" "}
+        <a href="https://www.uscis.gov/i-907" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form I-907</a>{" "}
+        page before mailing a paper premium request.
+      </p>
+      <p>
+        <strong>Premium-processing proposal (not a rule).</strong> DHS
+        published &ldquo;Amending the Premium Processing Timeframe&rdquo;
+        (
+        <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82691</a>
+        , December 15, 2026; comments due February 16, 2027, the date
+        printed in the Federal Register). For L petitions the timeframe
+        would stay at 15 business days, but the clock would start only
+        when USCIS has the form, the fee, and every prerequisite for
+        adjudication, would stop for biometrics or interview notices, and
+        USCIS could retain the fee without notice in wider
+        investigation-related circumstances. Nothing in the proposal is
+        in effect; premium processing filed today is governed by the
+        current rules. See our{" "}
+        <Link href="/blog/premium-processing-rule-2026" className="font-semibold text-blue-700 hover:underline">
+          premium processing rule guide
+        </Link>
+        .
+      </p>
+      <p>
         Regular processing has no guaranteed timeline and routinely takes
         several months, varying by service center. Check the current
         processing times for the service center on your receipt notice
@@ -782,9 +850,9 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Period</th>
-              <th className="py-2 pr-4">L-1A</th>
-              <th className="py-2">L-1B</th>
+              <th scope="col" className="py-2 pr-4">Period</th>
+              <th scope="col" className="py-2 pr-4">L-1A</th>
+              <th scope="col" className="py-2">L-1B</th>
             </tr>
           </thead>
           <tbody>
@@ -899,9 +967,9 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Requirement</th>
-              <th className="py-2 pr-4">L-1A</th>
-              <th className="py-2">EB-1C</th>
+              <th scope="col" className="py-2 pr-4">Requirement</th>
+              <th scope="col" className="py-2 pr-4">L-1A</th>
+              <th scope="col" className="py-2">EB-1C</th>
             </tr>
           </thead>
           <tbody>
@@ -981,6 +1049,41 @@ export default function L1VisaContent() {
         governs status.
       </p>
       <p>
+        <strong>Where to apply.</strong> Under the State
+        Department&apos;s{" "}
+        <a href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">country-of-residence guidance for nonimmigrant visa applicants</a>
+        , applicants should schedule their interview at the U.S. embassy
+        or consulate in their country of nationality or residence, and
+        must be able to demonstrate residence in the country where they
+        apply if the place of application is based on residency. Applying
+        in a third country, outside your country of nationality or
+        residence or your designated processing post, may make it more
+        difficult to qualify, the fees paid will not be refunded and
+        cannot be transferred, and you should expect to wait significantly
+        longer for an appointment. Plan on an in-person interview in your country of nationality or residence rather than third-country stamping. Under the State Department&apos;s September 18, 2025 Interview Waiver Update (effective October 1, 2025), L-1 and L-2 are not interview-waiver categories.
+      </p>
+      <p>
+        <strong>Executive Order 14442 screening.</strong>{" "}
+        <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Executive Order 14442</a>{" "}
+        (December 9, 2026), &ldquo;Protecting Americans From Foreign
+        Extremism,&rdquo; published December 15, 2026 at{" "}
+        <a href="https://www.govinfo.gov/app/details/FR-2026-12-15/2026-25588" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82959</a>
+        , directs the Secretary of State to ensure that consular officers,
+        when adjudicating visa applications, consider whether the
+        applicant has engaged in, incited, or expressed support for listed
+        conduct — including sex crimes against women or children, human
+        or sex trafficking, violence against law enforcement officers or
+        other public officials, defrauding the United States Government or
+        taxpayers, and hostility to Americans as a group, nationality, or
+        historical people. The order adds no new L-1 form or fee, and we
+        found no State Department or USCIS implementing guidance under it
+        as of December 26, 2026. See our{" "}
+        <Link href="/blog/h1b-visa-screening-executive-order-2026" className="font-semibold text-blue-700 hover:underline">
+          Executive Order 14442 screening guide
+        </Link>{" "}
+        for the full text and status.
+      </p>
+      <p>
         Under a blanket petition, the consulate is also the adjudicator: the
         officer reviews the I-129S and the evidence of the individual&apos;s
         qualifications, and can deny the visa even though the company&apos;s
@@ -1004,34 +1107,41 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4">Classification (FY2026 Q1–Q3)</th>
-              <th className="py-2 pr-4">Decided</th>
-              <th className="py-2 pr-4">Approved</th>
-              <th className="py-2 pr-4">RFE rate</th>
-              <th className="py-2">Approved after RFE</th>
+              <th scope="col" className="py-2 pr-4">Classification (fiscal year 2026)</th>
+              <th scope="col" className="py-2 pr-4">Decided</th>
+              <th scope="col" className="py-2 pr-4">Approved</th>
+              <th scope="col" className="py-2 pr-4">RFE rate</th>
+              <th scope="col" className="py-2">Approved after RFE</th>
             </tr>
           </thead>
           <tbody>
             <tr className="border-b border-slate-100">
               <td className="py-2 pr-4 font-semibold">L-1A</td>
-              <td className="py-2 pr-4">18,553</td>
-              <td className="py-2 pr-4">91.2%</td>
-              <td className="py-2 pr-4">25.9%</td>
-              <td className="py-2">71.2%</td>
+              <td className="py-2 pr-4">26,974</td>
+              <td className="py-2 pr-4">91.8%</td>
+              <td className="py-2 pr-4">24.5%</td>
+              <td className="py-2">71.6%</td>
             </tr>
             <tr className="border-b border-slate-100">
               <td className="py-2 pr-4 font-semibold">L-1B</td>
-              <td className="py-2 pr-4">10,263</td>
-              <td className="py-2 pr-4">91.3%</td>
-              <td className="py-2 pr-4">29.4%</td>
-              <td className="py-2">74.5%</td>
+              <td className="py-2 pr-4">14,514</td>
+              <td className="py-2 pr-4">91.7%</td>
+              <td className="py-2 pr-4">28.7%</td>
+              <td className="py-2">74.7%</td>
             </tr>
             <tr className="border-b border-slate-100">
               <td className="py-2 pr-4 font-semibold">H-1B (for comparison)</td>
-              <td className="py-2 pr-4">278,650</td>
-              <td className="py-2 pr-4">97.0%</td>
-              <td className="py-2 pr-4">8.5%</td>
-              <td className="py-2">—</td>
+              <td className="py-2 pr-4">407,171</td>
+              <td className="py-2 pr-4">97.1%</td>
+              <td className="py-2 pr-4">9.2%</td>
+              <td className="py-2">82.7%</td>
+            </tr>
+            <tr className="border-b border-slate-100">
+              <td className="py-2 pr-4 font-semibold">Blanket L petitions (separate tab)</td>
+              <td className="py-2 pr-4">1,318</td>
+              <td className="py-2 pr-4">98.1%</td>
+              <td className="py-2 pr-4">22.6%</td>
+              <td className="py-2">93.0%</td>
             </tr>
           </tbody>
         </table>
@@ -1039,16 +1149,23 @@ export default function L1VisaContent() {
       <p>
         Source: USCIS,{" "}
         <a
-          href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q3_v1.xlsx"
+          href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q4_v1.xlsx"
           target="_blank"
           rel="noopener noreferrer"
           className="font-semibold text-blue-700 hover:underline"
         >
           Nonimmigrant Worker Petitions by Case Status and Request for
-          Evidence (RFE), Fiscal Year 2026, Quarter 3
+          Evidence (RFE), Fiscal Year 2026, Quarter 4
         </a>{" "}
-        (published September 8, 2026; L-1A, L-1B, and H-1B tabs; October 1,
-        2025 to June 30, 2026). How the percentages are calculated: approval
+        (published December 16, 2026; L-1A, L-1B, Blanket L, and H-1B
+        tabs; full fiscal year, October 1, 2025 to September 30, 2026).
+        The counts behind the table: L-1A 24,775 approved and 2,199
+        denied, with 6,617 decided petitions carrying an RFE and 4,741 of
+        those approved; L-1B 13,306 approved and 1,208 denied, with 4,162
+        carrying an RFE and 3,108 of those approved; H-1B 395,176 approved
+        and 11,995 denied, with 37,605 carrying an RFE and 31,086 of those
+        approved; blanket L 1,293 approved and 25 denied, with 298
+        carrying an RFE and 277 of those approved. How the percentages are calculated: approval
         rate is approved petitions divided by decided petitions (approved +
         denied) — the same definition USCIS uses in its own &ldquo;Approved
         (%)&rdquo; column. RFE rate is decided petitions that carried a
@@ -1057,7 +1174,7 @@ export default function L1VisaContent() {
         is petitions approved after an RFE, divided by decided petitions that
         carried an RFE. Initial petitions and extensions are combined;
         blanket L filings sit on a separate tab and are not in the L-1A or
-        L-1B rows.
+        L-1B rows, so the blanket row is shown separately.
       </p>
       <p>
         The pattern is stable across years. In fiscal year 2025, USCIS
@@ -1073,10 +1190,11 @@ export default function L1VisaContent() {
       </p>
       <p>
         Read the RFE column, not just the approval column. Roughly one in
-        four L-1A petitions and nearly one in three L-1B petitions draws a
-        request for evidence, against one in twelve for H-1B. But an RFE is
-        not a denial: about seven in ten L-1 petitions that receive one are
-        still approved. The winning move is to file the RFE answer in the
+        four L-1A petitions (24.5%) and more than one in four L-1B
+        petitions (28.7%) drew a request for evidence in fiscal year 2026,
+        against about one in eleven for H-1B (9.2%). But an RFE is
+        not a denial: about seven in ten L-1 petitions that received one
+        were still approved (71.6% for L-1A, 74.7% for L-1B). The winning move is to file the RFE answer in the
         first petition — detailed duty descriptions, org charts, and
         specialized-knowledge evidence up front, rather than after USCIS
         asks. Since August 5, 2026, that advice carries more weight: under
@@ -1145,9 +1263,9 @@ export default function L1VisaContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
-              <th className="py-2 pr-4"></th>
-              <th className="py-2 pr-4">L-1</th>
-              <th className="py-2">H-1B</th>
+              <th scope="col" className="py-2 pr-4">Feature</th>
+              <th scope="col" className="py-2 pr-4">L-1</th>
+              <th scope="col" className="py-2">H-1B</th>
             </tr>
           </thead>
           <tbody>
@@ -1211,6 +1329,73 @@ export default function L1VisaContent() {
         matters.
       </p>
 
+      <h2 id="rule-changes">Rule Changes and Proposals to Watch</h2>
+      <p>
+        Several proposals would change how L-1 extensions, job loss, and
+        premium processing work. None of the three proposals below is in
+        effect as of December 26, 2026 — each needs a final rule with its
+        own effective date before anything changes.
+      </p>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <strong>Deference to prior approvals (proposal).</strong> DHS has
+          proposed removing 8 CFR 214.1(c)(5), the regulation under which
+          USCIS generally defers to a prior approval on an extension with
+          the same parties and facts (
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/pdf/2026-20941.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 65119</a>
+          , October 14, 2026, docket USCIS-2026-0529; comments closed
+          November 13, 2026). The proposal covers every Form I-129
+          classification, including L-1A and L-1B extensions. Until a final
+          rule takes effect, deference remains in force, subject to its
+          exceptions for material error, material change, or new material
+          information. See our{" "}
+          <Link href="/blog/h1b-extension-process-2026-changes" className="font-semibold text-blue-700 hover:underline">
+            extension process and deference guide
+          </Link>
+          .
+        </li>
+        <li>
+          <strong>60-day grace period after job loss (proposal).</strong>{" "}
+          Under 8 CFR 214.1(l)(2), an L-1 worker (and dependents) whose
+          employment ends is not considered to have failed to maintain
+          status for up to 60 consecutive days, or until the end of the
+          authorized validity period, whichever is shorter, once per
+          validity period — with no work authorized during the grace
+          period unless separately authorized. DHS has proposed deleting
+          that paragraph (
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 57807</a>
+          , September 11, 2026, docket USCIS-2026-0364; comments closed
+          November 10, 2026). The grace period is still in effect. See
+          our{" "}
+          <Link href="/blog/h1b-grace-period" className="font-semibold text-blue-700 hover:underline">
+            60-day grace period guide
+          </Link>
+          .
+        </li>
+        <li>
+          <strong>Premium processing clock (proposal).</strong> The
+          premium-processing timeframe proposal (
+          <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82691</a>
+          , December 15, 2026; comments due February 16, 2027) would keep
+          the L timeframe at 15 business days but change when the clock
+          starts and stops and when USCIS may retain the fee, as described
+          in the premium processing section above.
+        </li>
+        <li>
+          <strong>Consular screening and where to apply.</strong> The
+          State Department&apos;s country-of-residence guidance and
+          Executive Order 14442 screening (
+          <a href="https://www.govinfo.gov/app/details/FR-2026-12-15/2026-25588" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82959</a>
+          ; no implementing guidance found as of December 26, 2026) are
+          covered in the consular processing section above.
+        </li>
+        <li>
+          <strong>The $100,000 payment.</strong> H-1B-only, never an L-1
+          fee, and collection could resume only if both blocking orders
+          are lifted, as described in the fees section above.
+        </li>
+      </ul>
+
       <h2 id="faq">L-1 Visa: Frequently Asked Questions</h2>
       <h3>What is the L-1 visa?</h3>
       <p>
@@ -1270,12 +1455,12 @@ export default function L1VisaContent() {
       </p>
       <h3>What is the L-1 visa approval rate?</h3>
       <p>
-        In the first three quarters of fiscal year 2026 (October 1, 2025 to
-        June 30, 2026), USCIS approved 91.2% of decided L-1A petitions and
-        91.3% of decided L-1B petitions. About one in four L-1A petitions
-        (25.9%) and nearly one in three L-1B petitions (29.4%) received a
-        request for evidence, and roughly seven in ten of those were still
-        approved. At the consulate, 96.1% of L-1 visa applications were
+        In fiscal year 2026 (October 1, 2025 to September 30, 2026),
+        USCIS approved 91.8% of decided L-1A petitions (24,775 of 26,974)
+        and 91.7% of decided L-1B petitions (13,306 of 14,514). About one
+        in four L-1A petitions (24.5%) and more than one in four L-1B
+        petitions (28.7%) received a request for evidence, and roughly
+        seven in ten of those were still approved (71.6% and 74.7%). At the consulate, 96.1% of L-1 visa applications were
         issued in fiscal year 2024.
       </p>
       <h3>What is a blanket L petition?</h3>
@@ -1339,8 +1524,9 @@ export default function L1VisaContent() {
         New-office requirements (physical premises, business plan, active
         operation within one year, support for a managerial or executive
         role) follow USCIS&apos;s L-1A guidance and 8 CFR 214.2(l)(3)(v).
-        Fee amounts are from USCIS&apos;s fee schedule (Form G-1055) and
-        the{" "}
+        Fee amounts are from USCIS&apos;s fee schedule,{" "}
+        <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form G-1055, edition 11/30/26</a>{" "}
+        (checked December 26, 2026), and the{" "}
         <a
           href="https://www.uscis.gov/i-129"
           target="_blank"
@@ -1371,8 +1557,17 @@ export default function L1VisaContent() {
           March 1, 2026 fee-increase alert
         </a>
         . The $4,500 9-11 Biometric Fee expansion to extensions is the DHS
-        final rule at 91 FR 51360 (August 10, 2026, effective September 9,
-        2026), also announced on USCIS&apos;s I-129 page. Consular fees
+        final rule at{" "}
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16231.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 51360</a>{" "}
+        (August 10, 2026, effective September 9, 2026), also announced on
+        USCIS&apos;s I-129 page. The Form I-129 edition rule (only the
+        09/09/26 edition from November 9, 2026) and the December 1, 2026
+        filing-location change, with prior locations accepted if
+        postmarked on or before January 4, 2027, are from USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">filing-location updates page</a>{" "}
+        and its{" "}
+        <a href="https://www.uscis.gov/i-129-addresses" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Direct Filing Addresses for Form I-129</a>{" "}
+        page. Consular fees
         ($205 petition-based MRV fee; $500 blanket fraud fee and $4,500
         Pub. L. 114-113 fee collected at the consulate) are from the State
         Department&apos;s{" "}
@@ -1393,16 +1588,29 @@ export default function L1VisaContent() {
         >
           reciprocity schedule
         </a>
-        . Approval and RFE figures are from USCIS&apos;s Nonimmigrant Worker
-        Petitions by Case Status and Request for Evidence (RFE), Fiscal Year
-        2026, Quarter 3 (published September 8, 2026; October 1, 2025 to
-        June 30, 2026), with fiscal year 2025 figures from the same
+        . Approval and RFE figures are from USCIS&apos;s{" "}
+        <a href="https://www.uscis.gov/sites/default/files/document/data/i129_quarterly_request_for_evidence_fy2026_q4_v1.xlsx" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Nonimmigrant Worker Petitions by Case Status and Request for Evidence (RFE), Fiscal Year 2026, Quarter 4</a>{" "}
+        (published December 16, 2026; full fiscal year, October 1, 2025 to
+        September 30, 2026), with fiscal year 2025 figures from the same
         dataset&apos;s Fiscal Year 2025, Quarter 4 release. The percentages
         are calculated from the dataset&apos;s count columns as described
-        under the approval and RFE table. USCIS Policy Alert PA-2026-05,
-        &ldquo;Evidence, Requests for Evidence, and Notices of Intent to
-        Deny&rdquo; (August 5, 2026), revising Volume 1, Part E, Chapter 6
-        of the USCIS Policy Manual. Visa
+        under the approval and RFE table. The evidence policy is USCIS
+        Policy Alert PA-2026-05, &ldquo;Evidence, Requests for Evidence,
+        and Notices of Intent to Deny&rdquo; (August 5, 2026), in the{" "}
+        <a href="https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">USCIS Policy Manual, Volume 1, Part E, Chapter 6</a>
+        . Proposals cited: deference (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/pdf/2026-20941.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 65119</a>
+        ), grace period (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18631.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 57807</a>
+        ), premium processing (
+        <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82691</a>
+        ; comments due February 16, 2027), and Executive Order 14442
+        screening (
+        <a href="https://www.govinfo.gov/app/details/FR-2026-12-15/2026-25588" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82959</a>
+        ; no implementing guidance found as of December 26, 2026), with
+        consular where-to-apply rules from the State Department&apos;s{" "}
+        <a href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">country-of-residence guidance</a>
+        . Visa
         issuance figures (71,799 L-1 and 73,317 L-2 in fiscal year 2024;
         96.1% issuance rate; top nationalities) are from the State
         Department&apos;s Report of the Visa Office 2024, Table XV(B), as
@@ -1411,66 +1619,53 @@ export default function L1VisaContent() {
         from the November 12, 2021 policy change. EB-1C requirements are 8
         CFR 204.5(j) and INA 203(b)(1)(C). Fees and rules change — verify
         the current fee schedule and the USCIS Policy Manual before filing.
-        Figures in this guide are as of November 21, 2026.
+        Figures in this guide are as of December 26, 2026; approval and RFE rates are for the full fiscal year 2026 (October 1, 2025 to September 30, 2026).
       </p>
 
       <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
         <p>
           <strong>Disclaimer:</strong> This guide is for informational
-          purposes only and is not legal advice. Immigration rules change
-          frequently — consult a qualified immigration attorney for advice
-          about your specific situation. VisaTalentUSA is a{" "}
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
           <a
-            href="https://hireskys.com"
+            href="https://www.hireskys.com"
             className="text-blue-700 underline underline-offset-2"
           >
             HireSkys
-          </a>{" "}
-          company.
+          </a>
+          .
         </p>
       </div>
 
       <h2 id="related-guides">Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
-          <Link
-            href="/blog/h1b-to-green-card"
-            className="font-semibold text-blue-700 hover:underline"
-          >
+          <Link href="/blog/i140-processing-time" className="font-semibold text-blue-700 hover:underline">
+            I-140 Processing Time 2026
+          </Link>{" "}
+          — the EB-1C petition L-1A holders file next, by category.
+        </li>
+        <li>
+          <Link href="/blog/h1b-visa-cost" className="font-semibold text-blue-700 hover:underline">
+            H-1B Visa Cost 2026
+          </Link>{" "}
+          — every government fee on the H-1B path, for comparison with L-1 fees.
+        </li>
+        <li>
+          <Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">
             H-1B to Green Card: The Complete 2026 Guide
           </Link>{" "}
-          — the full EB-2/EB-3 path, including PERM, I-140, and adjustment of
-          status.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-visa-cost"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Visa Cost 2026: Complete Fee Breakdown
-          </Link>{" "}
-          — every government fee on the H-1B path, verified from official
-          sources, for comparison with the L-1 fees above.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-change-of-status"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Change of Status 2026
-          </Link>{" "}
-          — how change of status works, what it does and does not give you,
-          and the travel trap it creates.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-100k-fee-status"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B $100K Fee Status
-          </Link>{" "}
-          — the $100,000 H-1B payment: blocked, not collected, and not
-          applicable to L-1 petitions.
+          — the EB-2/EB-3 PERM path L-1B holders generally use.
         </li>
       </ul>
     </>

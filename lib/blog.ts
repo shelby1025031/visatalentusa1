@@ -222,15 +222,15 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "i140-processing-time",
     title: "I-140 Processing Time 2026: USCIS Timeline Guide",
     excerpt:
-      "How long does I-140 take in 2026? USCIS median is 3.7 months (fastest since 2021). Complete I-140 processing time guide by EB category, premium processing costs and timelines, historical trends, and what to do while you wait.",
+      "How long does I-140 take in 2026? USCIS median is 3.6 months in FY 2026 (fastest since 2021), updated December 26, 2026. Complete I-140 processing time guide by EB category, premium processing costs and timelines, historical trends, and what to do while you wait.",
     datePublished: "2026-10-17T00:00:00+00:00",
-    dateModified: "2026-10-17T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 12,
     tags: ["I-140", "Green Card", "Guides"],
     faqs: [
       {
         question: "How long is I-140 processing taking in 2026?",
-        answer: "USCIS decided half of all regular I-140 petitions in 3.7 months in FY 2026 (through June 30) — the fastest median since 2021, down from 7.9 months in FY 2025. Individual timelines vary by EB category and service center, ranging from 4.5 to 22.5 months.",
+        answer: "USCIS decided half of all regular I-140 petitions in 3.6 months in FY 2026 (full year, through September 30) — the fastest median since 2021, down from 7.9 months in FY 2025. Individual timelines vary by EB category and service center, ranging from 4.5 to 22.5 months.",
       },
       {
         question: "How much is premium processing for I-140?",
@@ -250,11 +250,11 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What comes before I-140?",
-        answer: "For EB-2 and EB-3 cases, PERM labor certification comes first — typically 18–30 months including prevailing wage determination, recruitment, and DOL analyst review. See our PERM processing time guide for current DOL timelines.",
+        answer: "For EB-2 and EB-3 cases, PERM labor certification comes first — plan on roughly 15–18 months end to end including prevailing wage determination, recruitment, and DOL analyst review (300 days over the last 30 days reported as of November 30, 2026). See our PERM processing time guide for current DOL timelines.",
       },
       {
         question: "What happens after I-140 approval?",
-        answer: "I-140 approval locks in your priority date. You then wait for it to become current in the monthly Visa Bulletin, then file Form I-485 (if in the U.S.) or complete consular processing abroad. For India/China EB-2/EB-3, the Visa Bulletin wait — not I-140 processing — is the real bottleneck.",
+        answer: "Your priority date is the PERM or I-140 filing date; approval secures its retention (with a 180-day withdrawal rule). You then wait for it to become current in the monthly Visa Bulletin, then file Form I-485 (if in the U.S.) or complete consular processing abroad. For India/China EB-2/EB-3, the Visa Bulletin wait — not I-140 processing — is the real bottleneck.",
       },
     ],
   },
@@ -1193,9 +1193,9 @@ export const blogPosts: BlogPostMeta[] = [
       slug: "l1-visa",
       title: "L-1 Visa 2026: The Complete Guide — L-1A vs L-1B, Fees, and the Green Card Path",
       excerpt:
-        "The complete L-1 visa guide for 2026: L-1A vs L-1B eligibility, blanket petitions, new-office transfers, every government fee from $1,195, premium processing, USCIS approval and RFE rates, and the L-1A to EB-1C green card path — all verified against USCIS and State Department sources.",
+        "The complete L-1 visa guide for 2026: L-1A vs L-1B eligibility, blanket petitions, new-office transfers, every government fee from $1,195, premium processing, full-year FY 2026 USCIS approval and RFE rates (L-1A 91.8%, L-1B 91.7%), and the L-1A to EB-1C green card path — all verified against USCIS and State Department sources.",
       datePublished: "2026-11-21T00:00:00+00:00",
-      dateModified: "2026-11-21T00:00:00+00:00",
+      dateModified: "2026-12-26T00:00:00+00:00",
       readingMinutes: 36,
       tags: ["L-1 Visa", "Work Visas", "Green Card"],
       faqs: [
@@ -1237,7 +1237,7 @@ export const blogPosts: BlogPostMeta[] = [
         {
           question: "What is the L-1 visa approval rate?",
           answer:
-            "In the first three quarters of fiscal year 2026 (October 1, 2025 to June 30, 2026), USCIS approved 91.2% of decided L-1A petitions and 91.3% of decided L-1B petitions. About one in four L-1A petitions (25.9%) and nearly one in three L-1B petitions (29.4%) received a request for evidence, and roughly seven in ten of those were still approved. At the consulate, 96.1% of L-1 visa applications were issued in fiscal year 2024.",
+            "In fiscal year 2026 (October 1, 2025 to September 30, 2026; USCIS Q4 dataset published December 16, 2026), USCIS approved 91.8% of decided L-1A petitions (24,775 of 26,974) and 91.7% of decided L-1B petitions (13,306 of 14,514). About one in four L-1A petitions (24.5%) and more than one in four L-1B petitions (28.7%, the highest RFE rate of any classification) received a request for evidence; 71.6% of L-1A and 74.7% of L-1B petitions that drew an RFE were still approved. At the consulate, 96.1% of L-1 visa applications were issued in fiscal year 2024.",
         },
         {
           question: "What is a blanket L petition?",
@@ -1322,9 +1322,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "e3-visa",
     title: "E-3 Visa 2026: The Complete Guide — Requirements, Fees, Cap, and the Green Card Path",
     excerpt:
-      "The complete E-3 visa guide for 2026: who qualifies, the 10,500 annual cap that has never been reached, the $315 consular fee and $1,615 I-129 total, the LCA and prevailing-wage rules, premium processing, unlimited 2-year renewals, E-3D spouse work rights, and the green-card path �� all verified against USCIS, State Department, and Department of Labor sources.",
+      "The complete E-3 visa guide for 2026: who qualifies, the 10,500 annual cap that has never been reached, the $315 consular fee and $1,615 I-129 total, the LCA and prevailing-wage rules, premium processing, unlimited 2-year renewals, in-person interview rules (no Dropbox for E-3 since October 1, 2025), E-3D spouse work rights, and the green-card path — all verified against USCIS, State Department, and Department of Labor sources.",
     datePublished: "2026-11-26T00:00:00+00:00",
-    dateModified: "2026-11-26T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 45,
     tags: ["E-3 Visa", "Work Visas", "Green Card"],
     faqs: [

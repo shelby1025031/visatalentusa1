@@ -27,7 +27,7 @@ export default function E3VisaContent() {
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          E-3 Visa: Key Facts (November 26, 2026)
+          E-3 Visa: Key Facts (updated December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -48,7 +48,13 @@ export default function E3VisaContent() {
             does require a certified Labor Condition Application (Form
             ETA-9035/9035E) from the Department of Labor, and the employer
             must pay at least the higher of the actual wage or the prevailing
-            wage. An H-1B LCA cannot be substituted for an E-3 LCA.
+            wage. An H-1B LCA cannot be substituted for an E-3 LCA. DOL&apos;s
+            prevailing-wage final rule (91 FR 82032), published December 11, 2026 and
+            effective February 9, 2027, expressly covers E-3 LCAs
+            submitted on or after that date: the four wage-level
+            percentiles rise from 17/34/50/67 to 34/52/70/88. Earlier
+            filings and approvals are not reopened by that transition
+            rule.
           </li>
           <li>
             <strong>Core requirement:</strong> you must be a national of
@@ -86,6 +92,16 @@ export default function E3VisaContent() {
             an approved PERM labor certification or a filed or approved
             immigrant petition. The practical green-card route is PERM
             followed by EB-2 or EB-3.
+          </li>
+          <li>
+            <strong>Interview required; apply at home or where you legally
+            reside:</strong> E-3 is not on the State Department&apos;s
+            interview-waiver list effective October 1, 2025, so an in-person
+            consular interview is generally required — including for
+            renewals. Schedule in your country of nationality or legal
+            residence; third-country stamping now risks a longer wait, a
+            harder qualification assessment, and a non-refundable,
+            non-transferable fee.
           </li>
           <li>
             <strong>Two routes in:</strong> apply for the E-3 visa at a U.S.
@@ -126,7 +142,7 @@ export default function E3VisaContent() {
           </li>
           <li>
             <a href="#fees" className="font-semibold text-blue-700 hover:underline">
-              Every E-3 fee in 2026, with worked totals
+              Every E-3 fee, with worked totals
             </a>
           </li>
           <li>
@@ -167,6 +183,16 @@ export default function E3VisaContent() {
           <li>
             <a href="#faq" className="font-semibold text-blue-700 hover:underline">
               Frequently asked questions
+            </a>
+          </li>
+          <li>
+            <a href="#sources" className="font-semibold text-blue-700 hover:underline">
+              Sources &amp; Methodology
+            </a>
+          </li>
+          <li>
+            <a href="#related-guides" className="font-semibold text-blue-700 hover:underline">
+              Related Guides
             </a>
           </li>
         </ul>
@@ -417,11 +443,11 @@ export default function E3VisaContent() {
       <table className="w-full border-collapse border border-slate-300 text-sm">
         <thead>
           <tr className="bg-slate-100">
-            <th className="border border-slate-300 px-3 py-2 text-left">Fiscal year</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">E-3 visas issued</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">Share of 10,500 cap</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">E-3D dependents issued</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">E-3R returning workers issued</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Fiscal year</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">E-3 visas issued</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Share of 10,500 cap</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">E-3D dependents issued</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">E-3R returning workers issued</th>
           </tr>
         </thead>
         <tbody>
@@ -472,8 +498,10 @@ export default function E3VisaContent() {
         suspended worldwide. FY2021 figures were not included in the sources
         checked for this guide; total nonimmigrant visa issuance collapsed
         that year (2,792,083 visas, against 8,742,068 in FY2019), so E-3
-        issuance that year was far below the cap as well. FY2025 annual
-        figures had not been published as of November 25, 2026.
+        issuance that year was far below the cap as well. This guide still uses FY2024 as the latest annual State table
+        it has verified; no FY2025 annual E-3 total is stated here
+        because a complete primary annual figure was not verified for
+        the December 26, 2026 update.
       </p>
       <p>
         The pattern is consistent across a decade. In the pre-COVID years
@@ -717,12 +745,19 @@ export default function E3VisaContent() {
           requirements.
         </li>
         <li>
-          <strong>Schedule the interview.</strong> Interviews are generally
-          required for visa applicants, with certain limited exceptions. You
-          must schedule an appointment for your visa interview, generally at
-          the U.S. embassy or consulate in the country where you live. For
-          most Australian applicants, that means a U.S. consulate in
-          Australia — Sydney, Melbourne, or Perth.
+          <strong>Schedule the interview.</strong> Plan on an in-person
+          interview: under the State Department&apos;s {" "}
+          <a href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Interview Waiver Update of September 18, 2025</a> {" "}
+          (effective October 1, 2025), all nonimmigrant visa applicants
+          generally require an in-person interview except the narrow
+          categories listed there — diplomatic/official categories, certain
+          B-1/B-2 renewals, and certain H-2A renewals. E-3 (and E-3D) is not
+          on that list, so there is no E-3 interview waiver or
+          &ldquo;dropbox&rdquo; renewal route to plan around. Schedule at the
+          U.S. embassy or consulate in your country of nationality or legal
+          residence (see &ldquo;Where to apply&rdquo; below). For most
+          Australian applicants, that means a U.S. consulate in Australia —
+          Sydney, Melbourne, or Perth.
         </li>
         <li>
           <strong>Pay the $315 visa application fee.</strong> The
@@ -810,12 +845,48 @@ export default function E3VisaContent() {
         the same employer, the consulate issues the renewal as an E-3R — a
         returning E-3 holder — and the renewal is exempt from the 10,500 cap.
         If you are switching employers, you apply for a new E-3 (not E-3R) at
-        the consulate, and that counts against the cap again. Some renewal
-        applicants may be eligible for the Interview Waiver Program, which
-        allows a renewal without an in-person interview in certain
-        circumstances. Eligibility for the waiver depends on the
-        consulate&apos;s criteria and your circumstances — it is not
-        automatic.
+        the consulate, and that counts against the cap again. Do not plan on
+        skipping the interview: E-3 renewals are not interview-waiver
+        eligible under the September 18, 2025 update effective October 1,
+        2025, so an in-person interview is generally required for a renewal
+        just as for a first E-3 visa.
+      </p>
+      <h3>Where to apply: third-country stamping</h3>
+      <p>
+        Book the interview in your country of nationality or legal
+        residence. The State Department first gave that instruction on
+        September 6, 2025 and restated it in its {" "}
+        <a href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">updated country-of-residence guidance (July 15, 2026)</a>:
+        nonimmigrant visa applicants should schedule at the U.S. embassy or
+        consulate in their country of nationality or residence, and
+        nationals of countries without routine nonimmigrant visa operations
+        must use a designated post unless they reside elsewhere. If you
+        apply based on residence, you must be able to demonstrate that
+        residence. Applying in a third country where you neither hold
+        nationality nor legally reside is not presented as an absolute bar,
+        but the Department warns it may be more difficult to qualify, the
+        wait should be expected to be significantly longer, and fees paid
+        there will not be refunded and cannot be transferred. For an
+        Australian E-3 applicant, the safe reading is simple: apply in
+        Australia, or in a country where you can prove legal residence —
+        not at a convenient consulate while traveling.
+      </p>
+      <h3>Additional screening: Executive Order 14442</h3>
+      <p>
+        One screening change sits behind every consular interview now.
+        Executive Order 14442, &ldquo;Protecting Americans From Foreign
+        Extremism,&rdquo; was signed December 9, 2026 and published
+        December 15, 2026 at {" "}
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82959</a>.
+        It directs the Secretary of State to ensure consular officers, when
+        adjudicating visa applications, consider specified categories of
+        conduct and expression, and directs USCIS to adjust its guidance to
+        further the order&apos;s objectives. As of December 26, 2026, no
+        implementing guidance from the State Department or USCIS had been
+        found in the sources checked for this update, so this guide does
+        not describe any new form, fee, or document requirement from the
+        order. Answer every question truthfully and completely; if
+        implementing guidance is published, it will control over this note.
       </p>
       <h3>Route 2: Change of status inside the United States (Form I-129)</h3>
       <p>
@@ -831,7 +902,9 @@ export default function E3VisaContent() {
         in a specialty occupation and paid the higher of the actual or
         prevailing wage, and, if required, the necessary license or other
         official permission to practice. As of October 7, 2026, E-3 I-129
-        petitions may be filed online by PDF upload.
+        petitions may be filed online by PDF upload. Use the current form
+        edition: USCIS accepts only the 09/09/26 edition of Form I-129 from
+        November 9, 2026.
       </p>
       <p>
         Two filing details matter. First, E-3 principals must <strong>not</strong>{" "}
@@ -843,9 +916,13 @@ export default function E3VisaContent() {
         directly to a service center. Which lockbox — Dallas, Chicago, or
         Elgin — depends on the visa classification, the petitioner&apos;s
         primary office state, and whether premium processing is requested.
-        USCIS changed the I-129 filing locations on October 7, 2026, and
-        accepted forms postmarked on or before November 9, 2026 sent to a
-        prior location under a 30-day grace period. Check the exact address
+        USCIS changed the Form I-129 filing locations again on December 1,
+        2026, with a 30-day grace period: forms postmarked on or before
+        January 4, 2027 and sent to a prior filing location will still be
+        accepted (see USCIS&apos;s {" "}
+        <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">filing-location updates page</a>).
+        Do not rely on an address printed in an older guide — check the
+        exact address
         on USCIS&apos;s{" "}
         <a
           href="https://www.uscis.gov/i-129-addresses"
@@ -867,7 +944,7 @@ export default function E3VisaContent() {
         processing instead.
       </p>
 
-      <h2 id="fees">Every E-3 Fee in 2026, With Worked Totals</h2>
+      <h2 id="fees">Every E-3 Fee, With Worked Totals</h2>
       <p>
         E-3 fees are where most applicants — and many employers — get
         surprised, because they differ from the H-1B&apos;s in two directions
@@ -876,9 +953,10 @@ export default function E3VisaContent() {
         and <em>no</em> ACWIA training fee. The consular visa fee is also
         different: the E category costs $315, not the $205 that applies to
         petition-based categories like H, L, and O. All figures below are
-        from USCIS&apos;s fee schedule (Form G-1055, edition November 19,
-        2026) and the State Department&apos;s Fees for Visa Services page,
-        both read on November 26, 2026.
+        from USCIS&apos;s fee schedule (
+        <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form G-1055, edition 11/30/26</a>)
+        and the State Department&apos;s Fees for Visa Services page, both
+        checked on December 26, 2026.
       </p>
       <h3>The consular route: $315 per applicant</h3>
       <p>
@@ -980,10 +1058,10 @@ export default function E3VisaContent() {
         is issued. The Department of Homeland Security said in its July 22,
         2025 notice (90 FR 34511) that the fee requires cross-agency
         coordination before it can be implemented and will be implemented in
-        a future publication. As of November 2026, no implementation notice
-        has been published, the fee does not appear on the State
-        Department&apos;s Fees for Visa Services page, and it is not being
-        collected. If collection begins, it would apply to E-3 visa issuances
+        a future publication. As of December 26, 2026, no implementation notice
+        had been verified in the sources checked for this update, the
+        fee did not appear on the State Department&apos;s Fees for Visa
+        Services page checked, and it was not being collected. If collection begins, it would apply to E-3 visa issuances
         as well — so check the State Department&apos;s fee schedule before
         you apply. No Visa Integrity Fee is included in the totals below.
       </p>
@@ -996,11 +1074,11 @@ export default function E3VisaContent() {
       <table className="w-full border-collapse border border-slate-300 text-sm">
         <thead>
           <tr className="bg-slate-100">
-            <th className="border border-slate-300 px-3 py-2 text-left">Employer type</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">I-129 fee</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">Asylum Program Fee</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">Total (paper filing)</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">Total (online filing)</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Employer type</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">I-129 fee</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Asylum Program Fee</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Total (paper filing)</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Total (online filing)</th>
           </tr>
         </thead>
         <tbody>
@@ -1090,6 +1168,14 @@ export default function E3VisaContent() {
         an RFE, or a Notice of Intent to Deny — not a guaranteed approval
         and not a final decision. An RFE stops the clock, and the 15
         business days restart when USCIS receives the response.
+      </p>
+      <p>
+        <strong>Proposal to watch:</strong> DHS proposed amending the
+        premium processing timeframe on December 15, 2026 (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25482.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82691</a>);
+        comments are due February 16, 2027. It is a proposal only — the
+        current 15-business-day timeframe and $2,965 fee above still apply
+        to E-3 petitions unless and until a final rule takes effect.
       </p>
       <h3>Regular USCIS processing: no figure quoted here</h3>
       <p>
@@ -1210,10 +1296,11 @@ export default function E3VisaContent() {
         word &ldquo;may&rdquo; matters: the grace period is discretionary,
         not automatic, and it applies to E-3 workers in the same way it
         applies to H-1B and other employment-based nonimmigrants. One
-        caution: as of November 2026 the grace period remains in effect, but
+        caution: as of December 26, 2026 the grace period remains in effect, but
         the Department of Homeland Security has proposed a rule that would
         eliminate it (91 FR 57807, published September 11, 2026; comments
-        closed November 10, 2026). No final rule has been published. Check
+        closed November 10, 2026). No final rule had been published as
+        of December 26, 2026. Check
         the current status of the grace period before relying on it.
       </p>
       <h3>The 240-day rule</h3>
@@ -1231,6 +1318,20 @@ export default function E3VisaContent() {
         extension must have been filed before the status expired, and if
         USCIS denies the extension before the 240 days run out, the work
         authorization ends on the denial.
+      </p>
+      <h3>Extension deference: proposal to watch</h3>
+      <p>
+        DHS has proposed removing the regulation (8 CFR 214.1(c)(5)) under
+        which USCIS generally defers to a prior approval involving the same
+        parties and the same facts when deciding a Form I-129 extension
+        request — the form used for E-3 extensions. The proposal,
+        &ldquo;Removing Deference to Prior USCIS Determinations of
+        Eligibility&rdquo; (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20941.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 65119</a>,
+        October 14, 2026; comments closed November 13, 2026), is not a
+        final rule, so deference still applies today. If it is finalized,
+        file every E-3 extension as a complete, stand-alone case rather
+        than relying on the prior approval.
       </p>
 
       <h2 id="dependents">E-3D Dependents: Spouses and Children</h2>
@@ -1414,9 +1515,9 @@ export default function E3VisaContent() {
       <table className="w-full border-collapse border border-slate-300 text-sm">
         <thead>
           <tr className="bg-slate-100">
-            <th className="border border-slate-300 px-3 py-2 text-left">Feature</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">E-3</th>
-            <th className="border border-slate-300 px-3 py-2 text-left">H-1B</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">Feature</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">E-3</th>
+            <th scope="col" className="border border-slate-300 px-3 py-2 text-left">H-1B</th>
           </tr>
         </thead>
         <tbody>
@@ -1625,8 +1726,14 @@ export default function E3VisaContent() {
       <p>
         The interview itself is straightforward in form: the officer reviews
         your DS-160, your documents, and your answers, and takes ink-free
-        digital fingerprint scans. Interviews are generally required, with
-        certain limited exceptions. After the interview, your application may
+        digital fingerprint scans. For E-3 applicants the interview is
+        generally required in person — E-3 is not an interview-waiver
+        category under the September 18, 2025 update effective October 1,
+        2025, and there is no dropbox renewal route. Consular screening
+        also now sits under Executive Order 14442 (91 FR 82959; see
+        &ldquo;Where to apply&rdquo; above), for which no implementing
+        guidance had been found as of December 26, 2026. After the
+        interview, your application may
         require further administrative processing — this is not a refusal, but
         it can add weeks to the timeline, and there is no fixed schedule for
         it.
@@ -1777,6 +1884,24 @@ export default function E3VisaContent() {
         Department of Labor. There is no self-petition and no way to enter on
         E-3 status and then look for work.
       </p>
+      <h3>Can I skip the interview or renew by dropbox?</h3>
+      <p>
+        No — plan on an in-person interview. Under the State
+        Department&apos;s September 18, 2025 interview-waiver update,
+        effective October 1, 2025, E-3 and E-3D applicants are not on the
+        waiver list, so an in-person consular interview is generally
+        required for a first visa and for a renewal.
+      </p>
+      <h3>Can I apply for the E-3 visa in a third country?</h3>
+      <p>
+        Schedule in your country of nationality or legal residence. State
+        Department guidance first issued September 6, 2025 and updated
+        July 15, 2026 warns that applying elsewhere may make it more
+        difficult to qualify, should be expected to involve a significantly
+        longer wait, and that fees paid there are not refunded or
+        transferred. If you apply based on residence, be ready to prove
+        that residence.
+      </p>
       <h3>Can I change employers on an E-3 visa?</h3>
       <p>
         Yes. Your new employer must obtain a certified Labor Condition
@@ -1822,8 +1947,7 @@ export default function E3VisaContent() {
             USCIS Policy Manual, Volume 2, Part H (Specialty Occupation
             Workers, H-1B, E-3)
           </a>
-          . Fee amounts are from USCIS&apos;s fee schedule (Form G-1055,
-          edition November 19, 2026) and USCIS&apos;s{" "}
+          . Fee amounts are from USCIS&apos;s fee schedule (<a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form G-1055, edition 11/30/26</a>, checked December 26, 2026) and USCIS&apos;s{" "}
           <a
             href="https://www.uscis.gov/forms/all-forms/h-and-l-filing-fees-for-form-i-129-petition-for-a-nonimmigrant-worker"
             target="_blank"
@@ -1867,7 +1991,13 @@ export default function E3VisaContent() {
           >
             Direct Filing Addresses page for Form I-129
           </a>
-          .
+          ; the December 1, 2026 filing-location change and January 4, 2027
+          grace period are from USCIS&apos;s {" "}
+          <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">filing-location updates page</a>,
+          and the 09/09/26-only edition rule from November 9, 2026 is from
+          USCIS&apos;s {" "}
+          <a href="https://www.uscis.gov/forms/forms-updates" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Forms Updates page</a> and {" "}
+          <a href="https://www.uscis.gov/i-129" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form I-129 page</a>.
         </li>
         <li>
           <strong>Department of State.</strong> The{" "}
@@ -1915,7 +2045,14 @@ export default function E3VisaContent() {
           FY2015–2019, and the Report of the Visa Office 2022, Table XV(B),
           as reproduced by the Congressional Research Service. Reciprocity
           values for Australian citizens (E-3 | None | Multiple | 24 Months)
-          are from the State Department&apos;s Australia reciprocity schedule.
+          are from the State Department&apos;s {" "}
+          <a href="https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/australia.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Australia reciprocity schedule</a>.
+          The interview requirement is from the {" "}
+          <a href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Interview Waiver Update of September 18, 2025 (effective October 1, 2025)</a>,
+          which does not list E-3; the where-to-apply guidance is from the
+          State Department&apos;s country-of-residence instructions first
+          issued September 6, 2025 and {" "}
+          <a href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">updated July 15, 2026</a>.
         </li>
         <li>
           <strong>Department of Labor.</strong> The 10,500 cap is stated in
@@ -1942,6 +2079,18 @@ export default function E3VisaContent() {
           </a>
           .
         </li>
+        <li>
+          <strong>Federal Register.</strong> The prevailing-wage final rule
+          covering E-3 LCAs is {" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25225.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032 (December 11, 2026; effective February 9, 2027)</a>.
+          Executive Order 14442 is {" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82959 (signed December 9, 2026; published December 15, 2026)</a>;
+          no implementing guidance had been found as of December 26, 2026.
+          The deference proposal is {" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20941.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 65119 (October 14, 2026)</a>,
+          and the premium processing proposal is {" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25482.htm" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82691 (December 15, 2026; comments due February 16, 2027)</a>.
+        </li>
       </ul>
       <p>
         One figure is deliberately not quoted in this guide. No regular
@@ -1960,81 +2109,52 @@ export default function E3VisaContent() {
         the secondary trackers that reproduce those figures disagree with
         each other (5 months against 7.5 months for the same category in the
         same snapshot). Check the USCIS processing-times tool directly for the
-        current figure. The fee figures are from Form G-1055, edition
-        November 19, 2026 — verify the current fee schedule before filing.
+        current figure. The fee figures are from {" "}
+        <a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">Form G-1055, edition 11/30/26</a>,
+        checked December 26, 2026 — verify the current fee schedule before
+        filing.
         VisaTalentUSA&apos;s sponsor database is built from the Department
         of Labor&apos;s H-1B LCA disclosure data and does not cover E-3
-        sponsorship. Figures in this guide are as of November 26, 2026.
+        sponsorship. Figures in this guide were rechecked December 26, 2026.
       </p>
 
       <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
         <p>
-          <strong>Disclaimer:</strong> This guide is for informational
-          purposes only and is not legal advice. Immigration rules change
-          frequently — consult a qualified immigration attorney for advice
-          about your specific situation. VisaTalentUSA is a{" "}
-          <a
-            href="https://hireskys.com"
-            className="text-blue-700 underline underline-offset-2"
-          >
-            HireSkys
-          </a>{" "}
-          company.
+          <strong>Disclaimer:</strong> This guide is general information
+          only. It is not legal or tax advice, and has not been reviewed by an attorney. VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" className="text-blue-700 underline underline-offset-2">HireSkys</a>.
+          Immigration rules change frequently — see our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation.
         </p>
       </div>
 
       <h2 id="related-guides">Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">DOL Prevailing Wage Rule</Link>{" "}
+          — the February 9, 2027 wage-floor change that also covers E-3 LCAs.
+        </li>
+        <li>
           <Link
             href="/blog/l1-visa"
             className="font-semibold text-blue-700 hover:underline"
           >
-            L-1 Visa Guide 2026: Intracompany Transfer for Managers, Executives &amp; Specialists
+            L-1 Visa Guide: Intracompany Transfer for Managers, Executives &amp; Specialists
           </Link>{" "}
           — the L-1&apos;s no-cap, no-lottery route for multinational
           transfers, and the L-1A to EB-1C green-card path with no PERM.
         </li>
         <li>
           <Link
-            href="/blog/o1-visa"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            O-1 Visa Guide 2026: Extraordinary Ability &amp; Achievement
-          </Link>{" "}
-          — the O-1 for people of extraordinary ability, with no cap, no
-          lottery, and no prevailing-wage requirement.
-        </li>
-        <li>
-          <Link
             href="/blog/h1b-to-green-card"
             className="font-semibold text-blue-700 hover:underline"
           >
-            H-1B to Green Card: The Complete 2026 Guide
+            H-1B to Green Card: The Complete Guide
           </Link>{" "}
           — the full EB-2/EB-3 path, including PERM, I-140, and adjustment of
           status, which is also the E-3 worker&apos;s green-card route.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-visa-cost"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Visa Cost 2026: Complete Fee Breakdown
-          </Link>{" "}
-          — every government fee on the H-1B path, verified from official
-          sources, for comparison with the E-3 fees above.
-        </li>
-        <li>
-          <Link
-            href="/blog/h1b-change-of-status"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            H-1B Change of Status 2026
-          </Link>{" "}
-          — how change of status works, what it does and does not give you,
-          and the travel trap it creates, which applies to E-3 change of
-          status as well.
         </li>
       </ul>
     </>
