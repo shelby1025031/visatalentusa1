@@ -4,30 +4,62 @@ export default function UscisFilingDeadlineRule2026Content() {
   return (
     <>
       <p className="lead">
-        <strong>Effective tomorrow — Friday, October 23, 2026:</strong> USCIS
-        is narrowing the rule that decides whether a filing deadline landing on
+        <strong>Effective October 23, 2026:</strong> USCIS
+        narrowed the rule that decides whether a filing deadline landing on
         a weekend or federal holiday rolls to the next business day. Under{" "}
         <strong>Policy Alert PA-2026-15</strong>, that cushion survives for
         deadlines counted in <em>days</em> — RFE and NOID response windows,
         appeal periods — but it disappears for deadlines tied to a{" "}
         <em>specific date</em>, including an H-1B worker&apos;s I-94 expiry and
         a child&apos;s 21st birthday. If your extension of stay is due on a
-        Saturday, a paper filing that arrives Monday is now late. This guide
-        explains exactly what changed, the three kinds of deadlines, worked
-        examples on the real 2026 calendar, and what H-1B workers and employers
-        should do before the weekend.
+        Saturday, a paper filing that arrives Monday is late. This guide
+        explains exactly what changed, the three kinds of deadlines, clearly
+        labeled hypothetical examples, and what H-1B workers and employers
+        should do. Dates and sources were checked on December 26, 2026.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">Key facts (Policy Alert PA-2026-15)</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
-          <li><strong>What:</strong> USCIS Policy Alert PA-2026-15, &quot;Definition of Day for Purposes of Filing Deadlines&quot;</li>
+          <li><strong>What:</strong>{" "}<a href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-700">USCIS Policy Alert PA-2026-15, &quot;Definition of Day for Purposes of Filing Deadlines&quot; (official USCIS PDF)</a></li>
           <li><strong>Issued:</strong> September 23, 2026</li>
-          <li><strong>Effective:</strong> October 23, 2026 — applies to paper filings USCIS receives on or after this date</li>
-          <li><strong>Where it lives:</strong> USCIS Policy Manual, Volume 1, Part B, Chapter 6, Section E (&quot;Filing Periods Ending on Weekends or Federal Holidays&quot;)</li>
+          <li><strong>Effective:</strong> October 23, 2026 — it has applied to paper filings USCIS received on or after that date</li>
+          <li><strong>Where it lives:</strong>{" "}<a href="https://www.uscis.gov/policy-manual/volume-1-part-b-chapter-6" target="_blank" rel="noopener noreferrer" className="underline text-blue-700">USCIS Policy Manual, Volume 1, Part B, Chapter 6, Section E</a>{" "}(&quot;Filing Periods Ending on Weekends or Federal Holidays&quot;)</li>
           <li><strong>Replaces:</strong> the March 2023 guidance (PA-2023-10), which had extended the weekend rule to birthday- and age-based deadlines</li>
           <li><strong>Bottom line:</strong> day-counted paper deadlines still roll to the next business day; date-based eligibility cutoffs no longer do; electronic filings never did</li>
         </ul>
+      </div>
+
+      <div className="rounded-lg border border-red-200 bg-red-50 p-5">
+        <p className="font-semibold text-red-900">December 2026 filing-location update — check the address before you mail anything</p>
+        <p className="mt-2 text-sm text-red-900">
+          On <strong>December 1, 2026</strong>, USCIS changed the filing
+          location for certain forms, including Form I-129. USCIS said it
+          would provide a 30-day grace period and accept forms{" "}
+          <strong>postmarked on or before January 4, 2027</strong> that were
+          sent to a prior filing location. That grace period concerns the{" "}
+          <em>address used</em>; it does not move a substantive eligibility
+          cutoff or replace the receipt-date rules explained below. Always
+          confirm the current address on the form&apos;s USCIS page or the{" "}
+          <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="underline text-blue-700">
+            USCIS filing-locations update page
+          </a>{" "}
+          before mailing a paper filing.
+        </p>
+        <p className="mt-2 text-sm text-red-900">
+          <strong>Related caution — PA-2026-05:</strong> In Policy Alert
+          PA-2026-05 (August 5, 2026), USCIS restored officers&apos; full
+          discretion to deny a benefit request{" "}
+          <strong>without first issuing an RFE or NOID</strong> when required
+          initial evidence is missing or eligibility is not established. It
+          took effect immediately for requests pending or filed on or after
+          August 5, 2026. Filing on time is not enough if the initial filing
+          is incomplete — see our{" "}
+          <Link href="/blog/h1b-rfe-guide" className="text-blue-700 underline underline-offset-2">
+            H-1B RFE guide
+          </Link>
+          .
+        </p>
       </div>
 
       <div className="overflow-hidden rounded-lg border border-slate-200">
@@ -43,7 +75,7 @@ export default function UscisFilingDeadlineRule2026Content() {
       <h2>The New Rule in Plain English</h2>
       <p>
         Everything in this change flows from one regulatory sentence. The
-        immigration regulations at <strong>8 CFR 1.2</strong> define the word
+        immigration regulations at{" "}<a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-A/part-1/section-1.2" target="_blank" rel="noopener noreferrer" className="underline text-blue-600"><strong>8 CFR 1.2</strong></a>{" "}define the word
         &quot;day&quot; for deadline purposes:
       </p>
       <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
@@ -59,8 +91,8 @@ export default function UscisFilingDeadlineRule2026Content() {
       </div>
       <p>
         Read the first clause carefully: the definition applies{" "}
-        <em>when computing a period of time</em>. PA-2026-15 says USCIS will
-        now apply the weekend rule only where it belongs by its own terms —
+        <em>when computing a period of time</em>. PA-2026-15 said USCIS would
+        apply the weekend rule only where it belongs by its own terms —
         where a statute, regulation, or form instruction sets the deadline as
         a <strong>number of days</strong>. A deadline that is instead a{" "}
         <strong>substantive eligibility requirement</strong> — file before a
@@ -71,14 +103,14 @@ export default function UscisFilingDeadlineRule2026Content() {
       <p>
         Nothing about how days are counted <em>inside</em> a period changes.
         Saturdays, Sundays, and federal holidays still count toward your 30,
-        33, or 87 days. Only the last-day rule is being sorted into its proper
-        scope — and for one category of filers, that sorting removes a safety
-        net they have relied on since 2023.
+        33, or 87 days. Only the last-day rule was sorted into its proper
+        scope — and for one category of filers, that sorting removed a safety
+        net they had relied on since 2023.
       </p>
 
       <h2>The Three Kinds of Deadlines</h2>
       <p>
-        From October 23, 2026, every USCIS deadline falls into one of three
+        Since October 23, 2026, every USCIS deadline has fallen into one of three
         buckets. Which bucket yours is in decides whether a weekend helps you
         or hurts you:
       </p>
@@ -86,15 +118,15 @@ export default function UscisFilingDeadlineRule2026Content() {
         <table>
           <thead>
             <tr>
-              <th>Deadline type</th>
-              <th>Examples</th>
-              <th>If the last day is a Sat / Sun / federal holiday</th>
+              <th scope="col">Deadline type</th>
+              <th scope="col">Examples</th>
+              <th scope="col">If the last day is a Saturday, Sunday, or federal holiday</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>1. Stated in days</strong></td>
-              <td>NOID response (max 30 days by regulation); RFE response window stated in the notice; Form I-290B appeal/motion period — 30 days if a denial is served in person, 33 days if served by mail</td>
+              <td>NOID response (maximum 30 days under 8 CFR 103.2(b)(8)(iv)); RFE response window stated in the notice (maximum 12 weeks under the same paragraph); Form I-290B appeal/motion period — 30 days if a denial is served in person (8 CFR 103.5(a)(1)(i)), 33 days if served by mail (8 CFR 103.8(b))</td>
               <td><strong>Rolls.</strong> A paper filing received by the end of the next business day is timely. <em>Unchanged.</em></td>
             </tr>
             <tr>
@@ -112,8 +144,8 @@ export default function UscisFilingDeadlineRule2026Content() {
       </div>
       <p>
         Two scope notes matter. First, the new guidance applies to{" "}
-        <strong>paper filings USCIS receives on or after October 23,
-        2026</strong> — a filing received on October 22 is judged under the old
+        <strong>paper filings USCIS received on or after October 23,
+        2026</strong> — a filing received on October 22, 2026 was judged under the old
         guidance even if its deadline falls later. Second, USCIS notes that
         some benefit types — including certain asylum-related procedures for
         evidence requests, intent-to-deny notices, denials, and terminations —
@@ -122,28 +154,31 @@ export default function UscisFilingDeadlineRule2026Content() {
         controls.
       </p>
 
-      <h2>Worked Examples</h2>
+      <h2>Worked Examples (Hypothetical Illustrations)</h2>
+      <p><em>The examples below are illustrations of how the rule works, not real cases and not advice about any specific filing.</em></p>
       <h3>Example 1: An appeal deadline that still rolls (USCIS&apos;s own example)</h3>
       <p>
-        The Policy Manual illustrates the surviving rule with a Form I-485
-        denial. If USCIS serves the denial by mail, the applicant has{" "}
-        <strong>33 days</strong> to file Form I-290B. In USCIS&apos;s example,
-        that 33-day period ends on <strong>Sunday, September 4</strong>, and
-        the following Monday is Labor Day. A paper I-290B received on{" "}
-        <strong>Tuesday, September 6</strong> — the next business day — is
-        timely. Day-counted periods keep their cushion; nothing about this
-        example changes on October 23.
+        The Policy Manual illustrates the surviving rule with a hypothetical
+        Form I-485 denial dated <strong>August 2, 2022</strong> and served by
+        mail. The applicant in that example had <strong>33 days</strong> to
+        file Form I-290B, and the period ended on{" "}
+        <strong>Sunday, September 4, 2022</strong>. The following Monday,
+        September 5, 2022, was Labor Day. A paper I-290B received on{" "}
+        <strong>Tuesday, September 6, 2022</strong> — the next business day —
+        was timely. Day-counted periods kept their cushion; nothing about
+        this example changed on October 23, 2026.
       </p>
       <h3>Example 2: An H-1B extension that no longer rolls</h3>
       <p>
-        Now the changed case. Suppose an H-1B employee&apos;s I-94 expires on{" "}
-        <strong>Saturday, November 14, 2026</strong> (that is the real 2026
-        calendar), and the employer is filing an extension of stay. An
-        extension must be filed <em>before</em> the current stay expires —
-        that is a deadline tied to a date, not a number of days. Under the 2023
-        guidance, a paper filing received on Monday, November 16 could be
-        treated as timely. Under PA-2026-15, it is late. The paper filing must
-        be <strong>received by Friday, November 13, 2026</strong>.
+        Now the changed case — also hypothetical. Suppose an H-1B
+        employee&apos;s I-94 expired on{" "}
+        <strong>Saturday, November 14, 2026</strong>, and the employer was
+        filing an extension of stay. An extension must be filed{" "}
+        <em>before</em> the current stay expires — that is a deadline tied to
+        a date, not a number of days. Under the 2023 guidance, a paper filing
+        received on Monday, November 16, 2026 could have been treated as
+        timely. Under PA-2026-15, it was late. The paper filing had to be{" "}
+        <strong>received by Friday, November 13, 2026</strong>.
       </p>
       <p>
         The stakes of getting this wrong are high. USCIS generally will not
@@ -152,19 +187,20 @@ export default function UscisFilingDeadlineRule2026Content() {
         delay resulted from extraordinary circumstances beyond the
         filer&apos;s control. And a <em>timely</em> filed H-1B extension is
         what allows the employee to keep working for the same employer for up
-        to 240 days while the extension is pending — protection a late filing
-        loses. One weekend of miscalculation can become a work-authorization
+        to 240 days while the extension is pending (8 CFR 274a.12(b)(20)) —
+        protection a late filing loses. One weekend of miscalculation can become a work-authorization
         crisis.
       </p>
       <h3>Example 3: A 21st birthday on a weekend</h3>
       <p>
-        Some petitions must be filed while a child is still under a specified
-        age — most clearly Special Immigrant Juvenile (SIJ) petitions, which
-        must be filed before the child&apos;s 21st birthday. If that birthday
-        falls on a Sunday, the filing does not move to Monday. USCIS must
-        receive it by the preceding business day — the Friday before. Families
-        and attorneys who built a &quot;file it Monday&quot; habit during
-        2023–2026 need to unbuild it now.
+        In this hypothetical, a petition must be filed while a child is still
+        under a specified age — most clearly a Special Immigrant Juvenile
+        (SIJ) petition, which must be filed before the child&apos;s 21st
+        birthday (see INA 101(a)(27)(J)). If that birthday falls on a Sunday,
+        the filing does not move to Monday. USCIS must receive it by the
+        preceding business day — the Friday before. Families and attorneys
+        who built a &quot;file it Monday&quot; habit during 2023–2026 needed
+        to unbuild it when PA-2026-15 took effect.
       </p>
 
       <h2>What the Rule Was Before: The 2023 Guidance</h2>
@@ -188,8 +224,8 @@ export default function UscisFilingDeadlineRule2026Content() {
 
       <h2>Why USCIS Changed It: The Supreme Court Case</h2>
       <p>
-        PA-2026-15 cites the Supreme Court&apos;s 2025 decision in{" "}
-        <strong>Monsalvo Velasquez v. Bondi</strong>. There, the Court applied
+        PA-2026-15 cited the Supreme Court&apos;s 2025 decision in{" "}
+        <strong><em>Monsalvo Velázquez v. Bondi</em>, 604 U.S. 712 (2025)</strong>. There, the Court applied
         the next-business-day rule to a removal-related deadline — the 60-day
         voluntary departure period — whose final day fell on a Saturday. The
         critical point for USCIS&apos;s new reading: that period was itself{" "}
@@ -197,7 +233,7 @@ export default function UscisFilingDeadlineRule2026Content() {
         rule attached to it. The decision supports applying the weekend rule
         to day-counted periods; USCIS reads it as saying nothing that extends
         the rule to substantive eligibility dates such as birthdays. The 2026
-        alert aligns the Policy Manual with that distinction.
+        alert aligned the Policy Manual with that distinction.
       </p>
 
       <h2>What This Means for H-1B Workers and Employers</h2>
@@ -223,8 +259,16 @@ export default function UscisFilingDeadlineRule2026Content() {
           included, and a paper response still gets the next-business-day rule
           if the last day is a weekend or holiday. Note the trap in the other
           direction: &quot;up to 30 days&quot; for a NOID is a regulatory{" "}
-          <em>maximum</em> — the period in your actual notice is what controls,
-          and it may be shorter.
+          <em>maximum</em> under 8 CFR 103.2(b)(8)(iv) — the period in your
+          actual notice is what controls, and it may be shorter. And under
+          PA-2026-05, USCIS may deny a filing with missing required initial
+          evidence without issuing an RFE or NOID at all, so do not treat an
+          RFE as guaranteed. See our{" "}
+          <Link href="/blog/h1b-rfe-guide" className="text-blue-700 underline underline-offset-2">
+            H-1B RFE guide
+          </Link>{" "}
+          for how to build a complete initial filing and respond if a notice
+          does arrive.
         </li>
         <li>
           <strong>Appeals and motions (Form I-290B) are day-deadlines.</strong>{" "}
@@ -261,22 +305,24 @@ export default function UscisFilingDeadlineRule2026Content() {
       <ul>
         <li><strong>List every date-based deadline in your next 6 months:</strong> I-94 expiries, a dependent&apos;s 21st birthday, any &quot;file before&quot; date. If one falls on a weekend or federal holiday, your real deadline is the preceding business day.</li>
         <li><strong>File extensions early.</strong> H-1B extensions can be filed up to 6 months before status expires. Early filing makes this entire rule irrelevant to you.</li>
-        <li><strong>Receipt date is what counts.</strong> For paper filings, timeliness is judged by when USCIS receives the package, not the postmark. Near a deadline, use a delivery method with tracking and proof of delivery.</li>
+        <li><strong>Receipt date is what counts.</strong> For paper filings, timeliness is generally judged by when USCIS receives the package at the designated filing location, not the postmark (8 CFR 103.2(a)(7)(i)). Near a deadline, use a delivery method with tracking and proof of delivery.</li>
+        <li><strong>Verify the filing address.</strong> USCIS changed filing locations for certain forms on December 1, 2026; prior locations were accepted only for forms postmarked on or before January 4, 2027. Check the current address for your form before mailing.</li>
         <li><strong>E-filing?</strong> Submit before the deadline day where you can — there is no weekend extension and no grace period for a last-minute submission.</li>
       </ul>
       <h3>If you are an employer or HR/immigration team</h3>
       <ul>
-        <li><strong>Audit the renewal pipeline now:</strong> flag every I-94 expiry in the next two quarters that falls on a Saturday, Sunday, or federal holiday, and move those filing targets to the preceding Friday.</li>
+        <li><strong>Audit the renewal pipeline:</strong> flag every I-94 expiry in the next two quarters that falls on a Saturday, Sunday, or federal holiday, and move those filing targets to the preceding Friday.</li>
         <li><strong>Retire the 2023-era habit</strong> in your docketing systems: calendar software that auto-rolls a date-based deadline past a weekend is now a liability.</li>
         <li><strong>Keep treating stated last days as real deadlines</strong> for RFE/NOID responses — the paper cushion exists, but planning around it invites courier and receipt-date risk.</li>
       </ul>
 
       <h2>Timeline: How We Got Here</h2>
       <ol>
-        <li><strong>March 2023:</strong> USCIS issues PA-2023-10, extending the next-business-day rule to birthday and qualifying-period deadlines for paper filings received on or after March 29, 2023.</li>
-        <li><strong>2025:</strong> The Supreme Court decides Monsalvo Velasquez v. Bondi, applying the weekend rule to a statutory period stated in days.</li>
-        <li><strong>September 23, 2026:</strong> USCIS issues PA-2026-15, narrowing the definition-of-day guidance back to day-counted deadlines.</li>
-        <li><strong>October 23, 2026 (tomorrow):</strong> PA-2026-15 takes effect for paper filings USCIS receives on or after this date.</li>
+        <li><strong>March 29, 2023:</strong> USCIS issued PA-2023-10, extending the next-business-day rule to birthday and qualifying-period deadlines for paper filings received on or after March 29, 2023.</li>
+        <li><strong>April 22, 2025:</strong> The Supreme Court decided <em>Monsalvo Velázquez v. Bondi</em>, 604 U.S. 712, applying the weekend rule to a statutory period stated in days.</li>
+        <li><strong>September 23, 2026:</strong> USCIS issued PA-2026-15, narrowing the definition-of-day guidance back to day-counted deadlines.</li>
+        <li><strong>October 23, 2026:</strong> PA-2026-15 took effect for paper filings USCIS received on or after that date.</li>
+        <li><strong>December 1, 2026:</strong> USCIS changed filing locations for certain forms, with prior locations accepted for forms postmarked on or before January 4, 2027.</li>
       </ol>
       <p>
         Bottom line: if a deadline in your case is a <em>date</em>, the weekend
@@ -292,8 +338,8 @@ export default function UscisFilingDeadlineRule2026Content() {
         PA-2026-15, issued September 23, 2026, updates the USCIS Policy Manual
         (Volume 1, Part B, Chapter 6, Section E) to clarify how the regulatory
         definition of &quot;day&quot; in 8 CFR 1.2 applies to filing
-        deadlines. It takes effect October 23, 2026, for paper filings USCIS
-        receives on or after that date.
+        deadlines. It took effect October 23, 2026, for paper filings USCIS
+        received on or after that date.
       </p>
 
       <h3>What actually changed on October 23, 2026?</h3>
@@ -344,46 +390,115 @@ export default function UscisFilingDeadlineRule2026Content() {
       <p>
         The filing must be received before the birthday — by the preceding
         business day at the latest. Eligibility cutoffs do not move for
-        weekends or holidays under the new guidance. This is the reverse of
-        the 2023–2026 rule, so double-check any older advice you received.
+        weekends or holidays under the current guidance. This reversed the
+        2023–2026 rule, so double-check any older advice you received.
       </p>
 
       <h3>Is PA-2026-15 a new law or regulation?</h3>
       <p>
         No. It is agency guidance interpreting the existing regulation at
-        8 CFR 1.2. It reverses USCIS&apos;s March 2023 guidance and returns to
-        the pre-2023 reading of the definition of &quot;day,&quot; citing the
-        Supreme Court&apos;s 2025 decision in Monsalvo Velasquez v. Bondi.
+        8 CFR 1.2. It reversed USCIS&apos;s March 2023 guidance and returned
+        to the pre-2023 reading of the definition of &quot;day,&quot; citing
+        the Supreme Court&apos;s 2025 decision in{" "}
+        <em>Monsalvo Velázquez v. Bondi</em>, 604 U.S. 712 (2025).
+      </p>
+
+      <h3>Did the December 1, 2026 lockbox change extend my deadline?</h3>
+      <p>
+        No. USCIS changed the filing location for certain forms on December
+        1, 2026 and said it would accept forms postmarked on or before
+        January 4, 2027 that were sent to a prior filing location. That was
+        an address grace period, not an extension of an eligibility cutoff.
+        Confirm the current filing address for your form before mailing.
+      </p>
+
+      <h3>Can USCIS deny my case without an RFE if evidence is missing?</h3>
+      <p>
+        Yes. Under Policy Alert PA-2026-05 (August 5, 2026), USCIS restored
+        officers&apos; full discretion to deny a benefit request without
+        first issuing an RFE or NOID when required initial evidence is
+        missing or eligibility is not established. The policy took effect
+        immediately for requests pending or filed on or after August 5,
+        2026. See our{" "}
+        <Link href="/blog/h1b-rfe-guide" className="text-blue-700 underline underline-offset-2">
+          H-1B RFE guide
+        </Link>
+        .
       </p>
 
       <h2>Methodology &amp; Sources</h2>
       <p>
         This guide is based on USCIS Policy Alert PA-2026-15 (September 23,
-        2026) and the updated USCIS Policy Manual text it produced (Volume 1,
-        Part B, Chapter 6, Section E), the prior guidance it replaces
-        (PA-2023-10, March 2023), and the regulatory definition of
-        &quot;day&quot; at 8 CFR 1.2. The Form I-290B worked example is
-        USCIS&apos;s own example from the Policy Manual. The November 2026
-        H-1B example applies the alert&apos;s rule to the actual calendar —
-        November 14, 2026 is a Saturday — following the extension-of-stay
-        scenario the alert&apos;s distinction creates. Immigration deadlines
-        are fact-specific: verify your deadline against the notice or
-        regulation that governs your filing, and confirm critical dates with
-        your attorney.
+        2026), the updated USCIS Policy Manual text it produced (Volume 1,
+        Part B, Chapter 6, Section E), the prior guidance it replaced
+        (PA-2023-10, March 29, 2023), the regulatory definition of
+        &quot;day&quot; at 8 CFR 1.2, and the related regulations cited in
+        the text (8 CFR 103.2, 103.5, 103.8, and 274a.12(b)(20)). The Form
+        I-290B example is USCIS&apos;s own hypothetical example from the
+        Policy Manual, using its August–September 2022 dates. The November
+        2026 H-1B and 21st-birthday examples are hypothetical illustrations
+        created for this guide; November 14, 2026 was a Saturday. The
+        December 1, 2026 filing-location note and the PA-2026-05 caution
+        were added from USCIS&apos;s filing-locations update page and Policy
+        Alert PA-2026-05. All dates and sources were checked on December 26,
+        2026. Immigration deadlines are fact-specific: verify your deadline
+        against the notice or regulation that governs your filing, and
+        confirm critical dates with your attorney.
       </p>
 
       <h2>Sources</h2>
       <ul>
         <li>
-          <a href="https://assets.aila.org/files/32ec98a1-f074-4411-a865-7578ec4a9a33/26092301.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
-            USCIS Policy Alert PA-2026-15
+          <a href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS Policy Alert PA-2026-15 (official USCIS PDF)
           </a>{" "}
-          — &quot;Definition of Day for Purposes of Filing Deadlines,&quot; September 23, 2026 (official USCIS document, PDF)
+          — &quot;Definition of Day for Purposes of Filing Deadlines,&quot; September 23, 2026; effective October 23, 2026 (uscis.gov)
         </li>
-        <li>USCIS Policy Manual — Volume 1, Part B, Chapter 6, Section E: &quot;Filing Periods Ending on Weekends or Federal Holidays&quot; (uscis.gov)</li>
-        <li>8 CFR 1.2 — regulatory definition of &quot;day&quot; for computing periods of time</li>
-        <li>USCIS Policy Alert PA-2023-10 — &quot;Filing Periods and Response Timeframes Ending on Saturdays, Sundays, or Federal Holidays,&quot; March 2023 (superseded guidance)</li>
-        <li>Monsalvo Velasquez v. Bondi — U.S. Supreme Court (2025)</li>
+        <li>
+          <a href="https://www.uscis.gov/policy-manual/volume-1-part-b-chapter-6" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS Policy Manual, Volume 1, Part B, Chapter 6, Section E
+          </a>{" "}
+          — &quot;Filing Periods Ending on Weekends or Federal Holidays&quot; (uscis.gov)
+        </li>
+        <li>
+          <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-A/part-1/section-1.2" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 CFR 1.2 (eCFR)
+          </a>{" "}
+          — regulatory definition of &quot;day&quot; for computing periods of time
+        </li>
+        <li>
+          <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 CFR Part 103, Subpart A (eCFR)
+          </a>{" "}
+          — including 8 CFR 103.2 (receipt date; RFE/NOID response limits), 103.5(a)(1)(i) (30-day motion period), and 103.8(b) (3 days added for service by mail)
+        </li>
+        <li>
+          <a href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20230329-TimelyFiling.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS Policy Alert PA-2023-10 (official USCIS PDF)
+          </a>{" "}
+          — &quot;Filing Periods and Response Timeframes Ending on Saturdays, Sundays, or Federal Holidays,&quot; March 29, 2023 (superseded guidance)
+        </li>
+        <li>
+          <a href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS Policy Alert PA-2026-05 (official USCIS PDF)
+          </a>{" "}
+          — &quot;Evidence, Requests for Evidence, and Notices of Intent to Deny,&quot; August 5, 2026; see also the{" "}
+          <a href="https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS newsroom alert
+          </a>
+        </li>
+        <li>
+          <a href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS filing locations and online filing options updates
+          </a>{" "}
+          — December 1, 2026 filing-location changes; prior locations accepted for forms postmarked on or before January 4, 2027 (uscis.gov)
+        </li>
+        <li>
+          <a href="https://www.supremecourt.gov/opinions/24pdf/604us2r27_e2pg.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            <em>Monsalvo Velázquez v. Bondi</em>, 604 U.S. 712 (2025)
+          </a>{" "}
+          — U.S. Supreme Court opinion (supremecourt.gov)
+        </li>
         <li>
           <a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
             USCIS — H-1B Specialty Occupations
@@ -393,10 +508,40 @@ export default function UscisFilingDeadlineRule2026Content() {
       </ul>
 
       <p className="text-sm text-slate-500">
-        <em>Published: October 22, 2026. We will update this guide if USCIS
-        issues further clarification. Not legal advice — consult a qualified
-        immigration attorney for your specific situation.</em>
+        <em>Published: October 22, 2026. Dates and sources checked December 26, 2026.</em>
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only, not legal or tax advice, and has not been reviewed
+          by an attorney. Immigration rules and processing times change
+          frequently — consult a qualified immigration attorney for advice
+          about your specific situation. Dates checked December 26, 2026. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li><Link href="/blog/h1b-rfe-guide" className="font-semibold text-blue-700 hover:underline">H-1B RFE Guide</Link> — response deadlines, complete initial evidence, and the PA-2026-05 denial-without-RFE risk.</li>
+        <li><Link href="/blog/h1b-extension-process-2026-changes" className="font-semibold text-blue-700 hover:underline">H-1B Extension Process Guide</Link> — filing before the I-94 expiry date this rule makes unforgiving on weekends.</li>
+        <li><Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">H-1B to Green Card: The Complete 2026 Guide</Link> — the extension and adjustment deadlines this rule affects.</li>
+      </ul>
     </>
   );
 }

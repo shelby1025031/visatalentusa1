@@ -29,16 +29,13 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
         </p>
         <p className="mt-2 text-sm text-red-900">
           These are <strong>final regulations</strong> (TD 10064, RIN
-          1545-BS06, <a href="https://www.federalregister.gov/d/2026-26208">FR Doc. 2026-26208</a>), published in the Federal
+          1545-BS06, <a href="https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">FR Doc. 2026-26208</a>), published in the Federal
           Register on <strong>December 23, 2026</strong> (91 FR 85190).
           They apply to tax years ending on or after the publication
           date, which means <strong>tax year 2026 returns filed
           January–April 2027</strong> are the first affected. The
           regulations formally take effect{" "}
-          <strong>February 22, 2027</strong>. This article is general
-          information about a new rule,{" "}
-          <strong>not tax or legal advice</strong> for your return —
-          confirm your own situation with a qualified tax professional.
+          <strong>February 22, 2027</strong>.
         </p>
         <p className="mt-2 text-sm text-red-900">
           <strong>Lawsuit update:</strong> two federal lawsuits now
@@ -107,7 +104,7 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
         Responsibility and Work Opportunity Reconciliation Act of 1996
         (PRWORA) — to the money these credits pay out. Section 401(a)
         of PRWORA, codified at{" "}
-        <a href="https://uscode.house.gov/us/usc/t8/s1611/">
+        <a href="https://uscode.house.gov/us/usc/t8/s1611/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
           8 U.S.C. 1611(a)
         </a>
         , provides that an alien who is not a &ldquo;qualified
@@ -121,7 +118,7 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
         money. New regulation sections 1.23-2, 1.24-3, 1.25A-7, and
         1.32-4 carry the rule for each credit. The IRS announced the
         regulations in{" "}
-        <a href="https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens">
+        <a href="https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
           IR-2026-153 on December 21, 2026
         </a>
         .
@@ -147,7 +144,7 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
       <h2>Who counts as a &ldquo;qualified alien&rdquo; — and who does not</h2>
       <p>
         The definition is a closed statutory list in{" "}
-        <a href="https://uscode.house.gov/us/usc/t8/s1641/">
+        <a href="https://uscode.house.gov/us/usc/t8/s1641/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
           8 U.S.C. 1641(b)
         </a>
         : lawful permanent residents (green card holders); people
@@ -199,7 +196,7 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
           </text>
           <rect x="294" y="60" width="405" height="44" fill="#dc2626" />
           <text x="306" y="88" fontSize="15" fill="#ffffff">
-            $1,500 refunded portion — barred for H-1B-only filers
+            $1,500 refunded — barred (H-1B only)
           </text>
           <text x="24" y="140" fontSize="14" fill="#334155">
             Withholding refunds are separate: excess tax withheld from pay is
@@ -360,14 +357,15 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
           portion; a false one creates perjury exposure.
         </li>
         <li>
-          <strong>Watch for a legal challenge, but file under the rule
-          as written.</strong> The regulations rest on OLC&apos;s
-          reading that refunded credits are Federal public benefits —
-          a reading Treasury itself only adopted after 2020, and one
-          commenters disputed. Litigation is possible, and a court
-          could pause or strike the rule, but as of December 22, 2026
-          no court has done so. Returns for 2026 should be prepared
-          under TD 10064 unless that changes.
+          <strong>Watch the lawsuits, but file under the rule as
+          written.</strong> The regulations rest on OLC&apos;s reading
+          that refunded credits are Federal public benefits — a reading
+          Treasury itself only adopted after 2020, and one commenters
+          disputed. Two lawsuits filed December 22–23, 2026 (see the
+          status box at the top) ask courts to stay the rule, with a
+          decision requested by January 15, 2027. As of December 26,
+          2026, no court has blocked it, so returns for 2026 should be
+          prepared under TD 10064 unless a court orders otherwise.
         </li>
       </ul>
       <p>
@@ -381,6 +379,133 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
         comes, the refunded portion returns with it, provided the
         return is filed after approval.
       </p>
+
+      <h2>Frequently asked questions</h2>
+      <h3>Does an H-1B worker lose the whole child tax credit?</h3>
+      <p>
+        No. The credit still reduces tax owed to zero. Only the
+        refunded portion — the aggregate amount of the four covered
+        credits above your income tax liability — is barred if neither
+        spouse is a U.S. citizen, U.S. national, or qualified alien.
+        Excess tax withheld from pay is still refunded in full.
+      </p>
+      <h3>Is H-1B or H-4 status &ldquo;qualified alien&rdquo; status?</h3>
+      <p>
+        No. The qualified-alien list in 8 U.S.C. 1641(b) is mainly
+        lawful permanent residents, refugees, asylees, certain
+        parolees, and a short statutory list. H-1B, H-4, L-1, and F-1
+        status, an approved I-140, and a pending I-485 are not on it.
+      </p>
+      <h3>What if only one spouse is a green card holder?</h3>
+      <p>
+        On a joint return, one qualifying spouse is enough — the
+        refunded portion is preserved. Filing married filing
+        separately forfeits that protection.
+      </p>
+      <h3>When is status tested — December 31 or filing day?</h3>
+      <p>
+        Filing day: your status on the date you first file the return
+        claiming the credit decides. A green card granted before you
+        file counts; one granted after you file does not fix that
+        return by amendment, so talk to a tax professional about
+        filing on extension if approval is genuinely close.
+      </p>
+      <h3>Which tax year is first affected?</h3>
+      <p>
+        Tax year 2026, filed in early 2027. The regulations apply to
+        tax years ending on or after December 23, 2026, and formally
+        take effect February 22, 2027.
+      </p>
+      <h3>Has a court blocked the rule?</h3>
+      <p>
+        As of December 26, 2026, no. Two lawsuits (D.D.C. No.
+        1:26-cv-04508 and D. Mass. No. 1:26-cv-15634) ask courts to
+        stay or vacate TD 10064, with a decision requested by
+        January 15, 2027 in the Massachusetts case. Filing a lawsuit
+        does not suspend the rule, so prepare your 2026 return as if
+        it applies until a court orders otherwise.
+      </p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>
+          <a href="https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Treasury/IRS final regulations, TD 10064
+          </a>{" "}
+          — 91 FR 85190, FR Doc. 2026-26208, published December 23,
+          2026; effective February 22, 2027 (federalregister.gov)
+        </li>
+        <li>
+          <a href="https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            IRS news release IR-2026-153
+          </a>{" "}
+          — December 21, 2026 (irs.gov)
+        </li>
+        <li>
+          <a href="https://uscode.house.gov/us/usc/t8/s1611/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 U.S.C. 1611
+          </a>{" "}
+          — PRWORA bar on Federal public benefits for aliens who are
+          not qualified aliens (uscode.house.gov)
+        </li>
+        <li>
+          <a href="https://uscode.house.gov/us/usc/t8/s1641/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 U.S.C. 1641
+          </a>{" "}
+          — statutory &ldquo;qualified alien&rdquo; definition
+          (uscode.house.gov)
+        </li>
+        <li>
+          Center for Taxpayer Rights v. IRS, No. 1:26-cv-04508
+          (D.D.C., filed December 22, 2026) — complaint challenging
+          TD 10064
+        </li>
+        <li>
+          Cambridge Economic Opportunity Committee v. IRS, No.
+          1:26-cv-15634 (D. Mass., filed December 23, 2026) —
+          complaint and motion for a stay and preliminary injunction,
+          decision requested by January 15, 2027
+        </li>
+      </ul>
+
+      <p className="text-sm text-slate-500">
+        <em>Published: December 22, 2026. Status last checked December 26, 2026 — TD 10064 in effect as scheduled; no court stay or injunction in either lawsuit as of that date.</em>
+      </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and it has not
+          been reviewed by an attorney. Tax and immigration rules
+          change frequently — consult a qualified tax professional or
+          immigration attorney for advice about your specific
+          situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is
+          operated by{" "}
+          <a
+            href="https://www.hireskys.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li><Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">H-1B to Green Card Guide</Link> — why actual permanent residence, not a pending I-485, is the line this rule draws.</li>
+        <li><Link href="/blog/h4-visa-guide" className="font-semibold text-blue-700 hover:underline">H-4 Visa Guide</Link> — how H-4 spouse status works, and why it is not qualified-alien status.</li>
+        <li><Link href="/blog/h4-ead-guide" className="font-semibold text-blue-700 hover:underline">H-4 EAD Guide</Link> — work authorization for H-4 spouses, separate from tax-credit eligibility.</li>
+      </ul>
     </>
   );
 }

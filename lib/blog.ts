@@ -262,9 +262,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "uscis-filing-deadline-rule-2026",
     title: "USCIS Filing Deadline Rule Changes Oct 23, 2026",
     excerpt:
-      "USCIS Policy Alert PA-2026-15 takes effect October 23, 2026: the weekend next-business-day cushion survives for day-counted paper deadlines (RFE/NOID responses, I-290B appeals) but ends for date-based cutoffs — H-1B extensions due by an I-94 expiry and filings due before a 21st birthday. Full guide with worked examples.",
+      "USCIS Policy Alert PA-2026-15 took effect October 23, 2026: the weekend next-business-day cushion survives for day-counted paper deadlines (RFE/NOID responses, I-290B appeals) but ends for date-based cutoffs — H-1B extensions due by an I-94 expiry and filings due before a 21st birthday. Full guide with worked examples.",
     datePublished: "2026-10-22T00:00:00+00:00",
-    dateModified: "2026-10-22T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 13,
     tags: ["Policy News", "USCIS", "Guides"],
     faqs: [
@@ -308,7 +308,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "November 2026 Visa Bulletin explained step by step: India EB-2 frozen at November 1, 2013 for a second month while the rest of the world advanced to April 1, 2025; India EB-3 moved to January 22, 2014; USCIS will use the Dates for Filing chart; plus the premium processing proposed rule published December 15, 2026.",
     datePublished: "2026-10-24T00:00:00+00:00",
-    dateModified: "2026-12-15T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 12,
     tags: ["Visa Bulletin", "Green Card", "EB-2", "Priority Dates"],
     faqs: [
@@ -318,7 +318,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "When will the EB-2 India date move forward?",
-        answer: "No official source publishes a schedule. The date moves only as old cases clear the queue within India's 7% per-country cap. Watch the December 2026 bulletin (expected mid-November) for the next data point — any site claiming a specific future date is guessing.",
+        answer: "No official source publishes a schedule. The date moves only as old cases clear the queue within India's 7% per-country cap. India EB-2 then advanced in the January 2027 bulletin to March 1, 2014; check the latest bulletin for the current date — any site claiming a specific future date is guessing.",
       },
       {
         question: "What is the difference between Final Action Dates and Dates for Filing?",
@@ -1600,7 +1600,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "H.R. 11265, introduced December 8, 2026, would end H-4 spouse work permits (renewals and existing permits included), repeal H-1B job portability, and raise the exempt-worker threshold to $153,000 while scrapping the master's route. It is a bill, not law, with very little time left in this Congress. What the text says, and what DOL data shows about the threshold.",
     datePublished: "2026-12-13T00:00:00+00:00",
-    dateModified: "2026-12-13T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 11,
     tags: ["H-4 EAD", "H-1B Spouses", "H-4 Visa", "H-1B Grace Period"],
     faqs: [
@@ -1627,7 +1627,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How many H-1B filings pay under $153,000?",
         answer:
-          "In Department of Labor disclosure data for FY2026 through Q3, 268,430 of 392,169 certified H-1B filings with a reported wage — 68.45% — offered under $153,000, against only 2.06% under the current $60,000 line. The median offered wage across those certified filings is $126,403. Across Cognizant, Infosys, TCS, Wipro, and HCL combined, 95.71% of certified filings are under $153,000.",
+          "In Department of Labor disclosure data for full-year FY2026, 332,478 of 492,934 certified H-1B filings with a reported wage — 67.45% — offered under $153,000, against only 2.01% under the current $60,000 line. The median offered wage across those certified filings is $128,003. Across Cognizant, Infosys, TCS, Wipro, and HCL combined, 95.21% of certified filings are under $153,000.",
       },
       {
         question: "What penalties does the bill create?",
@@ -1637,7 +1637,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How likely is the bill to pass?",
         answer:
-          "Very unlikely in this Congress. It sits in the House Judiciary Committee with four cosponsors, all Texas Republicans, no hearing scheduled, and the 119th Congress ends January 3, 2027 — unfinished bills die and must be reintroduced. The Senate would also need 60 votes. Similar efforts have failed before: the 2017-2021 attempt to rescind the H-4 EAD rule never produced a proposed rule, and a bipartisan 2017 threshold bill cleared committee but never reached the floor.",
+          "Very unlikely in this Congress. It sits in the House Judiciary Committee with five cosponsors, all Republicans, no hearing scheduled, and the 119th Congress ends January 3, 2027 — unfinished bills die and must be reintroduced. The Senate would also need 60 votes. Similar efforts have failed before: the 2017-2021 attempt to rescind the H-4 EAD rule never produced a proposed rule, and a bipartisan 2017 threshold bill cleared committee but never reached the floor.",
       },
       {
         question: "Does anything change for H-1B and H-4 families today?",
@@ -1759,7 +1759,7 @@ export const blogPosts: BlogPostMeta[] = [
   slug: "h1b-child-tax-credit-irs-final-rule-2026",
   title: "H-1B Child Tax Credit: IRS Rule Ends Refunded Portion (2026)",
   excerpt:
-    "IRS final rule TD 10064 ends the refunded child tax credit for H-1B-only families from tax year 2026. Who still qualifies, joint-return exception, Schedule 3-A.",
+    "IRS final rule TD 10064 ends the refunded child tax credit for H-1B-only families from tax year 2026. Who still qualifies, joint-return exception, Schedule 3-A. Two lawsuits filed December 22-23, 2026 seek to block it; no stay as of December 26, 2026.",
   datePublished: "2026-12-22T00:00:00+00:00",
   dateModified: "2026-12-26T00:00:00+00:00",
   readingMinutes: 7,

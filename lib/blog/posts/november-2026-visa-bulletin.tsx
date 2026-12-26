@@ -3,18 +3,36 @@ import Link from "next/link";
 export default function November2026VisaBulletinContent() {
   return (
     <>
-      <p className="lead">
-        The U.S. Department of State has released the{" "}
+<div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
+        <p className="text-sm text-blue-900">
+          <strong>Historical bulletin — updated December 26, 2026:</strong>{" "}
+          this page records the November 2026 Visa Bulletin as published and
+          is kept for reference. It no longer controls filing or approval.
+          For the current month, see our{" "}
+          <Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">
+            January 2027 Visa Bulletin guide
+          </Link>{" "}
+          — USCIS has directed employment-based adjustment applicants to use
+          the Dates for Filing chart in January 2027 — and the{" "}
+          <Link href="/tools/priority-date-tracker" className="font-semibold text-blue-700 hover:underline">
+            Priority Date Tracker
+          </Link>
+          .
+        </p>
+      </div>
+
+            <p className="lead">
+        The U.S. Department of State released the{" "}
         <strong>November 2026 Visa Bulletin</strong>, the second bulletin of
-        fiscal year 2027. The headline is a split screen: India&apos;s EB-2
-        final action date is frozen at <strong>November 1, 2013</strong> for a
-        second straight month, while the rest of the world&apos;s EB-2 date
+        fiscal year 2027. The headline was a split screen: India&apos;s EB-2
+        final action date was frozen at <strong>November 1, 2013</strong> for
+        a second straight month, while the rest of the world&apos;s EB-2 date
         jumped three months to <strong>April 1, 2025</strong>. India&apos;s
         EB-3 date moved forward by three weeks, to{" "}
         <strong>January 22, 2014</strong>. And for filing purposes, USCIS
-        confirmed that employment-based applicants must use the{" "}
-        <strong>Dates for Filing</strong> chart in November — which is good
-        news for anyone whose priority date falls between the two charts.
+        directed employment-based applicants to use the{" "}
+        <strong>Dates for Filing</strong> chart in November — which was good
+        news for anyone whose priority date fell between the two charts.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
@@ -24,7 +42,7 @@ export default function November2026VisaBulletinContent() {
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-900">
           <li>
             <strong>Issued by:</strong> U.S. Department of State, Bulletin
-            Number 20, Volume XI — released October 22, 2026
+            Number 20, Volume XI
           </li>
           <li>
             <strong>EB-2 India final action date:</strong> November 1, 2013 —
@@ -39,21 +57,22 @@ export default function November2026VisaBulletinContent() {
             advanced 21 days from January 1, 2014
           </li>
           <li>
-            <strong>Filing chart for November:</strong> USCIS says
-            employment-based adjustment-of-status applicants must use the
-            Dates for Filing chart — EB-2 India&apos;s filing date is January
-            15, 2015
+            <strong>Filing chart for November:</strong> USCIS directed
+            employment-based adjustment-of-status applicants to use the
+            Dates for Filing chart — EB-2 India&apos;s filing date was
+            January 15, 2015
           </li>
           <li>
             <strong>Update (Dec 15, 2026):</strong> the premium processing
-            timeframe rule (RIN 1615-AD25) has been published as a proposed
-            rule — EB-1A/EB-1B would go to 30 business days, H-1B stays at
-            15. See our{" "}
-            <a href="/blog/premium-processing-rule-2026">
+            timeframe proposal (RIN 1615-AD25) was published in the Federal
+            Register at 91 FR 82691 — EB-1A/EB-1B would go to 30 business
+            days, H-1B stays at 15, and comments are due{" "}
+            <strong>February 16, 2027</strong>. See our{" "}
+            <Link href="/blog/premium-processing-rule-2026" className="font-semibold text-amber-900 underline">
               premium processing rule guide
-            </a>
-            . The H-1B modernization rule (RIN 1615-AD00) remains at OIRA
-            since August 24.
+            </Link>
+            . The separate H-1B reform proposal (RIN 1615-AD00) remained at
+            OIRA, where it was received August 24, 2026.
           </li>
         </ul>
       </div>
@@ -74,7 +93,7 @@ export default function November2026VisaBulletinContent() {
         schedule for immigrant visas. It answers one question:{" "}
         <strong>
           whose priority date is old enough that a green card number is
-          available this month?
+          available that month?
         </strong>
       </p>
       <p>
@@ -110,11 +129,16 @@ export default function November2026VisaBulletinContent() {
         approval notice (Form I-797).
       </p>
       <p>
-        One more rule shapes everything in this article. U.S. immigration law
-        caps each country at <strong>7% of the annual employment-based
-        total</strong> — 25,620 visas, per the bulletin itself. India has far
-        more EB-2 and EB-3 applicants than 7% of the supply. That mismatch is
-        the entire reason India&apos;s dates lag the rest of the world by
+        One more rule shapes everything in this article. Under INA
+        202(a)(2) (8 U.S.C. 1152(a)(2)), the per-country limit is{" "}
+        <strong>
+          7% of the total annual family-sponsored and employment-based
+          preference limits combined
+        </strong>{" "}
+        — 25,620 visas in the November 2026 bulletin&apos;s own figure, not
+        7% of the employment-based total alone. India has far more EB-2 and
+        EB-3 applicants than that combined-limit share allows. That mismatch
+        is the entire reason India&apos;s dates lag the rest of the world by
         years.
       </p>
 
@@ -128,11 +152,11 @@ export default function November2026VisaBulletinContent() {
         <table>
           <thead>
             <tr>
-              <th>Category</th>
-              <th>India</th>
-              <th>China (mainland-born)</th>
-              <th>Rest of world</th>
-              <th>Change from October</th>
+              <th scope="col">Category</th>
+              <th scope="col">India</th>
+              <th scope="col">China (mainland-born)</th>
+              <th scope="col">Rest of world</th>
+              <th scope="col">Change from October</th>
             </tr>
           </thead>
           <tbody>
@@ -165,9 +189,30 @@ export default function November2026VisaBulletinContent() {
               <td>India +21 days; rest of world +5 months; China unchanged</td>
             </tr>
             <tr>
+              <td>EB-4 (Certain Special Immigrants)</td>
+              <td>Dec 15, 2022</td>
+              <td>Dec 15, 2022</td>
+              <td>Dec 15, 2022</td>
+              <td>Unchanged</td>
+            </tr>
+            <tr>
+              <td>EB-4 Certain Religious Workers</td>
+              <td>Dec 15, 2022</td>
+              <td>Dec 15, 2022</td>
+              <td>Dec 15, 2022</td>
+              <td>Unchanged</td>
+            </tr>
+            <tr>
               <td>EB-5 Unreserved</td>
               <td>Dec 1, 2023</td>
               <td>Dec 1, 2016</td>
+              <td>Current</td>
+              <td>Unchanged</td>
+            </tr>
+            <tr>
+              <td>EB-5 Set-Asides (Rural / High Unemployment / Infrastructure)</td>
+              <td>Current</td>
+              <td>Current</td>
               <td>Current</td>
               <td>Unchanged</td>
             </tr>
@@ -226,13 +271,13 @@ export default function November2026VisaBulletinContent() {
         a country: dates move steadily, sometimes quickly, because there is
         no backlog pressing against the cap. The rest of the world&apos;s EB-2
         date was only set as a cutoff in October 2026 (it had been Current
-        until then). Two months later, it has already advanced to April 2025.
+        until then). One month later, in the November bulletin, it had already advanced to April 2025.
       </p>
       <p>
         China&apos;s EB-2 date, by contrast, stayed at{" "}
         <strong>October 1, 2021</strong> — unchanged from October. China is
         the only other country with an EB-2 backlog on anything like
-        India&apos;s scale, and its date is also standing still this month.
+        India&apos;s scale, and its date also stood still that month.
       </p>
 
       <h2>Step 5: EB-3 Moved — A Little, Everywhere</h2>
@@ -268,7 +313,7 @@ export default function November2026VisaBulletinContent() {
       <p>
         Twenty-one days is modest. But for applicants whose priority dates
         fall between January 1 and January 22, 2014, it is the difference
-        between waiting and moving forward this month.
+        between waiting and moving forward that month.
       </p>
 
       <h2>Step 6: Which Chart Do You Use to File in November?</h2>
@@ -287,10 +332,10 @@ export default function November2026VisaBulletinContent() {
         <table>
           <thead>
             <tr>
-              <th>Category (Dates for Filing)</th>
-              <th>India</th>
-              <th>China</th>
-              <th>Rest of world</th>
+              <th scope="col">Category (Dates for Filing)</th>
+              <th scope="col">India</th>
+              <th scope="col">China</th>
+              <th scope="col">Rest of world</th>
             </tr>
           </thead>
           <tbody>
@@ -312,9 +357,44 @@ export default function November2026VisaBulletinContent() {
               <td>Apr 1, 2024</td>
               <td>Aug 1, 2024</td>
             </tr>
+            <tr>
+              <td>EB-3 Other Workers</td>
+              <td>Jan 15, 2015</td>
+              <td>Oct 1, 2020</td>
+              <td>Jul 1, 2022</td>
+            </tr>
+            <tr>
+              <td>EB-4</td>
+              <td>Jan 1, 2025</td>
+              <td>Jan 1, 2025</td>
+              <td>Jan 1, 2025</td>
+            </tr>
+            <tr>
+              <td>EB-4 Certain Religious Workers</td>
+              <td>Jan 1, 2025</td>
+              <td>Jan 1, 2025</td>
+              <td>Jan 1, 2025</td>
+            </tr>
+            <tr>
+              <td>EB-5 Unreserved</td>
+              <td>May 1, 2024</td>
+              <td>Mar 1, 2021</td>
+              <td>Current</td>
+            </tr>
+            <tr>
+              <td>EB-5 Set-Asides (Rural / High Unemployment / Infrastructure)</td>
+              <td>Current</td>
+              <td>Current</td>
+              <td>Current</td>
+            </tr>
           </tbody>
         </table>
       </div>
+      <p>
+        Mexico matched the rest-of-world dates above. The Philippines
+        matched them for EB-1 and EB-2, but its EB-3 filing date was January
+        1, 2024 and its EB-3 Other Workers filing date was June 1, 2022.
+      </p>
       <p>
         <strong>Question 2: Can my green card be approved?</strong> That still
         depends on the <strong>Final Action</strong> chart — the first table
@@ -373,9 +453,10 @@ export default function November2026VisaBulletinContent() {
           <Link href="/tools/priority-date-tracker" className="underline text-blue-600">
             Priority Date Tracker
           </Link>{" "}
-          now carries the November 2026 data. Enter your category, country,
-          and priority date for an instant answer — and it shows how your
-          date has moved across recent bulletins.
+          now carries the January 2027 data, the latest bulletin. Enter
+          your category, country, and priority date for an instant answer —
+          and it shows how your date has moved across recent bulletins,
+          including November 2026.
         </li>
       </ol>
 
@@ -386,8 +467,9 @@ export default function November2026VisaBulletinContent() {
         not public. DHS has now published it in the Federal Register as a
         notice of proposed rulemaking,{" "}
         <strong>&quot;Amending the Premium Processing Timeframe&quot;</strong>{" "}
-        (RIN 1615-AD25, Docket USCIS-2026-0562), opening a 60-day comment
-        period running into mid-February 2027.
+        (91 FR 82691; RIN 1615-AD25, Docket USCIS-2026-0562). Written
+        comments are due on or before{" "}
+        <strong>February 16, 2027</strong>.
       </p>
       <p>
         In short: EB-1A and EB-1B premium processing would double from 15 to
@@ -397,15 +479,16 @@ export default function November2026VisaBulletinContent() {
         premium fee without notice in wider investigation cases. It is a
         proposal only — nothing is in effect, and no effective date has been
         set. Full analysis:{" "}
-        <a href="/blog/premium-processing-rule-2026">
+        <Link href="/blog/premium-processing-rule-2026" className="underline text-blue-600">
           Premium Processing Rule 2026
-        </a>
+        </Link>
         .
       </p>
 
-      <h2>H-1B Modernization Rule Still Waiting at OIRA</h2>
+      <h2>H-1B Reform Proposal Still at OIRA (Checked December 26, 2026)</h2>
       <p>
-        A second, larger rule is also sitting at OIRA:{" "}
+        A second, larger proposal was also sitting at OIRA when this page
+        was checked on December 26, 2026:{" "}
         <strong>
           &quot;Reforming the H-1B Nonimmigrant Visa Classification
           Program&quot;
@@ -414,29 +497,37 @@ export default function November2026VisaBulletinContent() {
         economically significant.
       </p>
       <p>
-        Its text is likewise not public, so its contents cannot be reported
-        yet — only its status. It is a proposed rule, not a final one, and it
-        changes nothing on its own. When either rule&apos;s text is published,
-        we will cover what it actually says rather than what it might say.
+        Its text was likewise not public, so its contents could not be
+        reported — only its status. It is a proposed rule, not a final one,
+        and it changes nothing on its own. If its text is published, we will
+        cover what it actually says rather than what it might say.
       </p>
 
-      <h2>What to Watch Next</h2>
+      <h2>What Was Watched Next — and What Happened</h2>
       <ul>
         <li>
-          <strong>December 2026 Visa Bulletin</strong> — expected in
-          mid-November. The question to watch: does India EB-2 move at all,
-          or does it hold at November 1, 2013 for a third month?
+          <strong>Later bulletins</strong> — the December 2026 and January
+          2027 bulletins have since been published. January 2027 is now the
+          latest; see our{" "}
+          <Link href="/blog/january-2027-visa-bulletin" className="underline text-blue-600">
+            January 2027 Visa Bulletin guide
+          </Link>{" "}
+          and the{" "}
+          <Link href="/tools/priority-date-tracker" className="underline text-blue-600">
+            Priority Date Tracker
+          </Link>
+          , which now carries the January 2027 data.
         </li>
         <li>
-          <strong>OIRA decisions on both rules</strong> — if either rule
-          clears review, its proposed text becomes public and the comment
-          period opens.
+          <strong>The two rules</strong> — the premium processing proposal
+          was published December 15, 2026 (91 FR 82691), with comments due
+          February 16, 2027. The H-1B reform proposal (RIN 1615-AD00)
+          remained pending at OIRA when checked December 26, 2026.
         </li>
         <li>
-          <strong>USCIS&apos;s monthly chart direction</strong> — each month,
-          USCIS announces whether adjustment-of-status applicants use the
-          Final Action chart or the Dates for Filing chart. November uses
-          Dates for Filing; December could differ.
+          <strong>USCIS&apos;s monthly chart direction</strong> — November
+          2026 used Dates for Filing for employment-based adjustment of
+          status, and USCIS directed the same chart for January 2027.
         </li>
       </ul>
 
@@ -457,9 +548,19 @@ export default function November2026VisaBulletinContent() {
       <h3>When will the EB-2 India date move forward?</h3>
       <p>
         No official source publishes a schedule. The date moves only as old
-        cases clear the queue within India&apos;s 7% per-country cap. Watch
-        the December 2026 bulletin (expected mid-November) for the next data
-        point — any site claiming a specific future date is guessing.
+        cases clear the queue within the INA 202(a)(2) per-country limit
+        (7% of the combined family-sponsored and employment-based preference
+        limits). The December 2026 and January 2027 bulletins have since
+        been published — check the{" "}
+        <Link href="/blog/january-2027-visa-bulletin" className="underline text-blue-600">
+          January 2027 guide
+        </Link>{" "}
+        or the{" "}
+        <Link href="/tools/priority-date-tracker" className="underline text-blue-600">
+          Priority Date Tracker
+        </Link>{" "}
+        for the latest date. Any site claiming a specific future date is
+        guessing.
       </p>
 
       <h3>What is the difference between Final Action Dates and Dates for Filing?</h3>
@@ -500,22 +601,26 @@ export default function November2026VisaBulletinContent() {
       <h3>Will the premium processing rule change deadlines now?</h3>
       <p>
         No. The proposed rule &quot;Amending the Premium Processing
-        Timeframe&quot; (RIN 1615-AD25) was published December 15, 2026 as
-        a proposal only, with a 60-day comment period running into
-        mid-February 2027. Current 15/30/45-business-day clocks stand until
-        a final rule takes effect. See our{" "}
-        <a href="/blog/premium-processing-rule-2026">
+        Timeframe&quot; (91 FR 82691; RIN 1615-AD25) was published December
+        15, 2026 as a proposal only, with comments due February 16, 2027.
+        Current 15/30/45-business-day clocks stand until a final rule takes
+        effect. See our{" "}
+        <Link href="/blog/premium-processing-rule-2026" className="underline text-blue-600">
           premium processing rule guide
-        </a>
+        </Link>
         .
       </p>
 
-      <h3>When will the December 2026 Visa Bulletin come out?</h3>
+      <h3>Is the November 2026 bulletin still the one to use?</h3>
       <p>
-        Visa Bulletins are typically released in the second week of the month
-        for the following month, so expect the December 2026 bulletin in
-        mid-November 2026. We will update this guide and the Priority Date
-        Tracker when it lands.
+        No. This page is a historical record of the November 2026 bulletin.
+        December 2026 and January 2027 bulletins have since been published;
+        for January 2027 USCIS directed employment-based adjustment
+        applicants to use the Dates for Filing chart. See our{" "}
+        <Link href="/blog/january-2027-visa-bulletin" className="underline text-blue-600">
+          January 2027 Visa Bulletin guide
+        </Link>{" "}
+        for the current dates.
       </p>
 
       <h2>Methodology &amp; Sources</h2>
@@ -524,12 +629,14 @@ export default function November2026VisaBulletinContent() {
         State&apos;s Visa Bulletin for November 2026 (Bulletin Number 20,
         Volume XI) and cross-checked against the bulletin&apos;s own tables.
         October-to-November movements were computed from the October 2026
-        bulletin&apos;s published cutoffs. The OIRA statuses for RIN
-        1615-AD25 and RIN 1615-AD00 are from the federal regulatory
-        listing on reginfo.gov, as reported in the October 2026 coverage.
-        USCIS&apos;s November chart direction (Dates for Filing for
-        employment-based adjustment of status) is per USCIS&apos;s own
-        announcement, as confirmed by multiple immigration law firms.
+        bulletin&apos;s published cutoffs. The premium processing proposal
+        is cited to the Federal Register (91 FR 82691, December 15, 2026;
+        comments due February 16, 2027); the OIRA status of RIN 1615-AD00
+        is from the federal regulatory listing on reginfo.gov. USCIS&apos;s
+        November chart direction (Dates for Filing for employment-based
+        adjustment of status) is per USCIS&apos;s adjustment-of-status
+        filing-chart announcement. Dates and statuses on this page were
+        checked December 26, 2026.
       </p>
       <p>
         This article reports what the bulletin says. It does not predict
@@ -554,34 +661,74 @@ export default function November2026VisaBulletinContent() {
           (uscis.gov)
         </li>
         <li>
-          <a href="https://www.reginfo.gov/public/do/eAgendaMain?operation=OPERATION_GET_AGENCY_RULE_LIST&currentPub=true&agencyCode&showStage=active&agencyCd=1600" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
-            Reginfo.gov — DHS/USCIS Agency Rule List
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25482.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Federal Register — Amending the Premium Processing Timeframe
           </a>{" "}
-          — official regulatory listing, including RIN 1615-AD00
-          (Reforming the H-1B Nonimmigrant Visa Classification Program)
+          — 91 FR 82691 (December 15, 2026), RIN 1615-AD25; comments due
+          February 16, 2027 via{" "}
+          <a href="https://www.regulations.gov/docket/USCIS-2026-0562" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Regulations.gov docket USCIS-2026-0562
+          </a>
         </li>
         <li>
-          OIRA regulatory listing for RIN 1615-AD25 — &quot;Amending the
-          Premium Processing Timeframe&quot; (reginfo.gov): received October
-          13, 2026, pending review, not economically significant, no legal
-          deadline
+          <a href="https://www.reginfo.gov/public/do/eoDetails?rrid=1505714" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Reginfo.gov — RIN 1615-AD00
+          </a>{" "}
+          — Reforming the H-1B Nonimmigrant Visa Classification Program,
+          pending OIRA review since August 24, 2026 (checked December 26,
+          2026)
+        </li>
+        <li>
+          <a href="https://uscode.house.gov/us/usc/t8/s1152/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            8 U.S.C. 1152 (INA 202)
+          </a>{" "}
+          — per-country limit: 7% of the total family-sponsored and
+          employment-based preference visas made available in the fiscal
+          year
         </li>
         <li>
           <Link href="/tools/priority-date-tracker" className="underline text-blue-600">
             VisaTalentUSA — Priority Date Tracker
           </Link>{" "}
-          — November 2026 bulletin data, updated with this article
+          — now updated to the January 2027 bulletin, the latest month
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
-        <em>
-          Published: October 24, 2026. We will update this guide when the
-          December 2026 Visa Bulletin is released. Not legal advice —
-          consult a qualified immigration attorney for your specific
-          situation.
-        </em>
+        <em>Published: October 24, 2026. Historical update and dates checked: December 26, 2026.</em>
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li><Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">January 2027 Visa Bulletin</Link> — the current bulletin and USCIS filing chart.</li>
+        <li><Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">H-1B to Green Card: The Complete 2026 Guide</Link> — where priority dates fit in the EB-2/EB-3 path.</li>
+        <li><Link href="/blog/perm-processing-time" className="font-semibold text-blue-700 hover:underline">PERM Processing Time 2026: DOL Timeline Guide</Link> — the stage that sets most EB-2/EB-3 priority dates.</li>
+      </ul>
     </>
   );
 }

@@ -13,32 +13,41 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         Act of 2026 (H.R. 11265), introduced by Rep. Beth Van Duyne of
         Texas, is broader than its own press release: the text reaches
         H-4 renewals and existing work permits, not just new ones, and
-        it carries penalties of up to $250,000 per violation. It is also,
-        as of today, only a bill — and one with very little time left to
-        become law. This guide explains what the text actually says, who
+        it carries penalties of up to $250,000 per violation. As of
+        December 26, 2026, it remained only a bill — and Congress had
+        already finished its legislative business for the year, leaving
+        it effectively no path to become law in the 119th Congress. This guide explains what the text actually says, who
         it would hit, what our Department of Labor data shows about the
-        $153,000 threshold, and how likely any of it is to happen.
+        $153,000 threshold, and why it did not move before Congress
+        wrapped up.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
-          Status as of December 13, 2026 — read this first
+          Status as of December 26, 2026 — read this first
         </p>
         <p className="mt-2 text-sm text-amber-900">
           H.R. 11265 is a <strong>bill, not law</strong>. It was
           introduced on <strong>December 8, 2026</strong> and referred to
-          the House Judiciary Committee, where it sits with{" "}
-          <strong>four cosponsors, all Texas Republicans</strong>, and no
-          hearing, markup, or vote scheduled. Nothing in it is in effect:
-          H-4 work permits, H-1B portability, and the $60,000 threshold
-          all work today exactly as they did before the bill was filed.
-          The 119th Congress ends at noon on{" "}
-          <strong>January 3, 2027</strong>, and any bill not passed by
-          then dies and must be reintroduced from scratch. On the
-          evidence available, passage in this Congress is{" "}
-          <strong>very unlikely</strong> — the reasons are set out at the
-          end of this guide. If a future Congress revives it, the
-          provisions below are what would be on the table.
+          the House Judiciary Committee, where it remained as of
+          December 26, 2026 with{" "}
+          <strong>five cosponsors, all Republicans</strong> — four
+          original cosponsors from Texas, plus Rep. Clay Fuller of
+          Georgia, who signed on December 21. The official record lists
+          the December 8 referral as the last action, with no hearing,
+          markup, or vote since. Nothing in it is in effect: H-4 work
+          permits, H-1B portability, and the $60,000 threshold all work
+          today exactly as they did before the bill was filed. Congress
+          has already wrapped up: the House held its final day of voting
+          on December 21, 2026 and has met only in pro forma session
+          since, and the 119th Congress ends at noon on{" "}
+          <strong>January 3, 2027</strong>, when any bill not passed dies
+          and must be reintroduced from scratch. Passage in this
+          Congress is therefore{" "}
+          <strong>effectively impossible barring an emergency recall</strong>{" "}
+          — the reasons are set out at the end of this guide. If a future
+          Congress revives it, the provisions below are what would be on
+          the table.
         </p>
       </div>
 
@@ -92,9 +101,11 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         The H-1B Enforcement and Accountability Act of 2026 was
         introduced on December 8, 2026 by Rep. Beth Van Duyne (R-TX-24)
         and referred to the House Judiciary Committee. Its four
-        cosponsors — Reps. Pete Sessions, Brian Babin, Randy Weber, and
-        Keith Self — are all Texas Republicans; as of December 13 it has
-        no Democratic cosponsor and no scheduled committee action. The
+        original cosponsors — Reps. Pete Sessions, Brian Babin, Randy
+        Weber, and Keith Self — are all Texas Republicans, and a fifth,
+        Rep. Clay Fuller of Georgia, signed on December 21; as of
+        December 26 it had no Democratic cosponsor and no committee
+        action of any kind. The
         introduced text is published by the Government Publishing Office
         (BILLS-119hr11265ih); one caution for readers comparing versions:
         the “bill text” PDF linked from the sponsor&apos;s website is a
@@ -118,7 +129,7 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         analysis, criticized the combination of portability repeal and
         30-day LCA review as stacking two waiting periods on a worker
         changing jobs. We could not find a published statement on this
-        bill from AILA or the U.S. Chamber of Commerce as of December 13,
+        bill from AILA or the U.S. Chamber of Commerce as of December 26,
         2026.
       </p>
 
@@ -127,8 +138,15 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         Today, an H-4 spouse can work only if the H-1B spouse has an
         approved I-140 immigrant petition or is on an AC21 extension
         beyond the six-year limit. That right comes from a 2015
-        Department of Homeland Security regulation (80 FR 10283, at 8 CFR
-        274a.12(c)(26)), not from the statute itself. The permit is
+        Department of Homeland Security regulation (80 FR 10283, at{" "}
+        <a
+          href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-274a/section-274a.12"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          8 CFR 274a.12(c)(26)
+        </a>
+        ), not from the statute itself. The permit is
         unrestricted — any employer, any job — and renewable, typically
         in increments of up to three years. One protection spouses used
         to have is already gone: automatic extensions of expiring H-4
@@ -236,19 +254,17 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
       </p>
 
       <h2>
-        What the data shows across all H-1B filings: 68.45% of certified
+        What the full-year FY2026 data shows: 67.45% of certified
         filings pay under $153,000
       </h2>
       <p>
         We measured the threshold against every certified H-1B labor
         condition application in the Department of Labor disclosure data
-        for fiscal year 2026 through Q3 — 392,169 certified filings with
-        a reported wage. (Our database currently holds FY2026 data
-        through Q3; the Labor Department has since released the
-        full-year file, which we have not yet loaded, so these figures
-        cover the first three quarters rather than the full year.) The
-        set is H-1B filings only — E-3 and H-1B1 cases in the same
-        disclosure files are excluded. The wage used is the offered wage
+        for the full fiscal year 2026 (FY2026 Q1–Q4) — 492,934
+        certified filings with a reported wage. The set is H-1B filings
+        only — E-3 and H-1B1 cases in the same disclosure files are
+        excluded, and filings whose status is &ldquo;Certified –
+        Withdrawn&rdquo; are not counted as certified. The wage used is the offered wage
         on the LCA (the lower bound of the filed wage range, converted
         to an annual equivalent where the filing states an hourly or
         other periodic rate), which is the wage the employer attested
@@ -256,18 +272,18 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
       </p>
       <ul>
         <li>
-          <strong>268,430 filings — 68.45% — offered under $153,000.</strong>{" "}
-          Only 31.55% of certified filings meet the proposed threshold.
+          <strong>332,478 filings — 67.45% — offered under $153,000.</strong>{" "}
+          Only 32.55% of certified filings meet the proposed threshold.
         </li>
         <li>
-          By contrast, only <strong>8,094 filings (2.06%)</strong> fall
+          By contrast, only <strong>9,931 filings (2.01%)</strong> fall
           under the current $60,000 line — meaning today&apos;s salary
-          prong alone covers 97.94% of filings, before the master&apos;s or higher degree
-          route is even counted.
+          prong alone covers 97.99% of filings, before the master&apos;s
+          or higher degree route is even counted.
         </li>
         <li>
           The <strong>median offered wage across those certified filings
-          is $126,403</strong> — the proposed threshold sits roughly 21%
+          is $128,003</strong> — the proposed threshold sits roughly 20%
           above the median H-1B offered wage.
         </li>
       </ul>
@@ -275,9 +291,9 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         The concentration is sharpest at the large IT-services firms
         whose business model the dependent-employer rules were written
         for. Across a five-firm basket of Cognizant, Infosys, TCS, Wipro,
-        and HCL — 16,076 certified filings in the same period — the
-        median offered wage is $101,899 and{" "}
-        <strong>95.71% of filings are under $153,000</strong>, while none
+        and HCL — 20,093 certified filings in FY2026 — the median
+        offered wage is $104,062 and{" "}
+        <strong>95.21% of filings are under $153,000</strong>, while none
         is under $60,000. The picture at the big product companies is the
         reverse, with most filings above the line:
       </p>
@@ -285,12 +301,12 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         <table>
           <caption className="sr-only">
             Median offered wage and share of certified filings under
-            $153,000 by employer, FY2026 through Q3
+            $153,000 by employer, full-year FY2026
           </caption>
           <thead>
             <tr>
               <th scope="col">Employer</th>
-              <th scope="col">Median offered wage, FY2026 through Q3</th>
+              <th scope="col">Median offered wage, full-year FY2026</th>
               <th scope="col">Certified filings under $153,000</th>
             </tr>
           </thead>
@@ -300,63 +316,63 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
               <Link href="/sponsors/infosys">Infosys</Link>
             </td>
             <td>$92,581</td>
-            <td>98.23%</td>
+            <td>98.00%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/tata-consultancy-services-tcs">TCS</Link>
             </td>
-            <td>$92,394</td>
-            <td>99.34%</td>
+            <td>$93,538</td>
+            <td>98.95%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/cognizant">Cognizant</Link>
             </td>
-            <td>$111,134</td>
-            <td>94.36%</td>
+            <td>$113,714</td>
+            <td>93.41%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/wipro">Wipro</Link>
             </td>
-            <td>$109,762</td>
-            <td>92.25%</td>
+            <td>$111,842</td>
+            <td>91.67%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/hcl-technologies">HCL</Link>
             </td>
-            <td>$121,122</td>
-            <td>88.66%</td>
+            <td>$119,392</td>
+            <td>89.23%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/amazon">Amazon</Link>
             </td>
-            <td>$158,000</td>
-            <td>44.00%</td>
+            <td>$162,600</td>
+            <td>39.53%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/microsoft">Microsoft</Link>
             </td>
-            <td>$177,000</td>
-            <td>19.25%</td>
+            <td>$177,350</td>
+            <td>18.64%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/google">Google</Link>
             </td>
-            <td>$193,000</td>
-            <td>10.11%</td>
+            <td>$197,000</td>
+            <td>9.01%</td>
           </tr>
           <tr>
             <td>
               <Link href="/sponsors/meta-facebook">Meta</Link>
             </td>
             <td>$214,032</td>
-            <td>10.29%</td>
+            <td>9.30%</td>
           </tr>
           </tbody>
         </table>
@@ -364,16 +380,16 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
       <p>
         Three limits on this analysis, stated plainly. First, filings
         are not unique workers: one LCA can cover multiple positions,
-        and one worker can appear on several LCAs in a year, so 68.45%
+        and one worker can appear on several LCAs in a year, so 67.45%
         is a share of filings, not of people. Second, whether an
         employer is legally H-1B-dependent depends on its whole
-        workforce, which LCA data does not show — so 68.45% measures the
+        workforce, which LCA data does not show — so 67.45% measures the
         scale of the threshold against the H-1B program as a whole, not
         the exact population that would owe extra attestations, and the
         five-firm basket is a proxy, not a legal finding about those
         companies. Third, using the midpoint of each filed wage range
-        instead of the lower bound, the share under $153,000 is 64.55%
-        rather than 68.45%. Either way, roughly two-thirds of certified
+        instead of the lower bound, the share under $153,000 is 63.52%
+        rather than 67.45%. Either way, roughly two-thirds of certified
         H-1B filings pay below the proposed exemption line, and the
         master&apos;s or higher degree route that currently exempts many of the rest
         would no longer exist.
@@ -424,18 +440,20 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         no general effective-date or severability clause.
       </p>
 
-      <h2>Will H.R. 11265 pass? The honest odds</h2>
+      <h2>Could H.R. 11265 still pass? The honest odds</h2>
       <p>
-        Very unlikely in this Congress, for arithmetic reasons rather
-        than policy ones. The bill was introduced on December 8 with the
-        House&apos;s last scheduled day on December 17 and the
-        Senate&apos;s on December 18; the 119th Congress ends at noon on
-        January 3, 2027, and unfinished bills die with it. It has four
-        cosponsors, all from one state and one party, no hearing
-        scheduled, and — in the Senate — would need 60 votes to overcome
-        a filibuster, meaning at least seven votes from across the aisle.
-        Rep. Van Duyne herself said on Newsmax on December 12 that
-        Democratic support had not materialized. The next Congress, in
+        Effectively no in this Congress, for calendar reasons rather
+        than policy ones. The bill was introduced on December 8, 2026;
+        the House held its final day of voting on December 21 and has
+        met only in pro forma session since, the Senate had likewise
+        wrapped up its legislative business, and the 119th Congress ends
+        at noon on January 3, 2027, when unfinished bills die with it.
+        The bill never received a hearing, and it ended the session
+        with five cosponsors, all Republicans; in the Senate it would
+        also have needed 60 votes to overcome a filibuster, meaning at
+        least seven votes from across the aisle. Rep. Van Duyne herself
+        said on Newsmax on December 12 that Democratic support had not
+        materialized. The next Congress, in
         which Democrats will control both chambers, would require the
         bill to be reintroduced and moved through a far less friendly
         committee process; no reintroduction plan has been announced that
@@ -451,12 +469,13 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         cleared committee and still never reached the House floor. Other
         restrictive H-1B bills introduced in 2026 — including Rep. Van
         Duyne&apos;s own H.R. 10643, the H-1B Visa Fraud Crackdown Act,
-        introduced October 1 — are likewise sitting in committee.
+        introduced October 1 — likewise remained in committee when
+        Congress wrapped up.
         The realistic watch items are therefore not this bill&apos;s
         floor prospects but two slower tracks: a possible Department of
         Homeland Security regulatory attempt on H-4 EADs, and
         reintroduction in a future Congress. Neither has a published
-        timeline we could verify as of December 13, 2026.
+        timeline we could verify as of December 26, 2026.
       </p>
       <p>
         The practical conclusion for H-1B and H-4 families today is
@@ -467,8 +486,7 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         as a statement of where one faction of the House wants H-1B law
         to go — and, in its H-4 and threshold sections, how much further
         than the press release that destination is. If it is
-        reintroduced or moves, this guide will be updated. This article
-        is general information, not legal advice.
+        reintroduced or moves, this guide will be updated.
       </p>
 
       <h2>Sources</h2>
@@ -483,6 +501,20 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
             rel="noopener noreferrer"
           >
             govinfo.gov
+          </a>
+        </li>
+        <li>
+          Congress.gov, H.R. 11265 — 119th Congress bill record: sponsor
+          and five cosponsors (Rep. Clay Fuller of Georgia signed on
+          December 21, 2026), latest action the December 8, 2026
+          referral to the House Judiciary Committee; record last updated
+          December 22, 2026, checked December 26, 2026.{" "}
+          <a
+            href="https://www.congress.gov/bill/119th-congress/house-bill/11265"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            congress.gov
           </a>
         </li>
         <li>
@@ -511,6 +543,17 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
           </a>
         </li>
         <li>
+          8 CFR 274a.12(c)(26) — H-4 spouse employment authorization
+          category.{" "}
+          <a
+            href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-274a/section-274a.12"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ecfr.gov
+          </a>
+        </li>
+        <li>
           U.S. Department of Labor, Wage and Hour Division, Fact Sheet
           #62Q: What are “exempt” H-1B nonimmigrants? ($60,000 or a
           master&apos;s or higher degree; extra attestations at dependent
@@ -525,13 +568,14 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         </li>
         <li>
           20 CFR 655.737 — H-1B-dependent and willful-violator employer
-          attestations and the exempt-worker definition.{" "}
+          attestations and the exempt-worker definition ($60,000 or a
+          master&apos;s or higher degree).{" "}
           <a
-            href="https://www.law.cornell.edu/cfr/text/20/655.737"
+            href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.737"
             target="_blank"
             rel="noopener noreferrer"
           >
-            law.cornell.edu
+            ecfr.gov
           </a>
         </li>
         <li>
@@ -601,14 +645,111 @@ export default function H1bEnforcementAccountabilityAct2026Content() {
         </li>
         <li>
           VisaTalentUSA analysis of U.S. Department of Labor LCA
-          disclosure data, FY2026 through Q3: 392,169 certified H-1B
-          filings with a reported wage; 68.45% offered under $153,000,
-          2.06% under $60,000, median offered wage $126,403; five-firm
-          IT-services basket (Cognizant, Infosys, TCS, Wipro, HCL)
-          95.71% under $153,000. Offered wage is the annualized lower
-          bound of the filed LCA wage range.
+          disclosure data, full-year FY2026 (Q1–Q4): 492,934 certified
+          H-1B filings with a reported wage (status &ldquo;Certified&rdquo;
+          only; &ldquo;Certified – Withdrawn&rdquo; excluded); 332,478
+          (67.45%) offered under $153,000, 9,931 (2.01%) under $60,000,
+          median offered wage $128,003; five-firm IT-services basket
+          (Cognizant, Infosys, TCS, Wipro, HCL) 20,093 filings, median
+          $104,062, 95.21% under $153,000. Offered wage is the
+          annualized lower bound of the filed LCA wage range.
         </li>
       </ol>
+
+      <h2>Frequently asked questions</h2>
+      <h3>Is H.R. 11265 law?</h3>
+      <p>
+        No. As of December 26, 2026 it was a bill only: introduced on
+        December 8, 2026, referred to the House Judiciary Committee,
+        and never given a hearing, markup, or vote. Congress finished
+        its legislative business on December 21, and the 119th Congress
+        ends at noon on January 3, 2027, when the bill dies unless a
+        future Congress reintroduces it. Nothing in it is in effect.
+      </p>
+      <h3>Would the bill end existing H-4 work permits?</h3>
+      <p>
+        As written, yes. Section 9 would bar DHS from granting,
+        renewing, or extending work authorization for the spouse of any
+        H principal, would apply to applications already pending, and
+        would terminate existing permits at expiry or one year after
+        enactment, whichever comes first. H-4 status itself would
+        remain; only the right to work would end.
+      </p>
+      <h3>What would happen to H-1B job portability?</h3>
+      <p>
+        Section 6 would repeal INA section 214(n), so an H-1B worker
+        changing employers could not start the new job until USCIS
+        approved the new petition. Petitions filed before enactment
+        would be grandfathered and keep portability. The separate
+        60-day grace period regulation would not automatically
+        disappear.
+      </p>
+      <h3>Is $153,000 a new minimum salary for all H-1B workers?</h3>
+      <p>
+        No. It redefines an &ldquo;exempt&rdquo; worker, which matters
+        only at H-1B-dependent and willful-violator employers that owe
+        extra non-displacement and recruitment attestations for
+        non-exempt workers. Today a worker is exempt at $60,000 or with
+        a related master&apos;s or higher degree; the bill would require
+        at least $153,000, adjusted for inflation every four years, and
+        would eliminate the degree route. Prevailing wage rules would
+        be unchanged.
+      </p>
+      <h3>
+        How many certified H-1B filings pay under $153,000?
+      </h3>
+      <p>
+        In Department of Labor disclosure data for full-year FY2026,
+        332,478 of 492,934 certified H-1B filings with a reported wage
+        — 67.45% — offered under $153,000, against only 2.01% under the
+        current $60,000 line. The median offered wage across those
+        certified filings is $128,003. Across Cognizant, Infosys, TCS,
+        Wipro, and HCL combined, 95.21% of certified filings are under
+        $153,000.
+      </p>
+
+      <p className="text-sm text-slate-500">
+        <em>
+          Published: December 13, 2026. Status last checked December 26,
+          2026 — H.R. 11265 remained in the House Judiciary Committee
+          with five cosponsors and no hearing, markup, or vote; Congress
+          had finished its legislative business on December 21, 2026.
+        </em>
+      </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and has not been
+          reviewed by an attorney. Immigration rules change frequently —
+          consult a qualified immigration attorney for advice about your
+          specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is
+          operated by{" "}
+          <a
+            href="https://www.hireskys.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li><Link href="/blog/h4-ead-guide" className="font-semibold text-blue-700 hover:underline">H-4 EAD Guide</Link> — who qualifies for an H-4 work permit under the current rules the bill would end.</li>
+        <li><Link href="/blog/h4-visa-guide" className="font-semibold text-blue-700 hover:underline">H-4 Visa Guide</Link> — how H-4 spouse status itself works, separate from work authorization.</li>
+        <li><Link href="/blog/h1b-grace-period" className="font-semibold text-blue-700 hover:underline">H-1B Grace Period Guide</Link> — the 60-day rule that would interact with portability repeal and 30-day LCA review.</li>
+      </ul>
     </>
   );
 }
