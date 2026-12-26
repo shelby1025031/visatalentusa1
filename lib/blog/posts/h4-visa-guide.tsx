@@ -48,10 +48,13 @@ export default function H4VisaGuideContent() {
             be planned months ahead, not weeks.
           </li>
           <li>
-            <strong>2025 changes matter:</strong> third-country stamping
-            largely closed in September 2025, and in-person interviews
-            are now generally required. Do not plan around old shortcuts
-            — check your consulate&apos;s current instructions.
+            <strong>2025–2026 changes matter:</strong> third-country
+            stamping largely closed in September 2025, H-4 interview
+            waiver (&ldquo;dropbox&rdquo;) closed on October 1, 2025 so
+            in-person interviews are generally required, and Executive
+            Order 14442 added consular screening considerations in
+            December 2026. Do not plan around old shortcuts — check
+            your consulate&apos;s current instructions.
           </li>
         </ul>
       </div>
@@ -80,9 +83,17 @@ export default function H4VisaGuideContent() {
         long you are actually allowed to stay. When people say
         &ldquo;my visa is valid for three years, so I can stay three
         years,&rdquo; they are usually wrong — the I-94 date governs,
-        not the stamp&apos;s expiry date. Check your I-94 at
-        i94.cbp.dhs.gov after every entry and keep a copy with your
-        immigration papers.
+        not the stamp&apos;s expiry date. Check your I-94 at{" "}
+        <a
+          href="https://i94.cbp.dhs.gov/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-700 underline underline-offset-2"
+        >
+          i94.cbp.dhs.gov
+        </a>{" "}
+        after every entry and keep a copy with your immigration
+        papers.
       </p>
       <p>
         H-4 exists only as a dependent category. There is no standalone
@@ -209,9 +220,9 @@ export default function H4VisaGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Measure</th>
-              <th>Figure</th>
-              <th>What it means</th>
+              <th scope="col">Measure</th>
+              <th scope="col">Figure</th>
+              <th scope="col">What it means</th>
             </tr>
           </thead>
           <tbody>
@@ -250,47 +261,93 @@ export default function H4VisaGuideContent() {
         scrutiny, marriage proof — bite hardest at Indian consulates.
       </p>
 
-      <h2>What changed for H-4 in 2025 — read this first</h2>
+      <h2>What changed for H-4 in 2025–2026 — read this first</h2>
       <p>
-        Three policy shifts in 2025 changed H-4 practicalities more than
-        anything in the previous five years. Older guides — and older
-        advice from friends — still describe a world that no longer
-        exists. Here is the current picture.
+        Several policy shifts since 2025 have changed H-4
+        practicalities. Older guides — and older advice from friends —
+        still describe a world that no longer exists. Here is the
+        current picture.
       </p>
       <p>
         <strong>Third-country stamping largely closed (September 6,
-        2025).</strong> The State Department directed most nonimmigrant
-        visa applicants to apply at a post in their country of
-        nationality or legal residence. The old workaround — an Indian
-        H-1B family flying to Toronto or Mexico for a faster appointment
-        — is generally no longer available. One nuance survives: people
-        legally resident in the US may still be accepted at some
-        Canada/Mexico posts if they can prove US residence (for example
-        with an I-797 and an employer letter). Do not book travel on
-        that nuance without confirming with the specific consulate
-        first.
+        2025).</strong> The State Department directed nonimmigrant
+        visa applicants to schedule interviews in their country of
+        nationality or residence, and to be able to demonstrate
+        residence in the country of application if applying on that
+        basis. The old workaround — an Indian H-1B family flying to
+        Toronto or Mexico for a faster appointment — is generally no
+        longer available: living in the US does not make Canada or
+        Mexico your country of residence for this guidance. The
+        Department warns that applying outside your country of
+        nationality or residence can make qualifying harder, mean a
+        significantly longer wait, and that fees paid there are not
+        refunded or transferred. Limited exceptions (for example
+        diplomatic/official and A, G, C-2, C-3, and NATO applicants)
+        do not cover ordinary H-4 stamping.
       </p>
       <p>
-        <strong>In-person interviews are now generally required
-        (October 1, 2025).</strong> The interview-waiver (&ldquo;dropbox&rdquo;)
-        path that many H-1B and H-4 renewals relied on has been
-        narrowed sharply, and for H-1B holders it is effectively gone.
-        Some H-4 renewal guides still describe dropbox under the old
-        12-month rule. Treat those passages as outdated until your
-        consulate confirms otherwise: plan for an in-person interview,
-        and treat any waiver as a bonus, not a plan.
+        <strong>H-4 dropbox is closed; in-person interviews are
+        generally required (October 1, 2025).</strong> Under the
+        State Department&apos;s September 18, 2025 interview-waiver
+        update, effective October 1, 2025, all nonimmigrant visa
+        applicants — including applicants under 14 and over 79 —
+        generally require an in-person interview. H-4 is not on the
+        exception list: the remaining categories are specified
+        diplomatic/official classes (A-1, A-2, most C-3, G-1 to G-4,
+        NATO-1 to NATO-6, TECRO E-1), diplomatic- or official-type
+        visas, and certain B-1/B-2 or Mexican border-crossing-card
+        renewals and H-2A renewals within 12 months of the prior
+        visa&apos;s expiration. There is no H-4 interview-waiver
+        (&ldquo;dropbox&rdquo;) route to plan around, including for
+        renewals and children. Guides still describing H-4 dropbox
+        are describing the old rule.
       </p>
       <p>
-        <strong>Domestic renewal is not available.</strong> The 2024
-        pilot that briefly let some H-1B holders renew their visa stamp
-        inside the US has been suspended, with no confirmed restart
-        date. All H-4 stamping still happens at a consulate abroad. The
-        in-US route is a change or extension of <em>status</em> (Form
-        I-539), which is not the same thing as a stamp — see the
-        stamp-vs-status explainer above.
+        <strong>Domestic visa renewal is not a current option.</strong>{" "}
+        The State Department&apos;s limited pilot let certain H-1B
+        holders renew a visa stamp inside the US in early 2024; that
+        pilot has concluded, and it was not a general H-4 route. Do
+        not plan on renewing an H-4 stamp inside the US. H-4 stamping
+        happens at a consulate abroad; the in-US route is a change or
+        extension of <em>status</em> (Form I-539), which is not the
+        same thing as a stamp — see the stamp-vs-status explainer
+        above.
       </p>
       <p>
-        A fourth change belongs to the work-permit track, not the visa
+        <strong>Online-presence review (December 15, 2025).</strong>{" "}
+        The State Department expanded online-presence review to all
+        H-1B applicants and their H-4 dependents, and instructs H-1B
+        and H-4 applicants to set the privacy settings on all social
+        media profiles to &ldquo;public&rdquo; to facilitate that
+        vetting. Build that step into stamping preparation; a private
+        profile is no longer the default assumption.
+      </p>
+      <p>
+        <strong>Executive Order 14442 screening (December 9,
+        2026).</strong> Executive Order 14442, &ldquo;Protecting
+        Americans from Foreign Extremism,&rdquo; directs consular
+        officers, in adjudicating visa applications generally —
+        which includes H-4 stamping — to consider whether the
+        applicant has engaged in, incited, or expressed support for
+        listed conduct, including sex crimes, human or sex
+        trafficking, violence against women or law-enforcement
+        officers, false statements to obtain government benefits or
+        defraud the government, and hostility to Americans as a
+        group. The order itself adds no new H-4 form or fee, and we
+        found no State Department or USCIS implementing guidance for
+        it as of December 26, 2026 — so expect screening questions
+        and online-presence review to matter, check your
+        consulate&apos;s instructions, and read our{" "}
+        <Link
+          href="/blog/h1b-visa-screening-executive-order-2026"
+          className="text-blue-700 underline underline-offset-2"
+        >
+          Executive Order 14442 screening guide
+        </Link>{" "}
+        for the full text and status.
+      </p>
+      <p>
+        A separate change belongs to the work-permit track, not the visa
         track, but families confuse the two constantly: automatic EAD
         extensions ended for renewals filed on or after October 30,
         2025. That is covered in the EAD section below and in full in
@@ -321,11 +378,21 @@ export default function H4VisaGuideContent() {
         extra scrutiny and administrative processing later.
       </p>
       <p>
-        <strong>Step 2 — Pay the visa fee.</strong> The H-category
-        Machine Readable Visa (MRV) fee is $205. It is non-refundable,
-        even if the visa is refused. Confirm the current fee on the
-        State Department&apos;s fee page before paying — fees change,
-        and a wrong payment can cost you your appointment slot.
+        <strong>Step 2 — Pay the visa fee, and budget for the Visa
+        Integrity Fee.</strong> The H-category Machine Readable Visa
+        (MRV) fee is $205 per applicant. It is non-refundable, even
+        if the visa is refused. Separately, federal law (8 U.S.C.
+        1806) provides for a Visa Integrity Fee of at least $250,
+        payable at visa issuance and adjusted for inflation in later
+        fiscal years. Collection is unverified: as of December 26,
+        2026 it did not appear on the State Department&apos;s
+        published fee schedule and we found no official start date,
+        so do not treat $205 + $250 as a confirmed price today — but
+        budget at least $250 per person in case your post begins
+        collecting it, and only ever pay through official consular
+        channels. Confirm the current fees on the State
+        Department&apos;s fee page and your consulate&apos;s
+        instructions before paying.
       </p>
       <p>
         <strong>Step 3 — Book the appointment.</strong> Create a
@@ -364,14 +431,22 @@ export default function H4VisaGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Document</th>
-              <th>Notes</th>
+              <th scope="col">Document</th>
+              <th scope="col">Notes</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Passport, valid 6+ months beyond intended stay</td>
-              <td>Old passports too, if they hold prior US visas.</td>
+              <td>Passport valid for the intended stay (see note)</td>
+              <td>
+                General rule: valid six months beyond the intended
+                stay. India is on CBP&apos;s Six-Month Club list, so
+                an Indian passport need only be valid for the
+                intended period of stay — but admission and extensions
+                cannot run past passport expiry, so renewing early is
+                still prudent. Carry old passports too, if they hold
+                prior US visas.
+              </td>
             </tr>
             <tr>
               <td>DS-160 confirmation page (one per applicant)</td>
@@ -423,10 +498,10 @@ export default function H4VisaGuideContent() {
         221(g) document request and a delayed stamp.
       </p>
 
-      <h2>Stamping together, separately, or by dropbox</h2>
+      <h2>Stamping together or separately — there is no H-4 dropbox</h2>
       <p>
-        Families usually stamp in one of three patterns. Each has its
-        own practicalities.
+        Families usually stamp in one of two patterns. Each has its
+        own practicalities — and neither is a dropbox renewal.
       </p>
       <p>
         <strong>Together with the principal.</strong> The simplest
@@ -443,15 +518,17 @@ export default function H4VisaGuideContent() {
         the gap.
       </p>
       <p>
-        <strong>Renewal by interview waiver (&ldquo;dropbox&rdquo;).</strong>
-        Under the old rules, H-4 renewals in the same classification,
-        with a prior visa expired within 12 months and no prior
-        unresolved refusals, could often renew without an interview.
-        Since the 2025 narrowing, do not assume this is available for
-        your case: many posts now call H-4 renewals for in-person
-        interviews too. Check your consulate&apos;s current
-        interview-waiver instructions before choosing this route, and
-        have an interview plan ready as the fallback.
+        <strong>Renewal by interview waiver (&ldquo;dropbox&rdquo;) —
+        closed for H-4.</strong>{" "}
+        Under the old rules, some H-4 renewals could be issued
+        without an interview. That ended for H-4 under the State
+        Department&apos;s September 18, 2025 update, effective
+        October 1, 2025: H-4 is not among the interview-waiver
+        categories, so plan on an in-person interview for a first
+        stamp and for a renewal alike, including for children under
+        14. If a scheduling site or an older guide suggests H-4
+        dropbox, treat it as outdated and follow your
+        consulate&apos;s current instructions.
       </p>
 
       <h2>The interview — questions to expect</h2>
@@ -482,6 +559,24 @@ export default function H4VisaGuideContent() {
         administrative processing.
       </p>
 
+      <p>
+        One legal point shapes the whole interview for H-1B families:
+        dual intent is recognized for H-1B and its H-4 family. The
+        INA 214(b) presumption of immigrant intent — the
+        &ldquo;prove your ties home&rdquo; test applied to visitor and
+        student visas — is not applied to the spouse and children of
+        an H-1B worker in that way. Under the State
+        Department&apos;s Foreign Affairs Manual (9 FAM 402.10), H-4
+        family members of an H-1B worker are subject to INA 214(b)
+        only if they have not established a bona fide relationship
+        to the principal. That is why the interview focuses on the
+        relationship and the principal&apos;s status, not on home
+        ties or a pending green-card case. The distinction matters:
+        H-4 dependents of H-1B1, H-2A, H-2B, or H-3 principals do
+        not share that treatment and may have to show a residence
+        abroad they do not intend to abandon.
+      </p>
+
       <h2>Changing to or extending H-4 inside the US (Form I-539)</h2>
       <p>
         Dependents already in the US do not need a consulate to get or
@@ -500,14 +595,37 @@ export default function H4VisaGuideContent() {
         application, covered below.
       </p>
       <p>
+        <strong>One family fee on paper; a fee each online.</strong>{" "}
+        Do not confuse the H-1B principal with the I-539 principal
+        applicant. On a paper Form I-539, one dependent is the
+        principal applicant and the spouse and unmarried children
+        under 21 in the same status can be included as co-applicants,
+        each on a Form I-539A, for a single filing fee — there is no
+        extra I-539 fee per co-applicant. Online filing is different:
+        USCIS accepts an online I-539 only from an applicant applying
+        alone, without co-applicants, so family members filing online
+        file separate applications and pay the online fee for each
+        one. On the USCIS fee schedule (Form G-1055, edition
+        11/30/26) the general I-539 fee is $470 on paper and $420
+        online — so for most families the paper route is both the
+        joint route and, once two or more dependents are included,
+        the cheaper one. Filing the I-539 alongside the
+        principal&apos;s Form I-129 does not merge the fees; each
+        form carries its own.
+      </p>
+      <p>
         <strong>Bundling:</strong> when the principal files an H-1B
         extension, the family&apos;s I-539 applications are often filed
         together with it. Bundling keeps the cases aligned, but it does
         not guarantee aligned decisions — the H-4 cases can lag behind
-        the principal&apos;s approval. Premium processing on the
-        principal&apos;s H-1B petition does not automatically speed up
-        the H-4 I-539, so check current USCIS premium-processing
-        eligibility for I-539 before assuming anything about timing.
+        the principal&apos;s approval. Do not assume premium
+        processing on the principal&apos;s H-1B petition buys a
+        premium clock for the H-4 extension: USCIS&apos;s current
+        premium-processing availability list for Form I-539 covers
+        change-of-status requests to F-1, F-2, M-1, M-2, J-1, and
+        J-2, not an H-4 extension, so check current USCIS
+        premium-processing eligibility before assuming anything
+        about timing.
       </p>
       <p>
         <strong>Travel while an application is pending:</strong> this
@@ -540,13 +658,35 @@ export default function H4VisaGuideContent() {
         follows the same dates.
       </p>
       <p>
-        If the principal changes employers (an H-1B transfer), the
-        dependents do not automatically move with them. The H-4
-        extension should be filed alongside the transfer, or the
-        family can fall out of status while the principal&apos;s case
-        is approved. If the principal changes to a different visa
-        category altogether, the dependents need a matching change —
-        H-4 only attaches to H status.
+        <strong>That grace period is proposed for elimination — but
+        the proposal is not law.</strong> On September 11, 2026, DHS
+        published a notice of proposed rulemaking, &ldquo;Eliminating
+        the Discretionary 60-Day Grace Period&rdquo; (91 FR 57807),
+        proposing to remove the regulation at 8 CFR 214.1(l)(2) for
+        classifications including H-1B and their dependents. Comments
+        closed on November 10, 2026. As of December 26, 2026 it
+        remained a proposal, not a final rule, so the up-to-60-day
+        discretionary period described above is still the current
+        rule — but families should not build a long-term plan on it
+        surviving, and should re-check its status before relying on
+        it after a job loss.
+      </p>
+      <p>
+        If the principal changes employers (an H-1B transfer), H-4
+        status does not end just because the employer changed. H-4
+        attaches to the principal&apos;s H status and the
+        relationship, not to a particular company, so dependents
+        remain in H-4 status while their own I-94 is still valid and
+        the principal maintains H-1B status — no new Form I-539 is
+        required solely because of the transfer. What a transfer
+        does not do is extend the dependents&apos; I-94: if the new
+        petition runs past the family&apos;s I-94 date, an I-539
+        extension is still needed before that date to align the
+        family with the longer period, and many families file it
+        alongside the transfer for exactly that reason. If the
+        principal changes to a different visa category altogether,
+        the dependents need a matching change — H-4 only attaches to
+        H status.
       </p>
       <p>
         Keep a status calendar for the whole family: every I-94 expiry
@@ -565,9 +705,9 @@ export default function H4VisaGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Activity</th>
-              <th>On H-4?</th>
-              <th>Notes</th>
+              <th scope="col">Activity</th>
+              <th scope="col">On H-4?</th>
+              <th scope="col">Notes</th>
             </tr>
           </thead>
           <tbody>
@@ -587,7 +727,7 @@ export default function H4VisaGuideContent() {
               <td>No student visa needed. But no CPT or OPT on H-4 — practical training needs F-1 status.</td>
             </tr>
             <tr>
-              <td>Open a bank account, get a driving licence</td>
+              <td>Open a bank account, get a driving license</td>
               <td>Yes</td>
               <td>Rules vary by state and bank; carry passport, I-94, and proof of address.</td>
             </tr>
@@ -661,6 +801,24 @@ export default function H4VisaGuideContent() {
         Protection Act (CSPA) — often mentioned in this context — helps
         green-card cases, not H-4 status itself. Do not let anyone tell
         you CSPA &ldquo;freezes&rdquo; H-4 age. It does not.
+      </p>
+      <p>
+        <strong>The CSPA change families miss:</strong> even in the
+        green-card case, filing Form I-485 early under the Visa
+        Bulletin Dates for Filing chart no longer locks in a
+        child&apos;s CSPA age by itself. Under USCIS policy effective
+        for adjustment applications filed on or after August 15, 2025,
+        a visa becomes available for CSPA age calculation based on
+        the <strong>Final Action Dates</strong> chart — the same chart
+        the State Department uses — not the Dates for Filing chart
+        USCIS may designate for accepting I-485s in a given month.
+        USCIS applies the earlier February 14, 2023 policy to
+        adjustment applications pending before August 15, 2025. The
+        child must still seek to acquire lawful permanent residence
+        within one year of visa availability. So a Dates-for-Filing
+        filing can still bring EAD and advance-parole benefits, but
+        do not count it as freezing CSPA age; run the Final Action
+        math with counsel before a child nears 21.
       </p>
       <p>
         Work backwards from the 21st birthday, not forwards from today:
@@ -741,7 +899,18 @@ export default function H4VisaGuideContent() {
           <strong>6–12 months before 21:</strong> file the change of
           status (Form I-539, from H-4 to F-1) with enough lead time
           for USCIS processing. A change filed too late, or denied
-          after 21, leaves no H-4 to fall back on.
+          after 21, leaves no H-4 to fall back on. Premium processing
+          is an option for this filing — unlike an H-4 extension, a
+          Form I-539 seeking a change to F-1 is on USCIS&apos;s
+          premium-processing list ($2,075 Form I-907 fee; action
+          within 30 business days once prerequisites, including
+          biometrics, are met) — but it speeds a decision, it does
+          not guarantee approval, and it is no substitute for filing
+          well before the birthday. Note also that F-1, unlike H-4
+          of an H-1B worker, requires nonimmigrant intent and a
+          residence abroad the student does not intend to abandon,
+          so a pending family green-card case needs advice before
+          this route is chosen.
         </li>
         <li>
           <strong>Before 21, always:</strong> keep the child&apos;s
@@ -798,12 +967,22 @@ export default function H4VisaGuideContent() {
         case the petitioner may need to extend or refile.
       </p>
       <p>
-        A true refusal is different: a 214(b) refusal (failure to show
-        nonimmigrant intent) or a 212(a) ineligibility generally
-        requires a new application to overcome. If you receive either,
+        A true refusal is different. For the spouse and children of
+        an H-1B worker, dual intent is recognized, so a refusal
+        should not rest on the INA 214(b) immigrant-intent
+        presumption or on weak home ties the way a visitor-visa
+        refusal does: under 9 FAM 402.10, H-4 family members of an
+        H-1B worker are subject to INA 214(b) only if they have not
+        established a bona fide relationship to the principal, and a
+        214(b) citation in an H-4 case usually signals that the
+        officer was not satisfied about the relationship or the
+        principal&apos;s qualifying status. (H-4 dependents of
+        H-1B1, H-2A, H-2B, or H-3 principals are not in the same
+        position and may have to show a residence abroad.) A 212(a)
+        ineligibility is a separate, substantive ground. Either way,
         get the refusal grounds in writing and take advice before
-        reapplying — reapplying unchanged after a 214(b) refusal
-        usually produces the same result.
+        reapplying — reapplying unchanged usually produces the same
+        result.
       </p>
 
       <h2>Fees and forms at a glance</h2>
@@ -811,9 +990,9 @@ export default function H4VisaGuideContent() {
         <table>
           <thead>
             <tr>
-              <th>Item</th>
-              <th>Figure / form</th>
-              <th>Notes</th>
+              <th scope="col">Item</th>
+              <th scope="col">Figure / form</th>
+              <th scope="col">Notes</th>
             </tr>
           </thead>
           <tbody>
@@ -828,19 +1007,24 @@ export default function H4VisaGuideContent() {
               <td>Non-refundable. Confirm on the State Department fee page before paying.</td>
             </tr>
             <tr>
+              <td>Visa Integrity Fee (at issuance, if collected)</td>
+              <td>At least $250 per person in law</td>
+              <td>8 U.S.C. 1806, inflation-adjusted after FY2025. Collection unverified as of December 26, 2026 — not on the State Department fee schedule and no official start date found. Budget for it; do not treat it as a confirmed current charge.</td>
+            </tr>
+            <tr>
               <td>Form I-539 (in-US change/extension)</td>
-              <td>Check the current USCIS fee schedule (Form G-1055)</td>
-              <td>Fee depends on filing method and current schedule — confirm before filing.</td>
+            <td>$470 paper / $420 online</td>
+            <td>General filing fee on USCIS Form G-1055, edition 11/30/26 — confirm before filing. Paper: one fee covers the principal applicant plus co-applicants on Form I-539A. Online: solo applicants only, so each family member filing online pays separately. Accepted form edition as of December 26, 2026 is 08/28/24; USCIS is not accepting the 09/15/26 edition until further notice after the November 16, 2026 court order.</td>
             </tr>
             <tr>
               <td>Form I-765 (EAD, spouses only)</td>
               <td>See the EAD guide</td>
-              <td>Standalone fee $520 paper / $470 online, per the EAD guide&apos;s USCIS fee source.</td>
+              <td>Standalone fee $520 paper; category (c)(26) is not accepted online, so the $470 online I-765 price does not apply — see the EAD guide.</td>
             </tr>
             <tr>
-              <td>Premium processing</td>
-              <td>Does not automatically cover I-539</td>
-              <td>Premium on the principal&apos;s H-1B petition does not speed up the H-4 case by itself.</td>
+              <td>Premium processing (Form I-907)</td>
+              <td>$2,075 for an I-539 change to F-1</td>
+              <td>Available for a Form I-539 change of status to F-1, F-2, M-1, M-2, J-1, or J-2 (30 business days after prerequisites). An H-4 extension is not on USCIS&apos;s current I-539 premium list, and premium on the principal&apos;s H-1B petition does not by itself buy a premium clock for the H-4 case.</td>
             </tr>
           </tbody>
         </table>
@@ -868,10 +1052,10 @@ export default function H4VisaGuideContent() {
         </li>
         <li>
           <strong>Planning around dropbox or third-country
-          stamping.</strong> Both shortcuts narrowed sharply in 2025.
-          Plan for an in-person interview in your home country, and
-          treat anything else as unconfirmed until your consulate says
-          otherwise.
+          stamping.</strong> H-4 dropbox closed on October 1, 2025 and
+          third-country stamping largely closed in September 2025.
+          Plan for an in-person interview in your country of
+          nationality or residence.
         </li>
         <li>
           <strong>Traveling while an I-539 is pending.</strong> A
@@ -934,7 +1118,9 @@ export default function H4VisaGuideContent() {
       <h3>How do I apply for an H-4 visa stamp?</h3>
       <p>
         Complete Form DS-160 (one per applicant, including children),
-        pay the $205 H-category visa fee, book an interview at a
+        pay the $205 H-category visa fee (and budget at least $250
+        per person for the Visa Integrity Fee if collection begins —
+        it was unverified as of December 26, 2026), book an interview at a
         consulate in your country of nationality or legal residence,
         attend with the documents in the checklist above, and check
         your I-94 record after entry.
@@ -942,7 +1128,9 @@ export default function H4VisaGuideContent() {
 
       <h3>What documents do I need for H-4 stamping?</h3>
       <p>
-        Passport valid 6+ months, DS-160 confirmation, appointment
+        Passport valid for the intended stay (India is on the
+        Six-Month Club list, so the extra six months are not
+        required for Indian passports), DS-160 confirmation, appointment
         letter, the marriage certificate (original + copy) for a
         spouse or birth certificates for children, and the
         principal&apos;s I-797 approval notice, recent pay stubs,
@@ -953,22 +1141,25 @@ export default function H4VisaGuideContent() {
 
       <h3>Can I get my H-4 stamp in Canada or Mexico?</h3>
       <p>
-        Generally no longer. Since September 6, 2025, the State
-        Department directs most nonimmigrant applicants to their
-        country of nationality or legal residence. People legally
-        resident in the US may still be accepted at some Canada/Mexico
-        posts with proof of US residence, but confirm with the
-        specific consulate before booking travel.
+        Generally no. Since September 6, 2025, the State Department
+        directs nonimmigrant applicants to schedule interviews in
+        their country of nationality or residence, and to be able to
+        demonstrate residence there if applying on that basis.
+        Living in the US does not make Canada or Mexico your country
+        of residence for this guidance, and the Department warns
+        that applying elsewhere can make qualifying harder, take
+        significantly longer, and that fees paid there are not
+        refunded or transferred.
       </p>
 
       <h3>Is dropbox available for H-4 renewals?</h3>
       <p>
-        Do not count on it. Interview-waiver (&ldquo;dropbox&rdquo;)
-        eligibility narrowed sharply through 2025, and most H-1B/H-4
-        applicants are now called for in-person interviews. Some
-        consulates may still offer it in narrow cases — check your
-        consulate&apos;s current instructions and keep an interview
-        plan ready.
+        No. Under the State Department&apos;s September 18, 2025
+        interview-waiver update, effective October 1, 2025, H-4 is
+        not an interview-waiver category, so H-4 applicants —
+        including renewals and children under 14 — generally require
+        an in-person interview. Plan for the interview; do not plan
+        around dropbox.
       </p>
 
       <h3>How do I extend H-4 status inside the US?</h3>
@@ -997,15 +1188,21 @@ export default function H4VisaGuideContent() {
         (or until the I-94 expires, whichever is sooner) to find a new
         sponsor, change status, or depart — and the family must act
         within the same window. The grace period is not work
-        authorization for anyone.
+        authorization for anyone. DHS proposed eliminating this
+        grace period on September 11, 2026 (91 FR 57807); as of
+        December 26, 2026 that was still a proposal, not a final
+        rule, so re-check its status before relying on the period.
       </p>
 
       <h3>What happens when my child turns 21 on H-4?</h3>
       <p>
         H-4 eligibility ends on the 21st birthday. Plan 12+ months
         ahead: for most children in school, the next status is F-1,
-        which needs an I-20 and a change-of-status filing with enough
-        lead time. The Child Status Protection Act helps green-card
+        which needs an I-20 and a Form I-539 change-of-status filing
+        before the birthday, with enough lead time. Premium
+        processing is available for that I-539 change to F-1
+        ($2,075; 30 business days after prerequisites), but it does
+        not guarantee approval. The Child Status Protection Act helps green-card
         cases — it does not freeze H-4 age. See the age-out playbook
         above.
       </p>
@@ -1063,8 +1260,16 @@ export default function H4VisaGuideContent() {
           and current fee schedule (Form G-1055).
         </li>
         <li>
-          USCIS — Employment Authorization for Certain H-4 Dependent
-          Spouses — the two EAD paths and the (c)(26) category.
+          <a
+            href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/employment-authorization-for-certain-h-4-dependent-spouses"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Employment Authorization for Certain H-4 Dependent Spouses
+          </a>{" "}
+          — H-4 dependents are not automatically employment
+          authorized; only certain H-4 spouses may apply for an EAD.
           Full process in our{" "}
           <Link
             href="/blog/h4-ead-guide"
@@ -1075,19 +1280,199 @@ export default function H4VisaGuideContent() {
           .
         </li>
         <li>
-          US Department of State — Adjudicating Nonimmigrant Visa
-          Applicants in Their Country of Residence (September 6,
-          2025) — the third-country stamping change.
+          <a
+            href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Adjudicating Nonimmigrant Visa
+            Applicants in Their Country of Residence
+          </a>{" "}
+          (September 6, 2025) — schedule in your country of
+          nationality or residence and be able to demonstrate
+          residence there; fees paid elsewhere are not refunded or
+          transferred.
         </li>
         <li>
-          US Department of State — visa fees and Form DS-160
-          instructions (H-category MRV fee $205; confirm the current
-          fee before paying).
+          <a
+            href="https://fam.state.gov/FAM/09FAM/09FAM040210.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — 9 FAM 402.10, H Visas
+          </a>{" "}
+          — consular guidance including dual intent and INA 214(b)
+          treatment of H-4 family members of H-1B workers.
         </li>
         <li>
-          8 CFR 214.2 — Special Requirements for Admission, Extension,
-          and Maintenance of Status (H-4 eligibility: spouse and
-          unmarried children under 21).
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/uscis-updates-policy-on-cspa-age-calculation"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Updates Policy on CSPA Age Calculation
+          </a>{" "}
+          (August 8, 2025) — Final Action Dates chart governs CSPA age
+          for adjustment filings on or after August 15, 2025.
+        </li>
+        <li>
+          <a
+            href="https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Interview Waiver Update
+          </a>{" "}
+          (September 18, 2025, effective October 1, 2025) — H-4 is not
+          on the interview-waiver list.
+        </li>
+        <li>
+          <a
+            href="https://travel.state.gov/en/newsroom/visas/2025/announcement-of-expanded-screening-and-vetting-for-h-1b-and-dependent-h-4-visa-applicants.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Expanded Screening and Vetting for
+            H-1B and Dependent H-4 Visa Applicants
+          </a>{" "}
+          — online-presence review and public social-media profiles
+          from December 15, 2025.
+        </li>
+        <li>
+          <a
+            href="https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Fees for Visa Services
+          </a>{" "}
+          — petition-based (H) MRV fee $205; no Visa Integrity Fee
+          line on the schedule checked December 26, 2026. Confirm the
+          current fee before paying.
+        </li>
+        <li>
+          <a
+            href="https://uscode.house.gov/us/usc/t8/s1806/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            8 U.S.C. 1806 — Visa Integrity Fee
+          </a>{" "}
+          — at least $250 at nonimmigrant visa issuance for FY2025,
+          inflation-adjusted in later fiscal years; collection start
+          unverified as of December 26, 2026.
+        </li>
+        <li>
+          <a
+            href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Executive Order 14442 — Protecting Americans from Foreign
+            Extremism
+          </a>{" "}
+          (December 9, 2026) — Section 3(a) screening considerations
+          for visa adjudication; no implementing guidance found as of
+          December 26, 2026.
+        </li>
+        <li>
+          <a
+            href="https://travel.state.gov/content/travel/en/News/visas-news/department-of-state-to-process-domestic-visa-renewals-in-limited-pilot-program.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Domestic Visa Renewals in Limited
+            Pilot Program
+          </a>{" "}
+          — the early-2024 pilot for certain H-1B renewals, now
+          concluded and not a current H-4 route.
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-09-11/pdf/2026-18631.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            DHS — Eliminating the Discretionary 60-Day Grace Period,
+            91 FR 57807
+          </a>{" "}
+          (September 11, 2026) — notice of proposed rulemaking;
+          comments closed November 10, 2026; proposal, not a final
+          rule, as of December 26, 2026.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/i539online"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Check Your Eligibility to File Form I-539 Online
+          </a>{" "}
+          — online I-539 is for solo applicants without co-applicants;
+          a family filing together on paper pays a single fee, while
+          separate online applications each carry a fee. Fee amounts:
+          Form G-1055, edition 11/30/26 ($470 paper / $420 online).
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — How Do I Request Premium Processing?
+          </a>{" "}
+          — Form I-539 premium availability covers change of status
+          to F-1, F-2, M-1, M-2, J-1, and J-2 (30 business days after
+          prerequisites); an H-4 extension is not listed.
+        </li>
+        <li>
+          <a
+            href="https://www.cbp.gov/sites/default/files/2025-04/Six-Month%20Passport%20Exemption%20Update%2020250410.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            CBP — Six-Month Passport Exemption Update
+          </a>{" "}
+          — citizens of listed countries, including India, need a
+          passport valid for the intended period of stay rather than
+          six months beyond it.
+        </li>
+        <li>
+          <a
+            href="https://i94.cbp.dhs.gov/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            CBP — I-94 Arrival/Departure Record (i94.cbp.dhs.gov)
+          </a>{" "}
+          — check the I-94 date after every entry.
+        </li>
+        <li>
+          <a
+            href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            8 CFR Part 214, Subpart A (eCFR)
+          </a>{" "}
+          — including 8 CFR 214.1(l)(2) grace period and 8 CFR
+          214.2(h) H-4 eligibility: spouse and unmarried children
+          under 21, admitted for the same period as the principal.
         </li>
         <li>
           <a
@@ -1124,13 +1509,58 @@ export default function H4VisaGuideContent() {
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 3, 2026. Status last checked: November 3, 2026. Fees, filing
+          Published: November 3, 2026. Status last checked: December 26, 2026. Fees, filing
           addresses, and processing times change — confirm them on the
-          linked USCIS and State Department pages before filing. Not
-          legal advice — consult an immigration attorney for your
-          case.
+          linked USCIS and State Department pages before filing.
         </em>
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h4-ead-guide" className="font-semibold text-blue-700 hover:underline">
+            H-4 EAD Guide 2026
+          </Link>{" "}
+          — who qualifies for the spouse work permit and how renewals work now.
+        </li>
+        <li>
+          <Link href="/blog/h1b-visa-stamping" className="font-semibold text-blue-700 hover:underline">
+            H-1B Visa Stamping Guide
+          </Link>{" "}
+          — the principal&apos;s consular process that H-4 stamping follows.
+        </li>
+        <li>
+          <Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">
+            January 2027 Visa Bulletin
+          </Link>{" "}
+          — the current Final Action and Dates for Filing cutoffs behind CSPA planning.
+        </li>
+      </ul>
     </>
   );
 }

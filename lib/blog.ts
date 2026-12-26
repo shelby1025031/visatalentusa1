@@ -598,9 +598,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h4-visa-guide",
     title: "H-4 Visa Guide 2026: Stamping, Status, Work Rules, and the Age-21 Playbook",
     excerpt:
-      "Complete H-4 visa guide for H-1B spouses and children: who qualifies, the stamp-vs-status-vs-I-94 distinction, step-by-step consular stamping and Form I-539 extensions, the 2025 stamping and interview-waiver changes, work and study rules, the age-21 playbook, and 221(g) delays — sourced to USCIS and the State Department.",
+      "Complete H-4 visa guide for H-1B spouses and children: who qualifies, the stamp-vs-status-vs-I-94 distinction, step-by-step consular stamping and Form I-539 extensions, the October 2025 interview-waiver closure and December 2026 screening order, work and study rules, the age-21 playbook, and 221(g) delays — sourced to USCIS and the State Department.",
     datePublished: "2026-11-03T00:00:00+00:00",
-    dateModified: "2026-11-03T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 24,
     tags: ["H-4 Visa", "H-1B Guides", "Guides"],
     faqs: [
@@ -622,11 +622,11 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What documents do I need for H-4 stamping?",
-        answer: "Passport valid 6+ months, DS-160 confirmation, appointment letter, the marriage certificate (original + copy) for a spouse or birth certificates for children, and the principal's I-797 approval notice, recent pay stubs, employment verification letter, and visa stamp copy. Extra marriage proof helps if the marriage is under two years old. The full checklist is in the documents section above.",
+        answer: "Passport valid for the intended stay (India is on the Six-Month Club list; otherwise generally six months beyond the stay), DS-160 confirmation, appointment letter, the marriage certificate (original + copy) for a spouse or birth certificates for children, and the principal's I-797 approval notice, recent pay stubs, employment verification letter, and visa stamp copy. Extra marriage proof helps if the marriage is under two years old. The full checklist is in the documents section above.",
       },
       {
         question: "Is dropbox available for H-4 renewals?",
-        answer: "Do not count on it. Interview-waiver (\"dropbox\") eligibility narrowed sharply through 2025, and most H-1B/H-4 applicants are now called for in-person interviews. Some consulates may still offer it in narrow cases — check your consulate's current instructions and keep an interview plan ready.",
+        answer: "No. Under the State Department update effective October 1, 2025, H-4 is not on the interview-waiver list, so H-4 applicants generally need an in-person interview, including renewals. Plan for an interview appointment.",
       },
       {
         question: "How do I extend H-4 status inside the US?",
@@ -832,14 +832,14 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "STEM OPT is still 24 months — no rule has cut it to one year. This guide covers who qualifies, the I-983 training plan, how to file Form I-765, the 150-day unemployment clock, travel, cap-gap, and the 2026 fee proposal and court cases that are actually changing things.",
     datePublished: "2026-11-08T00:00:00+00:00",
-    dateModified: "2026-11-08T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 32,
     tags: ["STEM OPT", "OPT", "F-1 Visa"],
     faqs: [
       {
         question: "Is STEM OPT now just one year instead of two?",
         answer:
-          "No. STEM OPT is still a 24-month extension, and we found no rule, proposal or bill to cut it to 12 months as of November 8, 2026. The section above explains where the rumor came from — a DHS review letter, a misread fee proposal, and confusion with 12-month non-STEM OPT.",
+          "No. STEM OPT is still a 24-month extension, and we found no rule, proposal or bill to cut it to 12 months as of December 26, 2026. The section above explains where the rumor came from — a DHS review letter, a misread fee proposal, and confusion with 12-month non-STEM OPT.",
       },
       {
         question: "How long is STEM OPT?",
@@ -1257,7 +1257,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "The complete O-1 visa guide for 2026: O-1A vs O-1B eligibility and the 8 and 6 criteria, who can file, the advisory opinion, every government fee from $530 with worked totals, premium processing, and the O-1 to EB-1A green card path — all verified against USCIS, the State Department, and the Federal Register.",
     datePublished: "2026-11-23T00:00:00+00:00",
-    dateModified: "2026-11-23T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 45,
     tags: ["O-1 Visa", "Work Visas", "Green Card"],
     faqs: [

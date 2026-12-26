@@ -25,7 +25,7 @@ export default function StemOptContent() {
           <li>
             <strong>STEM OPT is still 24 months.</strong> We found
             no published proposal to reduce it to 12 months in the
-            sources reviewed as of November 8, 2026.
+            sources reviewed as of December 26, 2026.
           </li>
           <li>
             <strong>12 + 24 = 36 months total</strong> of OPT for a
@@ -56,23 +56,24 @@ export default function StemOptContent() {
         </ul>
       </div>
 
-      <h2>STEM OPT in 2026 — what is in effect, proposed, or blocked</h2>
+      <h2>STEM OPT — what is in effect, proposed, or blocked</h2>
       <p>
-        Three different 2026 developments get mixed up in social
-        media posts about STEM OPT. They are not the same thing, and
-        none of them changes anything for students today. This table
-        is the short version; the detail is in the sections below.
+        Six different items get mixed up in social media posts
+        about STEM OPT. They are not the same thing, and none of the
+        proposals or reviews below changes anything for students
+        today. This table is the short version; the detail is in the
+        sections below.
       </p>
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <caption className="sr-only">
-            Status of STEM OPT rules and proposals as of November 8,
+            Status of STEM OPT rules and proposals as of December 26,
             2026
           </caption>
           <thead>
             <tr>
               <th scope="col">Rule or proposal</th>
-              <th scope="col">Status on November 8, 2026</th>
+              <th scope="col">Status on December 26, 2026</th>
             </tr>
           </thead>
           <tbody>
@@ -81,14 +82,15 @@ export default function StemOptContent() {
               <td>
                 In effect. We found no published proposal to reduce
                 it to 12 months in the sources reviewed as of
-                November 8, 2026.
+                December 26, 2026.
               </td>
             </tr>
             <tr>
               <td>OPT fee proposal — $70,000 initial, $30,000 subsequent</td>
               <td>
-                Proposed only. Comments due November 9, 2026. Nothing
-                is owed today.
+                Proposed only. Comments closed November 9, 2026
+                (information-collection comments December 7, 2026); no
+                final rule as of December 26, 2026. Nothing is owed today.
               </td>
             </tr>
             <tr>
@@ -97,14 +99,29 @@ export default function StemOptContent() {
                 F, J and I visas
               </td>
               <td>
-                Blocked. Nationwide injunction, September 14, 2026.
-                Duration of Status still applies.
+                Vacated. Nationwide injunction September 14, 2026, then
+                vacated in its entirety November 16, 2026. Duration of
+                Status still applies.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Premium processing clock — proposed change
+                (91 FR 82691)
+              </td>
+              <td>
+                Proposed only. Published December 15, 2026; comments
+                due February 16, 2027. The 30-business-day timeframe
+                for F-1 Form I-765 premium requests would not change
+                in length, but when the clock starts and stops would.
+                Nothing is in effect.
               </td>
             </tr>
             <tr>
               <td>DHS review of OPT and STEM OPT (RIN 1653-AA97)</td>
               <td>
-                Under review. No proposed rule has been published.
+                Under review. No proposed rule has been published as
+                of December 26, 2026.
               </td>
             </tr>
             <tr>
@@ -117,7 +134,7 @@ export default function StemOptContent() {
 
       <h2>Is STEM OPT now just one year instead of two? No.</h2>
       <p>
-        The short answer is no. As of November 8, 2026, STEM OPT is
+        The short answer is no. As of December 26, 2026, STEM OPT is
         still a 24-month extension. In the sources we reviewed, no
         Federal Register document, no proposed rule, no final rule,
         no bill and no USCIS or DHS statement proposing a 12-month
@@ -134,8 +151,8 @@ export default function StemOptContent() {
         and duration of practical training — appropriately serves U.S.
         labor market, tax, and national security interests.&rdquo; The
         review is tracked as RIN 1653-AA97, &ldquo;Practical
-        Training,&rdquo; in the regulatory agenda — but as of October
-        and November 2026 there is no Federal Register document for
+        Training,&rdquo; in the regulatory agenda — but as of December 26,
+        2026 there is no Federal Register document for
         it: no proposed rule, no text, no comment period, and no
         12-month figure anywhere. A review is not a proposal, and
         &ldquo;scope and duration&rdquo; was never specified as
@@ -144,8 +161,8 @@ export default function StemOptContent() {
       <p>
         Second, the October 8, 2026 OPT fee proposal was widely
         reported as OPT &ldquo;ending&rdquo; or being gutted. It
-        changes cost, not duration — the full proposal is in the 2026
-        rules tracker below.
+        changes cost, not duration — the full proposal is in the rules tracker
+        below.
       </p>
       <p>
         Third, plain category confusion: eligible students may qualify
@@ -304,9 +321,21 @@ export default function StemOptContent() {
         paper to the USCIS Chicago Lockbox, Attn: I-765 C03, P.O. Box
         805373, Chicago, IL 60680-5374 by USPS, or 131 South Dearborn
         – 3rd Floor, Chicago, IL 60603-5517 by FedEx, UPS or DHL.
-        Paper payment is by Form G-1450 (card) or Form G-1650 (ACH).
-        Check the current USCIS I-765 addresses page before you mail
-        anything — lockbox addresses can change.
+        For paper filings, pay by Form G-1450 (credit, debit or
+        prepaid card) or Form G-1650 (ACH debit from a U.S. bank
+        account): since October 28, 2025, USCIS no longer accepts
+        paper checks or money orders for mailed filings, except
+        under an approved Form G-1651 paper-payment exemption.
+        Check the{" "}
+        <a
+          href="https://www.uscis.gov/i-765-addresses"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          current USCIS direct filing addresses for Form I-765
+        </a>{" "}
+        before you mail anything — lockbox addresses can change.
       </p>
       <p>
         <strong>The filing window — two clocks, both must be
@@ -315,8 +344,8 @@ export default function StemOptContent() {
         the date your DSO enters the recommendation into SEVIS. USCIS
         must receive your application no later than your current
         post-completion OPT end date. A late filing loses the
-        benefit. As of late 2026, USCIS was accepting the 08/21/25
-        edition of Form I-765 and not the 09/15/26 edition — check the
+        benefit. As of December 26, 2026, USCIS was accepting the 08/21/25
+        edition of Form I-765 and not the 09/15/26 edition, whose pause followed the November 16, 2026 court order vacating the Duration of Status rule — check the
         current USCIS notice before you file, because the accepted
         edition can change.
       </p>
@@ -368,7 +397,7 @@ export default function StemOptContent() {
         The premium fee rose from $1,685 to $1,780 on March 1, 2026.
         The proposed $70,000 and $30,000 OPT fees in the October 2026
         proposal are separate from these amounts and are not in
-        effect — see the 2026 rules tracker below.
+        effect — see the rules tracker below.
       </p>
       <p>
         <strong>The 180-day automatic extension.</strong> If you file
@@ -378,9 +407,14 @@ export default function StemOptContent() {
         days. The automatic extension ends as soon as USCIS
         adjudicates your STEM OPT application. Do not confuse this
         with the up-to-540-day automatic EAD extension that applied
-        to some other categories: STEM OPT students are not eligible
-        for the 540-day rule. The 180-day rule is the one that
-        applies to you.
+        to certain other renewal categories: STEM OPT students were
+        never eligible for that 540-day rule. A DHS interim final
+        rule ended the up-to-540-day extension for renewal
+        applications in those other categories filed on or after
+        October 30, 2025 (timely renewals filed before that date
+        kept it), but that change did not remove the separate
+        STEM OPT 180-day automatic extension. The 180-day rule is
+        the one that applies to you.
       </p>
 
       <svg
@@ -724,8 +758,13 @@ export default function StemOptContent() {
         Exceeding the limit violates your F-1 status and can lead to
         SEVIS termination. Track your unemployment days yourself —
         do not rely on your employer or your DSO to count them for
-        you. And if you are outside the United States when you cross
-        the limit, you will not be eligible to re-enter in F-1
+        you. Time outside the United States while you are unemployed
+        still counts toward the 150-day limit — travel does not
+        pause the clock. The exceptions are travel as part of your
+        employment and time abroad while you remain employed on
+        leave your employer authorized; those days do not count as
+        unemployment. If you cross the limit while outside the
+        United States, you will not be eligible to re-enter in F-1
         status.
       </p>
 
@@ -819,9 +858,21 @@ export default function StemOptContent() {
           months.
         </li>
         <li>
-          A passport valid for at least six months after your date of
-          re-entry (or valid through entry, for listed countries
-          including India).
+          A passport valid for at least six months beyond your
+          intended stay in the United States — unless your country
+          is on the{" "}
+          <a
+            href="https://www.help.cbp.gov/s/article/Article-1238?language=en_US"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            CBP &ldquo;Six-Month Club&rdquo; list
+          </a>{" "}
+          of countries exempt from that extra six months, in which
+          case it need only be valid for your intended stay. India
+          is on that list; check the current list before you travel,
+          because it can change.
         </li>
         <li>
           A valid, current F-1 visa — or travel of under 30 days to a
@@ -850,7 +901,9 @@ export default function StemOptContent() {
         avoid it.</strong> USCIS may send a Request for Evidence
         while you are away, and your EAD is mailed only to a U.S.
         address — you need the physical card in hand to re-enter
-        after approval. If you exceed your unemployment limit while
+        after approval. Days abroad while unemployed count toward
+        the 150-day limit (employer-authorized leave and travel as
+        part of your job do not), and if you exceed the limit while
         outside the United States, you will not be eligible to
         re-enter in F-1 status at all.
       </p>
@@ -864,8 +917,7 @@ export default function StemOptContent() {
 
       <h2>What is NOT allowed on STEM OPT</h2>
       <p>
-        The rules here are stricter than on initial OPT, and the
-        commonest mistakes all come from treating STEM OPT like an
+        The rules here are stricter than on initial OPT, and the most common mistakes all come from treating STEM OPT like an
         open work permit. It is not. Every one of these is a
         condition of the extension itself.
       </p>
@@ -974,8 +1026,17 @@ export default function StemOptContent() {
         <strong>How long cap-gap lasts.</strong> Until April 1 of
         the fiscal year for which H-1B status is requested, or the
         validity start date of the approved petition, whichever is
-        earlier. This is the H-1B modernization rule, 89 FR 103054,
-        effective January 17, 2025 — previously the extension ended
+        earlier. This is the H-1B modernization final rule,{" "}
+        <a
+          href="https://www.federalregister.gov/documents/2024/12/18/2024-29354/modernizing-h-1b-requirements-providing-flexibility-in-the-f-1-program-and-program-improvements"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          89 FR 103054
+        </a>{" "}
+        (published December 18, 2024, effective January 17, 2025) —
+        previously the extension ended
         on October 1. Note that the USCIS Policy Manual still
         describes the old October 1 end date in places; the April 1
         date in the regulation is the one that governs. The extension
@@ -1003,12 +1064,13 @@ export default function StemOptContent() {
         .
       </p>
 
-      <h2>2026 rules tracker — what is proposed, blocked, or in effect</h2>
+      <h2>Rules tracker — what is proposed, blocked, or in effect</h2>
       <p>
-        Three 2026 developments matter for STEM OPT students. Only
-        one of them is a real proposal, one is blocked in court, and
-        one is only a review with no published text. Keep them
-        separate.
+        Five of the six items in the table at the top are detailed
+        here: two proposals, one rule vacated in court, one review
+        with no published text, and the unchanged STEM degree list.
+        The sixth item — the 24-month duration itself — is covered
+        in the section near the top. Keep them separate.
       </p>
       <p>
         <strong>The OPT fee proposal — proposed only.</strong> On
@@ -1030,10 +1092,10 @@ export default function StemOptContent() {
         the I-765 filing fee.
       </p>
       <p>
-        Comments on the proposed rule are due November 9, 2026, and
-        comments on the related information collection are due
-        December 7, 2026. No final rule exists and no effective date
-        exists. The proposal would take effect 60 days after a final
+        Comments on the proposed rule closed November 9, 2026, and
+        comments on the related information collection closed
+        December 7, 2026. As of December 26, 2026 no final rule has
+        been published and no effective date exists. The proposal would take effect 60 days after a final
         rule is published, and would apply only to OPT
         recommendations issued on or after that date — recommendations
         made before it are not charged. It covers OPT only, not CPT.
@@ -1054,7 +1116,7 @@ export default function StemOptContent() {
         for that one.
       </p>
       <p>
-        <strong>The Duration of Status rule — blocked.</strong> On
+        <strong>The Duration of Status rule — vacated.</strong> On
         July 17, 2026, DHS published a final rule, 91 FR 44976, that
         would have replaced admission for duration of status (D/S)
         for F, J and most I nonimmigrants with a fixed period of
@@ -1071,21 +1133,44 @@ export default function StemOptContent() {
         Saylor IV of the U.S. District Court for the District of
         Massachusetts issued a nationwide preliminary injunction
         postponing the rule in Presidents&rsquo; Alliance on Higher
-        Education and Immigration v. DHS, No. 1:26-cv-13799. Duration
-        of Status still applies, the 60-day grace period still
-        applies, and no I-539 extension of stay is currently required
-        for OPT or STEM OPT. The government has appealed to the First
-        Circuit. Everything in the paragraph above is hypothetical
-        while the injunction stands — but it could revive on short
-        notice if the injunction is lifted, so watch your DSO&rsquo;s
-        updates.
+        Education and Immigration v. DHS, No. 1:26-cv-13799. On
+        November 16, 2026 the same court granted summary judgment and
+        vacated the rule in its entirety under the Administrative
+        Procedure Act. Duration of Status still applies, the 60-day
+        grace period still applies, and no I-539 extension of stay is
+        required for OPT or STEM OPT. The government may appeal —
+        an appeal alone would not reinstate the vacated rule — so
+        watch your DSO&rsquo;s updates.
+      </p>
+      <p>
+        <strong>Premium processing clock — proposed change.</strong>{" "}
+        DHS published &ldquo;Amending the Premium Processing
+        Timeframe,&rdquo;{" "}
+        <a
+          href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          91 FR 82691
+        </a>{" "}
+        (RIN 1615-AD25, Docket USCIS-2026-0562), on December 15, 2026. The
+        30-business-day timeframe for F-1 I-765 premium requests would
+        not change in length, but the clock would start only when all
+        prerequisites are received and would stop for biometrics or
+        interview notices, and DHS could retain the premium fee for expanded investigation purposes. Comments are due February 16, 2027;
+        nothing is in effect. See our{" "}
+        <Link href="/blog/premium-processing-rule-2026" className="underline text-blue-600">
+          premium processing rule guide
+        </Link>
+        .
       </p>
       <p>
         <strong>The DHS review of OPT — no proposal yet.</strong>{" "}
         The January 9, 2026 letter from Secretary Noem and the
         regulatory-agenda entry RIN 1653-AA97, &ldquo;Practical
         Training,&rdquo; mean DHS is reviewing OPT and STEM OPT. As
-        of November 2026 there is no proposed rule, no text and no
+        of December 26, 2026 there is no proposed rule, no text and no
         comment period. Until a notice of proposed rulemaking appears
         in the Federal Register, there is nothing to comment on and
         nothing to comply with.
@@ -1155,8 +1240,8 @@ export default function StemOptContent() {
       <h3>Is STEM OPT now just one year instead of two?</h3>
       <p>
         No. STEM OPT is still a 24-month extension, and we found no
-        rule, proposal or bill to cut it to 12 months as of November
-        8, 2026. The section above explains where the rumor came
+        rule, proposal or bill to cut it to 12 months as of
+        December 26, 2026. The section above explains where the rumor came
         from — a DHS review letter, a misread fee proposal, and
         confusion with 12-month non-STEM OPT.
       </p>
@@ -1273,16 +1358,16 @@ export default function StemOptContent() {
       <h3>Does the proposed $70,000 OPT fee apply to me now?</h3>
       <p>
         No. It is only a proposal, published October 8, 2026, with
-        comments due November 9, 2026 — there is no final rule, no
+        comments closed November 9, 2026 — there is no final rule, no
         effective date, and nothing is owed today. If it ever takes
         effect, the school would pay it before recommending you, not
-        you. The full proposal is in the 2026 rules tracker above.
+        you. The full proposal is in the rules tracker above.
       </p>
 
       <h2>Sources</h2>
       <p>
         All facts in this guide were checked against the official
-        sources below on November 8, 2026. Immigration rules change
+        sources below on December 26, 2026. Immigration rules change
         often — check the official pages and your DSO before you
         file.
       </p>
@@ -1360,7 +1445,8 @@ export default function StemOptContent() {
             Extension
           </a>{" "}
           — STEM OPT students are not eligible for the up-to-540-day
-          automatic extension.
+          automatic extension; their separate automatic extension
+          is 180 days.
         </li>
         <li>
           <a
@@ -1479,7 +1565,7 @@ export default function StemOptContent() {
             64566 (October 8, 2026)
           </a>{" "}
           — the proposed $70,000 and $30,000 OPT fees; proposed
-          only, comments due November 9, 2026.
+          only, comments closed November 9, 2026.
         </li>
         <li>
           <a
@@ -1491,8 +1577,75 @@ export default function StemOptContent() {
             Federal Register — Establishing a Fixed Time Period of
             Admission, 91 FR 44976 (July 17, 2026)
           </a>{" "}
-          — the Duration of Status final rule, blocked by injunction
-          on September 14, 2026.
+          — the Duration of Status final rule, vacated November 16, 2026 after a September 14, 2026 injunction.
+        </li>
+        <li>
+          <a
+            href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Amending the Premium Processing
+            Timeframe, 91 FR 82691 (December 15, 2026)
+          </a>{" "}
+          — the proposed premium processing clock changes (RIN
+          1615-AD25); proposed only, comments due February 16, 2027.
+        </li>
+        <li>
+          <a
+            href="https://www.federalregister.gov/documents/2024/12/18/2024-29354/modernizing-h-1b-requirements-providing-flexibility-in-the-f-1-program-and-program-improvements"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Modernizing H-1B Requirements,
+            Providing Flexibility in the F-1 Program, 89 FR 103054
+            (December 18, 2024)
+          </a>{" "}
+          — the H-1B modernization final rule, effective January 17,
+          2025, that extended cap-gap to April 1.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/newsroom/news-releases/dhs-ends-automatic-extension-of-employment-authorization"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — DHS Ends Automatic Extension of Employment
+            Authorization
+          </a>{" "}
+          — the interim final rule ending the up-to-540-day
+          automatic extension for certain renewal categories filed
+          on or after October 30, 2025.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/newsroom/news-releases/uscis-to-modernize-fee-payments-with-electronic-funds"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — USCIS to Modernize Fee Payments with Electronic
+            Funds
+          </a>{" "}
+          — paper checks and money orders accepted only until
+          October 28, 2025; after that, Form G-1650 (ACH) or Form
+          G-1450 (card) for mailed filings.
+        </li>
+        <li>
+          <a
+            href="https://www.help.cbp.gov/s/article/Article-1238?language=en_US"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            CBP — Six Month Club passport validity requirements
+          </a>{" "}
+          — passports generally valid six months beyond the intended
+          stay, with listed countries (including India) exempt from
+          the extra six months.
         </li>
         <li>
           <a
@@ -1528,20 +1681,46 @@ export default function StemOptContent() {
             MIT International Students Office — Duration of Status
             Final Rule
           </a>{" "}
-          — the September 14, 2026 nationwide injunction in
+          — the September 14, 2026 injunction and November 16, 2026 vacatur in
           Presidents&rsquo; Alliance v. DHS, No. 1:26-cv-13799.
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
-        <em>
-          Published: November 8, 2026. Status last checked: November
-          8, 2026. Fees, rules, and court orders change — confirm
-          them on the linked USCIS and DHS pages before filing. Not
-          legal advice — consult an immigration attorney for your
-          case.
-        </em>
+        <em>Published: November 8, 2026. Status last checked: December 26, 2026.</em>
       </p>
+
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2>Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li><Link href="/blog/premium-processing-rule-2026" className="font-semibold text-blue-700 hover:underline">Proposed Premium Processing Rule (2026)</Link> — the December 15, 2026 proposal affecting the F-1 I-765 premium clock.</li>
+        <li><Link href="/blog/h1b-lottery" className="font-semibold text-blue-700 hover:underline">H-1B Lottery Guide</Link> — the cap seasons STEM OPT and cap-gap lead into.</li>
+        <li><Link href="/blog/uscis-filing-deadline-rule-2026" className="font-semibold text-blue-700 hover:underline">USCIS Filing Deadline Rule Changes Oct 23, 2026</Link> — which weekend deadlines still roll, and which no longer do.</li>
+      </ul>
     </>
   );
 }

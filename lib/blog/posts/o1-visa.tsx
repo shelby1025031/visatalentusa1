@@ -23,13 +23,13 @@ export default function O1VisaContent() {
         . This guide explains who qualifies,
         what the two classifications cover, what it costs, how long it
         takes, and the potential green-card options for O-1 holders. Figures checked
-        November 22, 2026 against USCIS, State Department, and Federal
+        December 26, 2026 against USCIS, State Department, and Federal
         Register sources.
       </p>
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">
-          O-1 Visa: Key Facts (November 22, 2026)
+          O-1 Visa: Key Facts (December 26, 2026)
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
           <li>
@@ -91,10 +91,10 @@ export default function O1VisaContent() {
             see the green card section.
           </li>
           <li>
-            <strong>2026 change:</strong> under USCIS Policy Alert PA-2026-05
+            <strong>Evidence-policy change:</strong> under USCIS Policy Alert PA-2026-05
             (August 5, 2026), officers may deny a petition without an RFE
             when required initial evidence is missing — file complete
-            evidence the first time. See the 2026 update below.
+            evidence the first time. See the update section below.
           </li>
         </ul>
       </div>
@@ -149,7 +149,7 @@ export default function O1VisaContent() {
           </li>
           <li>
             <a href="#fees" className="font-semibold text-blue-700 hover:underline">
-              O-1 visa cost in 2026: government filing fees and example budgets
+              O-1 visa cost: government filing fees and example budgets
             </a>
           </li>
           <li>
@@ -184,7 +184,7 @@ export default function O1VisaContent() {
           </li>
           <li>
             <a href="#changes-2026" className="font-semibold text-blue-700 hover:underline">
-              What is changing in 2026
+              What is changing
             </a>
           </li>
           <li>
@@ -710,13 +710,13 @@ export default function O1VisaContent() {
         page for the two filing methods.
       </p>
       <p>
-        Paper petitions go to a USCIS lockbox, not a service center. On
-        October 7, 2026, USCIS moved all paper Form I-129 filings to lockbox
-        facilities in Dallas, Phoenix, and Chicago; the 30-day grace period
-        for the old addresses ended November 9, 2026 — paper petitions
-        postmarked on or before that date to a prior location were still
-        accepted. Use the address for your classification, petitioner state,
-        and delivery method on USCIS&apos;s{" "}
+        Paper petitions go to a USCIS lockbox facility, not a service
+        center. USCIS changed the filing location for Form I-129 on
+        December 1, 2026, and provides a 30-day grace period: it will
+        accept forms postmarked on or before January 4, 2027, that are
+        sent to any prior filing location. Use the address for your
+        classification, petitioner state, and delivery method on
+        USCIS&apos;s{" "}
         <a target="_blank" rel="noopener noreferrer"
           href="https://www.uscis.gov/i-129-addresses"
           className="font-semibold text-blue-700 hover:underline"
@@ -876,6 +876,43 @@ export default function O1VisaContent() {
         beneficiary with a pending I-140 should still expect questions
         about the temporary nature of the trip.
       </p>
+      <p>
+        Where you apply matters. Under the State Department&apos;s{" "}
+        <a target="_blank" rel="noopener noreferrer"
+          href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html"
+          className="font-semibold text-blue-700 hover:underline"
+        >
+          country-of-residence guidance for nonimmigrant visa applicants
+        </a>
+        , applicants should schedule their interview at the U.S. embassy or
+        consulate in their country of nationality or residence, and must be
+        able to demonstrate residence in the country where they apply if
+        the place of application is based on residency. Nationals of
+        countries where the U.S. government is not conducting routine
+        nonimmigrant visa operations must apply at the designated embassy
+        or consulate, unless their residence is elsewhere. Applying
+        outside your country of nationality or residence, or your
+        designated processing post, may make it more difficult to qualify,
+        the fees paid will not be refunded and cannot be transferred, and
+        you should expect to wait significantly longer for an appointment.
+        Consular screening also now sits under{" "}
+        <a target="_blank" rel="noopener noreferrer"
+          href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
+          className="font-semibold text-blue-700 hover:underline"
+        >
+          Executive Order 14442
+        </a>{" "}
+        (December 9, 2026), &ldquo;Protecting Americans From Foreign
+        Extremism,&rdquo; which directs the Secretary of State to ensure
+        that consular officers, when adjudicating visa applications,
+        consider whether the applicant has engaged in, incited, or
+        expressed support for listed conduct — including sex crimes
+        against women or children, human or sex trafficking, violence
+        against law enforcement officers or other public officials,
+        defrauding the United States Government or taxpayers, and
+        hostility to Americans as a group, nationality, or historical
+        people.
+      </p>
       <h3>Changing status inside the United States</h3>
       <p>
         An eligible beneficiary in the United States may request a change of
@@ -911,7 +948,7 @@ export default function O1VisaContent() {
         business days, but it does not speed up a consular interview.
       </p>
 
-      <h2 id="fees">O-1 visa cost in 2026: government filing fees and example budgets</h2>
+      <h2 id="fees">O-1 visa cost: government filing fees and example budgets</h2>
       <p>
         The filing must include all required fees. The petitioner files the
         petition and the required fees must be paid with it; who bears each
@@ -922,7 +959,7 @@ export default function O1VisaContent() {
           href="https://www.uscis.gov/g-1055"
           className="font-semibold text-blue-700 hover:underline"
         >
-          Form G-1055, Edition 11/19/26
+          Form G-1055, Edition 11/30/26
         </a>
         , Appendix A: I-129), read directly from the schedule, and from the
         State Department&apos;s{" "}
@@ -940,7 +977,7 @@ export default function O1VisaContent() {
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-sm">
           <caption className="py-2 text-left text-sm font-semibold text-slate-700">
-            O-1 government filing fees (Form G-1055, Edition 11/19/26)
+            O-1 government filing fees (Form G-1055, Edition 11/30/26)
           </caption>
           <thead>
             <tr className="border-b-2 border-slate-200 text-left">
@@ -1129,8 +1166,7 @@ export default function O1VisaContent() {
         The statute sets the fee for fiscal year 2025 at the greater of $250
         or an amount the Secretary of Homeland Security establishes by rule,
         with annual inflation adjustments from fiscal year 2026. It does not
-        appear on the State Department&apos;s fee schedule, checked November
-        22, 2026, and DHS said in July 2025 that implementation would come
+        appear on the State Department&apos;s fee schedule, checked December 26, 2026, and DHS said in July 2025 that implementation would come
         in a future publication. The statute provides for the fee to be paid
         when the visa is issued, not with the I-129 petition. Verify the
         current implementation and amount on the State Department&apos;s
@@ -1658,10 +1694,10 @@ export default function O1VisaContent() {
         depends on the person&apos;s field, country of birth, and timeline.
       </p>
 
-      <h2 id="changes-2026">What Is Changing in 2026</h2>
+      <h2 id="changes-2026">What Is Changing</h2>
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
-          2026 update — November 22, 2026
+          Update — December 26, 2026
         </p>
         <ul className="mt-2 list-disc space-y-2 pl-5 text-sm text-amber-900">
           <li>
@@ -1738,6 +1774,29 @@ export default function O1VisaContent() {
             for what the proposal would change.
           </li>
           <li>
+            <strong>Premium processing clock (proposal, not a rule).</strong>{" "}
+            DHS published &ldquo;Amending the Premium Processing
+            Timeframe&rdquo; (
+            <a target="_blank" rel="noopener noreferrer"
+              href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+              className="font-semibold text-blue-700 hover:underline"
+            >
+              91 FR 82691
+            </a>
+            , December 15, 2026, FR Doc. 2026-25482, RIN 1615-AD25,
+            Docket USCIS-2026-0562). For O petitions the timeframe would stay at
+            15 business days, but the clock would start only when USCIS has
+            the form, fee and all prerequisites for adjudication, would stop
+            for biometrics/interview notices, and USCIS could retain the fee
+            without notice in wider investigation cases. Comments are due
+            February 16, 2027 (the date printed in the Federal Register);
+            nothing is in effect. See our{" "}
+            <Link href="/blog/premium-processing-rule-2026" className="font-semibold text-blue-700 hover:underline">
+              premium processing rule guide
+            </Link>
+            .
+          </li>
+          <li>
             <strong>Fees that did not change for O-1.</strong> The $100,000
             H-1B payment is not an O-1 petition fee. See{" "}
             <Link
@@ -1749,11 +1808,12 @@ export default function O1VisaContent() {
             for the latest on that payment. The Visa Integrity Fee,
             initially set to at least $250 and written into law in 2025, does
             not appear on the State Department&apos;s fee schedule, checked
-            November 22, 2026. Neither is an additional fee for filing the O-1 Form I-129 petition. The Visa Integrity Fee concerns visa issuance; check current implementation instructions. The premium
+            December 26, 2026. Neither is an additional fee for filing the O-1 Form I-129 petition. The Visa Integrity Fee concerns visa issuance; check current implementation instructions. The premium
             processing fee did change: $2,965 from March
             1, 2026, up from $2,805. And the G-1055 fee schedule itself is
-            now on Edition 11/19/26 — the only change in that edition is to
-            Form I-131, not to the I-129 O fees in this guide.
+            now on Edition 11/30/26 — the O petition fees in this guide
+            ($1,055 paper / $1,005 online, $530 small employer or nonprofit,
+            plus the Asylum Program Fee) are unchanged in that edition.
           </li>
         </ul>
       </div>
@@ -1884,7 +1944,7 @@ export default function O1VisaContent() {
         whichever is shorter, once during each authorized validity period —
         but you may not work during that grace period, and USCIS may shorten
         or eliminate it. DHS has proposed removing this grace period (see
-        the 2026 update above); it is still in effect. If employment ends
+        the update section above); it is still in effect. If employment ends
         for reasons other than your voluntary resignation, the employer and
         the petitioner, if different, are liable for the reasonable cost of
         your return transportation to your last place of residence before
@@ -1931,7 +1991,7 @@ export default function O1VisaContent() {
           </a>
           ; the USCIS O-1 visa page;
           8 CFR 214.2(o); and Form G-1055, the USCIS fee schedule. Figures in
-          this guide are as of November 22, 2026.
+          this guide are as of December 26, 2026.
         </li>
         <li>
           <strong>Eligibility and criteria:</strong> Definitions, criteria, petitioner rules, advisory opinions,
@@ -1950,18 +2010,18 @@ export default function O1VisaContent() {
           >
           USCIS O-1 page
           </a>{" "}
-          (all read in full on November 22, 2026).
+          (all read in full on December 26, 2026).
         </li>
         <li>
           <strong>I-129 O fees:</strong> The I-129 O fee lines ($1,055 paper / $1,005 online; $530 small employer or nonprofit;
           Asylum Program Fee $600 / $300 / $0) were read from Form G-1055,
-          Edition 11/19/26, Appendix A: I-129 (PDF pages 33–34), verified in
-          November 2026.
+          Edition 11/30/26, Appendix A: I-129.
         </li>
         <li>
           <strong>I-539 fees and details:</strong> The I-539 fee ($470 paper / $420 online) is from Form
-          G-1055; the 11/19/26 edition&apos;s only change was to Form I-131,
-          so the I-539 fee is unchanged from the prior edition. Form I-539
+          G-1055, Edition 11/30/26; USCIS&apos;s November 30, 2026 alert
+          says that edition adjusts the EB-5 immigration benefit request
+          fees and introduces Form I-527. Form I-539
           details are on USCIS&apos;s{" "}
           <a target="_blank" rel="noopener noreferrer"
           href="https://www.uscis.gov/i-539"
@@ -2058,7 +2118,7 @@ export default function O1VisaContent() {
           .
         </li>
         <li>
-          <strong>Evidence policy, 2026:</strong> The August 2026 evidence-policy update is in USCIS Policy Alert PA-2026-05,
+          <strong>Evidence policy:</strong> The August 2026 evidence-policy update is in USCIS Policy Alert PA-2026-05,
           &ldquo;Evidence, Requests for Evidence, and
           Notices of Intent to Deny&rdquo; (August 5, 2026), which revised Volume 1,
           Part E of the USCIS Policy Manual — see the live policy in{" "}
@@ -2093,6 +2153,19 @@ export default function O1VisaContent() {
           November 10, 2026.
         </li>
         <li>
+          <strong>Premium-processing timeframe proposal:</strong> The
+          premium-processing timeframe proposal is{" "}
+          <a target="_blank" rel="noopener noreferrer"
+            href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            91 FR 82691
+          </a>{" "}
+          (December 15, 2026), FR Doc. 2026-25482, RIN 1615-AD25,
+          Docket USCIS-2026-0562; comments are due February 16, 2027,
+          and nothing in the proposal is in effect.
+        </li>
+        <li>
           <strong>240-day rule:</strong> The 240-day continued-employment rule is 8 CFR 274a.12(b)(20).
         </li>
         <li>
@@ -2115,18 +2188,52 @@ export default function O1VisaContent() {
           ), initially set to at least
           $250 for fiscal year 2025 with annual inflation adjustments
           thereafter, but does not appear on the State Department&apos;s fee
-          schedule, checked November 22, 2026; DHS said in July 2025 that
+          schedule, checked December 26, 2026; DHS said in July 2025 that
           implementation would come in a future publication.
         </li>
         <li>
-          <strong>Filing addresses:</strong> Paper Form I-129 petitions go to USCIS lockboxes in Dallas, Phoenix, and Chicago — see USCIS&apos;s{" "}
+          <strong>Filing addresses:</strong> Paper Form I-129 petitions go
+          to a USCIS lockbox facility. USCIS changed the Form I-129 filing
+          location on December 1, 2026, with a 30-day grace period for
+          forms postmarked on or before January 4, 2027, sent to any prior
+          filing location — see USCIS&apos;s{" "}
+          <a target="_blank" rel="noopener noreferrer"
+          href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"
+          className="font-semibold text-blue-700 hover:underline"
+          >
+          Filing Locations and Online Filing Options Updates
+          </a>{" "}
+          page and its{" "}
           <a target="_blank" rel="noopener noreferrer"
           href="https://www.uscis.gov/i-129-addresses"
           className="font-semibold text-blue-700 hover:underline"
           >
           Direct Filing Addresses for Form I-129
-          </a>
-          .
+          </a>{" "}
+          page.
+        </li>
+        <li>
+          <strong>Where to apply and consular screening:</strong> The
+          country-of-nationality-or-residence instruction, the residence
+          requirement, the designated-post rule, and the fee and wait-time
+          warnings for applying elsewhere are from the State
+          Department&apos;s{" "}
+          <a target="_blank" rel="noopener noreferrer"
+          href="https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html"
+          className="font-semibold text-blue-700 hover:underline"
+          >
+          Adjudicating Nonimmigrant Visa (NIV) Applicants in Their
+          Country of Residence
+          </a>{" "}
+          guidance. The consular-screening considerations are from{" "}
+          <a target="_blank" rel="noopener noreferrer"
+          href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
+          className="font-semibold text-blue-700 hover:underline"
+          >
+          Executive Order 14442
+          </a>{" "}
+          (December 9, 2026), &ldquo;Protecting Americans From Foreign
+          Extremism,&rdquo; section 3(a).
         </li>
         <li>
           <strong>Consultation-letter fees (non-government examples):</strong> The Writers Guild of America East charges a $250 flat fee for O-1 advisory opinions, and Juilliard&apos;s O-1 filing guidance puts labor consultation fees at $100–$500 depending on the field and organization — see{" "}
@@ -2153,16 +2260,25 @@ export default function O1VisaContent() {
       <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
         <p>
           <strong>Disclaimer:</strong> This guide is for informational
-          purposes only and is not legal advice. Immigration rules change
-          frequently — consult a qualified immigration attorney for advice
-          about your specific situation. VisaTalentUSA is a{" "}
-          <a target="_blank" rel="noopener noreferrer"
-            href="https://hireskys.com"
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
             className="text-blue-700 underline underline-offset-2"
           >
             HireSkys
-          </a>{" "}
-          company.
+          </a>
+          .
         </p>
       </div>
 
@@ -2197,16 +2313,6 @@ export default function O1VisaContent() {
           </Link>{" "}
           — the proposed PERM changes that shape the EB-2 and EB-3 routes,
           which the O-1 to EB-1A path avoids entirely.
-        </li>
-        <li>
-          <Link
-            href="/blog/green-card-renewal"
-            className="font-semibold text-blue-700 hover:underline"
-          >
-            Green Card Renewal 2026: Form I-90 Fees, Timeline &amp; Steps
-          </Link>{" "}
-          — what happens after the green card is approved, including renewal
-          timing and fees.
         </li>
       </ul>
     </>
