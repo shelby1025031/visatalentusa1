@@ -1781,7 +1781,7 @@ export const blogPosts: BlogPostMeta[] = [
   excerpt:
     "IRS final rule TD 10064 ends the refunded child tax credit for H-1B-only families from tax year 2026. Who still qualifies, joint-return exception, Schedule 3-A.",
   datePublished: "2026-12-22T00:00:00+00:00",
-  dateModified: "2026-12-22T00:00:00+00:00",
+  dateModified: "2026-12-26T00:00:00+00:00",
   readingMinutes: 7,
   tags: ["Policy News", "Green Card", "H-1B Guides", "H-4 Visa"],
   faqs: [

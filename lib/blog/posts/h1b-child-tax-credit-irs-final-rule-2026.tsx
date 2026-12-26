@@ -25,20 +25,35 @@ export default function H1bChildTaxCreditIrsFinalRule2026Content() {
 
       <div className="rounded-lg border border-red-200 bg-red-50 p-5">
         <p className="font-semibold text-red-900">
-          Status as of December 22, 2026 — read this first
+          Status as of December 26, 2026 — read this first
         </p>
         <p className="mt-2 text-sm text-red-900">
           These are <strong>final regulations</strong> (TD 10064, RIN
-          1545-BS06, <a href="https://www.federalregister.gov/d/2026-26208">FR Doc. 2026-26208</a>), placed on public inspection
-          December 21, 2026 and scheduled for Federal Register
-          publication <strong>December 23, 2026</strong>. They apply to
-          tax years ending on or after the publication date, which
-          means <strong>tax year 2026 returns filed January–April
-          2027</strong> are the first affected. The regulations formally
-          take effect 60 days after publication. This article is
-          general information about a new rule,{" "}
+          1545-BS06, <a href="https://www.federalregister.gov/d/2026-26208">FR Doc. 2026-26208</a>), published in the Federal
+          Register on <strong>December 23, 2026</strong> (91 FR 85190).
+          They apply to tax years ending on or after the publication
+          date, which means <strong>tax year 2026 returns filed
+          January–April 2027</strong> are the first affected. The
+          regulations formally take effect{" "}
+          <strong>February 22, 2027</strong>. This article is general
+          information about a new rule,{" "}
           <strong>not tax or legal advice</strong> for your return —
           confirm your own situation with a qualified tax professional.
+        </p>
+        <p className="mt-2 text-sm text-red-900">
+          <strong>Lawsuit update:</strong> two federal lawsuits now
+          challenge the rule. The Center for Taxpayer Rights and the
+          CASH Campaign of Maryland sued in Washington, D.C. on
+          December 22, 2026 (No. 1:26-cv-04508), and six nonprofit
+          organizations led by the Cambridge Economic Opportunity
+          Committee sued in Massachusetts on December 23, 2026 (No.
+          1:26-cv-15634), asking the court to stay the rule and issue a
+          preliminary injunction, with a decision requested by{" "}
+          <strong>January 15, 2027</strong>. As of December 26,{" "}
+          <strong>no court has blocked the rule</strong> — filing a
+          lawsuit does not suspend it, so plan your 2026 return as if
+          the rule applies until a court orders otherwise. We will
+          update this box when either court rules.
         </p>
       </div>
 
