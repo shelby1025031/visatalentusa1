@@ -5,19 +5,19 @@ export default function GreenCardRenewalContent() {
     <>
       <p className="lead">
         How do you renew a green card? You file Form I-90, Application to
-        Replace Permanent Resident Card. In 2026 the filing fee is{" "}
+        Replace Permanent Resident Card. The filing fee is{" "}
         <strong>$415 online or $465 on paper</strong>, biometrics included
         — there is no separate biometrics fee. File within six months of
         the expiration date printed on your card. Once USCIS accepts your
         filing, the renewal receipt notice (Form I-797C) automatically
         extends your expired card for <strong>36 months</strong> when shown
-        together with the card — so you can keep working and travelling
+        together with the card — so you can keep working and traveling
         while the new card is on its way. Your permanent resident status
         itself never expires when the card does; only the proof expires.
         This guide covers the fee, the filing window, the step-by-step
         process, the current processing times, and how to prove your
         status while you wait — every figure checked against USCIS
-        sources on November 16, 2026.
+        sources on December 26, 2026.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
@@ -49,11 +49,12 @@ export default function GreenCardRenewalContent() {
           </li>
           <li>
             <strong>Processing time:</strong> USCIS&apos;s
-            processing-times tool currently shows 80% of 10-year
-            renewals completed within 10.5 months, and 80% of
-            replacement or initial issuances within 6 months. A limited
-            tracked sample (85 cases) shows a median of about 7.1
-            months. There is no premium processing for Form I-90.
+            processing-times tool&apos;s December 15, 2026 update shows
+            80% of 10-year renewals completed within 10 months, and 80%
+            of replacement or initial issuances within 6.5 months.
+            USCIS&apos;s historic national median for I-90 replacement
+            or renewal was 6.8 months in FY2026 — a different measure
+            from the tool&apos;s 80% figure. There is no premium processing for Form I-90.
           </li>
           <li>
             <strong>Conditional residents do NOT use I-90 to
@@ -77,9 +78,9 @@ export default function GreenCardRenewalContent() {
           </li>
           <li>
             <strong>Figures source:</strong> USCIS Form G-1055, Fee
-            Schedule, edition 10/26/26; the USCIS Form I-90 page and
+            Schedule, edition 11/30/26; the USCIS Form I-90 page and
             Replace Your Green Card page; and the USCIS processing-times
-            tool — all checked November 16, 2026.
+            tool — all checked December 26, 2026.
           </li>
         </ul>
       </div>
@@ -127,7 +128,7 @@ export default function GreenCardRenewalContent() {
               <th scope="col">Your situation</th>
               <th scope="col">Form</th>
               <th scope="col">When</th>
-              <th scope="col">Fee (2026)</th>
+              <th scope="col">Fee</th>
             </tr>
           </thead>
           <tbody>
@@ -165,7 +166,7 @@ export default function GreenCardRenewalContent() {
               <td>2-year conditional card, EB-5 investor, expiring</td>
               <td>Form I-829, Petition by Investor to Remove Conditions</td>
               <td>In the 90 days before the 2nd anniversary</td>
-              <td>$3,750 ($5,000 for filings postmarked on or after November 30, 2026)</td>
+              <td>$5,000 (current fee under G-1055 edition 11/30/26; $3,750 was the pre-November 30, 2026 fee)</td>
             </tr>
             <tr>
               <td>Conditional resident needing a replacement (lost, stolen, damaged, wrong info) and the card is NOT expiring within 90 days</td>
@@ -213,12 +214,19 @@ export default function GreenCardRenewalContent() {
         citizenship.
       </p>
 
-      <h2>How much does green card renewal cost in 2026?</h2>
+      <h2>How much does green card renewal cost?</h2>
       <p>
         The fee is <strong>$415 if you file online</strong> and{" "}
         <strong>$465 if you file on paper</strong>. The $50 difference is
-        an online-filing discount written into the fee regulation (8 CFR
-        106.1(g)) — it is not a separate charge. Biometrics are included
+        an online-filing discount written into the fee regulation (<a
+          href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-106"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          8 CFR 106.1(g)
+        </a>
+        ) — it is not a separate charge. Biometrics are included
         in both amounts; there is no separate biometrics fee. These
         figures come from{" "}
         <a
@@ -229,12 +237,12 @@ export default function GreenCardRenewalContent() {
         >
           USCIS Form G-1055, Fee Schedule
         </a>
-        , edition 10/26/26, checked November 16, 2026.
+        , edition 11/30/26, checked December 26, 2026.
       </p>
       <div className="overflow-x-auto rounded-lg border border-slate-200">
         <table>
           <caption className="sr-only">
-            Form I-90 fees by filing situation, 2026
+            Form I-90 fees by filing situation
           </caption>
           <thead>
             <tr>
@@ -274,7 +282,15 @@ export default function GreenCardRenewalContent() {
       </div>
       <p>
         The fee has not changed since April 1, 2024, when the DHS fee
-        rule (89 FR 6194) took effect. Before that date the structure
+        rule (<a
+          href="https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          89 FR 6194
+        </a>
+        ) took effect. Before that date the structure
         was different — $455 plus an $85 biometrics fee, $540 in total.
         There is no premium processing for Form I-90:
         no payment buys faster service. USCIS may expedite a case at its
@@ -330,8 +346,15 @@ export default function GreenCardRenewalContent() {
         File Form I-90 when your card <strong>has expired or will expire
         within the next six months</strong> — USCIS states the rule as
         &ldquo;within six months,&rdquo; not as a fixed number of days,
-        because calendar months are not all the same length (8 CFR
-        264.5(b)(2)). USCIS states the rule the same way on its{" "}
+        because calendar months are not all the same length (<a
+          href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-264/section-264.5"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          8 CFR 264.5(b)(2)
+        </a>
+        ). USCIS states the rule the same way on its{" "}
         <a
           href="https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card"
           target="_blank"
@@ -357,7 +380,7 @@ export default function GreenCardRenewalContent() {
         time. There is no deadline, no late penalty and no fine for the
         filing itself — but delay has practical costs: until the receipt
         notice arrives, arranging acceptable documentation takes more
-        effort, and travel and administrative tasks (licence renewal,
+        effort, and travel and administrative tasks (license renewal,
         accounts, benefits) can become difficult. That is a filing rule,
         not the whole legal picture: the separate duty to carry valid
         proof of registration is discussed in the &ldquo;What happens if
@@ -394,7 +417,7 @@ export default function GreenCardRenewalContent() {
         <li>
           <strong>Lost, stolen or destroyed card:</strong> a copy of a
           government-issued photo ID, such as a passport or
-          driver&apos;s licence. USCIS does not require a police report
+          driver&apos;s license. USCIS does not require a police report
           for a lost or stolen card.
         </li>
         <li>
@@ -462,7 +485,7 @@ export default function GreenCardRenewalContent() {
         appointment notice (a separate Form I-797C) with the date, time
         and location of the Application Support Center serving your
         address. Bring the appointment notice and a valid photo ID —
-        your passport, driver&apos;s licence, or the expiring card.
+        your passport, driver&apos;s license, or the expiring card.
         At the appointment USCIS takes your fingerprints, photograph and
         digital signature. The receipt notice is not the biometrics
         notice: it does not tell you when or where to appear.
@@ -496,10 +519,10 @@ export default function GreenCardRenewalContent() {
         >
           processing-times tool
         </a>{" "}
-        currently shows that <strong>80% of 10-year renewals are
-        completed within 10.5 months</strong>, and <strong>80% of
-        initial issuances and replacements within 6 months</strong> —
-        checked November 16, 2026, at the Service Center Operations
+        December 15, 2026 update shows that <strong>80% of 10-year
+        renewals are completed within 10 months</strong>, and{" "}
+        <strong>80% of initial issuances and replacements within 6.5
+        months</strong> — rechecked December 26, 2026, at the Service Center Operations
         office, the only office that publishes I-90 times. USCIS states
         its goal is to process all I-90s within 120 days, but the
         published 80% figures are longer than that goal, and the tool
@@ -507,17 +530,13 @@ export default function GreenCardRenewalContent() {
         rather than relying on any guide&apos;s snapshot.
       </p>
       <p>
-        A limited tracked sample tells a different story, but it is not
-        comparable to the figures above: Casetracker.io, reporting on 85
-        I-90 cases decided in the last 12 months, shows a median of
-        about 7.1 months, with the middle half of cases finishing
-        between 4.9 and 9.8 months. That is a median — the 50th
-        percentile — across a small, self-selected sample, while the
-        USCIS figures are 80th-percentile figures across all cases, so
-        the two numbers do not show that tracked cases run faster. Treat
-        the tracked median as a limited sample observation, not a
-        promise. There is no premium processing for Form I-90, so no
-        payment shortens the wait.
+        Do not confuse that 80% figure with a median. USCIS&apos;s
+        historic processing-times table puts the FY2026 national median
+        for I-90 replacement or renewal at 6.8 months (half of cases
+        completed by then), up from 4.1 months in FY2025. The median and
+        the current tool&apos;s 80% figure measure different sets over
+        different periods. There is no premium processing for Form
+        I-90, so no payment shortens the wait.
       </p>
       <p>
         You can check your own case with the 13-character receipt number
@@ -575,7 +594,7 @@ export default function GreenCardRenewalContent() {
         document — identity and employment authorization in one — for
         the 36-month extension period. But the green card is not the only
         option: a lawful permanent resident may instead present a List B
-        identity document (such as a state-issued driver&apos;s licence)
+        identity document (such as a state-issued driver&apos;s license)
         together with a List C document (such as an unrestricted Social
         Security card). The employee chooses which acceptable documents
         to present; an employer may not demand a specific one. And if
@@ -633,14 +652,14 @@ export default function GreenCardRenewalContent() {
         government ID to the appointment.
       </p>
       <p>
-        One honest limitation: a driver&apos;s licence or state ID is a
+        One honest limitation: a driver&apos;s license or state ID is a
         state matter, not a federal one. The expired card plus receipt
         notice is evidence of status, but each state&apos;s DMV and
         REAL ID rules differ on what it accepts and for how long, and
         some DMV staff are unfamiliar with the extension notice. This
         guide cannot promise that every DMV will accept the combination
         — and neither can any other guide, because no federal source
-        says so. If a licence renewal is urgent, an ADIT stamp is the
+        says so. If a license renewal is urgent, an ADIT stamp is the
         safer document to carry.
       </p>
 
@@ -701,13 +720,21 @@ export default function GreenCardRenewalContent() {
         loss of status. Without a valid card — or the receipt notice that
         extends it — you lose the card-plus-receipt combination for Form
         I-9 and for re-entry, and you will struggle to renew a
-        driver&apos;s licence, open accounts, or prove status for
+        driver&apos;s license, open accounts, or prove status for
         benefits. (Form I-9 itself has alternatives — a List B identity
         document plus an unrestricted Social Security card also works,
         and an existing employer generally should not reverify you — see
         the proof-of-status section above.) The law also requires every
         noncitizen aged 18 or older to carry valid proof of registration
-        at all times (INA 264(e)). That duty is the legal basis for the
+        at all times (<a
+          href="https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapII-partVII-sec1304.htm"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          INA 264(e)
+        </a>
+        ). That duty is the legal basis for the
         &ldquo;carry valid proof&rdquo; rule — and it is one more reason
         not to let the card lapse.
       </p>
@@ -758,8 +785,37 @@ export default function GreenCardRenewalContent() {
         </li>
       </ul>
       <p>
+        <strong>File complete evidence the first time.</strong> Under
+        USCIS Policy Alert{" "}
+        <a
+          href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          PA-2026-05
+        </a>{" "}
+        (August 5, 2026), officers may deny an application that is
+        missing required initial evidence without first issuing a
+        request for evidence (RFE) or a notice of intent to deny
+        (NOID). The policy applies to benefit requests pending on or
+        filed on or after August 5, 2026. An incomplete filing no
+        longer guarantees an RFE, so include all required initial
+        evidence — for example, the copy of your card or the legal
+        proof of a name change — when you file, rather than expecting
+        a chance to add it later.
+      </p>
+      <p>
         You cannot appeal an I-90 denial — the regulation itself says
-        no appeal lies from the decision (8 CFR 264.5(f)). What you can
+        no appeal lies from the decision (<a
+          href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-264/section-264.5"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          8 CFR 264.5(f)
+        </a>
+        ). What you can
         do is file a motion on{" "}
         <a
           href="https://www.uscis.gov/i-290b/eligibility"
@@ -786,7 +842,7 @@ export default function GreenCardRenewalContent() {
 
       <h2>Frequently Asked Questions</h2>
 
-      <h3>How much does it cost to renew a green card in 2026?</h3>
+      <h3>How much does it cost to renew a green card?</h3>
       <p>
         $415 if you file online, $465 if you file on paper — biometrics
         included, with no separate biometrics fee. Three cases pay $0: a
@@ -794,8 +850,9 @@ export default function GreenCardRenewalContent() {
         caused by a DHS error, and a child who turned 14 whose card
         expires after their 16th birthday, if the application is filed
         within 30 days of the 14th birthday. The fee has not changed
-        since April 1, 2024. A fee waiver is available on Form I-912 for
-        those who qualify — paper filing is the safe route, and USCIS
+        since April 1, 2024. A fee waiver is available on Form I-912 (current edition
+        12/03/26; USCIS also accepts prior editions or a written
+        request) for those who qualify — paper filing is the safe route, and USCIS
         recently listed a PDF-upload option for I-912, so confirm the
         accepted method on the day you file.
       </p>
@@ -812,12 +869,11 @@ export default function GreenCardRenewalContent() {
 
       <h3>How long does green card renewal take?</h3>
       <p>
-        USCIS&apos;s processing-times tool currently shows 80% of
-        10-year renewals completed within 10.5 months, and 80% of
-        initial issuances and replacements within 6 months. A limited
-        tracked sample (85 cases on Casetracker.io) shows a median of
-        about 7.1 months — a median across a small sample, not
-        comparable to the USCIS 80th-percentile figures. There is no
+        USCIS&apos;s December 15, 2026 processing-times update shows
+        80% of 10-year renewals completed within 10 months, and 80% of
+        initial issuances and replacements within 6.5 months. USCIS&apos;s
+        FY2026 historic national median for I-90 replacement or renewal
+        was 6.8 months — a median, not comparable to the 80% figure. There is no
         premium processing for Form I-90, and USCIS republishes its
         figures regularly, so check the tool on the day you file.
       </p>
@@ -893,7 +949,7 @@ export default function GreenCardRenewalContent() {
             USCIS — Form I-90, Application to Replace Permanent Resident Card
           </a>{" "}
           — form edition 01/20/25, Phoenix lockbox addresses, and the
-          online filing option. Checked November 16, 2026.
+          online filing option. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -906,7 +962,7 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — the six-month filing window, the 36-month receipt extension,
           and the USCIS Contact Center number (800-375-5283). Checked
-          November 16, 2026.
+          December 26, 2026.
         </li>
         <li>
           <a
@@ -918,7 +974,7 @@ export default function GreenCardRenewalContent() {
             USCIS — USCIS Extends Green Card Validity Extension to 36 Months for Green Card Renewals
           </a>{" "}
           — effective September 10, 2024 (announced September 18, 2024);
-          previously 24 months. Checked November 16, 2026.
+          previously 24 months. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -929,8 +985,8 @@ export default function GreenCardRenewalContent() {
           >
             USCIS — Form G-1055, Fee Schedule
           </a>{" "}
-          — edition 10/26/26: I-90 $415 online / $465 paper (and the $0
-          cases), I-131A $575, I-290B $800. Checked November 16, 2026.
+          — edition 11/30/26: I-90 $415 online / $465 paper (and the $0
+          cases), I-131A $575, I-290B $800, I-829 $5,000. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -943,7 +999,7 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — 8 CFR 106.2(a)(1) (I-90 $465), 106.2(a)(8) (I-131A $575),
           106.2(a)(16) (I-290B $800), and 106.1(g) (the $50 online
-          filing discount). Checked November 16, 2026.
+          filing discount). Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -956,7 +1012,7 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — the six-month rule, the reasons to file, the conditional
           resident 90-day rule, and &ldquo;no appeal shall lie from
-          this decision.&rdquo; Checked November 16, 2026.
+          this decision.&rdquo; Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -969,7 +1025,7 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — a new-hire LPR may present a List A document or a List B and
           C combination, and reverification is never required when a
-          Permanent Resident Card expires. Checked November 16, 2026.
+          Permanent Resident Card expires. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -984,7 +1040,7 @@ export default function GreenCardRenewalContent() {
           expires; waiver requests before, during, or after the 90-day
           window, until a final order of removal is issued; death of the
           petitioning spouse or stepparent is an individual filing
-          request, not a waiver. Checked November 16, 2026.
+          request, not a waiver. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -998,7 +1054,7 @@ export default function GreenCardRenewalContent() {
           — waiver requests may be filed before, during, or after the
           90-day period, until a final order of removal is issued; death
           of the petitioning spouse is an individual filing request, not
-          a waiver (Chapter 4). Checked November 16, 2026.
+          a waiver (Chapter 4). Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1011,7 +1067,8 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — the three waiver tests (means-tested benefit, income at or
           below 150% of the Federal Poverty Guidelines, financial
-          hardship) and the newly listed PDF-upload option.
+          hardship) and the newly listed PDF-upload option. Checked
+          December 26, 2026.
         </li>
         <li>
           <a
@@ -1023,7 +1080,7 @@ export default function GreenCardRenewalContent() {
             USCIS — Tips for Filing Forms Online
           </a>{" "}
           — &ldquo;you cannot file online if you are requesting a fee
-          waiver.&rdquo;
+          waiver.&rdquo; Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1035,7 +1092,7 @@ export default function GreenCardRenewalContent() {
             USCIS — Form I-131A, Application for Travel Document (Carrier Documentation)
           </a>{" "}
           — lost card abroad, and the expired 10-year card boarding
-          rule.
+          rule. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1048,7 +1105,7 @@ export default function GreenCardRenewalContent() {
           </a>{" "}
           — SB-1 eligibility: LPR status at departure, intent to return
           not abandoned, and a prolonged stay caused by reasons beyond
-          your control. Checked November 16, 2026.
+          your control. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1059,7 +1116,7 @@ export default function GreenCardRenewalContent() {
           >
             USCIS — Form I-290B eligibility
           </a>{" "}
-          — I-90: appeal no, motion yes.
+          — I-90: appeal no, motion yes. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1071,7 +1128,7 @@ export default function GreenCardRenewalContent() {
             USCIS Policy Manual, Volume 11, Part B, Chapter 2 — Replacement of a Permanent Resident Card
           </a>{" "}
           — ADIT stamps, the 90-day biometrics completion rule, and
-          denial procedures.
+          denial procedures. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1083,8 +1140,9 @@ export default function GreenCardRenewalContent() {
             USCIS — Case Processing Times
           </a>{" "}
           — Form I-90 at Service Center Operations: 80% of 10-year
-          renewals within 10.5 months; 80% of initial issuances and
-          replacements within 6 months. Checked November 16, 2026.
+          renewals within 10 months; 80% of initial issuances and
+          replacements within 6.5 months (December 15, 2026 update;
+          rechecked December 26, 2026).
         </li>
         <li>
           <a
@@ -1096,7 +1154,7 @@ export default function GreenCardRenewalContent() {
             USCIS — Commonly Asked Questions About the Naturalization Process
           </a>{" "}
           — lawful permanent resident status does not expire, and the
-          24-month N-400 receipt extension.
+          24-month N-400 receipt extension. Checked December 26, 2026.
         </li>
         <li>
           <a
@@ -1110,53 +1168,86 @@ export default function GreenCardRenewalContent() {
           — the March 2023 mail-delivery option for ADIT stamps, and the
           validity rule: decided case by case, normally not more than
           one year unless a regulation or policy provides otherwise.
+          Checked December 26, 2026.
         </li>
         <li>
-          Secondary source, labelled as such:{" "}
+          <a href="https://egov.uscis.gov/processing-times/historic-pt" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            USCIS — Historic Processing Times
+          </a>{" "}
+          — FY2026 national median for I-90 replacement or renewal:
+          6.8 months. Checked December 26, 2026.
+        </li>
+        <li>
           <a
-            href="https://casetracker.io/processing-times/i-90"
+            href="https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="underline text-blue-600"
           >
-            Casetracker.io — Form I-90 processing times
+            USCIS Policy Alert PA-2026-05 — Evidence, Requests for Evidence, and Notices of Intent to Deny
           </a>{" "}
-          — tracked real-world median of about 7.1 months across 85
-          cases decided in the last 12 months. Tracked data, not an
-          official figure.
+          — August 5, 2026: officers may deny a benefit request missing
+          required initial evidence without first issuing an RFE or
+          NOID; applies to requests pending on or filed on or after
+          August 5, 2026. Checked December 26, 2026.
         </li>
       </ul>
 
-      <h2>Related guides</h2>
-      <ul>
-        <li>
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is for informational
+          purposes only and is not legal or tax advice, and has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
           <Link
-            href="/blog/h1b-to-green-card"
-            className="underline text-blue-600"
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
           >
-            VisaTalentUSA — H-1B to Green Card: The Complete 2026 Guide
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
+          <a
+            href="https://www.hireskys.com"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            HireSkys
+          </a>
+          .
+        </p>
+      </div>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">
+            H-1B to Green Card: The Complete 2026 Guide
           </Link>{" "}
           — the path from H-1B status to permanent residence (PERM,
           I-140, I-485), for readers who do not yet hold a green card.
         </li>
         <li>
-          <Link
-            href="/blog/i140-processing-time"
-            className="underline text-blue-600"
-          >
-            VisaTalentUSA — I-140 Processing Time
+          <Link href="/blog/i140-processing-time" className="font-semibold text-blue-700 hover:underline">
+            I-140 Processing Time 2026
           </Link>{" "}
           — how long the immigrant petition behind most employment-based
           green cards takes.
+        </li>
+        <li>
+          <Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">
+            January 2027 Visa Bulletin
+          </Link>{" "}
+          — current employment-based priority-date movement for readers
+          still on the path to a green card.
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 16, 2026. Status last checked: November 16,
+          Published: November 16, 2026. Status last checked: December 26,
           2026. Fees, filing addresses, and processing times change —
-          confirm them on the linked USCIS pages before filing. Not legal
-          advice — consult an immigration attorney for your case.
+          confirm them on the linked USCIS pages before filing.
         </em>
       </p>
     </>

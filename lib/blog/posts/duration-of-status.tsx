@@ -13,35 +13,46 @@ export default function DurationOfStatusContent() {
         up to four years. One day before it was due to take effect, a
         federal court blocked it nationwide — and on November 16,
         2026, the same court vacated the rule in its entirety. As of
-        November 17, 2026, duration of status is still the law, the
+        December 26, 2026, duration of status is still the law, the
         60-day F-1 grace
         period still applies, and no F-1 or J-1 student needs to file
         an extension of stay. This guide explains what D/S is, how to
         keep it, what ends it, the unlawful presence rules that follow
-        a violation, and the full litigation timeline — with the
-        what happens next and the F-1 to H-1B path that
+        a violation, and the full litigation timeline — with what happens next and the F-1 to H-1B path that
         follows graduation.
       </p>
 
-      <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-5">
-        <p className="font-semibold text-emerald-900">
-          Update — November 17, 2026: the rule was vacated
+      <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
+        <p className="font-semibold text-blue-900">
+          Update — December 26, 2026: D/S remains in effect after vacatur
         </p>
-        <p className="mt-2 text-sm text-emerald-900">
+        <p className="mt-2 text-sm text-blue-900">
           On November 16, 2026, Judge F. Dennis Saylor IV of the U.S.
           District Court for the District of Massachusetts granted the
           plaintiffs&rsquo; motion for summary judgment and vacated
           the DHS final rule (91 FR 44976) in its entirety under the
-          Administrative Procedure Act — arbitrary, capricious, an
-          abuse of discretion, and otherwise not in accordance with
-          law. Duration of status remains the law nationwide: the
+          Administrative Procedure Act. The court rested on two
+          grounds: first, the rule was arbitrary and capricious —
+          DHS had not appropriately weighed costs and benefits, its
+          fraud and national-security rationales did not support the
+          action, it had not considered less burdensome alternatives
+          (including fuller use of the existing SEVIS system), and it
+          had not adequately answered significant comments; second,
+          the rule&rsquo;s limits on F-1 academic mobility were
+          contrary to statutory authority, 8 U.S.C.
+          &sect;1101(a)(15)(F). Duration of status remains the law nationwide: the
           60-day F-1 grace period still applies, and no F-1 or J-1
-          student needs to file an extension of stay. The government
-          has until January 15, 2027 to appeal the final judgment to
-          the First Circuit; only a stay granted on appeal could bring
-          the rule back into effect while the case runs. As of
-          November 17, 2026, no appeal had been filed and neither DHS
-          nor USCIS had published a statement about the vacatur. Read
+          student needs to file an extension of stay. The appeal deadline is January 15, 2027 by our count — computed
+          as 60 days after November 16, 2026 under FRAP 4(a)(1)(B), not
+          a date printed in the judgment. Only a stay granted on appeal
+          could bring the rule back into effect while the case runs. DHS
+          and USCIS have since published vacatur notices; USCIS says it
+          continues to accept the 08/28/24 Form I-539 and 08/21/25 Form
+          I-765 and is not accepting the 09/15/26 editions until further
+          notice. A December 14, 2026 joint status report, as reported
+          by the plaintiffs, said the government had not yet appealed
+          the final judgment and was considering voluntarily dismissing
+          the now-moot preliminary-injunction appeal. Read
           the court&rsquo;s order (ECF No. 73){" "}
           <a
             href="https://www.presidentsalliance.org/wp-content/uploads/2026/11/2026-11-16-District-Judge-dckt-73_0.pdf"
@@ -60,7 +71,7 @@ export default function DurationOfStatusContent() {
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
           <li>
             <a href="#status-2026" className="underline text-blue-600">
-              Duration of status in 2026 — what is in effect, proposed,
+              Duration of status — what is in effect, proposed,
               or vacated
             </a>
           </li>
@@ -110,7 +121,7 @@ export default function DurationOfStatusContent() {
           </li>
           <li>
             <a href="#the-2026-rule" className="underline text-blue-600">
-              The 2026 rule that would have ended duration of status
+              The rule that would have ended duration of status
             </a>
           </li>
           <li>
@@ -210,7 +221,7 @@ export default function DurationOfStatusContent() {
         </ul>
       </div>
 
-      <h2 id="status-2026">Duration of status in 2026 — what is in effect, proposed, or vacated</h2>
+      <h2 id="status-2026">Duration of status — what is in effect, proposed, or vacated</h2>
       <p>
         Four different 2026 developments get mixed up in social media
         posts about student visas. They are not the same thing, and
@@ -223,12 +234,12 @@ export default function DurationOfStatusContent() {
         <table>
           <caption className="sr-only">
             Status of duration of status rules and proposals as of
-            November 17, 2026
+            December 26, 2026
           </caption>
           <thead>
             <tr>
               <th scope="col">Rule or proposal</th>
-              <th scope="col">Status on November 17, 2026</th>
+              <th scope="col">Status on December 26, 2026</th>
             </tr>
           </thead>
           <tbody>
@@ -268,8 +279,10 @@ export default function DurationOfStatusContent() {
             <tr>
               <td>OPT fee proposal — $70,000 initial, $30,000 subsequent</td>
               <td>
-                Proposed only. Comments closed November 9, 2026.
-                Nothing is owed today. See the{" "}
+                Proposed only. Main comments closed November 9, 2026 and
+                Paperwork Reduction Act comments closed December 7, 2026;
+                no final rule or effective date had been published as of
+                December 26, 2026. Nothing is owed today. See the{" "}
                 <Link href="/blog/stem-opt" className="underline text-blue-600">
                   STEM OPT guide
                 </Link>{" "}
@@ -527,7 +540,7 @@ export default function DurationOfStatusContent() {
               </td>
             </tr>
             <tr>
-              <td>If the blocked rule takes effect</td>
+              <td>If the vacated rule had taken effect</td>
               <td>
                 F-1 grace period cut from 60 days to 30 days, and
                 post-completion OPT must start within 30 days of the
@@ -564,19 +577,21 @@ export default function DurationOfStatusContent() {
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
-          Warning — two official pages are out of date
+          Caution — pre-vacatur pages may describe the rule as live
         </p>
         <p className="mt-2 text-sm text-amber-900">
-          DHS published no Federal Register notice about the
-          September 14 court order, so the eCFR — the online Code of
-          Federal Regulations — shows the new fixed-admission text as
-          if it were current law, with no note that it is blocked.
-          DHS&rsquo;s own Study in the States page on the rule is
-          still dated September 10, 2026, and does not mention the
-          court order. Check the date on any official page before
-          relying on it, and treat the court order — not the eCFR
-          text — as the governing document until a court or a new
-          Federal Register notice says otherwise.
+          The fixed-admission rule was vacated in its entirety on
+          November 16, 2026, so duration of status — not a fixed
+          admission period — is what governs F-1, J-1 and I
+          nonimmigrants today. Pages published before the vacatur,
+          including official pages that have not been updated since,
+          may still describe the fixed periods, the 30-day F-1 grace
+          period, or a Form I-539 extension requirement as if they
+          were coming or already in force. Check the date on any page
+          before relying on it, and treat the court&rsquo;s November
+          16, 2026 order as the governing document unless a stay on
+          appeal or a new Federal Register notice changes the
+          position.
         </p>
       </div>
 
@@ -758,6 +773,36 @@ export default function DurationOfStatusContent() {
         legal advice before you file, not after a denial.
       </p>
       <p>
+        Two filing points matter if you do file Form I-539. First,
+        USCIS changed the Form I-539 filing locations on December 1,
+        2026: if you file by mail, use the current filing address for
+        your reason for filing on the USCIS filing-addresses page —
+        USCIS said it would accept forms sent to a prior filing
+        location if postmarked on or before January 4, 2027 (see{" "}
+        <a
+          href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          USCIS filing-location updates
+        </a>
+        ). Second, file complete: under USCIS Policy Alert
+        PA-2026-05 (August 5, 2026), USCIS may deny a benefit request
+        without first issuing a Request for Evidence or a Notice of
+        Intent to Deny if required initial evidence is missing or
+        eligibility is not shown at filing (see{" "}
+        <a
+          href="https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-blue-600"
+        >
+          the USCIS alert
+        </a>
+        ). Do not count on a chance to fix a missing document later.
+      </p>
+      <p>
         J-1 reinstatement works differently, and there is no Form
         I-539 for it. Under 22 CFR 62.45, the sponsor&rsquo;s
         Responsible Officer may correct minor or technical
@@ -784,7 +829,7 @@ export default function DurationOfStatusContent() {
         decision to make with a lawyer, not alone.
       </p>
 
-      <h2 id="the-2026-rule">The 2026 rule that would have ended duration of status</h2>
+      <h2 id="the-2026-rule">The rule that would have ended duration of status</h2>
       <p>
         On July 17, 2026, the Department of Homeland Security
         published a final rule titled &ldquo;Establishing a Fixed
@@ -805,7 +850,7 @@ export default function DurationOfStatusContent() {
         today and the law that would have come.
       </p>
       <p>
-        The rule replaces duration of status with a fixed admission
+        The rule would have replaced duration of status with a fixed admission
         period: the length of the program on the I-20 or DS-2019, up
         to four years, plus 30 days to arrive before the program
         starts and 30 days to depart after it ends. The 30 days
@@ -826,7 +871,7 @@ export default function DurationOfStatusContent() {
         first academic year unless SEVP issues an exception; at
         graduate level and above, no change of educational objectives
         at any point, and no transfer at any point unless SEVP issues
-        an exception. DHS may delay or suspend those three
+        an exception. DHS could have delayed or suspended those three
         restrictions until September 14, 2028, to complete technical
         upgrades to SEVIS. Language training would be capped at 24
         months in total, including time at prior language programs,
@@ -834,7 +879,7 @@ export default function DurationOfStatusContent() {
       </p>
       <p>
         For foreign media representatives in I status, the rule
-        imposes a fixed admission of up to 240 days to complete the
+        would have imposed a fixed admission of up to 240 days to complete the
         activity — 90 days for holders of passports issued by the
         People&rsquo;s Republic of China, except Hong Kong and Macau
         SAR passport holders. And for students who file an extension
@@ -961,7 +1006,7 @@ export default function DurationOfStatusContent() {
         district court vacated it in its entirety. Whether it ever
         comes back is now a question for the First Circuit — and only
         a stay could bring it back while an appeal runs. The timeline
-        below is current as of November 17, 2026.
+        below is current as of December 26, 2026.
       </p>
 
       <svg
@@ -973,10 +1018,11 @@ export default function DurationOfStatusContent() {
       >
         <title id="ds-litigation-timeline-title">
           Litigation timeline: the D/S final rule was published July
-          17, 2026, blocked nationwide on September 14, appealed on
-          September 30, summary judgment briefing finished November
-          2, the pause was granted November 13, and the rule was
-          vacated November 16.
+          17, 2026, its effective date was postponed nationwide on
+          September 14, the government appealed on September 30, both
+          sides filed summary judgment motions on October 30, the
+          government asked to pause the appeal on November 3, and the
+          rule was vacated November 16, 2026.
         </title>
         <text x="20" y="24" fontSize="15" fontWeight="700" fill="#0f172a">
           The rule in court — July to November 2026
@@ -987,7 +1033,7 @@ export default function DurationOfStatusContent() {
         <circle cx="360" cy="110" r="7" fill="#2f6df6" />
         <circle cx="520" cy="110" r="7" fill="#2f6df6" />
         <circle cx="680" cy="110" r="7" fill="#2f6df6" />
-        <circle cx="840" cy="110" r="7" fill="#94a3b8" />
+        <circle cx="840" cy="110" r="7" fill="#2f6df6" />
         <text x="40" y="88" fontSize="13" fontWeight="700" fill="#0f172a" textAnchor="middle">
           Jul 17
         </text>
@@ -1043,12 +1089,12 @@ export default function DurationOfStatusContent() {
           vacated
         </text>
         <text x="20" y="200" fontSize="12" fill="#64748b">
-          *November 16, 2026: Judge Saylor vacated the rule in its
+          November 16, 2026: Judge Saylor vacated the rule in its
           entirety under the APA.
         </text>
         <text x="20" y="220" fontSize="12" fill="#64748b">
           Duration of status remains the law nationwide. The
-          government has until January 15, 2027 to appeal; only a stay
+          government has until January 15, 2027 by our count to appeal; only a stay
           could change that position before an appeal is decided.
         </text>
       </svg>
@@ -1112,9 +1158,9 @@ export default function DurationOfStatusContent() {
               <td>September 14, 2026</td>
               <td>
                 Democratic senators introduce a Congressional Review
-                Act resolution, S.J.Res.213, to overturn the rule. It
-                has sat on the Senate calendar since September 17
-                with no vote.
+                Act resolution, S.J.Res.213, to overturn the rule. On
+                December 2, 2026, the Senate rejected the motion to
+                proceed to it, 46–52 (Roll Call Vote 285).
               </td>
             </tr>
             <tr>
@@ -1186,18 +1232,38 @@ export default function DurationOfStatusContent() {
                 Judge Saylor grants the plaintiffs&rsquo; summary
                 judgment and denies the government&rsquo;s. The final
                 rule (91 FR 44976) is vacated in its entirety under
-                APA &sect;706 — arbitrary, capricious, an abuse of
-                discretion. Final judgment is entered. Duration of
+                APA &sect;706 on two grounds: it was arbitrary and
+                capricious (costs and benefits, fraud and
+                national-security rationales, less burdensome
+                alternatives including SEVIS, and responses to
+                comments), and its limits on F-1 academic mobility
+                were contrary to 8 U.S.C. &sect;1101(a)(15)(F). Final
+                judgment is entered. Duration of
                 status remains the law nationwide.
               </td>
             </tr>
             <tr>
-              <td>January 15, 2027</td>
+              <td>December 2, 2026</td>
+              <td>Senate rejects the motion to proceed to S.J.Res.213, 46–52.</td>
+            </tr>
+            <tr>
+              <td>December 14, 2026</td>
               <td>
-                Computed deadline for the government to appeal the
-                final judgment to the First Circuit (60 days under
-                FRAP 4(a)(1)(B)). No appeal had been filed as of
-                November 17, 2026.
+                Joint status report in the preliminary-injunction appeal:
+                the vacatur remains in effect, the government had not yet
+                appealed the final judgment, and it was considering
+                voluntary dismissal of the preliminary-injunction appeal
+                as moot (plaintiff-side report of the filing).
+              </td>
+            </tr>
+            <tr>
+              <td>January 15, 2027 (by our count)</td>
+              <td>
+                Calculated deadline for the government to appeal the
+                final judgment to the First Circuit (computed as 60 days
+                after November 16, 2026 under FRAP 4(a)(1)(B)). The
+                December 14 joint status report said no final-judgment
+                appeal had yet been filed.
               </td>
             </tr>
           </tbody>
@@ -1208,13 +1274,14 @@ export default function DurationOfStatusContent() {
         flipped: duration of status continues, and the rule can only
         come back through an appeal or a new rulemaking. Three things
         could still change the position. First, the government can
-        appeal the final judgment to the First Circuit until January
-        15, 2027 — and if it does, it could ask for a stay; only a
-        stay granted by the district court or the First Circuit would
-        let DHS enforce the rule again while the appeal runs. As of
-        November 17, 2026, no appeal or stay request had been filed.
-        Second, the old preliminary-injunction appeal is in abeyance
-        and may become moot now that a final judgment exists. Third,
+        appeal the final judgment to the First Circuit by the
+        January 15, 2027 deadline (by our count) — and if it does, it could
+        ask for a stay; only a stay granted by the district court or
+        the First Circuit would let DHS enforce the rule again while
+        the appeal runs. The December 14, 2026 joint status report
+        said no final-judgment appeal had yet been filed. Second, the
+        old preliminary-injunction appeal may be voluntarily dismissed
+        as moot now that a final judgment exists. Third,
         DHS could start a new rulemaking that tries to answer the
         court&rsquo;s objections. None of those has happened yet,
         which is why the practical advice in the next section is to
@@ -1337,7 +1404,7 @@ export default function DurationOfStatusContent() {
         .
       </p>
       <p>
-        The blocked D/S rule would touch both transitions. It would
+        The vacated D/S rule would have touched both transitions. It would
         cut the window to start post-completion OPT from 60 days to
         30 days after the program end date, and it would make the
         four-year admission cap — with an I-539 extension — part of
@@ -1357,7 +1424,7 @@ export default function DurationOfStatusContent() {
         length. The Responsible Officer, not a DSO, is the point of
         contact for extensions, transfers, and travel validation.
         The grace period after the program ends is 30 days, and it
-        has always been 30 days — the blocked rule would not change
+        has always been 30 days — the vacated rule would not have changed
         it. What the rule would change is the admission itself:
         instead of D/S, a J-1 visitor would be admitted for the
         program length, up to four years.
@@ -1380,7 +1447,7 @@ export default function DurationOfStatusContent() {
       <p>
         J-1 visitors in academic training — the J-1 equivalent of
         OPT — get the same transition treatment as F-1 students under
-        the blocked rule: training approved before the effective date
+        the vacated rule: training approved before the effective date
         may run its course. Academic training is authorized by the
         sponsor&rsquo;s Responsible Officer, not by an employment
         authorization document, so the rule&rsquo;s I-765 transition
@@ -1394,7 +1461,7 @@ export default function DurationOfStatusContent() {
       <p>
         I nonimmigrants — foreign journalists and other
         representatives of foreign information media — are a small
-        group, but the blocked rule would change their admission the
+        group, but the vacated rule would have changed their admission the
         most. Today they are admitted for duration of status, like
         students and exchange visitors. Under the rule, an I
         nonimmigrant would be admitted for the period necessary to
@@ -1408,7 +1475,7 @@ export default function DurationOfStatusContent() {
         would be authorized to remain for the period necessary to
         complete the activity, up to May 13, 2027 (240 days) — or
         December 14, 2026 (90 days) for PRC passport holders. Because
-        the rule is blocked, none of those dates applies today, and I
+        the rule was vacated, none of those dates applies today, and I
         nonimmigrants remain admitted for duration of status.
       </p>
 
@@ -1433,7 +1500,7 @@ export default function DurationOfStatusContent() {
         Massachusetts first blocked it nationwide on September 14,
         2026, one day before it was due to take effect — and on
         November 16, 2026, he vacated the rule in its entirety. D/S
-        is still the law as of November 17, 2026.
+        is still the law as of December 26, 2026.
       </p>
 
       <h3>What does D/S mean on my I-94?</h3>
@@ -1538,14 +1605,15 @@ export default function DurationOfStatusContent() {
       <p>
         On November 16, 2026, Judge Saylor granted the plaintiffs&rsquo;
         summary judgment and vacated the rule in its entirety under
-        the APA — arbitrary, capricious, an abuse of discretion.
-        Duration of status remains the law nationwide. The government
-        has until January 15, 2027 to appeal the final judgment to the
-        First Circuit; only a stay granted on appeal could bring the
-        rule back into effect while the case runs. DHS could also try
-        a new rulemaking. As of November 17, 2026, no appeal had been
-        filed and neither DHS nor USCIS had published a statement
-        about the vacatur.
+        the APA on two grounds: it was arbitrary and capricious, and
+        its limits on F-1 academic mobility were contrary to
+        statutory authority, 8 U.S.C. &sect;1101(a)(15)(F).
+        Duration of status remains the law nationwide. The appeal deadline is January 15, 2027 by our count (computed
+        under FRAP 4(a)(1)(B)); only a stay granted on appeal could
+        bring the rule back into effect while the case runs. DHS could
+        also try a new rulemaking. DHS and USCIS have published vacatur
+        notices, and the December 14, 2026 joint status report said no
+        final-judgment appeal had yet been filed.
       </p>
 
       <h3>Do I need to file Form I-539 to extend my F-1 or J-1 status now?</h3>
@@ -1642,7 +1710,7 @@ export default function DurationOfStatusContent() {
             Nonimmigrant Status
           </a>{" "}
           — the form used for reinstatement and for extensions under
-          the blocked rule; the 08/28/24 edition remains the one to
+          the vacated rule; the 08/28/24 edition remains the one to
           file.
         </li>
         <li>
@@ -1655,10 +1723,7 @@ export default function DurationOfStatusContent() {
             eCFR — 8 CFR 214.2(f)
           </a>{" "}
           — the regulation governing F-1 status, reinstatement under
-          (f)(16), and cap-gap under (f)(5)(vi). Note that the eCFR
-          showed the rule text as current law with no note about the
-          injunction before the vacatur; whether it has been updated
-          since had not been checked as of November 17, 2026.
+          (f)(16), and cap-gap under (f)(5)(vi).
         </li>
         <li>
           <a
@@ -1687,15 +1752,29 @@ export default function DurationOfStatusContent() {
         </li>
         <li>
           <a
-            href="https://www.abroadbrief.com/duration-of-status-rule-status/"
+            href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"
             target="_blank"
-            rel="nofollow noopener noreferrer"
+            rel="noopener noreferrer"
             className="underline text-blue-600"
           >
-            AbroadBrief — Duration of Status Rule Status
+            USCIS — Filing Locations and Online Filing Options Updates
           </a>{" "}
-          — a live status page tracking the injunction, the appeal,
-          and the transition dates.
+          — the December 1, 2026 Form I-539 filing-location change;
+          forms sent to a prior location accepted if postmarked on or
+          before January 4, 2027.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Evidence Standards Alert (Policy Alert PA-2026-05,
+            August 5, 2026)
+          </a>{" "}
+          — USCIS may deny without an RFE or NOID where required
+          initial evidence is missing.
         </li>
         <li>
           <a
@@ -1726,15 +1805,43 @@ export default function DurationOfStatusContent() {
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 10, 2026. Updated: November 17, 2026 —
+          Published: November 10, 2026. Updated: December 26, 2026 —
           the rule was vacated on November 16, 2026. Status last
-          checked: November 17, 2026. The government has until January
-          15, 2027 to appeal the final judgment to the First Circuit.
+          checked: December 26, 2026. January 15, 2027 is the appeal
+          deadline by our count (computed under FRAP 4(a)(1)(B)).
           Fees, rules, and court orders change — confirm them on the
-          linked USCIS and DHS pages before filing. Not legal advice —
-          consult an immigration attorney for your case.
+          linked USCIS and DHS pages before filing.
         </em>
       </p>
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is general information
+          only. It is not legal or tax advice, and has not been reviewed by an attorney. VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" className="text-blue-700 underline underline-offset-2">HireSkys</a>.
+          See our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation.
+        </p>
+      </div>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/stem-opt" className="font-semibold text-blue-700 hover:underline">STEM OPT Guide 2026: The 24-Month Extension, How to Apply, and What&apos;s Actually Changing</Link>{" "}
+          — OPT and STEM OPT after F-1 study.
+        </li>
+        <li>
+          <Link href="/blog/h1b-change-of-status" className="font-semibold text-blue-700 hover:underline">H-1B Change of Status in 2026: F-1 to H-1B, Cap-Gap, and How to File</Link>{" "}
+          — the F-1 to H-1B path and cap-gap.
+        </li>
+        <li>
+          <Link href="/blog/h1b-lottery" className="font-semibold text-blue-700 hover:underline">H-1B Lottery Guide: Process, Results &amp; Odds</Link>{" "}
+          — cap registration and weighted selection.
+        </li>
+      </ul>
+
+
     </>
   );
 }

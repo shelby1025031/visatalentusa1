@@ -7,34 +7,47 @@ export default function DolPrevailingWageRule2026Content() {
         The Department of Labor&apos;s plan to raise H-1B pay floors is
         now final and published. On December 11, 2026, the final
         prevailing-wage rule (RIN 1205-AC30) was published in the Federal
-        Register (FR Doc. 2026-25225) and takes effect February 9, 2027.
-        The published text adopts the March 2026 proposal word for word:
-        the entry-level wage floor rises from roughly the 17th to the 34th
+        Register at 91 FR 82032 (FR Doc. 2026-25225) and takes effect
+        February 9, 2027. DOL states it is issuing the final rule as
+        proposed, without modifications to the regulatory text: the
+        entry-level wage floor rises from roughly the 17th to the 34th
         percentile of local pay, the top level from the 67th to the 88th,
-        and the average certified wage by about $14,000 a year. Nothing
-        changes until February 9, 2027: today&apos;s wage levels still
-        apply to every filing submitted before that date. This guide
-        explains what the rule does, who it hits hardest, what stays the
-        same until it takes effect, and how the final text differs from
-        the proposal in one important respect — pending wage requests.
+        and DOL estimates an average wage increase of about $14,000 per
+        worker per year. That $14,000 estimate is different from the
+        roughly $10,191 gap DOL reported between average offered wages
+        and average prevailing wages in its FY 2020–2024 LCA data — see
+        the explanation below. Nothing changes until February 9, 2027.
+        This guide explains what the rule does, who it hits hardest, what
+        stays the same until it takes effect, and exactly which filings
+        the new levels apply to.
       </p>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
-          Status as of December 11, 2026 — read this first
+          Status as of December 26, 2026 — read this first
         </p>
         <p className="mt-2 text-sm text-amber-900">
           The final rule has been <strong>published</strong> in the
-          Federal Register (December 11, 2026, FR Doc. 2026-25225) and
-          takes effect <strong>February 9, 2027</strong>. It adopts the
-          March 27, 2026 proposal (91 FR 15454) word for word — the
-          percentiles in this guide are now the final rule&apos;s
-          percentiles, not the proposal&apos;s. One change from the
-          proposal: the final rule does <strong>not</strong> apply the new
-          levels to prevailing wage requests already pending on the
-          effective date — only requests submitted on or after February 9,
-          2027 get the new levels. Current prevailing-wage levels still
-          govern every filing submitted before February 9, 2027.
+          Federal Register at <strong>91 FR 82032</strong> (December 11,
+          2026, FR Doc. 2026-25225) and takes effect{" "}
+          <strong>February 9, 2027</strong>. DOL states it is issuing the
+          final rule as proposed in the March 27, 2026 proposal (91 FR
+          15454), without modifications to the regulatory text — so the
+          percentiles in this guide are the final rule&apos;s percentiles.
+          The rule applies only prospectively: the new methodology covers
+          prevailing wage determination requests submitted to OFLC&apos;s
+          National Processing Center on or after February 9, 2027, and
+          LCAs filed on or after that date where OEWS data are the wage
+          source or the employer did not obtain a prevailing wage
+          determination from the Center before that date. Previously
+          approved determinations, PERM applications, and LCAs are not
+          reopened. The rule does not separately address a prevailing wage
+          request submitted before February 9, 2027 that is still pending
+          on that date, so do not assume the decision date alone settles
+          which levels apply without OFLC guidance. As of
+          December 26, 2026, no court order pausing the rule had been
+          reported in the sources checked for this update; that is a
+          status check, not a guarantee that no challenge exists.
         </p>
       </div>
 
@@ -50,8 +63,8 @@ export default function DolPrevailingWageRule2026Content() {
           </li>
           <li>
             <strong>Where it stands:</strong> published in the Federal
-            Register on December 11, 2026 (FR Doc. 2026-25225). Takes
-            effect February 9, 2027.
+            Register on December 11, 2026, at 91 FR 82032 (FR Doc.
+            2026-25225). Takes effect February 9, 2027.
           </li>
           <li>
             <strong>The headline change:</strong> Level I (entry) from
@@ -59,9 +72,12 @@ export default function DolPrevailingWageRule2026Content() {
             competent) from roughly the 67th to the 88th percentile.
           </li>
           <li>
-            <strong>Average impact:</strong> DOL estimated the proposal
-            would raise the average certified wage by about $14,000 per
-            worker per year.
+            <strong>Average impact:</strong> DOL estimates an average
+            wage increase of about $14,000 per worker per year. Do not
+            confuse that with the roughly $10,191 figure in DOL&apos;s
+            analysis: in FY 2020–2024 LCA data, the average offered wage
+            (about $121,908) was about $10,191 above the average
+            prevailing wage (about $111,717).
           </li>
           <li>
             <strong>What applies today:</strong> the four levels in place
@@ -70,12 +86,16 @@ export default function DolPrevailingWageRule2026Content() {
             through June 30, 2027.
           </li>
           <li>
-            <strong>When it bites:</strong> February 9, 2027. The new
-            levels apply to prevailing wage requests and LCAs submitted on
-            or after that date — in time for the spring 2027 (FY 2028)
-            H-1B cap season. Requests submitted before February 9 are
-            processed under today&apos;s levels, even if still pending on
-            the effective date.
+            <strong>When it bites:</strong> February 9, 2027, in time for
+            the spring 2027 (FY 2028) H-1B cap season. The new levels
+            apply to prevailing wage determination requests submitted to
+            the National Processing Center on or after that date, and to
+            LCAs filed on or after that date where OEWS data are the wage
+            source or no Center determination was obtained before that
+            date. Previously approved cases are not reopened. A request
+            submitted before February 9 but still pending on that date is
+            not separately addressed in the rule&apos;s transition
+            statement.
           </li>
         </ul>
       </div>
@@ -116,28 +136,33 @@ export default function DolPrevailingWageRule2026Content() {
           <strong>December 8, 2026:</strong> OIRA concluded its review
           with the outcome “Consistent with Change,” according to the
           OIRA review tracker, which recorded the conclusion on December 9.
-          Bloomberg Law reported the clearance on December 9, and the law
-          firm Fragomen issued a client alert the same day.
+          Bloomberg Law reported the clearance on December 9 (secondary
+          source, listed below).
         </li>
         <li>
           <strong>December 10, 2026:</strong> the final rule was released
           for public inspection, and on{" "}
           <strong>December 11, 2026</strong> it was published in the
-          Federal Register (FR Doc. 2026-25225). DOL adopted the March
-          proposal&apos;s text without changes. The rule takes effect
+          Federal Register at 91 FR 82032 (FR Doc. 2026-25225). DOL
+          states it issued the final rule as proposed, without
+          modifications to the regulatory text. The rule takes effect
           February 9, 2027 — 60 days after publication, as the
           Congressional Review Act generally requires for a major rule.
-          Fragomen notes that court challenges to the final rule are
-          possible.
+          Court challenges to the final rule are possible.
         </li>
       </ul>
       <p>
-        The published text settles the two questions this guide flagged:
-        the final rule kept the March proposal&apos;s percentiles exactly
-        (34th / 52nd / 70th / 88th), and it changed the transition rule —
-        the new levels do not reach prevailing wage requests already
-        pending on the effective date. Every number below is now the
-        final rule&apos;s number, not the proposal&apos;s.
+        The published text settles the percentile question: the final
+        rule kept the March proposal&apos;s percentiles (34th / 52nd /
+        70th / 88th), and DOL says the regulatory text is unmodified from
+        the proposal. Its transition statement is narrower than a blanket
+        &ldquo;pending cases are safe&rdquo; rule — it specifies which
+        requests and LCAs filed on or after the effective date use the
+        new methodology, bars reopening previously approved cases, and
+        ties redetermination requests to the underlying filing date, but
+        does not separately address a request filed before February 9,
+        2027 that is still pending then. Every number below is the final
+        rule&apos;s number, not the proposal&apos;s.
       </p>
 
       <h2>What is a prevailing wage, and why does it set your pay floor?</h2>
@@ -153,8 +178,10 @@ export default function DolPrevailingWageRule2026Content() {
         publishes the figures employers must use. Employers may also use
         an applicable collective bargaining agreement or a qualifying
         private wage survey instead of OEWS data. You can look up any
-        occupation and area yourself in DOL&apos;s free wage search at
-        <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a>.
+        occupation and area yourself in DOL&apos;s free wage search at{" "}
+        <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a>,
+        or check how the levels work in our{" "}
+        <Link href="/tools/wage-level">wage-level tool</Link>.
       </p>
       <p>
         The wage is set at one of four levels, by experience and
@@ -183,10 +210,16 @@ export default function DolPrevailingWageRule2026Content() {
         The four levels have been calculated the same way since 2005. That
         is the point of the rule: DOL says the current levels sit too low in
         the wage distribution, so employers can meet the legal floor while
-        paying below what similarly employed U.S. workers earn. DOL&apos;s
-        own comparison of LCA data against OEWS data found the average wage
-        offered to H-1B workers was about $10,191 below the OEWS average
-        wage for similarly classified occupations (91 FR 15454, 15467).
+        paying below what similarly employed U.S. workers earn. One figure
+        is easy to misread, so be precise about it: DOL&apos;s FY
+        2020–2024 LCA analysis put the average offered wage at about
+        $121,908 and the average prevailing wage at about $111,717 — a gap
+        of about $10,191 between what employers offered and the prevailing
+        wage floor, with the prevailing wage the lower of the two (91 FR
+        82032). The $10,191 is not the gap between offered wages and the
+        OEWS occupational mean, and it is not DOL&apos;s separate estimate
+        of about a $14,000 average increase per worker under the new
+        levels.
       </p>
       <p>
         One precision point matters before the numbers. The current levels
@@ -210,10 +243,10 @@ export default function DolPrevailingWageRule2026Content() {
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b border-slate-300">
-              <th className="py-2 pr-4">Wage level</th>
-              <th className="py-2 pr-4">Today (approx.)</th>
-              <th className="py-2 pr-4">Final rule</th>
-              <th className="py-2">DOL&apos;s estimated increase</th>
+              <th scope="col" className="py-2 pr-4">Wage level</th>
+              <th scope="col" className="py-2 pr-4">Today (approx.)</th>
+              <th scope="col" className="py-2 pr-4">Final rule</th>
+              <th scope="col" className="py-2">DOL&apos;s estimated increase</th>
             </tr>
           </thead>
           <tbody>
@@ -248,11 +281,12 @@ export default function DolPrevailingWageRule2026Content() {
       </div>
       <p>
         <em>
-          Percentiles from the final rule, published December 11, 2026
-          (FR Doc. 2026-25225), which adopted the March 27, 2026
-          proposal (91 FR 15454) without changes. Percentage increases
-          are DOL&apos;s estimates as reported in the proposal&apos;s
-          analysis; the exact increase varies by occupation and area.
+          Percentiles from the final rule, published December 11, 2026,
+          at 91 FR 82032 (FR Doc. 2026-25225); DOL states the regulatory
+          text is unmodified from the March 27, 2026 proposal (91 FR
+          15454). Percentage increases are DOL&apos;s estimates in the
+          rule&apos;s analysis; the exact increase varies by occupation
+          and area.
           The “today” figures are approximate — see the note above.
         </em>
       </p>
@@ -261,16 +295,18 @@ export default function DolPrevailingWageRule2026Content() {
         fact in the rule. A Level I floor at the 34th percentile is
         today&apos;s Level II floor: in effect, the minimum pay for an
         entry-level H-1B worker becomes what a qualified worker earns
-        today. DOL estimated the changes would raise the average certified
-        wage by approximately $14,000 per worker per year. Its own analysis
-        put the Level I increase at about 33.39%.
+        today. DOL estimates an average wage increase of approximately
+        $14,000 per worker per year under the new levels — a different
+        figure from the roughly $10,191 offered-versus-prevailing gap in
+        the FY 2020–2024 data described above. Its analysis put the Level
+        I prevailing-wage increase at about 33.39%.
       </p>
       <p>
         To put that in context, VisaTalentUSA&apos;s DOL data puts the
-        national median offered wage for H-1B workers at $120,973 (FY
-        2026 through Q3). A
-        $14,000 average increase on top of that median is roughly a 12%
-        lift — but averages hide the spread.
+        national median offered wage for H-1B workers at $126,447 across
+        all FY 2026 H-1B LCA filings (the certified-set median is
+        $126,818). A $14,000 average increase on top of the all-filings
+        median is roughly an 11% lift — but averages hide the spread.
         The increase lands hardest where wages are lowest relative to the
         local distribution, which is exactly the entry-level tier the rule
         targets.
@@ -300,7 +336,9 @@ export default function DolPrevailingWageRule2026Content() {
         workers already holding H-1B status — so the same workers face a
         higher floor twice: once on the H-1B side, once on the green card
         side. A PERM case that was affordable at today&apos;s Level II may
-        need a Level III-scale offer under the new levels.
+        need a Level III-scale offer under the new levels. See our{" "}
+        <Link href="/blog/perm-processing-time">PERM processing time guide</Link>{" "}
+        for where the wage determination sits in the PERM timeline.
       </p>
       <p>
         <strong>Small employers and lower-wage metros.</strong> The dollar
@@ -316,11 +354,13 @@ export default function DolPrevailingWageRule2026Content() {
         data for that occupation in that area, and the final rule kept the
         proposal&apos;s percentiles. This guide does not publish made-up
         salary examples for specific roles — check your own occupation
-        and area in DOL&apos;s wage search at <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a>, and
-        read the final rule in the Federal Register.
+        and area in DOL&apos;s wage search at{" "}
+        <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a>,
+        try our <Link href="/tools/wage-level">wage-level tool</Link>, and
+        read the final rule at 91 FR 82032 in the Federal Register.
       </p>
 
-      <h2>What does not change until February 9, 2027</h2>
+      <h2>What does not change before the effective date</h2>
       <p>
         Publication changed nothing on the ground yet. Until February 9,
         2027, the law is exactly what it was:
@@ -333,29 +373,41 @@ export default function DolPrevailingWageRule2026Content() {
           2026 and runs through June 30, 2027.
         </li>
         <li>
-          <strong>Approved cases are not reopened — and neither are
-          pending ones.</strong> The final rule applies only
-          prospectively, and only to new filings: the new levels cover
-          prevailing wage determination requests submitted to the OFLC
-          National Prevailing Wage Center (NPWC) on or after February 9,
-          2027, and LCAs filed on or after that date. A request submitted
-          before February 9, 2027 is processed under today&apos;s wage
-          levels, even if it is still pending on the effective date — the
-          final rule dropped the proposal&apos;s language that would have
-          applied the new levels to pending requests. Approved LCAs,
-          prevailing wage determinations, and labor certifications are not
-          revisited.
+          <strong>Approved cases are not reopened.</strong> The final rule
+          applies only prospectively. By its terms, the new methodology
+          covers prevailing wage determination requests submitted to
+          OFLC&apos;s National Processing Center on or after February 9,
+          2027, and LCAs filed on or after that date where OEWS data are
+          the prevailing wage source or the employer did not obtain a
+          prevailing wage determination from the Center before that date.
+          DOL says it will not apply the new regulations to previously
+          approved prevailing wage determinations, PERM applications, or
+          LCAs — not by reopening them, issuing supplemental
+          determinations, or suspending, invalidating, or revoking them.
+          A redetermination or Center Director Review request filed on or
+          after the effective date stays under the methodology that
+          applied to the underlying request, based on when that request
+          was first filed. The transition statement does not separately
+          address a prevailing wage request submitted before February 9,
+          2027 that is still pending on that date; treat that as
+          unresolved until OFLC guidance says otherwise, rather than
+          assuming either outcome.
         </li>
         <li>
-          <strong>The fiscal year 2027 cap season is unaffected.</strong>
+          <strong>The fiscal year 2027 cap season is unaffected.</strong>{" "}
           Cap petitions for fiscal year 2027 had to be filed by June 30,
           2026, and the LCAs behind them were filed months before any
           2027 effective date.
         </li>
         <li>
           <strong>The $100,000 H-1B fee is a different fight.</strong> The
-          fee created by the same proclamation (10973) is blocked by two
-          federal courts and is not being collected. Read the full status{" "}
+          fee created by the same proclamation (10973) is not being
+          collected while two federal court orders remain in place, and
+          collection could resume only if <strong>both</strong> orders
+          are lifted — the District of Massachusetts vacatur{" "}
+          <strong>and</strong> the Northern District of California
+          injunction. Lifting only one would not by itself restart
+          collection. Read the full status{" "}
           <Link href="/blog/h1b-100k-fee-status">
             in our $100,000 fee tracker
           </Link>
@@ -380,7 +432,7 @@ export default function DolPrevailingWageRule2026Content() {
         of them is this rule.
       </p>
 
-      <h2>Why this time is different from 2020</h2>
+      <h2>Why this attempt differs from the last one</h2>
       <p>
         This is not the first time DOL has tried to raise these levels — and
         the last attempt failed in court. That history is the reason the
@@ -403,8 +455,8 @@ export default function DolPrevailingWageRule2026Content() {
         The 2026 rule was built to avoid that failure. It went through full
         notice-and-comment rulemaking: a published proposal, a 60-day
         comment period, and a final rule sent through OIRA review. Court
-        challenges are still widely anticipated — Fragomen notes they are
-        possible — but a challenger can no longer argue the agency skipped
+        challenges are still possible, but a challenger can no longer
+        argue the agency skipped
         notice and comment. The fight, if it comes, will be over the
         rule&apos;s reasoning and its statutory basis, not its procedure.
       </p>
@@ -413,7 +465,8 @@ export default function DolPrevailingWageRule2026Content() {
       <ul>
         <li>
           <strong>Publication — done.</strong> The final rule appeared in
-          the Federal Register on December 11, 2026 (FR Doc. 2026-25225),
+          the Federal Register on December 11, 2026, at 91 FR 82032 (FR
+          Doc. 2026-25225),
           after a public-inspection copy was released on December 10.
         </li>
         <li>
@@ -424,28 +477,34 @@ export default function DolPrevailingWageRule2026Content() {
           when employers file LCAs for the next fiscal year.
         </li>
         <li>
-          <strong>The transition rule.</strong> The one change from the
-          proposal: the new levels do not reach prevailing wage requests
-          already pending on February 9, 2027. Only requests submitted on
-          or after that date get the new levels — so a request filed on
-          February 8 is priced under today&apos;s levels even if DOL
-          decides it after the effective date.
+          <strong>The transition rule.</strong> The new methodology
+          covers prevailing wage determination requests submitted to the
+          National Processing Center on or after February 9, 2027, and
+          LCAs filed on or after that date where OEWS data are the wage
+          source or no Center determination was obtained before that
+          date. Previously approved cases are not reopened, and
+          redetermination requests follow the underlying filing date. A
+          request submitted before February 9 but still pending then is
+          not separately addressed in the rule, so watch for OFLC
+          implementation guidance instead of assuming it is priced under
+          either set of levels.
         </li>
         <li>
-          <strong>Court challenges.</strong> Expect lawsuits soon after
-          publication, and watch whether any court pauses the rule before
-          its effective date. A challenge does not itself stop the rule —
+          <strong>Court challenges.</strong> As of December 26, 2026, no
+          court order pausing the rule had been reported in the sources
+          checked for this update. Watch whether any court pauses the
+          rule before its effective date. A challenge does not itself stop the rule —
           only a court order does.
         </li>
         <li>
           <strong>The companion rules.</strong> The DOL prevailing-wage
           rule is one of three H-1B items moving at once: DHS published its
           premium-processing timeframe proposal on December 15, 2026 (EB-1A
-          and EB-1B would go to 30 business days; H-1B stays at 15 — see
-          our{" "}
-          <a href="/blog/premium-processing-rule-2026">
+          and EB-1B would go to 30 business days; H-1B stays at 15;
+          comments are due February 16, 2027 — see our{" "}
+          <Link href="/blog/premium-processing-rule-2026">
             premium processing rule guide
-          </a>
+          </Link>
           ), and a separate DOL proposal would overhaul PERM recruitment
           (comments due January 19, 2027). Do not confuse the three —
           different rules, different dockets, different timelines.
@@ -455,10 +514,12 @@ export default function DolPrevailingWageRule2026Content() {
       <h2>What workers and employers should do now</h2>
       <p>
         <strong>If you are an H-1B worker:</strong> find your current wage
-        level. Your LCA states it, and DOL&apos;s wage search at
-        <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a> shows the prevailing wage for your occupation and
-        area. If you are at Level I or II, you are in the tiers that move
-        most — ask your employer (or an immigration attorney) whether your
+        level. Your LCA states it, and DOL&apos;s wage search at{" "}
+        <a href="https://flag.dol.gov/wage-data/wage-search" target="_blank" rel="noopener noreferrer">flag.dol.gov</a>{" "}
+        shows the prevailing wage for your occupation and area, and our{" "}
+        <Link href="/tools/wage-level">wage-level tool</Link> helps you
+        compare the levels. If you are at Level I or II, you are in the
+        tiers that move most — ask your employer (or an immigration attorney) whether your
         next extension or amendment would be filed before or after the
         effective date, and what that means for your offered wage. Do not
         assume a raise is automatic: the rule sets a floor the employer
@@ -468,14 +529,15 @@ export default function DolPrevailingWageRule2026Content() {
       <p>
         <strong>If you are an employer:</strong> budget the increase now,
         not at the effective date. Model your Level I and II population
-        against the final rule&apos;s percentiles. Pending PERM cases are
-        safe from the new floor — only requests submitted on or after
-        February 9, 2027 face it — but anything you file after that date
-        is priced at the new levels. Speak to immigration counsel before
-        filing anything you could file sooner — timing against the
-        effective date is the one lever the final rule leaves open. This
-        guide is general information, not legal advice, and it does not
-        replace advice on your own filings.
+        against the final rule&apos;s percentiles. Previously approved
+        PERM-related determinations are not reopened, and the new floor
+        by its terms covers requests submitted on or after February 9,
+        2027 (and covered LCAs filed on or after that date) — but a
+        request submitted before that date and still pending then is not
+        separately addressed in the rule, so do not budget on an assumed
+        outcome for it. Speak to immigration counsel before filing
+        anything you could file sooner — timing against the effective
+        date is the one lever the final rule leaves open.
       </p>
       <p>
         <strong>If you are tracking the rule:</strong> the two documents
@@ -499,34 +561,84 @@ export default function DolPrevailingWageRule2026Content() {
         lowest lottery odds and the steepest wage increase at the same time.
       </p>
 
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <h3>When do the new prevailing wage levels take effect?</h3>
+      <p>
+        The final rule was published on December 11, 2026, at 91 FR 82032,
+        and takes effect on February 9, 2027. Until then, the current wage
+        levels remain in place. As of December 26, 2026, no court order
+        pausing the rule had been reported in the sources checked for this
+        guide.
+      </p>
+      <h3>What are the new wage-level percentiles?</h3>
+      <p>
+        Level I moves from roughly the 17th to the 34th percentile, Level
+        II from roughly the 34th to the 52nd, Level III from roughly the
+        50th to the 70th, and Level IV from roughly the 67th to the 88th
+        percentile of the OEWS wage distribution for the occupation and
+        area. The current figures are approximate; the new Level I and
+        Level IV figures are the fixed percentiles DOL sets, with Levels
+        II and III following the statutory formula. Compare the levels in
+        our <Link href="/tools/wage-level">wage-level tool</Link>.
+      </p>
+      <h3>Is the $10,191 figure the same as the $14,000 estimate?</h3>
+      <p>
+        No. In DOL&apos;s FY 2020–2024 LCA analysis, the average offered
+        wage was about $121,908 and the average prevailing wage was about
+        $111,717, so the prevailing wage averaged about $10,191 below the
+        offered wage. Separately, DOL estimates the new levels will raise
+        wages by about $14,000 per worker per year on average. The first
+        is a historical gap between offered and prevailing wages; the
+        second is a forward-looking estimate of the rule&apos;s effect.
+      </p>
+      <h3>Which filings use the new levels?</h3>
+      <p>
+        By the rule&apos;s terms, prevailing wage determination requests
+        submitted to OFLC&apos;s National Processing Center on or after
+        February 9, 2027, and LCAs filed on or after that date where OEWS
+        data are the wage source or the employer did not obtain a Center
+        determination before that date. Previously approved
+        determinations, PERM applications, and LCAs are not reopened.
+        Redetermination requests follow the methodology for the underlying
+        request based on its original filing date. A request submitted
+        before February 9, 2027 but still pending on that date is not
+        separately addressed in the rule, so watch for OFLC guidance.
+      </p>
+      <h3>Does the rule apply to PERM green card cases?</h3>
+      <p>
+        Yes. The rule covers H-1B, H-1B1, and E-3 LCAs and PERM labor
+        certification for EB-2 and EB-3 cases. It does not cover programs
+        with no LCA or PERM step, such as EB-1, EB-2 National Interest
+        Waiver, O-1, L-1, and TN. See our{" "}
+        <Link href="/blog/perm-processing-time">PERM processing time guide</Link>{" "}
+        for the PERM timeline.
+      </p>
+      <h3>Does this rule restart the $100,000 H-1B fee?</h3>
+      <p>
+        No. The wage rule and the $100,000 fee are separate policies. The
+        fee is not being collected while two federal court orders remain
+        in place, and collection could resume only if both are lifted —
+        the District of Massachusetts vacatur and the Northern District
+        of California injunction. This wage rule does not lift either
+        order.
+      </p>
+
       <h2>Sources</h2>
       <ol>
         <li>
           U.S. Department of Labor, “Improving Wage Protections for the
           Temporary and Permanent Employment of Certain Foreign Nationals in
-          the United States,” Final Rule, Federal Register (December 11,
-          2026), FR Doc. 2026-25225, Docket No. ETA-2026-0001, RIN
-          1205-AC30.{" "}
+          the United States,” Final Rule, 91 FR 82032 (December 11, 2026),
+          FR Doc. 2026-25225, Docket No. ETA-2026-0001, RIN 1205-AC30 —
+          official source for the percentiles, the February 9, 2027
+          effective date, the transition statement, and the $10,191 and
+          $14,000 figures.{" "}
           <a
-            href="https://public-inspection.federalregister.gov/2026-25225.pdf"
+            href="https://www.federalregister.gov/d/2026-25225"
             target="_blank"
             rel="noopener noreferrer"
           >
-            public-inspection.federalregister.gov
-          </a>
-        </li>
-        <li>
-          Manifest Law, “DOL Finalizes H-1B and PERM Prevailing Wage
-          Increase” (December 10, 2026) — the final rule drops the
-          proposal&apos;s pending-application language: prevailing wage
-          requests filed before February 9, 2027 stay under today&apos;s
-          wage levels.{" "}
-          <a
-            href="https://manifestlaw.com/news/prevailing-wage-final-news-10-dec-26"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            manifestlaw.com
+            federalregister.gov
           </a>
         </li>
         <li>
@@ -536,11 +648,11 @@ export default function DolPrevailingWageRule2026Content() {
           (March 27, 2026), FR Doc. 2026-06017, Docket No. ETA-2026-0001,
           RIN 1205-AC30.{" "}
           <a
-            href="https://www.govinfo.gov/app/details/FR-2026-03-27/2026-06017/summary"
+            href="https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
             target="_blank"
             rel="noopener noreferrer"
           >
-            govinfo.gov
+            federalregister.gov
           </a>
         </li>
         <li>
@@ -556,7 +668,7 @@ export default function DolPrevailingWageRule2026Content() {
           </a>
         </li>
         <li>
-          Bloomberg Law, “H-1B Mandated Worker Wage Overhaul Clears White
+          Bloomberg Law (secondary source), “H-1B Mandated Worker Wage Overhaul Clears White
           House Review” (December 9, 2026).{" "}
           <a
             href="https://news.bloombergtax.com/payroll/h-1b-mandated-worker-wage-overhaul-clears-white-house-review"
@@ -567,19 +679,7 @@ export default function DolPrevailingWageRule2026Content() {
           </a>
         </li>
         <li>
-          Fragomen client alert on OIRA completing review of the DOL
-          prevailing-wage final rule (December 9, 2026), as reported by
-          Wisevoter.{" "}
-          <a
-            href="https://wisevoter.com/world/us/2026/12/09/omb-review-dol-prevailing-wage-rule"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            wisevoter.com
-          </a>
-        </li>
-        <li>
-          Duane Morris, “DOL Proposes Significant Increases to Prevailing
+          Duane Morris (secondary source), “DOL Proposes Significant Increases to Prevailing
           Wage Levels for H-1B and PERM Programs” (March 26, 2026).{" "}
           <a
             href="https://www.duanemorris.com/alerts/dol_proposes_significant_increases_prevailing_wage_levels_h1b_perm_programs_0326.html"
@@ -590,7 +690,7 @@ export default function DolPrevailingWageRule2026Content() {
           </a>
         </li>
         <li>
-          Berardi Immigration Law, “DOL Proposes Biggest H-1B Wage Overhaul
+          Berardi Immigration Law (secondary source), “DOL Proposes Biggest H-1B Wage Overhaul
           in 20 Years” (March 2026).{" "}
           <a
             href="https://berardiimmigrationlaw.com/dol-proposes-biggest-h-1b-wage-overhaul-in-20-years/"
@@ -601,7 +701,7 @@ export default function DolPrevailingWageRule2026Content() {
           </a>
         </li>
         <li>
-          Boundless, “H-1B Prevailing Wage Changes 2026: What Employers
+          Boundless (secondary source), “H-1B Prevailing Wage Changes 2026: What Employers
           Need to Know.”{" "}
           <a
             href="https://www.boundless.com/blog/dol-h1b-prevailing-wage-nprm-2026"
@@ -620,11 +720,11 @@ export default function DolPrevailingWageRule2026Content() {
           final rule (86 FR 3608) and records the October 2020 interim
           final rule&apos;s history.{" "}
           <a
-            href="https://public-inspection.federalregister.gov/2021-26660.pdf"
+            href="https://www.federalregister.gov/d/2021-26660"
             target="_blank"
             rel="noopener noreferrer"
           >
-            public-inspection.federalregister.gov
+            federalregister.gov
           </a>
         </li>
         <li>
@@ -634,7 +734,7 @@ export default function DolPrevailingWageRule2026Content() {
           prevailing-wage rulemaking).
         </li>
         <li>
-          Hasan Legal, “H-1B Prevailing Wage Levels: DOL Proposed” — FY
+          Hasan Legal (secondary source), “H-1B Prevailing Wage Levels: DOL Proposed” — FY
           2024 PERM filings by H-1B workers (57.6%) and wage-transfer
           estimates.{" "}
           <a
@@ -647,13 +747,44 @@ export default function DolPrevailingWageRule2026Content() {
         </li>
         <li>
           VisaTalentUSA H-1B salary data (U.S. Department of Labor LCA
-          disclosure data, fiscal year 2026 through the third quarter) —{" "}
+          disclosure data, full fiscal year 2026; all-filings median $126,447 and certified-set median $126,818, labeled by set) —{" "}
           <Link href="/blog/h1b-salary-database">
             H-1B Salary Database Guide
           </Link>
           .
         </li>
       </ol>
+      <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
+        <p>
+          <strong>Disclaimer:</strong> This guide is general information
+          only, current as of December 26, 2026. It is not legal or tax
+          advice, and has not been reviewed by an attorney. VisaTalentUSA
+          is operated by{" "}
+          <a href="https://www.hireskys.com" className="text-blue-700 underline underline-offset-2">HireSkys</a>.
+          Immigration rules change frequently — see our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation.
+        </p>
+      </div>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h1b-wage-level-salary-2027" className="font-semibold text-blue-700 hover:underline">H-1B Wage Level Salary 2027: What Each Level Pays in Real FY 2026 Filings — and the February 9 Shift</Link>{" "}
+          — full-year FY 2026 wage-level distribution and medians by level.
+        </li>
+        <li>
+          <Link href="/blog/h1b-lottery" className="font-semibold text-blue-700 hover:underline">H-1B Lottery Guide: Process, Results &amp; Odds</Link>{" "}
+          — how wage level affects weighted selection.
+        </li>
+        <li>
+          <Link href="/blog/perm-processing-time" className="font-semibold text-blue-700 hover:underline">PERM Processing Time 2026: DOL Timeline Guide</Link>{" "}
+          — PERM stages affected by the new wage floors.
+        </li>
+      </ul>
+
+
     </>
   );
 }

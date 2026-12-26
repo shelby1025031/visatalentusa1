@@ -905,7 +905,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Duration of status is still in effect — a federal court vacated the DHS rule that would have replaced it with fixed admission periods on November 16, 2026. This guide explains what D/S means on your I-94, how to stay in status, grace periods, unlawful presence, and the full litigation timeline.",
     datePublished: "2026-11-10T00:00:00+00:00",
-    dateModified: "2026-11-17T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 39,
     tags: ["Duration of Status", "F-1 Visa", "J-1 Visa"],
     faqs: [
@@ -917,7 +917,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Is duration of status still in effect?",
         answer:
-          "Yes. DHS published a final rule on July 17, 2026 (91 FR 44976) that would replace D/S with fixed admission periods of up to four years, but Judge Saylor of the District of Massachusetts first blocked it nationwide on September 14, 2026, one day before it was due to take effect — and on November 16, 2026, he vacated the rule in its entirety. D/S is still the law as of November 17, 2026.",
+          "Yes. DHS published a final rule on July 17, 2026 (91 FR 44976) that would replace D/S with fixed admission periods of up to four years, but Judge Saylor of the District of Massachusetts first blocked it nationwide on September 14, 2026, one day before it was due to take effect — and on November 16, 2026, he vacated the rule in its entirety. D/S is still the law as of December 26, 2026.",
       },
       {
         question: "What does D/S mean on my I-94?",
@@ -957,7 +957,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "What did the court decide, and what happens next?",
         answer:
-          "On November 16, 2026, Judge Saylor granted the plaintiffs' summary judgment and vacated the rule in its entirety under the APA — arbitrary, capricious, an abuse of discretion. Duration of status remains the law nationwide. The government has until January 15, 2027 to appeal the final judgment to the First Circuit; only a stay granted on appeal could bring the rule back into effect while the case runs. DHS could also try a new rulemaking. As of November 17, 2026, no appeal had been filed and neither DHS nor USCIS had published a statement about the vacatur.",
+          "On November 16, 2026, Judge Saylor granted the plaintiffs' summary judgment and vacated the rule in its entirety under the APA — arbitrary, capricious, an abuse of discretion. Duration of status remains the law nationwide. The government has until January 15, 2027 (by our count) to appeal the final judgment to the First Circuit; only a stay granted on appeal could bring the rule back into effect while the case runs. DHS could also try a new rulemaking. As of December 26, 2026, no appeal had been filed and neither DHS nor USCIS had published a statement about the vacatur.",
       },
       {
         question: "Do I need to file Form I-539 to extend my F-1 or J-1 status now?",
@@ -1088,9 +1088,9 @@ export const blogPosts: BlogPostMeta[] = [
       slug: "green-card-renewal",
       title: "Green Card Renewal 2026: Form I-90 Fees, Timeline & Steps",
       excerpt:
-        "Green card renewal with Form I-90: the $415 online / $465 paper fee, the 6-month filing window, the 36-month receipt extension, step-by-step filing, processing times, and how to prove your status while you wait — all checked against USCIS sources.",
+        "Green card renewal with Form I-90: the $415 online / $465 paper fee, the 6-month filing window, the 36-month receipt extension, step-by-step filing, processing times, and how to prove your status while you wait — checked against USCIS sources as of December 26, 2026.",
       datePublished: "2026-11-16T00:00:00+00:00",
-      dateModified: "2026-11-16T00:00:00+00:00",
+      dateModified: "2026-12-26T00:00:00+00:00",
       readingMinutes: 30,
       tags: ["Green Card Renewal", "Green Card", "Guides"],
       faqs: [
@@ -1498,9 +1498,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "dol-prevailing-wage-rule-2026",
     title: "DOL Prevailing Wage Rule 2026: H-1B Pay Floors Published — Effective February 9, 2027",
     excerpt:
-      "The DOL prevailing-wage final rule (RIN 1205-AC30) was published in the Federal Register on December 11, 2026 and takes effect February 9, 2027. It adopts the March 2026 proposal word for word: Level I rises from the 17th to the 34th percentile and the average certified wage by about $14,000 a year — but only filings submitted on or after February 9, 2027 get the new levels.",
+      "The DOL prevailing-wage final rule (RIN 1205-AC30) was published in the Federal Register on December 11, 2026 and takes effect February 9, 2027. It adopts the March 2026 proposal's percentile levels: Level I rises from the 17th to the 34th percentile and the average certified wage by about $14,000 a year — but only filings submitted on or after February 9, 2027 get the new levels.",
     datePublished: "2026-12-10T00:00:00+00:00",
-    dateModified: "2026-12-15T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 13,
     tags: ["Prevailing Wage", "H-1B Salaries", "PERM"],
     faqs: [
@@ -1517,17 +1517,17 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "What wage levels would the proposal set?",
         answer:
-          "Under the final rule, published December 11, 2026 (FR Doc. 2026-25225): Level I (entry) from roughly the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th percentile of OEWS wages for the occupation and area. The final rule adopted the March 27, 2026 proposal (91 FR 15454) word for word, so these are the final figures.",
+          "Under the final rule, published December 11, 2026 (FR Doc. 2026-25225): Level I (entry) from roughly the 17th to the 34th percentile, Level II from the 34th to the 52nd, Level III from the 50th to the 70th, and Level IV from the 67th to the 88th percentile of OEWS wages for the occupation and area. The final rule adopted the March 27, 2026 proposal's (91 FR 15454) percentile levels, so these are the final figures.",
       },
       {
         question: "How much would salaries have to rise?",
         answer:
-          "DOL estimated the final rule would raise the average certified wage by about $14,000 per worker per year. Level I would rise by about 33% on DOL's estimate. The exact increase varies by occupation and area — check your own occupation in DOL's wage search at flag.dol.gov.",
+          "DOL estimated the final rule would raise wages by about $14,000 per worker per year on average — a different figure from the roughly $10,191 gap DOL reported between average offered wages and average prevailing wages in its analysis. Level I would rise by about 33% on DOL's estimate. The exact increase varies by occupation and area — check your own occupation in DOL's wage search at flag.dol.gov.",
       },
       {
         question: "Does the rule affect workers already on H-1B?",
         answer:
-          "Not retroactively. The final rule applies only to new filings: prevailing wage determination requests submitted to the OFLC National Prevailing Wage Center (NPWC) on or after February 9, 2027, and LCAs filed on or after that date, get the new levels. A request submitted before February 9, 2027 is processed under today's wage levels even if it is still pending on the effective date — the final rule dropped the proposal's language that would have applied the new levels to pending requests. Approved LCAs, determinations, and labor certifications are not reopened. However, if your employer files an H-1B extension, amendment, or change-of-employer (transfer) petition on or after the effective date, the new LCA required for that filing would be subject to the new wage levels.",
+          "Not retroactively. The final rule applies only to new filings: prevailing wage determination requests submitted to the OFLC National Prevailing Wage Center (NPWC) on or after February 9, 2027, and LCAs filed on or after that date, get the new levels. The rule does not separately address a prevailing wage request submitted before February 9, 2027 that is still pending on that date, so that case is unresolved until OFLC guidance says otherwise. Approved LCAs, determinations, and labor certifications are not reopened. However, if your employer files an H-1B extension, amendment, or change-of-employer (transfer) petition on or after the effective date, the new LCA required for that filing would be subject to the new wage levels.",
       },
       {
         question: "Does the rule affect PERM green card cases?",
@@ -1547,7 +1547,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Could the final rule be different from the March proposal?",
         answer:
-          "No — not this time. The final rule adopted the March proposal's regulatory text word for word, so the percentiles are the proposal's percentiles. The one change is the transition rule: the final rule dropped the proposal's pending-application language, so only requests submitted on or after February 9, 2027 get the new levels. Court challenges are still expected after publication, and a court could pause the rule before its effective date.",
+          "No — not this time. The final rule adopted the March proposal's percentile levels, so the percentiles are the proposal's percentiles. DOL says the regulatory text is unmodified from the proposal; its transition statement covers requests and LCAs filed on or after February 9, 2027 and bars reopening previously approved cases, but does not separately address a request filed before that date and still pending then. Court challenges are still expected after publication, and a court could pause the rule before its effective date.",
       },
       {
         question: "What should I do now?",
