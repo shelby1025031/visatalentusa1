@@ -20,19 +20,23 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
-          Status as of December 12, 2026 — read this first
+          Status as of December 26, 2026 — read this first
         </p>
         <p className="mt-2 text-sm text-amber-900">
-          The order was <strong>signed December 9, 2026</strong> and posted
-          on whitehouse.gov on <strong>December 10, 2026</strong>, with a
-          White House fact sheet calling it an executive order (the White
-          House site files the document under presidential actions; the text itself says “it is hereby ordered”).
+          The order — <strong>Executive Order 14442</strong>, “Protecting
+          Americans from Foreign Extremism” — was <strong>signed December
+          9, 2026</strong>, posted on whitehouse.gov on <strong>December
+          10, 2026</strong>, and published in the Federal Register on{" "}
+          <strong>December 15, 2026, at 91 FR 82959</strong> (FR Doc.
+          2026-25588).
           The order sets <strong>no implementation deadline</strong>,
           names <strong>no countries</strong>, suspends{" "}
           <strong>no visa category</strong>, and does not revoke visas
-          already issued. As of December 12, neither the State Department
-          nor USCIS had published implementing guidance under it,
-          according to immigration law firm alerts tracking the order.
+          already issued. As of December 26, 2026, our searches of
+          state.gov and uscis.gov found <strong>no implementing guidance</strong> from either the State Department or USCIS under it — consistent
+          with law-firm alerts through December 21–22, 2026 reporting
+          guidance still unpublished. That is a “not found as of this
+          date” finding, not proof guidance can never issue.
           What officers must now <em>consider</em> is clear from the text;
           how they will evidence and weigh it is not yet published.
         </p>
@@ -97,9 +101,12 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         citizens, culture, Government, institutions, or founding
         principles of the United States,” nor those who advocate practices
         such as sex crimes against women and children, trafficking, and
-        violence against law enforcement.         Section 2 delegates the
-        President&apos;s authority under INA section 215(a) (8 U.S.C.
-        1185(a)) to the Secretary of State, including authority to issue
+        violence against law enforcement. Section 2 delegates the
+        President&apos;s authority under{" "}
+        <a href="https://uscode.house.gov/us/usc/t8/s1185/" target="_blank" rel="noopener noreferrer">
+          INA section 215(a) (8 U.S.C. 1185(a))
+        </a>{" "}
+        to the Secretary of State, including authority to issue
         rules, policies, and operational guidance to implement the order.
         Section 215(a)(1) lets the President prescribe “reasonable rules”
         governing when foreign nationals may
@@ -116,15 +123,12 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
       </p>
       <p>
         Two naming details are worth stating plainly, because coverage
-        has used several labels. The White House fact sheet calls the
-        document an executive order; the whitehouse.gov page files it
-        under presidential actions, and some law firm alerts call it a
-        proclamation. The signed text itself is titled “Protecting
+        has used several labels. The White House identifies the document
+        as <strong>Executive Order 14442</strong>; some law-firm alerts
+        call it a proclamation. The signed text is titled “Protecting
         Americans from Foreign Extremism” and operates as an order
-        directing two agencies. As of December 11–12 reporting, it had
-        not been given a Federal Register citation or an executive-order
-        number that we could verify; if one publishes, this guide will be
-        updated.
+        directing two agencies. It was published in the Federal Register on December 15, 2026, at 91 FR 82959 — that citation is the
+        executive order itself (FR Doc. 2026-25588, pages 82959–82960).
       </p>
 
       <h2>H-1B visa stamping: what consular officers must now consider</h2>
@@ -166,12 +170,16 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         officers should use or how much weight a factor carries. That
         implementation detail is left to State Department rules, policies,
         or operational guidance under Section 2 — none of which had been
-        published as of December 12, 2026.
+        published as of December 26, 2026.
       </p>
       <p>
         “Consider” is not the same as “no risk.” When a consular officer
         cannot yet decide eligibility, the standard tool is a refusal
-        under INA section 221(g) — the case is held in administrative
+        under{" "}
+        <a href="https://uscode.house.gov/us/usc/t8/s1201" target="_blank" rel="noopener noreferrer">
+          INA section 221(g) (8 U.S.C. 1201(g))
+        </a>{" "}
+        — the case is held in administrative
         processing, sometimes with a request for more documents or
         information, while checks continue. A 221(g) hold is not a final
         denial, but it can strand a worker abroad for weeks or longer,
@@ -203,21 +211,45 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         The order never names H-1B, H-4, or any other category. Its reach
         is structural. A worker inside the United States in H-1B status
         does not need a visa stamp to keep working; the stamp is needed to
-        re-enter after travel abroad.         The moment that worker — or an H-4
+        re-enter after travel abroad. The moment that worker — or an H-4
         spouse or child — applies for a visa at a U.S. embassy or
         consulate, Section 3(a) applies to that adjudication, because it
         covers visa applications generally, with no nationality or
         category carve-out in the text. Two groups rarely face that
         moment: Canadian citizens are visa-exempt and generally enter in
         H-1B status without a visa stamp, and many workers returning from
-        short trips (generally 30 days or less) to Canada or Mexico can
-        re-enter under automatic visa revalidation on an expired stamp
-        with a valid approval notice, instead of applying for a new visa.
-        Everyone who does apply for a stamp is inside Section 3(a).
+        short trips (30 days or less, solely in contiguous territory —
+        Canada or Mexico for H-1B/H-4) can re-enter under automatic visa
+        revalidation on an expired stamp instead of applying for a new
+        visa. That route is narrow, and the regulation,{" "}
+        <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title22-vol1/xhtml/CFR-2025-title22-vol1-part41-subpartK.html" target="_blank" rel="noopener noreferrer">
+          22 CFR 41.112(d)
+        </a>
+        , sets conditions that disqualify many travelers: the traveler
+        must hold a Form I-94 endorsed by DHS showing an{" "}
+        <strong>unexpired</strong> period of admission or extension of
+        stay (paragraph (d)(2)(i)); must have maintained and intend to
+        resume nonimmigrant status and apply for readmission within the
+        authorized period; must hold a valid passport; and — critically
+        for anyone weighing a consulate visit — must{" "}
+        <strong>not have applied for a new visa while abroad</strong>{" "}
+        (paragraph (d)(2)(vii)). Applying for a new stamp on the trip
+        therefore ends automatic revalidation for that return, even if
+        the new visa is still pending or is refused. Paragraph (d)(3)
+        also excludes nationals of countries identified as supporting
+        terrorism in the State Department&apos;s annual Patterns of
+        Global Terrorism report (the State Department&apos;s public page
+        describes these as nationals of designated State Sponsors of
+        Terrorism). The State Department explains the rule and its
+        limits on its{" "}
+        <a href="https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html" target="_blank" rel="noopener noreferrer">
+          Automatic Revalidation page
+        </a>
+        . Everyone who does apply for a stamp is inside Section 3(a).
       </p>
       <p>
         Equally important is what the order has not touched so far. As
-        of December 12, 2026 it has not changed the H-1B petition process
+        of December 26, 2026 it has not changed the H-1B petition process
         at USCIS, the labor condition application at the Department of
         Labor, cap registration, or extensions and amendments of status
         filed inside the United States. But that is a statement about
@@ -237,12 +269,14 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         adjustment of status — the I-485 green card application filed
         from inside the United States — so that half of Section 4 is most
         directly relevant to workers with a pending or planned I-485.
-        No USCIS guidance under the order had been published as of
-        December 12, 2026.
+        No USCIS guidance under the order was found in our
+        December 26, 2026 uscis.gov search.
       </p>
       <p>
         For workers deciding between consular processing and adjustment of
-        status for an employment-based green card, the order now sits on
+        status for an employment-based green card (see our{" "}
+        <Link href="/blog/h1b-to-green-card">H-1B to green card guide</Link>
+        ), the order now sits on
         both paths in different forms: Section 3(b)&apos;s animus test at
         the consulate, and whatever USCIS publishes under Section 4 for
         adjustment. Neither has published implementation detail yet, so
@@ -286,7 +320,7 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         could take longer. Whether the December 2026 order produces a
         similar appointment or processing-time effect is not yet known;
         no State Department announcement to that effect had been
-        published as of December 12, 2026.
+        published as of December 26, 2026.
       </p>
 
       <h2>What the order does not do: no travel ban, no revocations</h2>
@@ -326,8 +360,8 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
 
       <h2>What to do before an H-1B visa stamping appointment</h2>
       <p>
-        None of the following is legal advice, and none of it comes from
-        the order itself — the order gives applicants no instructions.
+        None of the following comes from the order itself — the order
+        gives applicants no instructions.
         These are the preparation steps that follow from the verified
         policies above:
       </p>
@@ -387,6 +421,10 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
       <p>
         For the mechanics of the appointment itself, see our{" "}
         <Link href="/blog/h1b-visa-stamping">H-1B visa stamping guide</Link>
+        ; applicants booking in India should also check{" "}
+        <Link href="/blog/h1b-visa-slots-india">
+          current H-1B visa slot availability in India
+        </Link>
         . H-4 spouses should also read the{" "}
         <Link href="/blog/h4-visa-guide">H-4 visa guide</Link>, and workers
         weighing travel against a pending extension should read{" "}
@@ -408,21 +446,98 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
         visa adjudication, an additional animus test for immigrant visas,
         and no suspension, revocation, country list, or automatic-refusal
         rule. Court challenges are possible for any presidential action
-        of this kind, but as of December 12, 2026 we could not verify that
+        of this kind, but as of December 26, 2026 we could not verify that
         any lawsuit over this order had been filed.
       </p>
 
+      <h2>Frequently asked questions</h2>
+      <h3>Does Executive Order 14442 apply to H-1B workers?</h3>
+      <p>
+        Indirectly, yes. The order never mentions H-1B, but Section 3(a)
+        covers adjudication of visa applications generally, so an H-1B or
+        H-4 worker applying for a visa stamp at a U.S. consulate is
+        screened under its eight considerations. A worker already inside
+        the United States in H-1B status who does not travel does not
+        face a consular adjudication, and as of December 26, 2026 the
+        order had not changed USCIS petition, extension, or cap
+        processing; Section 4 only directs USCIS to adjust guidance
+        under INA sections 103(a)(3) and 245(a), with no deadline and no
+        guidance found as of that date.
+      </p>
+      <h3>Is it risky to travel abroad for H-1B visa stamping now?</h3>
+      <p>
+        Travel for stamping now carries the added screening described
+        above, on top of the online-presence review that has applied to
+        H-1B and H-4 applicants since December 15, 2025. The order does
+        not suspend H-1B visas or mandate refusal on any single factor —
+        officers must <em>consider</em> the eight categories — but a
+        consular officer who cannot yet decide eligibility can hold the
+        case in administrative processing under INA section 221(g), with
+        no statutory deadline. Build buffer time into travel plans, tell
+        your employer the return date may move, and get case-specific
+        advice from immigration counsel before traveling if anything in
+        your history touches the eight categories.
+      </p>
+      <h3>Will consular officers review my social media under this order?</h3>
+      <p>
+        The order itself does not mention social media. Separately,
+        since December 15, 2025 the State Department has conducted an
+        online-presence review of all H-1B and H-4 visa applicants and
+        instructs them to set social media profiles to “public” during
+        processing, and Form DS-160 requires disclosure of social media
+        identifiers used in the past five years. Several Section 3(a)
+        categories — expressed support, beliefs about government
+        financial support, and hostility toward Americans — are the kind
+        of thing that can appear in public posts, so applicants should
+        assume public posts may be read, without deleting or hiding
+        material, which can create a separate misrepresentation problem.
+      </p>
+      <h3>When will State Department or USCIS guidance on the order be published?</h3>
+      <p>
+        The order sets no implementation deadline for either agency. As
+        of December 26, 2026, our searches of state.gov and uscis.gov
+        found no implementing guidance from the State Department or
+        USCIS under Executive Order 14442, and law-firm alerts through
+        December 21–22, 2026 likewise reported guidance still
+        unpublished. That is a “not found as of this date” finding, not
+        a promise about when, or whether, guidance will issue; this
+        guide will be updated when it publishes.
+      </p>
+      <h3>Does the order revoke existing H-1B visas or ban travel?</h3>
+      <p>
+        No. The order suspends entry for no nationality and no visa
+        category, names no countries, and does not revoke visas already
+        issued. It governs how consular officers adjudicate new visa
+        applications and directs future USCIS guidance. That is not a
+        guarantee for any individual visa: under INA section 221(i) a
+        consular officer may revoke an issued visa at any time in their
+        discretion, and CBP decides admissibility at the port of entry.
+      </p>
+
       <h2>Sources</h2>
+      <p>
+        Primary (official) sources are listed first. Secondary sources —
+        law-firm alerts and university reporting, which are not official
+        guidance — are labelled as such and are used only for what they
+        report, such as appointment rescheduling and the absence of
+        published guidance as of their dates.
+      </p>
+      <h3>Primary (official) sources</h3>
       <ol>
         <li>
+          Executive Order 14442, “Protecting Americans From Foreign
+          Extremism” (signed December 9, 2026), published in the Federal
+          Register on December 15, 2026 at <strong>91 FR 82959</strong>{" "}
+          (pages 82959–82960, FR Doc. 2026-25588) — the direct citation
+          for the order itself, Sections 1–6.{" "}
+          <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25588.htm" target="_blank" rel="noopener noreferrer">
+            govinfo.gov
+          </a>
+        </li>
+        <li>
           The White House, “Protecting Americans from Foreign Extremism”
-          (signed December 9, 2026; posted December 10, 2026) — full text,
-          Sections 1–6.{" "}
-          <a
-            href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          (signed December 9, 2026; posted December 10, 2026) — full text.{" "}
+          <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/" target="_blank" rel="noopener noreferrer">
             whitehouse.gov
           </a>
         </li>
@@ -430,37 +545,8 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
           The White House, “Fact Sheet: President Donald J. Trump Protects
           Americans from Foreign Extremism Entering Our Country”
           (December 10, 2026).{" "}
-          <a
-            href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/" target="_blank" rel="noopener noreferrer">
             whitehouse.gov
-          </a>
-        </li>
-        <li>
-          Envoy Global, “U.S. Expands Visa Screening Requirements Under New
-          Executive Order” (December 2026) — no implementation timeline or
-          new procedures specified.{" "}
-          <a
-            href="https://www.envoyglobal.com/news-alert/us-expands-visa-screening-requirements-under-new-executive-order/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            envoyglobal.com
-          </a>
-        </li>
-        <li>
-          Ahluwalia Law, “Foreign Extremism Proclamation: New Visa
-          Screening Factors” (December 2026) — State implementing guidance
-          and USCIS guidance not yet released as of writing; no suspension
-          or revocation.{" "}
-          <a
-            href="https://www.ahluwalialaw.com/foreign-extremism-proclamation-visa-screening-2/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ahluwalialaw.com
           </a>
         </li>
         <li>
@@ -469,40 +555,134 @@ export default function H1bVisaScreeningExecutiveOrder2026Content() {
           (December 3, 2025) — online presence review expanded to all
           H-1B and H-4 applicants from December 15, 2025; social media
           profiles to be set to “public.”{" "}
-          <a
-            href="https://travel.state.gov/en/newsroom/visas/2025/announcement-of-expanded-screening-and-vetting-for-h-1b-and-dependent-h-4-visa-applicants.html"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://travel.state.gov/en/newsroom/visas/2025/announcement-of-expanded-screening-and-vetting-for-h-1b-and-dependent-h-4-visa-applicants.html" target="_blank" rel="noopener noreferrer">
             travel.state.gov
           </a>
         </li>
         <li>
-          Ogletree Deakins, “State Department Announces Expanded Screening
-          and Vetting of H-1B and H-4 Visa Applications” (December 9,
-          2025) — secondary reporting on the rollout, including
-          appointments cancelled and rescheduled.{" "}
-          <a
-            href="https://ogletree.com/wp/wp-admin/admin-post.php?action=get_pdf&pid=83230"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ogletree.com
+          U.S. Department of State, “Automatic Revalidation” — brief
+          travel to Canada or Mexico (adjacent islands for F and J only),
+          valid unexpired Form I-94, and no automatic revalidation after
+          applying for a new visa or for nationals of designated State
+          Sponsors of Terrorism.{" "}
+          <a href="https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html" target="_blank" rel="noopener noreferrer">
+            travel.state.gov
           </a>
         </li>
         <li>
-          University of Michigan International Center, “Department of State
-          Expands Social Media Screening to H-1B and H-4 Visa Applicants”
+          22 CFR 41.112(d), automatic extension of visa validity at ports
+          of entry — unexpired Form I-94, absence not exceeding 30 days
+          solely in contiguous territory, “has not applied for a new visa
+          while abroad,” and the exclusion for nationals of countries
+          identified as supporting terrorism.{" "}
+          <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title22-vol1/xhtml/CFR-2025-title22-vol1-part41-subpartK.html" target="_blank" rel="noopener noreferrer">
+            govinfo.gov (Code of Federal Regulations)
+          </a>
+        </li>
+        <li>
+          INA section 215(a) (8 U.S.C. 1185(a)), travel control — the
+          presidential authority delegated to the Secretary of State by
+          Section 2 of the order.{" "}
+          <a href="https://uscode.house.gov/us/usc/t8/s1185/" target="_blank" rel="noopener noreferrer">
+            uscode.house.gov
+          </a>
+        </li>
+        <li>
+          INA section 221 (8 U.S.C. 1201), issuance of visas — including
+          section 221(g) nonissuance / administrative processing and
+          section 221(i) revocation of an issued visa.{" "}
+          <a href="https://uscode.house.gov/us/usc/t8/s1201" target="_blank" rel="noopener noreferrer">
+            uscode.house.gov
+          </a>
+        </li>
+        <li>
+          INA section 103(a)(3) (8 U.S.C. 1103(a)(3)) and INA section
+          245(a) (8 U.S.C. 1255(a)), adjustment of status — the
+          provisions Section 4 of the order directs USCIS to adjust
+          guidance under.{" "}
+          <a href="https://uscode.house.gov/us/usc/t8/s1103/" target="_blank" rel="noopener noreferrer">
+            8 U.S.C. 1103
+          </a>
+          {"; "}
+          <a href="https://uscode.house.gov/us/usc/t8/s1255/" target="_blank" rel="noopener noreferrer">
+            8 U.S.C. 1255
+          </a>
+        </li>
+      </ol>
+      <h3>Secondary sources (law-firm and university reporting — not official guidance)</h3>
+      <ol>
+        <li>
+          <em>Secondary (law-firm alert):</em> Envoy Global, “U.S. Expands
+          Visa Screening Requirements Under New Executive Order”
+          (December 2026) — no implementation timeline or new procedures
+          specified.{" "}
+          <a href="https://www.envoyglobal.com/news-alert/us-expands-visa-screening-requirements-under-new-executive-order/" target="_blank" rel="noopener noreferrer">
+            envoyglobal.com
+          </a>
+        </li>
+        <li>
+          <em>Secondary (law-firm alert):</em> Ahluwalia Law, “Foreign
+          Extremism Proclamation: New Visa Screening Factors” (December
+          2026) — State implementing guidance and USCIS guidance not yet
+          released as of writing; no suspension or revocation.{" "}
+          <a href="https://www.ahluwalialaw.com/foreign-extremism-proclamation-visa-screening-2/" target="_blank" rel="noopener noreferrer">
+            ahluwalialaw.com
+          </a>
+        </li>
+        <li>
+          <em>Secondary (law-firm reporting):</em> Brown Immigration Law,
+          “Enhanced Vetting for H-1B and H-4 Visa Applicants” (December
+          9, 2025) — H-1B appointments rescheduled as the December 2025
+          online-presence vetting rolled out.{" "}
+          <a href="https://brownimmigrationlaw.com/enhanced-vetting-for-h-1b-and-h-4-visa-applicants/" target="_blank" rel="noopener noreferrer">
+            brownimmigrationlaw.com
+          </a>
+        </li>
+        <li>
+          <em>Secondary (university reporting):</em> University of
+          Michigan International Center, “Department of State Expands
+          Social Media Screening to H-1B and H-4 Visa Applicants”
           (December 4, 2025).{" "}
-          <a
-            href="https://internationalcenter.umich.edu/about/news/department-state-expands-social-media-screening-h-1b-and-h-4-visa-applicants"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://internationalcenter.umich.edu/about/news/department-state-expands-social-media-screening-h-1b-and-h-4-visa-applicants" target="_blank" rel="noopener noreferrer">
             internationalcenter.umich.edu
           </a>
         </li>
       </ol>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h1b-visa-stamping" className="font-semibold text-blue-700 hover:underline">
+            H-1B Visa Stamping 2026
+          </Link>{" "}
+          — the interview process this screening now sits inside.
+        </li>
+        <li>
+          <Link href="/blog/h1b-visa-slots-india" className="font-semibold text-blue-700 hover:underline">
+            H-1B Visa Slots in India 2026
+          </Link>{" "}
+          — current India wait times and booking reality.
+        </li>
+        <li>
+          <Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">
+            H-1B to Green Card: The Complete Pathway Guide
+          </Link>{" "}
+          — where the immigrant-visa animus test and I-485 guidance fit.
+        </li>
+      </ul>
+
+      <div className="mt-8 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm text-slate-700">
+        <p>
+          <strong>Disclaimer:</strong> This guide is general information,
+          not legal advice. VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" className="text-blue-700 underline underline-offset-2">HireSkys</a>.
+          It has not been reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy" className="text-blue-700 underline underline-offset-2">editorial policy</Link>{" "}
+          for how we source and update guides, and consult a qualified
+          immigration attorney about your specific situation. Published:
+          December 12, 2026. Updated: December 26, 2026.
+        </p>
+      </div>
     </>
   );
 }

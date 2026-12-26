@@ -6,8 +6,8 @@ export default function H1B100KFeeStatusContent() {
       <p className="lead">
         The $100,000 H-1B fee is <strong>not being collected today</strong>.
         Two federal courts have blocked the agencies from enforcing it, the
-        government has appealed to the Ninth Circuit and asked that court to
-        pause one of the blocking orders, and a separate DHS proposal for a
+        government appeals are pending in the First, Ninth, and D.C.
+        Circuits, and a separate DHS proposal for a
         $103,265 fee is still only a proposal. This page tracks the live
         status, the full court timeline, and the one fee proposal that is
         easy to confuse with it — with every date tied to its proclamation,
@@ -16,18 +16,23 @@ export default function H1B100KFeeStatusContent() {
 
       <div className="rounded-lg border border-green-300 bg-green-50 p-5">
         <p className="font-semibold text-green-900">
-          STATUS — BLOCKED (as of October 25, 2026)
+          STATUS — BLOCKED (as of December 26, 2026)
         </p>
         <p className="mt-2 text-sm text-green-900">
           The $100,000 payment is <strong>not being collected</strong>. A
           Massachusetts court vacated the implementing policies on June 8,
           2026, and a California court blocked enforcement under both the
           original proclamation and its 2026 extension on September 30, 2026.
-          The government&apos;s October 9, 2026 appeal to the Ninth Circuit
-          does <strong>not</strong> lift either order — only a stay granted
-          by an appeals court would. USCIS says it will comply with the
-          orders for now, but still intends to collect the payment if an
-          order is lifted.
+          The government&apos;s appeals do <strong>not</strong> lift either
+          order. Collection could resume only if <strong>both</strong>{" "}
+          blocking orders cease to apply — the Massachusetts vacatur{" "}
+          <strong>and</strong> the California injunction. Lifting just one
+          of them would leave the other in force, so the payment still
+          could not be collected. The First Circuit has calendared oral
+          argument for January 7, 2027; the Ninth Circuit appeal (No.
+          26-6667) is calendared for March 2027. USCIS says it will comply
+          with the orders for now, but still intends to collect the
+          payment if the blocking orders are lifted.
         </p>
       </div>
 
@@ -60,25 +65,60 @@ export default function H1B100KFeeStatusContent() {
           </li>
           <li>
             <strong>The other fee:</strong> DHS proposed a separate
-            $103,265 fee on cap-subject petitions on August 25, 2026. It is
+            $103,265 fee on cap-subject petitions on August 25, 2026 (
+            <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+              91 FR 54817
+            </a>
+            ). It is{" "}
             <strong>not in effect</strong>; comments closed September 24,
             2026, and no final rule has been issued.
           </li>
           <li>
-            <strong>What changes the status:</strong> a stay granted by the
-            First, Ninth, or D.C. Circuit; a merits win for the government;
-            or a final $103,265 rule.
+            <strong>What changes the status:</strong> both blocking orders
+            ceasing to apply — for example, stays or merits wins for the
+            government in <strong>both</strong> the First Circuit
+            (Massachusetts vacatur) and the Ninth Circuit (California
+            injunction) — or a final $103,265 rule. A D.C. Circuit decision
+            alone would not restore collection, because that case upheld
+            the fee and does not lift either blocking order.
           </li>
         </ul>
       </div>
 
       <div className="overflow-hidden rounded-lg border border-slate-200">
-        <img
-          src="/blog/h1b-100k-fee-status-timeline.svg"
-          alt="Timeline of the $100,000 H-1B fee: Proclamation 10973 on September 19, 2025, Boston court vacates it on June 8, 2026, DHS proposes a separate $103,265 fee on August 25, 2026, California blocks enforcement on September 30, 2026, and the government appeals to the Ninth Circuit on October 9, 2026"
-          className="h-auto w-full"
+        <svg
+          viewBox="0 0 1200 290"
           width={1200}
-        />
+          height={290}
+          className="h-auto w-full"
+          role="img"
+          aria-label="Timeline of the $100,000 H-1B fee: Proclamation 10973 on September 19, 2025; Massachusetts vacatur June 8, 2026; First Circuit stay denied July 24, 2026; separate $103,265 fee proposed August 25, 2026 at 91 FR 54817; California injunction September 30, 2026; appeals argued in the First Circuit on January 7, 2027 and calendared in the Ninth Circuit for March 2027"
+        >
+          <rect x="20" y="20" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="38" y="54" fontSize="19" fontWeight="700" fill="#0f172a">Sep 19, 2025</text>
+          <text x="38" y="82" fontSize="19" fill="#1d4ed8">Proclamation 10973</text>
+          <text x="38" y="108" fontSize="16" fill="#475569">$100,000 payment created</text>
+          <rect x="413" y="20" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="431" y="54" fontSize="19" fontWeight="700" fill="#0f172a">Jun 8, 2026</text>
+          <text x="431" y="82" fontSize="19" fill="#1d4ed8">Massachusetts vacatur</text>
+          <text x="431" y="108" fontSize="16" fill="#475569">policies vacated nationwide</text>
+          <rect x="806" y="20" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="824" y="54" fontSize="19" fontWeight="700" fill="#0f172a">Jul 24, 2026</text>
+          <text x="824" y="82" fontSize="19" fill="#1d4ed8">First Circuit</text>
+          <text x="824" y="108" fontSize="16" fill="#475569">stay denied (No. 26-1699)</text>
+          <rect x="20" y="150" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="38" y="184" fontSize="19" fontWeight="700" fill="#0f172a">Aug 25, 2026</text>
+          <text x="38" y="212" fontSize="19" fill="#1d4ed8">$103,265 proposed</text>
+          <text x="38" y="238" fontSize="16" fill="#475569">91 FR 54817 — proposal only</text>
+          <rect x="413" y="150" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="431" y="184" fontSize="19" fontWeight="700" fill="#0f172a">Sep 30, 2026</text>
+          <text x="431" y="212" fontSize="19" fill="#1d4ed8">California injunction</text>
+          <text x="431" y="238" fontSize="16" fill="#475569">enforcement blocked (both proclamations)</text>
+          <rect x="806" y="150" width="367" height="110" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+          <text x="824" y="184" fontSize="19" fontWeight="700" fill="#0f172a">2027</text>
+          <text x="824" y="212" fontSize="19" fill="#1d4ed8">Appeals argued</text>
+          <text x="824" y="238" fontSize="16" fill="#475569">First Cir. Jan 7 · Ninth Cir. March</text>
+        </svg>
       </div>
 
       <h2>What the $100,000 fee actually was</h2>
@@ -90,7 +130,11 @@ export default function H1B100KFeeStatusContent() {
         the Department of Homeland Security to restrict decisions on
         petitions for workers outside the United States that lacked the
         payment, and the Department of State to verify payment during visa
-        processing.
+        processing. The amount is fixed, not a ceiling: the proclamation
+        requires petitions to be “accompanied or supplemented by a payment
+        of $100,000” — it does not say “up to $100,000” and sets no lower
+        tier. The only route around the full amount in the text is a
+        national-interest exception.
       </p>
       <p>
         Three clarifications mattered from the start. First, the payment was
@@ -104,8 +148,7 @@ export default function H1B100KFeeStatusContent() {
       </p>
       <p>
         For scale: before this proclamation, ordinary H-1B filing fees
-        topped out at roughly $7,595 per petition depending on the employer
-        and the case. The $100,000 payment was more than thirteen times
+        topped out at roughly $7,595 per petition before optional premium processing ($7,545 online / $7,595 paper for a covered employer; $10,510–$10,560 with premium), depending on the employer and the case. The $100,000 payment was more than thirteen times
         that ceiling, which is exactly why it ended up in court within
         months.
       </p>
@@ -122,13 +165,13 @@ export default function H1B100KFeeStatusContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
                 Date
               </th>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
                 Event
               </th>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
                 What it meant
               </th>
             </tr>
@@ -195,8 +238,9 @@ export default function H1B100KFeeStatusContent() {
               <td className="border border-slate-200 px-3 py-2">
                 First ruling goes the government&apos;s way: the
                 proclamation falls within § 212(f) authority. Appealed
-                December 29, 2025; argued before the D.C. Circuit in March
-                2026; still undecided.
+                December 29, 2025 (D.C. Circuit No. 25-5473); argued before
+                the D.C. Circuit on March 9, 2026; no decision had been
+                reported in checks through December 26, 2026.
               </td>
             </tr>
             <tr>
@@ -248,7 +292,10 @@ export default function H1B100KFeeStatusContent() {
                 DHS proposes a separate $103,265 fee
               </td>
               <td className="border border-slate-200 px-3 py-2">
-                Notice of proposed rulemaking in the Federal Register
+                Notice of proposed rulemaking in the Federal Register,{" "}
+                <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+                  91 FR 54817
+                </a>{" "}
                 (Docket USCIS-2026-0298) for cap-subject petitions only.
                 Comments closed September 24, 2026. Not in effect.
               </td>
@@ -286,23 +333,48 @@ export default function H1B100KFeeStatusContent() {
                 Oct 9, 2026
               </td>
               <td className="border border-slate-200 px-3 py-2">
-                Government appeals to the Ninth Circuit and seeks a stay
+                Government appeals to the Ninth Circuit (No. 26-6667)
               </td>
               <td className="border border-slate-200 px-3 py-2">
-                The appeal alone lifts nothing — only a granted stay
-                would. No stay had been reported as of October 25, 2026. The fee is now before three appeals courts at
-                once.
+                The appeal alone lifts nothing. Even a stay or merits win
+                here would not by itself restore collection, because the
+                Massachusetts vacatur would still block it. No order
+                lifting the California block had been
+                reported as of December 26, 2026. The fee is now before
+                three appeals courts at once.
               </td>
             </tr>
-          </tbody>
+                      <tr>
+              <td className="border border-slate-200 px-3 py-2">Oct 28, 2026</td>
+              <td className="border border-slate-200 px-3 py-2">California district court denies a stay of district proceedings</td>
+              <td className="border border-slate-200 px-3 py-2">The underlying Global Nurse Force case continues while the Ninth Circuit appeal runs.</td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 px-3 py-2">Nov 24, 2026</td>
+              <td className="border border-slate-200 px-3 py-2">First Circuit calendars oral argument</td>
+              <td className="border border-slate-200 px-3 py-2">Argument in State of California v. Mullin, No. 26-1699, is set for January 7, 2027 in Boston.</td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 px-3 py-2">Dec 2, 2026</td>
+              <td className="border border-slate-200 px-3 py-2">California district court adopts briefing schedule</td>
+              <td className="border border-slate-200 px-3 py-2">Plaintiffs&apos; summary-judgment and class-certification motions are due January 27, 2027; hearing is set for May 27, 2027.</td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 px-3 py-2">Dec 18, 2026</td>
+              <td className="border border-slate-200 px-3 py-2">Ninth Circuit answering brief filed</td>
+              <td className="border border-slate-200 px-3 py-2">The appeal is calendared for March 2027. A government reply date of January 8, 2027 is calculated from the 21-day reply period, not treated here as a printed court date.</td>
+            </tr>
+</tbody>
         </table>
       </div>
 
       <h2>Who would pay if the blocks were lifted</h2>
       <p>
         The tables below are the scope USCIS itself set on October 20,
-        2025. They describe what <strong>would</strong> apply if a court
-        lifts the blocks — they are <strong>not</strong> in force today,
+        2025. They describe what <strong>would</strong> apply only if{" "}
+        <strong>both</strong> blocking orders — the Massachusetts vacatur
+        and the California injunction — cease to apply. They are{" "}
+        <strong>not</strong> in force today,
         because the Massachusetts court vacated the USCIS memo and FAQ and
         the California court enjoined the agency policies. If collection
         ever resumes, expect USCIS to reissue guidance before anyone is
@@ -391,13 +463,13 @@ export default function H1B100KFeeStatusContent() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
-                &nbsp;
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+                Comparison point
               </th>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
                 $100,000 proclamation payment
               </th>
-              <th className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
+              <th scope="col" className="border border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold">
                 $103,265 DHS proposal
               </th>
             </tr>
@@ -412,8 +484,11 @@ export default function H1B100KFeeStatusContent() {
                 Proclamation 11069 (Sep 18, 2026)
               </td>
               <td className="border border-slate-200 px-3 py-2">
-                DHS notice of proposed rulemaking, Federal Register, Aug
-                25, 2026 (Docket USCIS-2026-0298)
+                DHS notice of proposed rulemaking,{" "}
+                <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+                  91 FR 54817
+                </a>{" "}
+                (Aug 25, 2026; Docket USCIS-2026-0298)
               </td>
             </tr>
             <tr>
@@ -470,7 +545,9 @@ export default function H1B100KFeeStatusContent() {
                 What would activate it
               </td>
               <td className="border border-slate-200 px-3 py-2">
-                A court stay or a merits win lifting the blocks
+                Both blocking orders ceasing to apply — stays or merits
+                wins covering the Massachusetts vacatur <strong>and</strong>{" "}
+                the California injunction; either one alone is not enough
               </td>
               <td className="border border-slate-200 px-3 py-2">
                 A final rule — which would then face its own legal
@@ -498,8 +575,11 @@ export default function H1B100KFeeStatusContent() {
         Beryl Howell, in a case brought by the U.S. Chamber of Commerce
         and the Association of American Universities, held the proclamation
         fell within the President&apos;s § 212(f) authority to restrict
-        entry. That decision is on appeal; the D.C. Circuit heard argument
-        in March 2026 and has not decided.
+        entry. That decision is on appeal (D.C. Circuit No. 25-5473); the
+        D.C. Circuit heard argument on March 9, 2026, and no decision had
+        been reported in checks through December 26, 2026. Even a ruling
+        affirming the D.C. court would not lift the Massachusetts or
+        California orders.
       </p>
       <p>
         <strong>Massachusetts — vacated (June 2026).</strong> Judge Sorokin,
@@ -523,47 +603,24 @@ export default function H1B100KFeeStatusContent() {
         The practical result is a split that only higher courts can
         resolve: one district court upheld the fee, two blocked its
         enforcement on different grounds, and three appeals courts are now
-        involved at once. The government&apos;s own stay request says the
-        dispute will likely reach the Supreme Court. Until a stay or a
-        merits decision changes something, the two blocking orders control
+        involved at once. The dispute may still reach the Supreme Court. Until stays or merits decisions lift <strong>both</strong> blocking orders, the
+        two orders control
         — which is why the status box at the top of this page says
         BLOCKED, not “cancelled.” The fee is blocked, not repealed.
       </p>
 
       <h2>What to watch next</h2>
       <ul>
-        <li>
-          <strong>Ninth Circuit stay decision</strong> on the September
-          30 California order — requested October 9, 2026, with no stay
-          reported as of October 25, 2026. A granted stay is the
-          fastest way collection resumes, faster than any final ruling.
-        </li>
-        <li>
-          <strong>First Circuit merits appeal</strong> of the June 8
-          Massachusetts vacatur — merits briefing concluded October 16,
-          2026, according to law-firm reporting; a decision is pending.
-        </li>
-        <li>
-          <strong>D.C. Circuit appeal</strong> of the December 2025 ruling
-          upholding the fee — argued March 2026, undecided. A government
-          win there deepens the split.
-        </li>
-        <li>
-          <strong>Northern District of California case management
-          conference</strong> on October 27, 2026 — procedural; unlikely to
-          change the status by itself, but it sets the schedule for the
-          underlying case.
-        </li>
-        <li>
-          <strong>$103,265 final rule</strong> — comments closed
-          September 24, 2026; no final rule and no effective date have been
-          announced.
-        </li>
+        <li><strong>First Circuit oral argument</strong> — January 7, 2027, in the Massachusetts vacatur appeal (No. 26-1699).</li>
+        <li><strong>Ninth Circuit appeal (No. 26-6667)</strong> — calendared for March 2027; answering brief filed December 18, 2026. A stay or merits order here would still leave the Massachusetts vacatur in place, so it alone would not restore collection.</li>
+        <li><strong>California district-court merits schedule</strong> — plaintiffs&apos; motions due January 27, 2027; hearing May 27, 2027.</li>
+        <li><strong>D.C. Circuit appeal (No. 25-5473)</strong> of the December 2025 ruling upholding the fee — argued March 9, 2026; no decision had been reported in checks through December 26, 2026.</li>
+        <li><strong>$103,265 final rule</strong> — comments closed September 24, 2026; no final rule or effective date had been published as of December 26, 2026.</li>
       </ul>
       <p>
-        This page is re-checked daily against court dockets and USCIS
-        guidance. The status box at the top changes the day any of the
-        above moves — not at the next news cycle.
+        This page is re-checked regularly against court dockets and USCIS
+        guidance, and the status box at the top is updated when any of the
+        above moves.
       </p>
 
       <h2>What employers should do now</h2>
@@ -575,7 +632,9 @@ export default function H1B100KFeeStatusContent() {
         <li>
           <strong>Do not budget it as zero forever.</strong> Treat it as a
           contingent cost: USCIS has said DHS still intends to collect the
-          payment if the blocking orders are lifted.
+          payment if the blocking orders are lifted — which requires{" "}
+          <strong>both</strong> the Massachusetts vacatur and the
+          California injunction to cease applying, not just one.
         </li>
         <li>
           <strong>Confirm with immigration counsel</strong> before filing
@@ -583,9 +642,10 @@ export default function H1B100KFeeStatusContent() {
           abroad and consular-processing cases.
         </li>
         <li>
-          <strong>Watch stay motions, not just final rulings.</strong> A
-          stay can restore collection in days, while a merits appeal takes
-          months.
+          <strong>Watch stay motions, not just final rulings.</strong>{" "}
+          Stays covering <strong>both</strong> blocking orders could
+          restore collection far faster than merits appeals, which take
+          months; a stay of only one order would not.
         </li>
         <li>
           <strong>Keep the $103,265 proposal in a separate budget
@@ -605,7 +665,7 @@ export default function H1B100KFeeStatusContent() {
 
       <h3>Is the $100,000 H-1B fee active now?</h3>
       <p>
-        No. As of October 25, 2026, two federal court orders block its
+        No. As of December 26, 2026, two federal court orders block its
         enforcement — the June 8, 2026 Massachusetts vacatur and the
         September 30, 2026 California injunction — and USCIS is not
         collecting the payment. The government&apos;s October 9, 2026
@@ -636,7 +696,11 @@ export default function H1B100KFeeStatusContent() {
       <h3>What is the $103,265 H-1B fee? Is it the same thing?</h3>
       <p>
         No. It is a separate DHS proposal published in the Federal
-        Register on August 25, 2026 (Docket USCIS-2026-0298) that would
+        Register on August 25, 2026 (
+        <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+          91 FR 54817
+        </a>
+        ; Docket USCIS-2026-0298) that would
         charge $103,265 on every cap-subject H-1B petition, on top of
         existing fees. It is not in effect, its comment period closed
         September 24, 2026, and no final rule has been issued. It also
@@ -646,9 +710,11 @@ export default function H1B100KFeeStatusContent() {
 
       <h3>Can the $100,000 fee come back?</h3>
       <p>
-        Yes. If an appeals court grants a stay of either blocking order,
-        or if the government wins on the merits, collection can resume —
-        and USCIS has said DHS still intends to collect the payment if the
+        Yes — but only if <strong>both</strong> blocking orders cease to
+        apply. A stay or merits win covering just one of them (the
+        Massachusetts vacatur <em>or</em> the California injunction) would
+        leave the other in force, so collection still could not resume.
+        USCIS has said DHS still intends to collect the payment if the
         orders are lifted. That is why this page says BLOCKED rather than
         cancelled, and why employers should keep it as a contingent cost.
       </p>
@@ -678,9 +744,9 @@ export default function H1B100KFeeStatusContent() {
       <p>
         Do not pay the $100,000 today, but do not treat it as gone either:
         keep it as a contingent cost, confirm any covered filing with
-        immigration counsel, watch stay decisions (the fastest way it
-        returns), and keep the separate $103,265 proposal in its own
-        budget line.
+        immigration counsel, watch stay decisions in both the First and
+        Ninth Circuits (collection needs both blocks lifted), and keep
+        the separate $103,265 proposal in its own budget line.
       </p>
 
       <h2>Methodology &amp; Sources</h2>
@@ -688,12 +754,14 @@ export default function H1B100KFeeStatusContent() {
         Every date in this article comes from a primary document or a
         court record: Presidential Proclamation 10973 (90 FR 46027) and
         Proclamation 11069 (91 FR 60497); the DHS notice of proposed
-        rulemaking published August 25, 2026; USCIS guidance of October
+        rulemaking at 91 FR 54817 (August 25, 2026); USCIS guidance of
+        October
         20, 2025 and its compliance statement of July 28, 2026; and the
         dockets in the District of Massachusetts (No. 1:25-cv-13829), the
         Northern District of California (No. 4:25-cv-08454), the District
-        of Columbia (No. 1:25-cv-03675), the First Circuit (No. 26-1699),
-        and the Ninth Circuit (appeal filed October 9, 2026). Court
+        of Columbia (No. 1:25-cv-03675; D.C. Circuit No. 25-5473, argued
+        March 9, 2026), the First Circuit (No. 26-1699), and the Ninth
+        Circuit (No. 26-6667, appeal filed October 9, 2026). Court
         reporting was cross-checked across multiple law-firm and news
         sources before any date was used. Administration impact figures
         are attributed to the proclamation that states them, not presented
@@ -704,9 +772,13 @@ export default function H1B100KFeeStatusContent() {
       <h2>Sources</h2>
       <ul>
         <li>
-          Presidential Proclamation 10973, “Restriction on Entry of
-          Certain Nonimmigrant Workers,” 90 FR 46027 (September 24, 2025)
-          — the original $100,000 payment, effective September 21, 2025
+          <a href="https://www.govinfo.gov/content/pkg/DCPD-202500931/pdf/DCPD-202500931.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Presidential Proclamation 10973, “Restriction on Entry of
+            Certain Nonimmigrant Workers,” 90 FR 46027
+          </a>{" "}
+          (signed September 19, 2025; published September 24, 2025) — the
+          original fixed $100,000 payment, effective September 21, 2025
+          (govinfo.gov)
         </li>
         <li>
           <a href="https://www.govinfo.gov/content/pkg/FR-2026-09-23/pdf/2026-19554.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
@@ -718,8 +790,8 @@ export default function H1B100KFeeStatusContent() {
         </li>
         <li>
           <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/html/2026-17324.htm" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
-            DHS / USCIS notice of proposed rulemaking, Federal Register,
-            August 25, 2026
+            DHS / USCIS notice of proposed rulemaking, 91 FR 54817
+            (August 25, 2026)
           </a>{" "}
           — the separate $103,265 fee on cap-subject petitions, Docket
           USCIS-2026-0298 (govinfo.gov)
@@ -733,14 +805,37 @@ export default function H1B100KFeeStatusContent() {
           intends to collect the payment if they are lifted (uscis.gov)
         </li>
         <li>
-          Court records: State of California v. Mullin, No.
-          1:25-cv-13829 (D. Mass., June 8, 2026 — vacatur); Global Nurse
-          Force v. Trump, No. 4:25-cv-08454 (N.D. Cal., September 30, 2026
-          — preliminary injunction); Chamber of Commerce v. DHS, No.
-          1:25-cv-03675 (D.D.C., December 23, 2025 — fee upheld, on
-          appeal); First Circuit No. 26-1699 (stay denied July 24, 2026);
-          Ninth Circuit appeal filed October 9, 2026 (stay requested, none
-          reported as of October 25, 2026)
+          <a href="https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/26-1699O-01A.pdf" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            First Circuit order, State of California v. Mullin, No.
+            26-1699 (July 24, 2026)
+          </a>{" "}
+          — stay of the June 8, 2026 Massachusetts vacatur (No.
+          1:25-cv-13829, D. Mass.) denied (ca1.uscourts.gov)
+        </li>
+        <li>
+          <a href="https://docs.justia.com/cases/federal/district-courts/california/candce/4:2025cv08454/457426/130" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            N.D. Cal. preliminary-injunction order, Global Nurse Force v.
+            Trump, No. 4:25-cv-08454, ECF 130 (September 30, 2026)
+          </a>{" "}
+          — agency policies under both proclamations vacated and
+          enforcement enjoined pending notice-and-comment rulemaking
+          (court order via Justia)
+        </li>
+        <li>
+          <a href="https://passimai.com/litigation/cases/cand-4-25-cv-08454-global-nurse-force-v-trump/" target="_blank" rel="noopener noreferrer" className="underline text-blue-600">
+            Ninth Circuit docket No. 26-6667 (Global Nurse Force appeal,
+            filed October 9, 2026)
+          </a>{" "}
+          — answering brief filed December 18, 2026; calendared March
+          2027; no order lifting the California block reported as of
+          December 26, 2026 (docket tracker; PACER is the official
+          record)
+        </li>
+        <li>
+          Chamber of Commerce v. DHS, No. 1:25-cv-03675 (D.D.C., December
+          23, 2025 — fee upheld); D.C. Circuit No. 25-5473, argued March
+          9, 2026, no decision reported in checks through December 26,
+          2026
         </li>
         <li>
           <Link href="/tools/cap-exempt-employers" className="underline text-blue-600">
@@ -752,12 +847,35 @@ export default function H1B100KFeeStatusContent() {
 
       <p className="text-sm text-slate-500">
         <em>
-          Published: October 25, 2026. Status last checked: October 25,
-          2026. This page is re-checked daily and updated the same day the
-          status changes. Not legal advice — consult a qualified
-          immigration attorney for your specific situation.
+          VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" target="_blank" rel="noopener noreferrer" className="underline">
+            HireSkys
+          </a>{" "}
+          (www.hireskys.com). This guide is general information, not legal or tax advice, and has not been reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy" className="underline">editorial policy</Link>{" "}
+          for how we source and update guides. Published: October 25, 2026.
+          Status last checked: December 26, 2026; this page is re-checked
+          regularly.
         </em>
       </p>
+
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h1b-visa-cost" className="font-semibold text-blue-700 hover:underline">H-1B Visa Cost 2026: How Much Does It Really Cost to Sponsor an H-1B Worker?</Link>{" "}
+          — ordinary H-1B government fees without the blocked payment.
+        </li>
+        <li>
+          <Link href="/blog/h1b-change-of-status" className="font-semibold text-blue-700 hover:underline">H-1B Change of Status in 2026: F-1 to H-1B, Cap-Gap, and How to File</Link>{" "}
+          — why a granted change of status sits outside the payment&apos;s scope.
+        </li>
+        <li>
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">DOL Prevailing Wage Rule 2026</Link>{" "}
+          — the separate February 9, 2027 wage-floor final rule.
+        </li>
+      </ul>
+
+
     </>
   );
 }

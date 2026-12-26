@@ -10,7 +10,7 @@ export default function H1BVisaCostContent() {
         for-profit employer pays $2,225 (a small nonprofit that owes ACWIA pays
         $1,925 for a new cap-subject petition). A university or research nonprofit filing a
         cap-exempt petition pays $960. Those are the real 2026 figures
-        from USCIS Form G-1055, edition 10/26/26 — not estimates. The
+        from USCIS Form G-1055, edition 11/30/26 — not estimates. The
         $3,545 is the employer&apos;s budget for this example. A worker
         applying at a U.S. consulate generally pays a $205 visa
         application fee. This
@@ -32,8 +32,8 @@ export default function H1BVisaCostContent() {
             $3,595.
           </li>
           <li>
-            <strong>Small for-profit employer (25 or fewer full-time
-            employees), new cap petition:</strong> $2,225 online
+            <strong>Small for-profit employer (25 or fewer
+            full-time-equivalent employees), new cap petition:</strong> $2,225 online
             (small nonprofit that owes ACWIA: $1,925).
           </li>
           <li>
@@ -62,8 +62,7 @@ export default function H1BVisaCostContent() {
           </li>
           <li>
             <strong>Figures source:</strong> USCIS Form G-1055, Fee
-            Schedule, edition 10/26/26 (page last updated October 28,
-            2026). All totals below are computed from those figures,
+            Schedule, edition 11/30/26 (checked December 26, 2026). All totals below are computed from those figures,
             with the arithmetic shown.
           </li>
         </ul>
@@ -161,7 +160,7 @@ export default function H1BVisaCostContent() {
         employers and nonprofits, the base fee is $460 either way. Second, several older guides
         still show the pre-March 2026 premium fee of $2,805 or omit
         the Asylum Program Fee entirely. Both are wrong against the
-        current G-1055, edition 10/26/26.
+        current G-1055, edition 11/30/26.
       </p>
 
       <h2>Every H-1B fee, in one table</h2>
@@ -196,7 +195,11 @@ export default function H1BVisaCostContent() {
               <td>
                 Every H-1B petition — new, transfer, extension,
                 amendment. A small employer is one with 25 or fewer
-                full-time-equivalent employees.
+                full-time-equivalent (FTE) employees in the United
+                States, counting affiliates and subsidiaries. The
+                ACWIA tier uses the same 25-FTE threshold; the
+                50/50 covered-employer test below is different — it
+                counts individual employees, not FTEs.
               </td>
             </tr>
             <tr>
@@ -272,7 +275,7 @@ export default function H1BVisaCostContent() {
         One figure deserves a note: some sites list the
         small-employer I-129 base fee online as $410 — the $50 online
         discount applied to the $460 rate. Form G-1055, edition
-        10/26/26, lists it as <strong>$460 online</strong>, the same
+        11/30/26, lists it as <strong>$460 online</strong>, the same
         as paper. The $410 figure is refuted by the primary source,
         and every total in this guide uses $460.
       </p>
@@ -429,7 +432,7 @@ export default function H1BVisaCostContent() {
       <p className="mt-2 text-sm text-slate-500">
         Figure: the $3,545 cost of a new cap-subject petition for a
         regular employer, split by fee. Source: USCIS Form G-1055,
-        edition 10/26/26.
+        edition 11/30/26.
       </p>
 
       <p>
@@ -441,8 +444,8 @@ export default function H1BVisaCostContent() {
         is the most expensive realistic first petition in the system.
       </p>
       <p>
-        <strong>Small employers</strong> — 25 or fewer full-time
-        employees — pay less at every step: a $460 base fee instead of
+        <strong>Small employers</strong> — 25 or fewer
+        full-time-equivalent (FTE) employees — pay less at every step: a $460 base fee instead of
         $730, a $300 Asylum Program Fee instead of $600, and a $750
         ACWIA fee instead of $1,500, saving $1,320 on a new cap
         petition. Headcount counts affiliates and subsidiaries, so a
@@ -826,9 +829,19 @@ export default function H1BVisaCostContent() {
           <li>
             <strong>Enforcement:</strong> DOL Wage and Hour Division
             investigations, including Secretary-certified
-            investigations opened without a complaint under the
-            Department&apos;s 2026 Project Firewall enforcement
-            initiative. Workers can report violations to the Wage
+            investigations opened without a complaint under{" "}
+            <a
+              href="https://www.dol.gov/agencies/whd/immigration/h1b/projectfirewall"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline text-blue-600"
+            >
+              Project Firewall
+            </a>
+            , the Wage and Hour Division H-1B enforcement initiative
+            the Department of Labor launched on September 19, 2025,
+            under which the Secretary of Labor personally certifies
+            investigations. Workers can report violations to the Wage
             and Hour Division on DOL Form WH-4.
           </li>
         </ul>
@@ -896,7 +909,7 @@ export default function H1BVisaCostContent() {
       <p>
         Source: US Department of State, Visa Reciprocity and Civil
         Documents by Country — India and China schedules, checked
-        November 5, 2026. For any other nationality, check that
+        December 26, 2026. For any other nationality, check that
         country&apos;s schedule before budgeting: reciprocity fees are
         the one genuinely country-varying H-1B cost.
       </p>
@@ -1021,7 +1034,51 @@ export default function H1BVisaCostContent() {
         at the same speed.
       </p>
 
-      <h2>How to pay USCIS fees in 2026</h2>
+      <h2>How to pay USCIS fees</h2>
+      <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
+        <p className="font-semibold text-amber-900">
+          Filing-location alert — Form I-129 (and Form I-907)
+        </p>
+        <p className="mt-2 text-sm text-amber-900">
+          On December 1, 2026, USCIS changed the filing location for
+          Form I-129, Petition for a Nonimmigrant Worker (the same
+          alert applies to Form I-907). If you file by mail, check the{" "}
+          <a
+            href="https://www.uscis.gov/i-129-addresses"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-700"
+          >
+            USCIS Direct Filing Addresses for Form I-129
+          </a>{" "}
+          page for the correct lockbox for your reason for filing.
+          USCIS is providing a 30-day grace period: forms sent to a
+          prior filing location will be accepted if postmarked on or
+          before January 4, 2027. After that date, use the new
+          location — filing at the wrong location can get the petition
+          rejected. Employers can also{" "}
+          <a
+            href="https://www.uscis.gov/file-online/forms-available-to-file-online"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-700"
+          >
+            file Form I-129 online
+          </a>{" "}
+          through a USCIS organizational account (H-1B cap petitions
+          for selected registrations, and non-cap H-1B petitions);
+          see{" "}
+          <a
+            href="https://www.uscis.gov/organizational-accounts-FAQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-700"
+          >
+            USCIS Organizational Accounts FAQs
+          </a>
+          .
+        </p>
+      </div>
       <p>
         The amount is only half the problem. Since October 28, 2025,
         how you pay matters as much as how much you pay. Paper
@@ -1116,7 +1173,7 @@ export default function H1BVisaCostContent() {
         </table>
       </div>
 
-      <h2>2026 fee changes: in effect, blocked, or only proposed</h2>
+      <h2>Fee changes: in effect, blocked, or only proposed</h2>
       <p>
         Most of the confusion about H-1B costs in 2026 comes from
         treating three different things as one fee hike. They are
@@ -1128,7 +1185,7 @@ export default function H1BVisaCostContent() {
       </p>
       <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
         <p className="font-semibold text-slate-900">
-          Status board — checked November 5, 2026
+          Status board — checked December 26, 2026
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-800">
           <li>
@@ -1164,6 +1221,25 @@ export default function H1BVisaCostContent() {
             <strong>H.R. 1 fees (October 16, 2026) — NO CHANGE to
             H-1B core fees.</strong>
           </li>
+          <li>
+            <strong>Premium-processing timeframe proposal — PROPOSAL
+            ONLY (91 FR 82691, December 15, 2026).</strong> The $2,965
+            premium fee is unchanged; the proposal would change when the
+            clock starts/stops and expand fee retention. Comments are due
+            February 16, 2027 (date printed in the Federal Register).
+          </li>
+          <li>
+            <strong>Prevailing-wage final rule — EFFECTIVE February 9,
+            2027 (91 FR 82032).</strong> Not a USCIS fee, but higher
+            wage-level percentiles can raise the salary budget behind a
+            petition for PWDs/LCAs filed on or after that date.
+          </li>
+          <li>
+            <strong>Form I-129 filing location — CHANGED December 1,
+            2026.</strong> Mail filers must use the new Direct Filing
+            Addresses; prior locations are accepted only if postmarked
+            on or before January 4, 2027.
+          </li>
         </ul>
       </div>
       <h3>The $100,000 payment: blocked, not collected</h3>
@@ -1172,8 +1248,9 @@ export default function H1BVisaCostContent() {
         $100,000 payment on certain new H-1B petitions. It has not
         been collected since the courts intervened: on June 8, 2026,
         the District of Massachusetts vacated the implementing
-        guidance in California v. Mullin, and on September 30, 2026,
-        the Northern District of California preliminarily enjoined
+        guidance in State of California v. Mullin, and on
+        September 30, 2026, the Northern District of California
+        vacated the agency policies and preliminarily enjoined
         enforcement under both proclamations in Global Nurse Force v.
         Trump (
         <a
@@ -1183,13 +1260,23 @@ export default function H1BVisaCostContent() {
           className="underline text-blue-600"
         >
           September 30, 2026 order
-        </a>). The government appealed to the Ninth Circuit on
-        October 9, 2026 (No. 26-6667), and the same day asked the
-        district court to pause its proceedings while the appeal is
-        pending. The hearing on that stay request is set for January
-        14, 2027. USCIS has said it will comply with the court orders
-        — and that it still plans to collect the payment if the orders
-        are lifted.
+        </a>
+        ). In Global Nurse Force, the government appealed to the
+        Ninth Circuit on October 9, 2026 (No. 26-6667) and asked the
+        district court to stay its own proceedings while the appeal
+        is pending; the district court denied that stay request on
+        October 28, 2026, so the case continues toward a final
+        ruling. A December 2, 2026 scheduling order set the next
+        round of district-court briefing (summary-judgment and
+        class-certification motions due January 27, 2027), and the
+        appellees&apos; answering brief in the Ninth Circuit appeal
+        was filed on December 18, 2026. Separately, in the Mullin
+        case, the First Circuit denied a stay of the Massachusetts
+        vacatur pending appeal and has set oral argument in the
+        government&apos;s appeal (No. 26-1699) for January 7, 2027.
+        USCIS has said it will comply with the court orders — and
+        that it still plans to collect the payment if the orders are
+        lifted.
       </p>
       <p>
         The courts have not all agreed. In December 2025, the District
@@ -1253,7 +1340,7 @@ export default function H1BVisaCostContent() {
         contract clause or an escrow arrangement — not as a line in
         a cost total.
       </p>
-      <h3>The 9-11 fee expansion: the one real 2026 increase</h3>
+      <h3>The 9-11 fee expansion: the increase now in effect</h3>
       <p>
         The only 2026 fee expansion actually in effect for H-1B is
         the Public Law 114-113 fee. A DHS final rule published
@@ -1272,8 +1359,7 @@ export default function H1BVisaCostContent() {
       <p>
         The $250 Visa Integrity Fee was created by statute (Pub. L.
         119-21) and would apply at visa issuance, on top of the $205
-        MRV fee, if implemented. As of checks from October 25 to
-        November 2, 2026, it does not appear on the State
+        MRV fee, if implemented. As of our December 26, 2026 check, it does not appear on the State
         Department&apos;s Fees for Visa Services schedule, and no
         collection start date has been published. Some guides present
         it as already payable — that is not supported by the
@@ -1325,11 +1411,11 @@ export default function H1BVisaCostContent() {
       <p>
         For most employers, the arithmetic is short. A regular
         employer pays $3,545 in government fees for a new cap
-        petition — $6,510 with premium processing — against a worker
-        whose median H-1B offered wage across listed sponsors is
-        about $120,500. That median is taken across the 1,110 listed
-        sponsors&apos; own FY2026 median wages, not across every
-        individual filing. The fee is a fraction of one month&apos;s pay for
+        petition — $6,510 with premium processing — against a
+        national median H-1B offered wage of $126,447 in the FY2026
+        full-year U.S. Department of Labor LCA disclosure data
+        (VisaTalentUSA sponsor database: 1,680 sponsor groups, as of
+        December 26, 2026). The fee is a fraction of one month&apos;s pay for
         the role it fills. The costs that actually break a sponsorship
         budget are not the USCIS fees: attorney fees, which are
         separate and vary by firm, and the cost of delay — a missed
@@ -1405,11 +1491,15 @@ export default function H1BVisaCostContent() {
 
       <h3>Is the $100,000 H-1B fee still in effect?</h3>
       <p>
-        No. As of November 5, 2026, it is blocked by a Massachusetts
+        No. As of December 26, 2026, it remains blocked by a Massachusetts
         court&apos;s vacatur of the implementing guidance (June 8,
         2026) and a California preliminary injunction (September 30,
         2026), and it is not being collected. The government has
-        appealed, and USCIS says it still plans to collect the
+        appealed both orders — the First Circuit hears argument in
+        the Massachusetts case (State of California v. Mullin,
+        No. 26-1699) on January 7, 2027, and briefing is under way
+        in the Ninth Circuit Global Nurse Force appeal
+        (No. 26-6667) — and USCIS says it still plans to collect the
         payment if the orders are lifted. The full timeline is on our{" "}
         <Link
           href="/blog/h1b-100k-fee-status"
@@ -1472,7 +1562,7 @@ export default function H1BVisaCostContent() {
       <h3>Do small employers and nonprofits pay less?</h3>
       <p>
         Yes, but differently. A small for-profit employer (25 or
-        fewer full-time employees) pays a $460 base fee, a $300
+        fewer full-time-equivalent employees) pays a $460 base fee, a $300
         Asylum Program Fee, and a $750 ACWIA fee. A nonprofit pays a $460
         base fee and a $0 Asylum Program Fee — but it still owes the
         ACWIA fee unless it fits one of the six exempt categories
@@ -1495,7 +1585,7 @@ export default function H1BVisaCostContent() {
         registration fee.
       </p>
 
-      <h3>How much is premium processing in 2026, and what does it guarantee?</h3>
+      <h3>How much is premium processing, and what does it guarantee?</h3>
       <p>
         Premium processing costs $2,965 since March 1, 2026, up from
         $2,805. It guarantees a USCIS action — approval, denial,
@@ -1562,7 +1652,7 @@ export default function H1BVisaCostContent() {
           >
             USCIS — Form G-1055, Fee Schedule
           </a>{" "}
-          (edition 10/26/26, page last updated October 28, 2026) —
+          (edition 11/30/26, checked December 26, 2026) —
           registration, I-129 base and small/nonprofit rates, Asylum
           Program Fee, ACWIA and fraud fees, premium processing,
           I-539 and I-765 amounts, and the $4,000 fee. The primary
@@ -1602,7 +1692,15 @@ export default function H1BVisaCostContent() {
           (Forms G-1450 and G-1650, pay.gov).
         </li>
         <li>
-          Instructions for Form I-907 (edition 04/01/24) — premium
+          <a
+            href="https://www.uscis.gov/i-907"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Form I-907, Request for Premium Processing Service
+          </a>{" "}
+          — Instructions for Form I-907 (edition 04/01/24): premium
           processing as a separate form and separate payment, the
           15-day action clock, the RFE/NOID restart, and the refund
           rule with the fraud-investigation exception.
@@ -1639,21 +1737,42 @@ export default function H1BVisaCostContent() {
           (71%), China 46,722 (11.7%); 399,378 total approvals.
         </li>
         <li>
-          Federal Register — 9-11 Response and Biometric Entry-Exit
-          Fee for H-1B and L-1 Visas (Doc. 2026-16231, August 10,
-          2026, effective September 9, 2026; 91 FR 51360) — the
+          <a
+            href="https://www.federalregister.gov/d/2026-16231"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — 9-11 Response and Biometric Entry-Exit Fee for H-1B and L-1 Visas
+          </a>{" "}
+          (Doc. 2026-16231, August 10, 2026, effective September 9,
+          2026; 91 FR 51360) — the
           extension of the $4,000 fee to extension-of-stay
           petitions.
         </li>
         <li>
-          Federal Register — Adjustment to Premium Processing Fees
+          <a
+            href="https://www.federalregister.gov/documents/2026/01/12/2026-00321/adjustment-to-premium-processing-fees"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Adjustment to Premium Processing Fees
+          </a>{" "}
           (91 FR 1059, January 12, 2026, effective March 1, 2026) —
           premium processing $2,805 to $2,965.
         </li>
         <li>
-          Federal Register — Fee for Certain H-1B Petitions, notice
-          of proposed rulemaking (91 FR 54817, Docket USCIS-2026-0298,
-          August 25, 2026; comments closed September 24, 2026) —
+          <a
+            href="https://www.govinfo.gov/content/pkg/FR-2026-08-25/pdf/2026-17324.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Fee for Certain H-1B Petitions, notice of proposed rulemaking
+          </a>{" "}
+          (91 FR 54817, Docket USCIS-2026-0298, August 25, 2026;
+          comments closed September 24, 2026) —
           the $103,265 proposal. No final rule has been published.
         </li>
         <li>
@@ -1676,10 +1795,25 @@ export default function H1BVisaCostContent() {
           .
         </li>
         <li>
-          US Department of Labor — Fact Sheet 62H (prohibited and
-          authorized wage deductions) and Fact Sheet 62U (enforcement
-          authority, civil money penalties, debarment) — the
-          who-pays rules and the penalty tiers in this guide.
+          <a
+            href="https://www.dol.gov/agencies/whd/fact-sheets/62h-h1b-pay-deductions"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of Labor — Fact Sheet 62H
+          </a>{" "}
+          (prohibited and authorized wage deductions) and{" "}
+          <a
+            href="https://www.dol.gov/agencies/whd/fact-sheets/62u-h1b-enforcement-authority"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Fact Sheet 62U
+          </a>{" "}
+          (enforcement authority, civil money penalties, debarment) —
+          the who-pays rules and the penalty tiers in this guide.
         </li>
         <li>
           <a
@@ -1703,17 +1837,39 @@ export default function H1BVisaCostContent() {
             US Department of State — Visa Reciprocity Schedule, China
           </a>{" "}
           — H-1B and H-4 reciprocity fee None, multiple entries, 12
-          months. US Department of State — Visa Reciprocity Schedule,
-          India — H-1B and H-4 reciprocity fee None, multiple
-          entries, 35 months. Both schedules checked November 5,
+          months.{" "}
+          <a
+            href="https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/India.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Visa Reciprocity Schedule, India
+          </a>{" "}
+          — H-1B and H-4 reciprocity fee None, multiple
+          entries, 35 months. Both schedules checked December 26,
           2026.
         </li>
         <li>
-          US Department of State — Fees for Visa Services — the $205
-          petition-based MRV fee.
+          <a
+            href="https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of State — Fees for Visa Services
+          </a>{" "}
+          — the $205 petition-based MRV fee.
         </li>
         <li>
-          USCIS Policy Alert PA-2025-19 (August 29, 2025),
+          <a
+            href="https://www.uscis.gov/newsroom/news-releases/uscis-to-modernize-fee-payments-with-electronic-funds"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Modernize Fee Payments with Electronic Funds (Policy Alert PA-2025-19, August 29, 2025)
+          </a>{" "}
           implementing Executive Order 14247 — electronic-only
           payment for paper filings from October 28, 2025 (Forms
           G-1450, G-1650, G-1651).
@@ -1733,6 +1889,107 @@ export default function H1BVisaCostContent() {
           enforcement enjoined under both proclamations.
         </li>
         <li>
+          <a
+            href="https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Amending the Premium Processing Timeframe, notice of proposed rulemaking
+          </a>{" "}
+          (91 FR 82691, December 15, 2026; comments due February 16,
+          2027) — proposal only; the $2,965 premium fee is unchanged.
+        </li>
+        <li>
+          <a
+            href="https://www.govinfo.gov/app/details/FR-2026-12-11/2026-25225"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Federal Register — Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals, final rule
+          </a>{" "}
+          (91 FR 82032, December 11, 2026; effective February 9,
+          2027) — DOL prevailing-wage levels for H-1B LCAs and PERM
+          filings submitted on or after the effective date.
+        </li>
+        <li>
+          <a
+            href="https://www.dol.gov/newsroom/releases/osec/osec20250919"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            US Department of Labor — Project Firewall launch (September 19, 2025)
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://www.dol.gov/agencies/whd/immigration/h1b/projectfirewall"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            Project Firewall
+          </a>{" "}
+          — Wage and Hour Division H-1B enforcement initiative,
+          including Secretary-certified investigations.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/forms/us-citizenship-and-immigration-services-filing-locations-and-online-filing-options-updates"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Filing Locations and Online Filing Options Updates
+          </a>{" "}
+          — December 1, 2026 Form I-129 (and Form I-907) filing-location
+          change; prior locations accepted if postmarked on or before
+          January 4, 2027. See also{" "}
+          <a
+            href="https://www.uscis.gov/i-129-addresses"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS Direct Filing Addresses for Form I-129
+          </a>.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/file-online/forms-available-to-file-online"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — Forms Available to File Online
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://www.uscis.gov/organizational-accounts-FAQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS Organizational Accounts FAQs
+          </a>{" "}
+          — online filing of Form I-129 H-1B petitions and associated
+          Form I-907 requests through an organizational account.
+        </li>
+        <li>
+          <a
+            href="https://www.uscis.gov/forms/all-forms/h-and-l-filing-fees-for-form-i-129-petition-for-a-nonimmigrant-worker"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-blue-600"
+          >
+            USCIS — H and L Filing Fees for Form I-129
+          </a>{" "}
+          — Asylum Program Fee tiers by full-time-equivalent employee
+          count ($600 / $300 small entity / $0 nonprofit) and the
+          covered-employer test.
+        </li>
+        <li>
           Secondary source, labelled as such: a Legal500 summary of
           the $103,265 proposal, for the single point that the
           proposal&apos;s scope turns on whether the petition is
@@ -1745,9 +2002,10 @@ export default function H1BVisaCostContent() {
         </li>
         <li>
           VisaTalentUSA&rsquo;s own analysis of U.S. Department of
-          Labor LCA disclosure data (FY2024&ndash;FY2026) &mdash; the
-          median offered wage across listed sponsors, about $120,500 — the median of the listed sponsors&apos; FY2026 median offered wages (1,110 employers; 243,729 FY2026 filings),
-          used in the &ldquo;Is the H-1B worth the cost?&rdquo; section.
+          Labor LCA disclosure data &mdash; FY2026 full-year national
+          median H-1B offered wage of $126,447; sponsor database of
+          1,680 sponsor groups as of December 26, 2026. Used in the
+          &ldquo;Is the H-1B worth the cost?&rdquo; section.
         </li>
         <li>
           <Link
@@ -1761,13 +2019,43 @@ export default function H1BVisaCostContent() {
         </li>
       </ul>
 
+      <h2 id="related-guides">Related Guides</h2>
+      <ul className="list-disc space-y-2 pl-5">
+        <li>
+          <Link href="/blog/h1b-salary-database" className="font-semibold text-blue-700 hover:underline">
+            H-1B Salary Database Guide
+          </Link>{" "}
+          — the offered wages behind the cost-versus-salary comparison.
+        </li>
+        <li>
+          <Link href="/blog/h1b-rfe-guide" className="font-semibold text-blue-700 hover:underline">
+            H-1B RFE Guide
+          </Link>{" "}
+          — what happens — and what it costs in time — if USCIS asks for more evidence.
+        </li>
+        <li>
+          <Link href="/blog/h1b-lca" className="font-semibold text-blue-700 hover:underline">
+            H-1B LCA Guide
+          </Link>{" "}
+          — the Labor Condition Application behind every petition fee.
+        </li>
+      </ul>
+
       <p className="text-sm text-slate-500">
         <em>
-          Published: November 5, 2026. Status last checked: November 5, 2026. Fees, filing
-          addresses, and processing times change — confirm them on the
-          linked USCIS and State Department pages before filing. Not
-          legal advice — consult an immigration attorney for your
-          case.
+          VisaTalentUSA is operated by{" "}
+          <a href="https://www.hireskys.com" target="_blank" rel="noopener noreferrer" className="underline">
+            HireSkys
+          </a>{" "}
+          (www.hireskys.com). This guide is general information only,
+          not legal or tax advice, and has not been reviewed by an
+          attorney. Fees, filing addresses, and processing times
+          change — confirm them on the linked USCIS, Department of
+          Labor, and State Department pages before filing, and consult
+          an immigration attorney for your case. See our{" "}
+          <Link href="/editorial-policy" className="underline">editorial policy</Link>{" "}
+          for how we source and update guides. Published: November 5,
+          2026. Updated and status last checked: December 26, 2026.
         </em>
       </p>
     </>

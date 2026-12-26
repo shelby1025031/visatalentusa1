@@ -350,15 +350,15 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-100k-fee-status",
     title: "H-1B 100K Fee Status: Is the $100,000 Fee Active Now?",
     excerpt:
-      "Live status of the $100,000 H-1B fee: blocked by two federal courts and not being collected as of October 25, 2026 — full timeline from Proclamation 10973 through the October 9 Ninth Circuit appeal, plus the separate $103,265 DHS proposal explained.",
+      "Live status of the $100,000 H-1B fee: blocked by two federal courts and not being collected as of December 26, 2026 — full timeline from Proclamation 10973 through the December 2026 appeal briefing, plus the separate $103,265 DHS proposal explained.",
     datePublished: "2026-10-25T00:00:00+00:00",
-    dateModified: "2026-10-25T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 14,
     tags: ["H-1B Fee", "H-1B News", "Court Rulings", "Policy News", "H-1B"],
     faqs: [
       {
         question: "Is the $100,000 H-1B fee active now?",
-        answer: "No. As of October 25, 2026, two federal court orders block its enforcement — the June 8, 2026 Massachusetts vacatur and the September 30, 2026 California injunction — and USCIS is not collecting the payment. The government's October 9, 2026 appeal to the Ninth Circuit does not change that, because an appeal alone does not lift an injunction.",
+        answer: "No. As of December 26, 2026, two federal court orders block its enforcement — the June 8, 2026 Massachusetts vacatur and the September 30, 2026 California injunction — and USCIS is not collecting the payment. The government's October 9, 2026 appeal to the Ninth Circuit does not change that, because an appeal alone does not lift an injunction.",
       },
       {
         question: "Who would have to pay the $100,000 fee if it came back?",
@@ -374,7 +374,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Can the $100,000 fee come back?",
-        answer: "Yes. If an appeals court grants a stay of either blocking order, or if the government wins on the merits, collection can resume — and USCIS has said DHS still intends to collect the payment if the orders are lifted. That is why this page says BLOCKED rather than cancelled, and why employers should keep it as a contingent cost.",
+        answer: "Yes, but only if both blocking orders cease to apply. Collection can resume only when the Massachusetts vacatur and the California injunction have both been lifted or reversed — lifting one alone leaves the other blocking collection. USCIS has said DHS still intends to collect the payment if the orders are lifted. That is why this page says BLOCKED rather than cancelled, and why employers should keep it as a contingent cost.",
       },
       {
         question: "Did the September 2026 extension bring the fee back?",
@@ -386,7 +386,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What should employers do right now?",
-        answer: "Do not pay the $100,000 today, but do not treat it as gone either: keep it as a contingent cost, confirm any covered filing with immigration counsel, watch stay decisions (the fastest way it returns), and keep the separate $103,265 proposal in its own budget line.",
+        answer: "Do not pay the $100,000 today, but do not treat it as gone either: keep it as a contingent cost, confirm any covered filing with immigration counsel, watch the appeals (collection needs both blocking orders gone, not just one), and keep the separate $103,265 proposal in its own budget line.",
       },
     ],
   },
@@ -642,9 +642,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-visa-cost",
     title: "H-1B Visa Cost 2026: How Much Does It Really Cost to Sponsor an H-1B Worker?",
     excerpt:
-      "H-1B visa cost, broken down by employer type: every USCIS fee from Form G-1055 (edition 10/26/26), who pays what by law, transfer, extension and amendment totals, dependent costs, and the 2026 fee changes that are in effect, blocked, or only proposed.",
+      "H-1B visa cost, broken down by employer type: every USCIS fee from Form G-1055 (edition 11/30/26), who pays what by law, transfer, extension and amendment totals, dependent costs, and the 2026 fee changes that are in effect, blocked, or only proposed.",
     datePublished: "2026-11-05T00:00:00+00:00",
-    dateModified: "2026-11-05T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 37,
     tags: ["H-1B Visa Cost", "H-1B Guides", "Guides"],
     faqs: [
@@ -666,7 +666,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "Is the $100,000 H-1B fee still in effect?",
-        answer: "No. As of November 5, 2026, it is blocked by a Massachusetts court's vacatur of the implementing guidance (June 8, 2026) and a California preliminary injunction (September 30, 2026), and it is not being collected. The government has appealed, and USCIS says it still plans to collect the payment if the orders are lifted.",
+        answer: "No. As of December 26, 2026, it is blocked by a Massachusetts court's vacatur of the implementing guidance (June 8, 2026) and a California preliminary injunction (September 30, 2026), and it is not being collected. The government has appealed, and USCIS says it still plans to collect the payment if the orders are lifted.",
       },
       {
         question: "Is the $103,265 H-1B fee in effect?",
@@ -1563,54 +1563,34 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "The December 9, 2026 order 'Protecting Americans from Foreign Extremism' tells consular officers to weigh eight conduct-and-belief categories in every visa adjudication — including H-1B and H-4 stamping. It names no countries, suspends nothing, and sets no guidance deadline. What it says, what it does not do, and how to prepare.",
     datePublished: "2026-12-12T00:00:00+00:00",
-    dateModified: "2026-12-12T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 10,
     tags: ["Visa Stamping", "H-1B Visa", "H-1B Stamping", "H-1B News"],
     faqs: [
       {
-        question: "What is the 'Protecting Americans from Foreign Extremism' order?",
+        question: "Does Executive Order 14442 apply to H-1B workers?",
         answer:
-          "A presidential order signed December 9, 2026 and posted by the White House on December 10, 2026. It directs the State Department to ensure consular officers consider eight categories of conduct and expressed support when adjudicating visa applications, adds an 'animus' test for immigrant visas, and directs USCIS to adjust its guidance under INA sections 103(a)(3) and 245(a), consistent with applicable law.",
+          "Indirectly, yes. The order never mentions H-1B, but Section 3(a) covers adjudication of visa applications generally, so an H-1B or H-4 worker applying for a visa stamp at a U.S. consulate is screened under its eight considerations. A worker already inside the United States in H-1B status who does not travel does not face a consular adjudication, and as of December 26, 2026 the order had not changed USCIS petition, extension, or cap processing; Section 4 only directs USCIS to adjust guidance under INA sections 103(a)(3) and 245(a), with no deadline and no guidance found as of that date.",
       },
       {
-        question: "Does the order mention H-1B?",
+        question: "Is it risky to travel abroad for H-1B visa stamping now?",
         answer:
-          "No. The text never names H-1B, H-4, or any visa category. It reaches H-1B and H-4 workers through consular adjudication: Section 3(a) covers applications for visas generally, so an H-1B or H-4 visa stamping appointment abroad is covered.",
+          "Travel for stamping now carries the added screening described above, on top of the online-presence review that has applied to H-1B and H-4 applicants since December 15, 2025. The order does not suspend H-1B visas or mandate refusal on any single factor — officers must consider the eight categories — but a consular officer who cannot yet decide eligibility can hold the case in administrative processing under INA section 221(g), with no statutory deadline. Build buffer time into travel plans, tell your employer the return date may move, and get case-specific advice from immigration counsel before traveling if anything in your history touches the eight categories.",
       },
       {
-        question: "What must consular officers now consider?",
+        question: "Will consular officers review my social media under this order?",
         answer:
-          "Whether the applicant has engaged in, incited, solicited, threatened, or otherwise encouraged, advocated, endorsed, promoted, or expressed support for: sex crimes against women or children; 'chemical or surgical mutilation of children'; human or sex trafficking; violence against women; violence against law enforcement officers or other public officials; false statements to obtain government benefits or defraud the U.S. government or taxpayers; the belief that people in the United States are entitled to government financial support regardless of legal status; and hostility to Americans as a group, nationality, or historical people.",
+          "The order itself does not mention social media. Separately, since December 15, 2025 the State Department has conducted an online-presence review of all H-1B and H-4 visa applicants and instructs them to set social media profiles to public during processing, and Form DS-160 requires disclosure of social media identifiers used in the past five years. Several Section 3(a) categories — expressed support, beliefs about government financial support, and hostility toward Americans — are the kind of thing that can appear in public posts, so applicants should assume public posts may be read, without deleting or hiding material, which can create a separate misrepresentation problem.",
       },
       {
-        question: "Does the order ban or suspend any visas?",
+        question: "When will State Department or USCIS guidance on the order be published?",
         answer:
-          "No. It suspends entry for no nationality and no category, does not cite INA section 212(f), does not revoke visas already issued, and does not state that any single factor mandates refusal. Officers are told to consider the factors; how they are evidenced and weighed awaits State Department guidance.",
+          "The order sets no implementation deadline for either agency. As of December 26, 2026, our searches of state.gov and uscis.gov found no implementing guidance from the State Department or USCIS under Executive Order 14442, and law-firm alerts through December 21-22, 2026 likewise reported guidance still unpublished. That is a not-found-as-of-this-date finding, not a promise about when, or whether, guidance will issue; this guide will be updated when it publishes.",
       },
       {
-        question: "Does it affect H-1B extensions or petitions inside the United States?",
+        question: "Does the order revoke existing H-1B visas or ban travel?",
         answer:
-          "Not so far. As of December 12, 2026 the order has not changed H-1B petition adjudication, the LCA, cap registration, or extensions/amendments of status. But Section 4 directs USCIS to adjust guidance under INA 103(a)(3) — the broad authority behind USCIS policy memos and RFE/NOID standards — so future guidance could reach petition adjudication. The only USCIS instruction is to adjust guidance under INA sections 103(a)(3) and 245(a) — section 245(a) is adjustment of status (I-485) — with no deadline given and no guidance published as of December 12, 2026.",
-      },
-      {
-        question: "What is the immigrant-visa 'animus' test?",
-        answer:
-          "Section 3(b) applies only to immigrant visas. For those, consular officers must also consider whether the applicant 'bears any animus towards the citizens, culture, Government, institutions, or founding principles of the United States.' It does not apply to H-1B/H-4 nonimmigrant stamping, but it would apply to employment-based immigrant visas processed at a consulate.",
-      },
-      {
-        question: "How does this interact with social media screening?",
-        answer:
-          "Since December 15, 2025, H-1B and H-4 visa applicants are already subject to an online presence review and are instructed to set social media profiles to 'public' during processing; the DS-160 already requires disclosing social media identifiers used in the past five years. The December 2026 order does not mention social media, but several of its categories concern expressed support and beliefs — the kind of material that appears in public posts.",
-      },
-      {
-        question: "When does the order take effect?",
-        answer:
-          "It was signed December 9, 2026 and contains no future effective date and no implementation deadline. The screening instruction is in the signed text; State Department and USCIS implementing guidance had not been published as of December 12, 2026.",
-      },
-      {
-        question: "What should H-1B and H-4 applicants do now?",
-        answer:
-          "Keep social media profiles public as the existing online-presence policy instructs, make sure online job/employer details match the petition and DS-160, review your own public posts against the eight categories, answer every form and interview question truthfully and consistently, and build extra time into travel plans around stamping. This guide is general information, not legal advice.",
+          "No. The order suspends entry for no nationality and no visa category, names no countries, and does not revoke visas already issued. It governs how consular officers adjudicate new visa applications and directs future USCIS guidance. That is not a guarantee for any individual visa: under INA section 221(i) a consular officer may revoke an issued visa at any time in their discretion, and CBP decides admissibility at the port of entry.",
       },
     ],
   },
