@@ -5,37 +5,46 @@ export default function PERMProcessingTimeContent() {
     <>
       <p className="lead">
         <strong>PERM processing time</strong> is the number-one anxiety for
-        every employment-based green card applicant — and in October 2026, the
-        U.S. Department of Labor is taking an average of{" "}
-        <strong>336 calendar days</strong> (about 11 months) just for the
-        analyst review stage. Add the prevailing wage determination (4–8
-        months), mandatory recruitment (2–3 months), and a possible audit, and
-        the full PERM journey can stretch well past two years. This complete
-        guide breaks down every stage of PERM processing in 2026 with real,
-        current DOL data: how long each step takes, what the October 2026
-        priority-date movement means for your case, why some cases get audited,
-        how to check your status, and exactly what to do while you wait.
+        every employment-based green card applicant — and the wait is finally
+        shrinking. In the U.S. Department of Labor's latest published figures
+        (as of November 30, 2026), analyst review averaged{" "}
+        <strong>300 calendar days</strong> (about 10 months) for determinations
+        issued in the last 30 days, down from the 336-day average reported for
+        August 2026. Add the prevailing wage determination (about 3–5 months),
+        mandatory recruitment (2–3 months), and a possible audit, and a case
+        starting now should plan on roughly <strong>15–18 months</strong>{" "}
+        end-to-end without an audit. This guide breaks down every stage with
+        current DOL data: how long each step takes, why DOL no longer
+        publishes a &ldquo;currently adjudicating&rdquo; month, what the
+        February 9, 2027 prevailing-wage rule means for cases starting now,
+        why some cases get audited, how to check your status, and exactly
+        what to do while you wait. Last updated December 26, 2026.
       </p>
 
-      <div className="overflow-hidden rounded-lg border border-slate-200">
-        <img
-          src="/blog/perm-processing-timeline.svg"
-          alt="PERM processing timeline 2026: prevailing wage determination, recruitment, ETA-9089 filing, analyst review and audit stages with current DOL times"
-          className="h-auto w-full"
-          width={1200}
-          height={630}
-        />
-      </div>
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
-        <p className="font-semibold text-blue-900">PERM Processing Time: Key Facts (October 2026)</p>
+        <p className="font-semibold text-blue-900">PERM Processing Time: Key Facts (December 2026)</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-blue-900">
-          <li><strong>Analyst review average:</strong> 336 calendar days (~11 months) as of August 2026 — DOL is currently adjudicating cases with December 2025 priority dates</li>
-          <li><strong>Prevailing wage determination:</strong> DOL is processing June 2026 PWD requests (as of September 30, 2026) — roughly 4 months of backlog</li>
-          <li><strong>Audit review:</strong> Also working through December 2025 priority dates — audited cases join a separate, slower queue</li>
+          <li><strong>Analyst review average:</strong> 300 calendar days (~10 months) for determinations issued in the last 30 days, 315 days over 90 days, 360 days over 180 days (DOL FLAG, as of November 30, 2026)</li>
+          <li><strong>Prevailing wage determination:</strong> DOL is processing August 2026 OEWS requests and July 2026 non-OEWS requests (as of November 30, 2026) — plan on about 3–5 months</li>
+          <li><strong>Audit review:</strong> DOL no longer publishes a separate audit average — audited cases are excluded from the 300-day figure and take longer</li>
           <li><strong>No premium processing:</strong> Unlike H-1B, there is no way to pay for faster PERM adjudication</li>
-          <li><strong>Full end-to-end timeline:</strong> Typically 18–30 months from PWD request to certified ETA-9089</li>
+          <li><strong>Full end-to-end timeline:</strong> About 15–18 months from PWD request to certified ETA-9089 without an audit (our estimate from the stage figures below); an audit adds several more months</li>
+          <li><strong>Wage-rule deadline:</strong> PWD requests submitted on or after February 9, 2027 are decided under DOL's higher prevailing-wage levels — submission date controls, not decision date</li>
           <li><strong>Official source:</strong> DOL FLAG processing times page, updated monthly</li>
+        </ul>
+      </div>
+
+      <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+        <p className="font-semibold text-slate-900">In this guide</p>
+        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+          <li><a href="#timeline" className="font-semibold text-blue-700 hover:underline">Stage-by-stage timeline with current DOL figures</a></li>
+          <li><a href="#faster-or-slower" className="font-semibold text-blue-700 hover:underline">Is PERM getting faster or slower?</a></li>
+          <li><a href="#audits" className="font-semibold text-blue-700 hover:underline">Why some cases get audited</a></li>
+          <li><a href="#wage-rule" className="font-semibold text-blue-700 hover:underline">The February 9, 2027 wage rule and your start date</a></li>
+          <li><a href="#check-status" className="font-semibold text-blue-700 hover:underline">How to check your PERM status</a></li>
+          <li><a href="#while-pending" className="font-semibold text-blue-700 hover:underline">What to do while your PERM is pending</a></li>
+          <li><a href="#faq" className="font-semibold text-blue-700 hover:underline">Frequently asked questions</a></li>
         </ul>
       </div>
 
@@ -57,9 +66,11 @@ export default function PERMProcessingTimeContent() {
         employer must test the U.S. labor market), and then the analyst review
         (where a DOL analyst examines the entire filing). A random or targeted
         audit can add many more months. And unlike most USCIS processes,{" "}
-        <strong>there is no premium processing for PERM</strong> — no fee, no
-        lawyer, and no congressional inquiry can move your case ahead of the
-        queue.
+        <strong>there is no premium processing for PERM</strong> — no fee
+        buys a faster decision, and cases are worked broadly in filing
+        order within their queue, though analyst review, audit, supervised
+        recruitment, and reconsideration are separate queues moving at
+        different speeds.
       </p>
       <p>
         Understanding each stage — and its current timeline — is the only real
@@ -67,14 +78,15 @@ export default function PERMProcessingTimeContent() {
         DOL figures.
       </p>
 
-      <h2>PERM Processing Time in 2026: The Complete Timeline</h2>
+      <h2 id="timeline">PERM Processing Time: The Complete Timeline</h2>
       <p>
         A PERM case moves through four major stages. Here is how long each one
-        is taking right now, based on DOL's official processing-times data
-        published in October 2026:
+        is taking right now, based on DOL's official FLAG processing-times
+        data as of November 30, 2026 (reconsideration queue as of December 12,
+        2026):
       </p>
 
-      <h3>Stage 1: Prevailing Wage Determination (PWD) — 4–8 Months</h3>
+      <h3>Stage 1: Prevailing Wage Determination (PWD) — About 3–5 Months</h3>
       <p>
         Before anything else, the employer must obtain a prevailing wage
         determination from DOL's National Prevailing Wage Center. The PWD sets
@@ -84,21 +96,31 @@ export default function PERMProcessingTimeContent() {
         is in hand, and the recruitment wages must meet or exceed it.
       </p>
       <p>
-        <strong>Current PWD timeline (as of September 30, 2026):</strong> DOL
-        is processing PWD requests filed in <strong>June 2026</strong> — for
-        both OEWS-based and non-OEWS (survey-based) requests. That is roughly
-        a 4-month backlog, and it is growing: DOL reported 3,532 PERM PWD
-        requests still pending from June 2026, ballooning to 15,959 from July,
-        14,980 from August, and 14,519 from September. In practical terms,
-        expect <strong>4–8 months</strong> for your PWD, with complex or
-        survey-based wage requests trending toward the longer end.
+        <strong>Current PWD timeline (as of November 30, 2026):</strong> DOL
+        is processing PERM wage requests filed in <strong>August 2026</strong>{" "}
+        for OEWS-based requests and <strong>July 2026</strong> for non-OEWS
+        (survey-based) requests. The queue is still deep — DOL reported
+        43,884 PERM wage requests still remaining across June–November 2026
+        filings (5,090 from August, 14,365 from September, 13,123 from
+        October, and 11,199 from November, plus 107 remaining from
+        June–July; our sum of DOL's monthly counts). In practical terms, plan on <strong>about 3–5 months</strong>{" "}
+        for your PWD, with survey-based requests trending toward the longer
+        end.
       </p>
       <p>
-        One underappreciated detail: the PWD is valid only for a limited
-        window (generally tied to the wage data's validity period). If
-        recruitment drags on too long after the PWD issues, the employer may
-        need a redetermination — DOL is currently processing PERM
-        redeterminations from July 2026. Build buffer into your planning.
+        One underappreciated detail: the PWD's validity period is set by
+        the National Prevailing Wage Center between 90 days and one year
+        (20 CFR 656.40(c)), and the employer must either file the
+        ETA-9089 or begin recruitment within that validity period. If the
+        PWD expires before recruitment has begun, there is no shortcut: the
+        employer must file a brand-new ETA-9141 wage request and go back
+        into the prevailing-wage queue — another 3–5 months at current
+        processing times. That is different from a redetermination, which
+        is an appeal of the wage level or SOC code DOL assigned; as of
+        November 30, 2026, DOL was processing PERM redeterminations and
+        Center Director reviews from September 2026, so a wage appeal adds
+        its own separate timeline. Build buffer into your planning so the
+        PWD does not lapse unused.
       </p>
 
       <h3>Stage 2: Recruitment — 2–3 Months (Mandatory)</h3>
@@ -107,24 +129,28 @@ export default function PERMProcessingTimeContent() {
         recruitment campaign to test whether any qualified U.S. workers are
         available. For professional positions, this means at minimum: two
         Sunday newspaper advertisements (or one Sunday ad plus a professional
-        journal ad), a 30-day job order with the State Workforce Agency, an
+        journal ad, if the role requires an advanced degree and experience),
+        a 30-day job order with the State Workforce Agency, an
         internal posting notice at the worksite for 10 consecutive business
         days, and at least three additional recruitment steps (job fairs,
         employer website posting, job search websites, campus recruiting,
         trade organizations, and similar).
       </p>
       <p>
-        The recruitment itself takes <strong>60–90 days</strong> by regulation
-        — the ads must run, the 30-day SWA posting must complete, and then
-        there is a mandatory 30-day "cooling" period after the last ad before
-        the PERM can be filed. This stage cannot be rushed or skipped; it is
+        The recruitment itself takes <strong>60–90 days</strong> in practice
+        — the ads must run and the 30-day SWA posting must complete. For
+        professional occupations, the mandatory steps must generally be
+        finished at least 30 days before filing (the "cooling" period),
+        though one additional recruitment step may run inside that final
+        30-day window; and no recruitment step may be more than 180 days
+        old at filing (20 CFR 656.17(e)). This stage cannot be rushed or skipped; it is
         the legal foundation of the entire labor certification. After
         recruitment closes, the employer must also prepare the recruitment
         report documenting every applicant and the lawful reason each U.S.
         applicant was rejected.
       </p>
 
-      <h3>Stage 3: ETA-9089 Filing and Analyst Review — ~11 Months</h3>
+      <h3>Stage 3: ETA-9089 Filing and Analyst Review — ~10 Months</h3>
       <p>
         With recruitment complete, the employer files Form ETA-9089
         electronically through the DOL FLAG system. The application's{" "}
@@ -133,14 +159,20 @@ export default function PERMProcessingTimeContent() {
         the green card queue for years to come.
       </p>
       <p>
-        <strong>Current analyst review timeline (as of October 5, 2026):</strong>{" "}
-        DOL is adjudicating cases with <strong>December 2025 priority
-        dates</strong>, and the average processing time for analyst review was{" "}
-        <strong>336 calendar days</strong> in August 2026 — roughly 11 months.
-        In other words, a PERM filed today would, at current pace, expect a
-        decision around September 2027. That average includes both approvals
-        and denials, and individual cases vary with their facts — but it is
-        the most honest single number for planning.
+        <strong>Current analyst review timeline (as of November 30,
+        2026):</strong> DOL reports average analyst-review times of{" "}
+        <strong>300 calendar days</strong> for determinations issued in the
+        last 30 days, <strong>315 days</strong> over the last 90 days, and{" "}
+        <strong>360 days</strong> over the last 180 days. The falling
+        sequence — 360, then 315, then 300 — is the clearest sign the queue
+        is speeding up: the most recent decisions are the fastest. Note what
+        changed in DOL's reporting: FLAG no longer publishes a
+        &ldquo;currently adjudicating&rdquo; filing month for analyst review,
+        so the average-days figures are now the official yardstick. A PERM
+        filed today would, at the current 300-day pace, expect a decision in
+        about 10 months. That average covers analyst-review determinations
+        only — audited and supervised-recruitment cases are excluded — and
+        individual cases vary with their facts.
       </p>
       <p>
         During analyst review, a DOL analyst verifies the employer's
@@ -148,6 +180,20 @@ export default function PERMProcessingTimeContent() {
         qualifications. Most cases are decided here without further contact —
         but a meaningful share are pulled into the audit queue instead.
       </p>
+
+      <div className="overflow-x-auto">
+        <svg viewBox="0 0 720 220" role="img" aria-label="DOL average PERM analyst review days: 360 days over last 180 days, 315 over last 90 days, 300 over last 30 days, as of November 30 2026" className="h-auto w-full min-w-[560px]">
+          <rect width="720" height="220" rx="12" fill="#eff6ff" />
+          <text x="24" y="36" fontSize="17" fontWeight="700" fill="#1e3a8a">PERM analyst review is speeding up (DOL FLAG, Nov 30, 2026)</text>
+          <rect x="24" y="60" width="600" height="30" rx="6" fill="#93c5fd" />
+          <text x="36" y="80" fontSize="14" fill="#1e3a8a">Last 180 days — 360 days</text>
+          <rect x="24" y="104" width="525" height="30" rx="6" fill="#3b82f6" />
+          <text x="36" y="124" fontSize="14" fill="#ffffff">Last 90 days — 315 days</text>
+          <rect x="24" y="148" width="500" height="30" rx="6" fill="#1d4ed8" />
+          <text x="36" y="168" fontSize="14" fill="#ffffff">Last 30 days — 300 days</text>
+          <text x="24" y="204" fontSize="12" fill="#475569">Analyst-review determinations only; audit and supervised recruitment excluded by DOL.</text>
+        </svg>
+      </div>
 
       <h3>Stage 4 (If Triggered): Audit Review — Additional Months</h3>
       <p>
@@ -158,43 +204,40 @@ export default function PERMProcessingTimeContent() {
         audit review queue.
       </p>
       <p>
-        <strong>Current audit timeline (as of October 5, 2026):</strong> DOL's
-        audit queue is also working through <strong>December 2025 priority
-        dates</strong> — the same point as the regular queue, which tells you
-        the audit queue is not dramatically behind right now, but audited
-        cases still take longer overall because of the extra documentation
-        round-trip. DOL does not publish a separate average-days figure for
-        audits (listed as N/A), which itself signals high variability.
-        Practically, an audit adds <strong>several additional months</strong>{" "}
-        beyond the standard timeline.
+        <strong>Current audit timeline:</strong> DOL no longer publishes a
+        separate audit queue date or average — its FLAG page states that
+        average processing days for audit and supervised-recruitment queues
+        are not presented because those cases are a small share of the total
+        PERM workload. The practical consequence matters for planning: the
+        headline 300-day average does <strong>not</strong> include audited
+        cases, so an audit adds the 30-day response window (plus any
+        extension) and a further review period on top — plan on{" "}
+        <strong>several additional months</strong> beyond the standard
+        timeline, with high variability. If a case is denied, a
+        reconsideration request to the Certifying Officer joins its own
+        queue: as of December 12, 2026, DOL was processing reconsideration
+        requests from <strong>June 2026</strong>.
       </p>
 
-      <div className="overflow-hidden rounded-lg border border-slate-200">
-        <img
-          src="/blog/perm-processing-stages.svg"
-          alt="PERM processing stages compared: prevailing wage determination, recruitment, analyst review and audit review with current 2026 timelines"
-          className="h-auto w-full"
-          width={1200}
-          height={630}
-        />
-      </div>
 
-      <h2>Is PERM Processing Getting Faster or Slower?</h2>
+      <h2 id="faster-or-slower">Is PERM Processing Getting Faster or Slower?</h2>
       <p>
-        The honest answer: it improved through mid-2026, then plateaued. The
-        336-day analyst-review average reflects real progress from the
-        worst periods — but DOL's queues remain deep. Consider the PWD
-        backlog alone: nearly 49,000 PERM prevailing wage requests were still
-        pending across June–September 2026 filings. Until that backlog
-        compresses, end-to-end timelines cannot shorten much further.
+        The honest answer: it is getting faster, measurably. DOL's own
+        rolling averages fell from 360 days (last 180 days) to 315 (last 90)
+        to 300 (last 30) as of November 30, 2026, and the August 2026 monthly
+        average was 336 days — so recent determinations are running about
+        five weeks faster than the summer pace. The constraint has shifted
+        upstream: the PWD queue still held 43,884 remaining PERM wage
+        requests across June–November 2026 filings. Until that backlog
+        compresses, the wage stage — not analyst review — is what keeps
+        end-to-end timelines long.
       </p>
       <p>
-        Seasonal patterns matter too. Search interest and filing volumes
-        reliably surge from October through April (H-1B season spillover and
-        fiscal-year planning), then soften in summer. If your employer has
-        flexibility on timing, initiating the PWD in late spring or summer —
-        ahead of the autumn surge — is the closest thing to a timing strategy
-        that exists.
+        One timing factor now outweighs seasonality: DOL's prevailing-wage
+        final rule takes effect February 9, 2027 (see below), which gives
+        employers a hard reason to submit wage requests before that date.
+        Expect PWD filing volume — and possibly the queue — to rise into
+        January and early February 2027.
       </p>
       <p>
         One more nuance: averages hide a wide distribution. Straightforward
@@ -205,7 +248,40 @@ export default function PERMProcessingTimeContent() {
         more than any single number on this page.
       </p>
 
-      <h2>Why Do Some PERM Cases Get Audited?</h2>
+      <p>
+        The longer arc shows how unusual 2026 has been. DOL's monthly
+        analyst-review average stood near 500 days through most of 2025 and
+        peaked at 512 days in January 2026, then fell to 403 days for June
+        2026 determinations, 336 days for August 2026, and a 300-day average
+        for the most recent 30 days as of November 30, 2026. In other words,
+        the typical wait has shortened by roughly seven months in under a
+        year — which is why older guides quoting 16–17 month analyst review
+        are describing a queue that no longer exists.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[520px] text-sm">
+          <thead>
+            <tr className="border-b border-slate-200 text-left">
+              <th scope="col" className="py-2 pr-4">If the ETA-9089 was filed in</th>
+              <th scope="col" className="py-2">Decision at the current 300-day pace (our arithmetic)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">March 2026</td><td className="py-2">Late December 2026 – January 2027</td></tr>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">June 2026</td><td className="py-2">Late March – April 2027</td></tr>
+            <tr className="border-b border-slate-100"><td className="py-2 pr-4">September 2026</td><td className="py-2">Late June – July 2027</td></tr>
+            <tr><td className="py-2 pr-4">December 2026</td><td className="py-2">Late September – October 2027</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="text-xs text-slate-500">
+        Simple filing-date-plus-300-days arithmetic using DOL's last-30-days
+        average as of November 30, 2026 — not a DOL projection. Audited
+        cases, supervised recruitment, and reconsiderations run longer, and
+        the average itself moves monthly.
+      </p>
+
+      <h2 id="audits">Why Do Some PERM Cases Get Audited?</h2>
       <p>
         DOL audits fall into two buckets: <strong>random audits</strong> (a
         quality-control sample — nothing was wrong with your case) and{" "}
@@ -227,52 +303,104 @@ export default function PERMProcessingTimeContent() {
         this is not the moment to begin assembling records.
       </p>
 
+      <h2 id="wage-rule">The February 9, 2027 Wage Rule: Why Your Start Date Matters</h2>
+      <p>
+        On December 11, 2026, DOL published a final rule (
+        <a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>
+        ) raising
+        all four prevailing-wage levels for PERM and H-1B: Level I moves from
+        about the 17th percentile of the OEWS wage distribution to the 34th,
+        Level II from the 34th to the 52nd, Level III from the 50th to the
+        70th, and Level IV from the 67th to the 88th. It takes effect{" "}
+        <strong>February 9, 2027</strong>, and the line is drawn by{" "}
+        <strong>submission date</strong>: a prevailing-wage request (Form
+        ETA-9141) submitted before February 9, 2027 is decided under the
+        current levels even if DOL issues it months later, while a request
+        submitted on or after that date gets the higher levels. Already
+        approved wage determinations and certified PERMs are not reopened.
+      </p>
+      <p>
+        For processing time, the implication is practical: an employer that
+        submits the wage request in January 2027 locks in current wage levels
+        but joins a queue DOL was already working three to four months behind
+        — so recruitment and the ETA-9089 filing still land well into 2027.
+        Waiting until after February 9 means both the higher wage floor and
+        the same queue. Our{" "}
+        <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">
+          DOL prevailing-wage rule guide
+        </Link>{" "}
+        covers the levels and transition rules in full, and our{" "}
+        <Link href="/tools/wage-level" className="font-semibold text-blue-700 hover:underline">
+          wage-level tool
+        </Link>{" "}
+        shows which level a given salary falls into. Separately, DOL's
+        proposed PERM overhaul (
+        <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 73916</a>
+        , published November 17, 2026, comments due January 19, 2027) would rebuild recruitment itself — it is a proposal
+        only and changes nothing about cases filed under current rules; see
+        our{" "}
+        <Link href="/blog/perm-overhaul-2026" className="font-semibold text-blue-700 hover:underline">
+          PERM overhaul guide
+        </Link>
+        .
+      </p>
+
       <h2>PERM vs. Prevailing Wage: How the Timelines Interact</h2>
       <p>
         A frequent source of confusion: the PWD and the PERM are separate
         DOL processes with separate queues, and their timelines{" "}
-        <strong>stack</strong> — they do not run in parallel. You cannot start
-        recruitment until the PWD is issued (wages must be known first), and
-        you cannot file ETA-9089 until recruitment is complete. So the honest
+        largely <strong>stack</strong>. Recruitment can legally begin while
+        the PWD is still pending, but it is done at the employer's risk:
+        if the issued wage comes in above the wage used in the ads, the
+        recruitment may have to be redone. Most employers therefore wait
+        for the PWD before advertising, and the ETA-9089 cannot be filed
+        until recruitment is complete and the PWD is in hand. So the honest
         end-to-end math for a case starting today looks like this:
       </p>
       <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
-        <p className="font-semibold text-slate-900">End-to-End PERM Timeline Estimate (Starting October 2026)</p>
+        <p className="font-semibold text-slate-900">End-to-End PERM Timeline Estimate (Starting December 2026)</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">
-          <li><strong>PWD:</strong> 4–8 months (DOL at June 2026 filings)</li>
+          <li><strong>PWD:</strong> About 3–5 months (DOL at August 2026 OEWS / July 2026 non-OEWS filings)</li>
           <li><strong>Recruitment:</strong> 2–3 months (regulatory minimums)</li>
-          <li><strong>Analyst review:</strong> ~11 months (336-day average)</li>
-          <li><strong>Total without audit:</strong> ~17–22 months</li>
-          <li><strong>Total with audit:</strong> ~22–30 months</li>
+          <li><strong>Analyst review:</strong> ~10 months (300-day average, last 30 days)</li>
+          <li><strong>Total without audit:</strong> ~15–18 months</li>
+          <li><strong>Total with audit:</strong> ~18–24 months (planning estimate — DOL publishes no audit average)</li>
         </ul>
         <p className="mt-3 text-xs text-slate-500">
-          Estimates based on DOL FLAG processing-times data published October
+          Our estimate from DOL FLAG processing-times data as of November 30,
           2026. Individual cases vary; supervised recruitment, audits, and
           reconsiderations extend timelines.
         </p>
       </div>
 
-      <h2>How to Check Your PERM Status</h2>
+      <h2 id="check-status">How to Check Your PERM Status</h2>
       <p>
         There are three legitimate ways to track a pending PERM case:
       </p>
       <ol className="list-decimal space-y-2 pl-5">
         <li>
-          <strong>DOL FLAG Case Status Search</strong> (flag.dol.gov) — the
-          official case-status lookup. You will need the case number (starting
-          with "A-") from the filing confirmation.
+          <strong>DOL FLAG Case Status Search</strong> (
+          <a href="https://flag.dol.gov" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">flag.dol.gov</a>
+          ) — the
+          official case-status lookup. You will need the case number from the filing
+          confirmation — FLAG PERM case numbers start with "G-" (such as
+          G-100-… or G-200-…), while older pre-June 2023 legacy filings
+          start with "A-".
         </li>
         <li>
-          <strong>DOL processing-times page</strong> — compare your priority
-          date against the "currently adjudicating" dates DOL publishes
-          monthly. If DOL is adjudicating December 2025 cases and your
-          priority date is November 2025, your case should be near the front
-          of the queue.
+          <strong>DOL processing-times page</strong> — DOL no longer
+          publishes a "currently adjudicating" filing month for analyst
+          review. Instead, compare your filing date against the rolling
+          averages: if your case has been pending well beyond the 300-day
+          last-30-days average with no audit notice, it is running slower
+          than the typical recent determination.
         </li>
         <li>
-          <strong>OFLC PERM Helpdesk</strong> (oflc.plc@dol.gov) — DOL itself
-          advises contacting the helpdesk if your application was filed more
-          than three months before the currently posted adjudication month.
+          <strong>OFLC PERM Helpdesk</strong> (
+          <a href="mailto:oflc.plc@dol.gov" className="font-semibold text-blue-700 hover:underline">oflc.plc@dol.gov</a>
+          ) — for cases
+          pending far beyond the published averages, your employer or
+          attorney can ask the helpdesk about the case status.
         </li>
       </ol>
       <p>
@@ -282,7 +410,7 @@ export default function PERMProcessingTimeContent() {
         data. Only DOL's published figures are authoritative.
       </p>
 
-      <h2>What to Do While Your PERM Is Pending</h2>
+      <h2 id="while-pending">What to Do While Your PERM Is Pending</h2>
       <p>
         A pending PERM is not dead time — it is planning time. The priority
         date locked in at filing determines everything downstream, so the
@@ -293,14 +421,40 @@ export default function PERMProcessingTimeContent() {
           <strong>Maintain valid status:</strong> PERM pending status confers
           no immigration status by itself. Most applicants maintain H-1B (or
           another valid status) throughout — coordinate extensions so status
-          never lapses during the 18–30 month PERM journey.
+          never lapses during the PERM journey. One date matters most: once a PERM (or I-140) has been
+          filed for at least 365 days, AC21 can support H-1B extensions in
+          one-year increments beyond the six-year limit (8 CFR
+          214.2(h)(13)(iii)(D)) — which is why starting PERM early protects
+          status even when adjudication is slow.
+        </li>
+        <li>
+          <strong>Fast certification does not break AC21 — if the I-140 is
+          filed on time:</strong> with analyst review averaging 300 days, a
+          PERM can now be certified <em>before</em> it has been on file for
+          365 days. That does not lose the extension path: the 365-day count
+          runs from the PERM filing date, and once the certified PERM is
+          used to file the I-140 within its 180-day validity window, the
+          one-year AC21 extensions remain available when the 365-day mark
+          passes. An approved I-140 in a backlogged category goes further,
+          supporting three-year H-1B extensions under AC21 §104(c). The real
+          trap is narrower: letting a certified PERM sit unused until its
+          180-day validity expires, which kills both the certification and
+          the extension base built on it. File the I-140 promptly.
         </li>
         <li>
           <strong>Watch the Visa Bulletin:</strong> After PERM certification
           and I-140 approval, the priority date must be "current" in the Visa
           Bulletin before the final green card step. For backlogged
           categories and countries, this wait can dwarf the PERM timeline
-          itself.
+          itself — track it with our{" "}
+          <Link href="/tools/priority-date-tracker" className="font-semibold text-blue-700 hover:underline">
+            Priority Date Tracker
+          </Link>{" "}
+          and the{" "}
+          <Link href="/blog/january-2027-visa-bulletin" className="font-semibold text-blue-700 hover:underline">
+            January 2027 Visa Bulletin guide
+          </Link>
+          .
         </li>
         <li>
           <strong>Job changes:</strong> Changing employers generally means
@@ -313,63 +467,76 @@ export default function PERMProcessingTimeContent() {
           <strong>Prepare the I-140 package early:</strong> The employer's
           ability-to-pay documentation and your credentials evaluation can be
           assembled during the PERM wait, so the I-140 files the week the
-          labor certification arrives.
+          labor certification arrives — the
+          certified ETA-9089 must be filed with USCIS within 180 days of
+          certification. See our{" "}
+          <Link href="/blog/i140-processing-time" className="font-semibold text-blue-700 hover:underline">
+            I-140 processing time guide
+          </Link>{" "}
+          for the next stage, and the{" "}
+          <Link href="/blog/h1b-to-green-card" className="font-semibold text-blue-700 hover:underline">
+            H-1B to green card pathway guide
+          </Link>{" "}
+          for the full sequence.
         </li>
       </ul>
 
-      <h2>PERM Processing Time: Frequently Asked Questions</h2>
+      <h2 id="faq">PERM Processing Time: Frequently Asked Questions</h2>
 
       <h3>How long is PERM approval taking right now?</h3>
       <p>
-        As of DOL's October 2026 data, analyst review averages 336 calendar
-        days (about 11 months), and DOL is adjudicating cases with December
-        2025 priority dates. Adding the PWD (4–8 months) and recruitment
-        (2–3 months) stages, a case starting today should plan for roughly
-        17–22 months end-to-end without an audit.
+        As of DOL's November 30, 2026 data, analyst review averages 300
+        calendar days (about 10 months) for determinations issued in the last
+        30 days — 315 days over 90 days and 360 over 180. Adding the PWD
+        (about 3–5 months) and recruitment (2–3 months) stages, a case
+        starting today should plan for roughly 15–18 months end-to-end
+        without an audit.
       </p>
 
-      <h3>What is the expected timeline for PERM approval in 2026?</h3>
+      <h3>Who can skip PERM entirely?</h3>
       <p>
-        For cases filed in 2026, expect the full journey — PWD through
-        certified ETA-9089 — to take 18–30 months depending on audit
-        selection. DOL's queues improved through mid-2026 but remain deep,
-        with nearly 49,000 PERM PWD requests pending from June–September
-        2026 filings alone.
+        Some employment-based categories never go through PERM. EB-1
+        (extraordinary ability, outstanding professors and researchers, and
+        multinational executives and managers) does not require a labor
+        certification, and EB-2 National Interest Waiver (NIW) cases can
+        self-petition without PERM or even an employer sponsor if the work
+        is shown to be in the national interest. PERM is the standard path
+        for EB-2 and EB-3 employer-sponsored cases outside those routes —
+        which is why its timeline matters so much for most H-1B workers
+        moving to a green card.
       </p>
 
       <h3>Is PERM approval getting faster?</h3>
       <p>
-        It improved through mid-2026 from prior peaks, but the trend has
-        plateaued — the 336-day analyst average and the large PWD backlog
-        suggest timelines are stabilizing rather than continuing to fall.
-        Seasonal surges each October–April can temporarily lengthen waits.
+        Yes. DOL's rolling averages fell from 360 days (last 180 days) to 315
+        (last 90) to 300 (last 30) as of November 30, 2026, down from a
+        336-day monthly average in August 2026. The bottleneck has shifted
+        to the prevailing-wage queue, and filing volume may rise ahead of
+        the February 9, 2027 wage-rule effective date.
       </p>
 
       <h3>Is there premium processing for PERM?</h3>
       <p>
         No. Unlike USCIS petitions such as the H-1B, DOL offers no premium
         or expedited processing for PERM labor certifications at any price.
-        Every case moves through the same queues in priority-date order.
+        Cases are worked broadly in filing order within each separate queue — analyst review, audit, supervised recruitment, and reconsideration move at different speeds.
       </p>
 
       <h3>What happens if my PERM is audited?</h3>
       <p>
         The employer receives an audit letter (usually with a 30-day response
-        deadline) and the case moves to DOL's separate audit review queue,
-        currently also adjudicating December 2025 priority dates. An audit
-        typically adds several months to the overall timeline. Roughly
-        one-third of cases historically face some form of audit or
-        supervised recruitment — a clean, well-documented recruitment file
-        is the best protection.
+        deadline, with one possible extension of up to 30 days) and the case
+        moves to DOL's separate audit review queue. DOL does not publish an
+        audit average — audited cases are excluded from the 300-day figure —
+        so plan on several additional months. A clean, well-documented
+        recruitment file is the best protection.
       </p>
 
       <h3>How will I know if my PERM is approved?</h3>
       <p>
         DOL issues the certified Form ETA-9089 (signed by the Certifying
         Officer) to the employer or attorney. You can also track progress via
-        the DOL FLAG case status search using your A-number case ID, or by
-        comparing your priority date to DOL's monthly "currently
-        adjudicating" dates.
+        the DOL FLAG case status search using your G- case number.
       </p>
 
       <h3>What is next after PERM approval?</h3>
@@ -380,6 +547,26 @@ export default function PERMProcessingTimeContent() {
         waits for their priority date to become current in the Visa Bulletin,
         then files Form I-485 (adjustment of status) or completes consular
         processing.
+      </p>
+
+      <h3>What if my PERM is denied?</h3>
+      <p>
+        The employer can ask the Certifying Officer to reconsider, generally
+        within 30 days of the denial, and some denials can then go to the
+        Board of Alien Labor Certification Appeals (BALCA). Reconsideration
+        is its own queue: as of December 12, 2026, DOL was processing
+        reconsideration requests from June 2026. A denial that becomes final
+        also ends any AC21 extension eligibility based on that filing, so
+        deadlines after a denial are unforgiving.
+      </p>
+
+      <h3>Who pays for PERM?</h3>
+      <p>
+        The employer. Federal rules (20 CFR 656.12) prohibit the employer
+        from requiring the worker to pay the costs of the PERM process,
+        including the recruitment advertising and the employer's attorney
+        fees for the labor certification. There is no DOL filing fee for the
+        ETA-9089 itself.
       </p>
 
       <h2>Sources & Methodology</h2>
@@ -394,50 +581,71 @@ export default function PERMProcessingTimeContent() {
         >
           FLAG processing-times page
         </a>
-        : PERM analyst/audit queue dates as of October 5, 2026; average
-        analyst-review days (336) for August 2026; and prevailing wage
-        determination data as of September 30, 2026. DOL updates PERM figures
-        around the end of the first work week of each month. This guide was
-        last reviewed in October 2026; DOL figures change monthly, so verify
-        current times at flag.dol.gov before making case decisions.
+        : analyst-review averages (300/315/360 days) and prevailing-wage
+        queue dates as of November 30, 2026, and the reconsideration queue
+        as of December 12, 2026. Wage-rule details are from DOL's final rule
+        at{" "}
+        <a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 82032</a>{" "}
+        (December 11, 2026, effective February 9, 2027), and the proposed
+        PERM overhaul is at{" "}
+        <a href="https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">91 FR 73916</a>{" "}
+        (November 17, 2026). The AC21 extension rules are at 8 CFR
+        214.2(h)(13)(iii)(D) (one-year extensions) and 8 CFR
+        214.2(h)(13)(iii)(E) (three-year extensions with an approved I-140);
+        the PERM rules cited are 20 CFR 656.12 (employer pays), 20 CFR
+        656.17(e) (recruitment), and 20 CFR 656.40(c) (PWD validity). DOL
+        updates
+        PERM figures around the end of the first work week of each month.
+        This guide was last updated December 26, 2026; DOL figures change
+        monthly, so verify current times at{" "}
+        <a href="https://flag.dol.gov/processingtimes" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">flag.dol.gov</a>{" "}
+        before making case decisions.
       </p>
 
       <div className="rounded-lg bg-slate-50 p-4 text-xs text-slate-500">
         <p>
           <strong>Disclaimer:</strong> This guide is for informational
-          purposes only and is not legal advice. Immigration rules and
-          processing times change frequently — consult a qualified
-          immigration attorney for advice about your specific situation.
-          VisaTalentUSA is a{" "}
+          purposes only and is not legal or tax advice, and it has not been
+          reviewed by an attorney. Immigration rules and processing times
+          change frequently — consult a qualified immigration attorney for
+          advice about your specific situation. See our{" "}
+          <Link
+            href="/editorial-policy"
+            className="text-blue-700 underline underline-offset-2"
+          >
+            editorial policy
+          </Link>{" "}
+          for how we source and correct content. VisaTalentUSA is operated
+          by{" "}
           <a
-            href="https://hireskys.com"
+            href="https://www.hireskys.com"
             className="text-blue-700 underline underline-offset-2"
           >
             HireSkys
-          </a>{" "}
-          company.
+          </a>
+          .
         </p>
       </div>
 
       <h2>Related Guides</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
-          <Link href="/tools/processing-time" className="font-semibold text-blue-700 hover:underline">
-            H-1B Processing Time Tracker
+          <Link href="/blog/i140-processing-time" className="font-semibold text-blue-700 hover:underline">
+            I-140 Processing Time 2026: USCIS Timeline Guide
           </Link>{" "}
-          — check USCIS processing times by service center for H-1B petitions.
+          — the next stage after PERM certification, by EB category.
         </li>
         <li>
-          <Link href="/blog/h1b-visa-stamping" className="font-semibold text-blue-700 hover:underline">
-            H-1B Visa Stamping: Complete 2026 Guide
+          <Link href="/blog/perm-overhaul-2026" className="font-semibold text-blue-700 hover:underline">
+            PERM Overhaul 2026: DOL's Proposed Rule Explained
           </Link>{" "}
-          — slots, Dropbox, interview questions & 221(g) recovery.
+          — Schedule A, 90-day recruitment, and the January 19, 2027 comment deadline.
         </li>
         <li>
-          <Link href="/blog/h1b-lottery-2028" className="font-semibold text-blue-700 hover:underline">
-            H-1B Lottery 2028 Guide
+          <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-semibold text-blue-700 hover:underline">
+            DOL Prevailing Wage Rule: Higher Levels From February 9, 2027
           </Link>{" "}
-          — odds, registration dates & wage-weighted selection.
+          — what the new wage levels mean for PERM cases starting now.
         </li>
       </ul>
     </>

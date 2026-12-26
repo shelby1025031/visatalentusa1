@@ -182,35 +182,35 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "perm-processing-time",
     title: "PERM Processing Time 2026: DOL Timeline Guide",
     excerpt:
-      "How long does PERM take in 2026? DOL averages 336 days for analyst review (Dec 2025 priority dates), PWD at June 2026 filings. Complete stage-by-stage PERM processing time guide with real DOL data, audit timelines, and what to do while you wait.",
+      "How long does PERM take now? DOL averages 300 days for analyst review (Nov 30, 2026), PWD at August 2026 OEWS filings. Stage-by-stage PERM timeline with current DOL data, audit and reconsideration queues, the Feb 9, 2027 wage rule, and AC21 planning.",
     datePublished: "2026-10-15T00:00:00+00:00",
-    dateModified: "2026-10-15T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 16,
     tags: ["PERM", "Green Card", "Guides"],
     faqs: [
       {
         question: "How long is PERM approval taking now?",
-        answer: "As of DOL's October 2026 data, analyst review averages 336 calendar days (about 11 months), and DOL is adjudicating cases with December 2025 priority dates. Adding PWD (4–8 months) and recruitment (2–3 months), plan for roughly 17–22 months end-to-end without an audit.",
+        answer: "As of DOL's November 30, 2026 data, analyst review averages 300 calendar days (about 10 months) for determinations issued in the last 30 days. Adding PWD (about 3–5 months) and recruitment (2–3 months), plan for roughly 15–18 months end-to-end without an audit.",
       },
       {
-        question: "What is the expected timeline for PERM approval in 2026?",
-        answer: "For cases filed in 2026, expect 18–30 months from PWD request to certified ETA-9089 depending on audit selection. DOL's queues improved through mid-2026 but remain deep, with nearly 49,000 PERM prevailing wage requests pending from June–September 2026 filings.",
+        question: "Who can skip PERM entirely?",
+        answer: "EB-1 categories (extraordinary ability, outstanding professors and researchers, multinational executives and managers) do not require a labor certification, and EB-2 National Interest Waiver (NIW) cases can self-petition without PERM or an employer sponsor. PERM is the standard path for EB-2 and EB-3 employer-sponsored cases outside those routes.",
       },
       {
         question: "Is PERM approval getting faster?",
-        answer: "It improved through mid-2026 from prior peaks, but the trend has plateaued — the 336-day analyst average and large PWD backlog suggest timelines are stabilizing rather than continuing to fall. Seasonal surges each October–April can temporarily lengthen waits.",
+        answer: "Yes. DOL's rolling averages fell from 360 days (last 180 days) to 315 (last 90) to 300 (last 30) as of November 30, 2026, down from a 336-day monthly average in August 2026. The bottleneck has shifted to the prevailing-wage queue.",
       },
       {
         question: "Is there premium processing for PERM?",
-        answer: "No. Unlike USCIS petitions such as the H-1B, DOL offers no premium or expedited processing for PERM labor certifications at any price. Every case moves through the same queues in priority-date order.",
+        answer: "No. Unlike USCIS petitions such as the H-1B, DOL offers no premium or expedited processing for PERM labor certifications at any price. Cases are worked broadly in filing order within each separate queue — analyst review, audit, supervised recruitment, and reconsideration move at different speeds.",
       },
       {
         question: "What happens if my PERM is audited?",
-        answer: "The employer receives an audit letter (usually with a 30-day response deadline) and the case moves to DOL's separate audit review queue, currently also adjudicating December 2025 priority dates. An audit typically adds several months to the overall timeline.",
+        answer: "The employer receives an audit letter (usually with a 30-day response deadline) and the case moves to DOL's separate audit review queue. DOL does not publish an audit average — audited cases are excluded from the 300-day figure — so plan on several additional months.",
       },
       {
         question: "How will I know if my PERM is approved?",
-        answer: "DOL issues the certified Form ETA-9089 to the employer or attorney. You can track progress via the DOL FLAG case status search using your A-number case ID, or by comparing your priority date to DOL's monthly currently-adjudicating dates.",
+        answer: "DOL issues the certified Form ETA-9089 to the employer or attorney. You can track progress via the DOL FLAG case status search using your G- case number.",
       },
       {
         question: "What is next after PERM approval?",
