@@ -48,8 +48,9 @@ export default function H1BLCAContent() {
           </li>
           <li>
             <strong>Notice:</strong> workers must be told on or within
-            30 days before the LCA is filed, and the notice stays up for
-            10 days.
+            30 days before the LCA is filed; a posted or bulletin-board
+            notice stays available for a total of 10 days (individual
+            direct notice, such as email, is given once).
           </li>
           <li>
             <strong>Certified does not mean approved:</strong> a
@@ -57,6 +58,34 @@ export default function H1BLCAContent() {
             USCIS. USCIS decides the petition separately.
           </li>
         </ul>
+      </div>
+
+      <div className="rounded-lg border border-red-200 bg-red-50 p-5">
+        <p className="font-semibold text-red-900">
+          Wage floors rise February 9, 2027 — read this first
+        </p>
+        <p className="mt-2 text-sm text-red-900">
+          The Department of Labor&apos;s prevailing-wage final rule
+          (<a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" className="underline">91 FR 82032</a>, published December 11, 2026) raises every OEWS
+          wage level for H-1B, H-1B1, and E-3 LCAs: Level I from about
+          the 17th to the <strong>34th percentile</strong>, Level II
+          34th to <strong>52nd</strong>, Level III 50th to{" "}
+          <strong>70th</strong>, and Level IV 67th to{" "}
+          <strong>88th</strong>. The new levels apply to LCAs filed on
+          or after <strong>February 9, 2027</strong> (and to prevailing
+          wage determination requests submitted on or after that date);
+          filings before that date stay under the current levels, and
+          already-certified LCAs are not reopened. Every wage step in
+          this guide must be read with that date in mind. See our{" "}
+          <Link href="/blog/dol-prevailing-wage-rule-2026">
+            DOL prevailing wage rule guide
+          </Link>{" "}
+          for the full rule, and check which level a wage clears with our{" "}
+          <Link href="/tools/wage-level" className="underline">
+            H-1B wage level checker
+          </Link>
+          .
+        </p>
       </div>
 
       <h2>What an LCA is, and why it comes first</h2>
@@ -92,9 +121,9 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th>Attestation</th>
-            <th>What the employer promises</th>
-            <th>Where it bites later</th>
+            <th scope="col">Attestation</th>
+            <th scope="col">What the employer promises</th>
+            <th scope="col">Where it bites later</th>
           </tr>
         </thead>
         <tbody>
@@ -181,6 +210,11 @@ export default function H1BLCAContent() {
         <Link href="/blog/h1b-salary-database" className="underline text-blue-600">
           H-1B Salary Database Guide
         </Link>
+. You can sanity-check which level a job&apos;s requirements point
+        to with our{" "}
+        <Link href="/tools/wage-level" className="underline text-blue-600">
+          H-1B wage level tool
+        </Link>
         . What matters for the filing is this: the wage on the LCA must
         be at least the required wage, for the right occupation, in the
         right area. Get any of those three wrong and the rest of the
@@ -210,9 +244,9 @@ export default function H1BLCAContent() {
           xmlns="http://www.w3.org/2000/svg"
         >
           <title>
-            The six-step H-1B LCA filing workflow: wage check, FLAG
-            filing, posting notice, certification, petition, and Public
-            Access File
+            The six-step H-1B LCA filing workflow: wage check, posting
+            notice, FLAG filing, Public Access File, certification, and
+            petition
           </title>
           <rect x="20" y="30" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="60" cy="70" r="20" fill="#1d4ed8" />
@@ -223,33 +257,34 @@ export default function H1BLCAContent() {
           <rect x="260" y="30" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="300" cy="70" r="20" fill="#1d4ed8" />
           <text x="300" y="77" textAnchor="middle" fontSize="18" fontWeight="700" fill="#ffffff">2</text>
-          <text x="330" y="66" fontSize="16" fontWeight="700" fill="#0f172a">FLAG filing</text>
-          <text x="330" y="90" fontSize="13" fill="#334155">ETA-9035 /</text>
-          <text x="330" y="108" fontSize="13" fill="#334155">9035E submitted</text>
+          <text x="330" y="66" fontSize="16" fontWeight="700" fill="#0f172a">Posting notice</text>
+          <text x="330" y="90" fontSize="13" fill="#334155">On/within 30 days</text>
+          <text x="330" y="108" fontSize="13" fill="#334155">before filing</text>
           <rect x="500" y="30" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="540" cy="70" r="20" fill="#1d4ed8" />
           <text x="540" y="77" textAnchor="middle" fontSize="18" fontWeight="700" fill="#ffffff">3</text>
-          <text x="570" y="66" fontSize="16" fontWeight="700" fill="#0f172a">Posting notice</text>
-          <text x="570" y="90" fontSize="13" fill="#334155">30-day window,</text>
-          <text x="570" y="108" fontSize="13" fill="#334155">10 days posted</text>
+          <text x="570" y="66" fontSize="16" fontWeight="700" fill="#0f172a">FLAG filing</text>
+          <text x="570" y="90" fontSize="13" fill="#334155">ETA-9035 /</text>
+          <text x="570" y="108" fontSize="13" fill="#334155">9035E submitted</text>
           <rect x="500" y="220" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="540" cy="260" r="20" fill="#1d4ed8" />
           <text x="540" y="267" textAnchor="middle" fontSize="18" fontWeight="700" fill="#ffffff">4</text>
-          <text x="570" y="256" fontSize="16" fontWeight="700" fill="#0f172a">Certification</text>
-          <text x="570" y="280" fontSize="13" fill="#334155">7 working days,</text>
-          <text x="570" y="298" fontSize="13" fill="#334155">DOL review</text>
+          <text x="570" y="246" fontSize="16" fontWeight="700" fill="#0f172a">Public Access</text>
+          <text x="570" y="266" fontSize="16" fontWeight="700" fill="#0f172a">File</text>
+          <text x="570" y="290" fontSize="13" fill="#334155">Within 1 working</text>
+          <text x="570" y="308" fontSize="13" fill="#334155">day after filing</text>
           <rect x="260" y="220" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="300" cy="260" r="20" fill="#1d4ed8" />
           <text x="300" y="267" textAnchor="middle" fontSize="18" fontWeight="700" fill="#ffffff">5</text>
-          <text x="330" y="256" fontSize="16" fontWeight="700" fill="#0f172a">Petition</text>
-          <text x="330" y="280" fontSize="13" fill="#334155">Form I-129</text>
-          <text x="330" y="298" fontSize="13" fill="#334155">to USCIS</text>
+          <text x="330" y="256" fontSize="16" fontWeight="700" fill="#0f172a">Certification</text>
+          <text x="330" y="280" fontSize="13" fill="#334155">7 working days,</text>
+          <text x="330" y="298" fontSize="13" fill="#334155">DOL review</text>
           <rect x="20" y="220" width="200" height="130" rx="12" fill="#ffffff" stroke="#1d4ed8" strokeWidth="2" />
           <circle cx="60" cy="260" r="20" fill="#1d4ed8" />
           <text x="60" y="267" textAnchor="middle" fontSize="18" fontWeight="700" fill="#ffffff">6</text>
-          <text x="90" y="256" fontSize="16" fontWeight="700" fill="#0f172a">Public Access</text>
-          <text x="90" y="276" fontSize="16" fontWeight="700" fill="#0f172a">File</text>
-          <text x="90" y="298" fontSize="13" fill="#334155">Keep + make available</text>
+          <text x="90" y="256" fontSize="16" fontWeight="700" fill="#0f172a">Petition</text>
+          <text x="90" y="280" fontSize="13" fill="#334155">Form I-129</text>
+          <text x="90" y="298" fontSize="13" fill="#334155">to USCIS</text>
           <path d="M 224 95 H 252" stroke="#1d4ed8" strokeWidth="2" />
           <path d="M 252 95 l -10 -5 v 10 z" fill="#1d4ed8" />
           <path d="M 464 95 H 492" stroke="#1d4ed8" strokeWidth="2" />
@@ -262,10 +297,11 @@ export default function H1BLCAContent() {
           <path d="M 224 285 l 10 -5 v 10 z" fill="#1d4ed8" />
         </svg>
         <figcaption>
-          The six-step H-1B LCA workflow: wage check, FLAG filing,
-          posting notice, certification, petition, and Public Access
-          File. The notice step runs before or alongside the filing —
-          never after certification.
+          The six-step H-1B LCA workflow: wage check, posting notice,
+          FLAG filing, Public Access File, certification, and petition.
+          Notice is given on or within 30 days before the LCA is filed —
+          never after filing — and the Public Access File must be
+          available within one working day after filing.
         </figcaption>
       </figure>
 
@@ -328,9 +364,9 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th>Case</th>
-            <th>What to file</th>
-            <th>Notice still required?</th>
+            <th scope="col">Case</th>
+            <th scope="col">What to file</th>
+            <th scope="col">Notice still required?</th>
           </tr>
         </thead>
         <tbody>
@@ -376,7 +412,10 @@ export default function H1BLCAContent() {
               intended employment and the job terms are unchanged.
             </td>
             <td>
-              Yes — post the existing LCA notice at the new site.
+              Yes, if the site was not contemplated when the LCA was
+              filed — electronic or hard-copy notice at the new site on
+              or before the worker&apos;s first day there (10 days total,
+              or once if given as individual direct notice).
             </td>
           </tr>
           <tr>
@@ -394,7 +433,9 @@ export default function H1BLCAContent() {
               only for H-1B, not H-1B1 or E-3.
             </td>
             <td>
-              Yes — notice at the short-term site as described below.
+              No new notice at the short-term site is required by
+              § 655.735 — but the notice (and every other requirement)
+              for the listed area must already have been fully satisfied.
             </td>
           </tr>
         </tbody>
@@ -412,14 +453,26 @@ export default function H1BLCAContent() {
         the required wage from the permanent worksite&apos;s LCA and
         must cover the worker&apos;s actual lodging, travel, and meal
         costs for every day of the placement — workdays and non-workdays
-        alike — without deducting them from pay. The one-year period is
+        alike. Section 655.735 imposes no separate posting or notice
+        duty at the short-term site itself; what it requires instead is
+        that the employer has already fully satisfied §§ 655.730–655.734
+        (wages, working conditions, no strike or lockout, and notice)
+        for the worksites in the area listed on the LCA, and that the
+        short-term site is not a worksite with a strike or lockout in
+        the same occupational classification. The one-year period is
         the calendar year or the employer&apos;s fiscal year, whichever
         the employer chooses, and a workday is any day the worker
         performs any work in the short-term area. Past the limit, there
-        is no grace: a new LCA and an amended petition are required
-        before work continues there. And the exception cannot be used
-        in an area where the employer already holds a certified LCA for
-        the occupation.
+        is no grace: no worker may exceed the limit unless the employer
+        first files an LCA for that area (with its own prevailing-wage
+        determination and worker notice) and obtains certification, or
+        the placement must end immediately; an amended petition is also
+        generally required before work continues there. And the
+        exception cannot be used in an area where the employer already
+        holds a certified LCA for the occupation, the worker&apos;s
+        initial placement on entering the U.S. cannot be a short-term
+        placement, and workers cannot be rotated through an area to
+        defeat the option&apos;s purpose.
       </p>
 
       <h2>Posting notice, in full</h2>
@@ -433,8 +486,8 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th>Route</th>
-            <th>How it works</th>
+            <th scope="col">Route</th>
+            <th scope="col">How it works</th>
           </tr>
         </thead>
         <tbody>
@@ -492,9 +545,11 @@ export default function H1BLCAContent() {
           xmlns="http://www.w3.org/2000/svg"
         >
           <title>
-            Posting-notice timeline: notice window opens up to 30 days
-            before filing, notice stays up 10 days, then certification
-            and the petition follow
+            Posting-notice timeline: notice begins on or within 30 days
+            before filing and a posted or bulletin-board notice runs 10
+            days in total (individual direct notice is given once); the
+            LCA is filed inside that window, and certification and the
+            petition follow
           </title>
           <line x1="60" y1="120" x2="660" y2="120" stroke="#94a3b8" strokeWidth="2" />
           <line x1="60" y1="120" x2="300" y2="120" stroke="#1d4ed8" strokeWidth="6" />
@@ -506,24 +561,30 @@ export default function H1BLCAContent() {
           <text x="60" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">Window opens</text>
           <text x="60" y="90" textAnchor="middle" fontSize="13" fill="#334155">Up to 30 days</text>
           <text x="60" y="108" textAnchor="middle" fontSize="13" fill="#334155">before filing</text>
-          <text x="300" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">File LCA</text>
-          <text x="300" y="90" textAnchor="middle" fontSize="13" fill="#334155">ETA-9035 /</text>
-          <text x="300" y="108" textAnchor="middle" fontSize="13" fill="#334155">9035E in FLAG</text>
-          <text x="480" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">Notice: 10 days</text>
-          <text x="480" y="90" textAnchor="middle" fontSize="13" fill="#334155">Posted or sent,</text>
-          <text x="480" y="108" textAnchor="middle" fontSize="13" fill="#334155">proof kept</text>
+          <text x="300" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">Notice: 10 days</text>
+          <text x="300" y="90" textAnchor="middle" fontSize="13" fill="#334155">Posted or sent,</text>
+          <text x="300" y="108" textAnchor="middle" fontSize="13" fill="#334155">proof kept</text>
+          <text x="480" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">File LCA</text>
+          <text x="480" y="90" textAnchor="middle" fontSize="13" fill="#334155">ETA-9035 /</text>
+          <text x="480" y="108" textAnchor="middle" fontSize="13" fill="#334155">9035E in FLAG</text>
           <text x="640" y="70" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">Certified</text>
           <text x="640" y="90" textAnchor="middle" fontSize="13" fill="#334155">Then Form I-129</text>
           <text x="640" y="108" textAnchor="middle" fontSize="13" fill="#334155">to USCIS</text>
-          <text x="360" y="180" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">New worksite not on the LCA?</text>
-          <text x="360" y="202" textAnchor="middle" fontSize="13" fill="#334155">Give notice at the new site on or before the worker&apos;s first day there.</text>
+          <text x="360" y="180" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0f172a">New worksite within the same area, not contemplated at filing?</text>
+          <text x="360" y="202" textAnchor="middle" fontSize="13" fill="#334155">Give notice at the new site on or before the worker&apos;s first day there (§ 655.734(a)(2)).</text>
           <text x="360" y="224" textAnchor="middle" fontSize="13" fill="#334155">Direct email notice counts once; posted or bulletin-board notice runs 10 days.</text>
+          <text x="360" y="246" textAnchor="middle" fontSize="13" fill="#334155">Short-term placement outside the area (§ 655.735) has no such site-notice duty.</text>
         </svg>
         <figcaption>
-          Posting-notice timeline: the notice window opens up to 30 days
-          before filing, the notice stays up for 10 days, and only then
-          does certification support the petition. A worksite added
-          later gets its own notice before work starts there.
+          Posting-notice timeline: notice is given on or within 30 days
+          before the LCA is filed, a posted or bulletin-board notice
+          stays available for a total of 10 days (individual direct
+          notice is given once), and only after filing does DOL
+          certification support the petition. A later worksite within
+          the same area that was not contemplated at filing gets its
+          own notice on or before the worker&apos;s first day there;
+          short-term placement outside the area under § 655.735 carries
+          no separate notice duty at the short-term site.
         </figcaption>
       </figure>
       <h3>Timing, proof, and what goes wrong</h3>
@@ -544,10 +605,16 @@ export default function H1BLCAContent() {
         classification at the place of employment, not to a general
         company bulletin nobody in that classification reads. Second, a
         new worksite added after filing: if a worker is later placed at
-        a site the LCA never contemplated, notice must be given to
-        workers at the new site on or before the day the worker starts
-        there. Employers that move workers first and post later have
-        already broken the sequence.
+        a site within the area of intended employment that the LCA
+        never contemplated, notice must be given at the new site, in
+        the manner described above, on or before the day the worker
+        starts there (§ 655.734(a)(2)). Employers that move workers
+        first and post later have already broken the sequence. That
+        within-area rule is often confused with short-term placement
+        outside the area: § 655.735 requires no new notice at the
+        short-term site, but it does require that notice and the other
+        LCA requirements for the listed area were already fully
+        satisfied.
       </p>
 
       <h2>Certification, denial, and correction</h2>
@@ -601,8 +668,8 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th>Change</th>
-            <th>What is required</th>
+            <th scope="col">Change</th>
+            <th scope="col">What is required</th>
           </tr>
         </thead>
         <tbody>
@@ -619,8 +686,9 @@ export default function H1BLCAContent() {
             <td>Worksite move within the same area</td>
             <td>
               No new LCA and no amendment, if the job terms are
-              unchanged — but post the existing LCA notice at the new
-              site.
+              unchanged — but if the site was not contemplated at
+              filing, give electronic or hard-copy notice at the new
+              site on or before the worker&apos;s first day there.
             </td>
           </tr>
           <tr>
@@ -643,8 +711,9 @@ export default function H1BLCAContent() {
             <td>Short-term placement (30/60 workdays)</td>
             <td>
               Neither a new LCA nor an amendment, within the day limits
-              and conditions above — but notice at the short-term site
-              still applies.
+              and conditions above — and § 655.735 requires no separate
+              notice at the short-term site, provided the listed-area
+              requirements (including notice) were fully satisfied.
             </td>
           </tr>
           <tr>
@@ -676,9 +745,9 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th></th>
-            <th>LCA (DOL)</th>
-            <th>Petition (USCIS)</th>
+            <th scope="col">Aspect</th>
+            <th scope="col">LCA (DOL)</th>
+            <th scope="col">Petition (USCIS)</th>
           </tr>
         </thead>
         <tbody>
@@ -741,17 +810,71 @@ export default function H1BLCAContent() {
       </p>
       <h3>Keep the Public Access File</h3>
       <p>
-        The employer must maintain a Public Access File containing the
-        certified LCA, the worker&apos;s rate of pay, a description of
-        the actual wage system, the prevailing wage rate and its
-        source, documentation of the notice given to workers, and
-        evidence that the H-1B worker received a copy of the LCA. The
-        file is kept at the employer&apos;s principal place of business
-        in the U.S. or at the worksite, and it must be made available
-        to any interested party who asks. A file assembled after a
-        complaint arrives is not a file — build it as the case
-        proceeds, and keep it for the full retention period the
-        regulation sets.
+        Under § 655.760(a), the employer must make the filed LCA and its
+        supporting documentation available for public examination at the
+        employer&apos;s principal place of business in the U.S. or at the
+        place of employment <strong>within one working day after the
+        LCA is filed with DOL</strong> — not within one working day of
+        someone asking. For every LCA, the file must contain:
+      </p>
+      <ul className="list-disc space-y-1 pl-5">
+        <li>
+          A copy of the certified LCA (Form ETA 9035E or 9035) and its
+          cover pages (Form ETA 9035CP); an electronically filed LCA is
+          kept as a signed printout of the certified application. Timing
+          note: the file itself must be available within one working day
+          after the LCA is <em>filed</em>, but the certified copy can only
+          join it once DOL certifies — add it as soon as certification
+          issues, before the petition goes to USCIS.
+        </li>
+        <li>Documentation of the wage rate to be paid the H-1B worker.</li>
+        <li>
+          A full, clear explanation of the system used to set the actual
+          wage for workers in the occupation, including any periodic
+          increases the system provides.
+        </li>
+        <li>
+          A copy of the documentation used to establish the prevailing
+          wage (for public examination, a general description of the
+          source and methodology is enough).
+        </li>
+        <li>
+          A copy of the document(s) showing the union/employee
+          notification requirements of § 655.734 were satisfied.
+        </li>
+        <li>
+          A summary of the benefits offered to U.S. workers in the same
+          occupational classification, a statement of how any
+          differentiation in benefits is made where not all employees
+          are offered or receive the same benefits, and, where
+          applicable, a statement that some or all H-1B workers receive
+          &ldquo;home country&rdquo; benefits. The summary need not
+          include proprietary information such as the employer&apos;s
+          cost of benefits or stock-option or incentive details.
+        </li>
+      </ul>
+      <p>
+        Four further items apply only in specific situations
+        (§ 655.760(a)(7)–(10)): a successor employer&apos;s sworn
+        statement after a change in corporate structure; the list of
+        entities in a &ldquo;single employer&rdquo; determination; the
+        list of &ldquo;exempt&rdquo; H-1B workers where an H-1B-dependent
+        or willful-violator employer employs only exempt workers; and,
+        for H-1B-dependent or willful-violator employers, a summary of
+        U.S.-worker recruitment methods and time frames.
+      </p>
+      <p>
+        Retention (§ 655.760(c)): keep the required records at the
+        principal U.S. place of business or the place of employment for{" "}
+        <strong>one year beyond the last date on which any H-1B worker
+        is employed under the LCA</strong> — or, if no worker was ever
+        employed under it, <strong>one year from the date the LCA
+        expired or was withdrawn</strong>. Required payroll records for
+        the H-1B workers and other employees in the occupational
+        classification are kept for three years from the date each
+        record was created (and, if an enforcement action starts, until
+        that proceeding is completed). A file assembled after a
+        complaint arrives is not a file — build it as the case proceeds.
       </p>
       <h3>Give the worker a copy</h3>
       <p>
@@ -778,9 +901,9 @@ export default function H1BLCAContent() {
       <table>
         <thead>
           <tr>
-            <th>Mistake</th>
-            <th>Why it hurts</th>
-            <th>Fix</th>
+            <th scope="col">Mistake</th>
+            <th scope="col">Why it hurts</th>
+            <th scope="col">Fix</th>
           </tr>
         </thead>
         <tbody>
@@ -903,23 +1026,42 @@ export default function H1BLCAContent() {
       <p>
         It depends on the move. Within the same area of intended
         employment, with unchanged job terms, no new LCA is needed —
-        but post the existing LCA notice at the new site. Outside the
-        area, a new LCA plus an amended petition filed before the move
-        are required. Short-term placements outside the area need
-        neither, but only up to 30 workdays in a year (60 where the
-        worker keeps a workstation and ties at the permanent site), with
-        the required wage and travel and lodging costs covered.
+        but if the site was not contemplated when the LCA was filed,
+        electronic or hard-copy notice must be given at the new site on
+        or before the worker&apos;s first day there. Outside the area,
+        a new LCA plus an amended petition filed before the move are
+        required. Short-term placements outside the area need neither,
+        but only up to 30 workdays in a year (60 where the worker keeps
+        a workstation and ties at the permanent site), with the required
+        wage and travel, lodging, and meal costs covered — and
+        § 655.735 requires no separate notice at the short-term site,
+        provided the listed-area requirements, including notice, were
+        already fully satisfied.
       </p>
 
       <h3>What goes in the Public Access File?</h3>
       <p>
-        The certified LCA, the worker&apos;s rate of pay, a description
-        of the actual wage system, the prevailing wage rate and its
-        source, documentation of the notice given to workers, and
-        evidence that the H-1B worker received a copy of the LCA. Keep
-        it at the principal U.S. office or the worksite, make it
-        available to any interested party who asks, and retain it for
-        the full period the regulation sets.
+        Under § 655.760(a): the certified LCA and its cover pages
+        (Form ETA 9035CP), documentation of the wage rate to be paid,
+        a full explanation of the actual-wage system, the prevailing
+        wage documentation (a general description of source and
+        methodology suffices for public examination), the document(s)
+        showing worker notification under § 655.734, and a summary of
+        the benefits offered to U.S. workers in the same occupational
+        classification, including how any differentiation in benefits
+        is made and any &ldquo;home country&rdquo; benefits statement.
+        Conditional items for corporate-structure changes, single
+        employers, and H-1B-dependent or willful-violator employers are
+        listed in § 655.760(a)(7)–(10). The certified copy is added when
+        DOL certifies the LCA; the rest of the file cannot wait for that.
+        The file must be available for
+        public examination at the principal U.S. office or the place of
+        employment within one working day after the LCA is filed, and
+        the records must be retained for one year beyond the last date
+        any H-1B worker is employed under the LCA — or, if none was
+        employed under it, one year from the date the LCA expired or was
+        withdrawn. Payroll records are retained for three years from
+        creation.
       </p>
 
       <h3>What happens if the LCA is denied?</h3>
@@ -966,32 +1108,78 @@ export default function H1BLCAContent() {
         </li>
         <li>
           <a
-            href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.734"
+            href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
             className="underline text-blue-600"
           >
-            20 CFR Part 655, Subpart H — Labor Condition Applications
-            (eCFR), including § 655.734 (notice) and § 655.735
-            (short-term placement)
+            Federal Register — Improving Wage Protections for the
+            Temporary and Permanent Employment of Certain Foreign
+            Nationals in the United States, final rule, 91 FR 82032
+            (December 11, 2026; effective February 9, 2027)
           </a>
         </li>
         <li>
           <a
-            href="https://webarchive.library.unt.edu/web/20170118211533mp_/https://www.dol.gov/whd/regs/compliance/FactSheet62/whdfs62M.pdf"
+            href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.734"
             className="underline text-blue-600"
           >
-            U.S. Department of Labor, Fact Sheet #62M — What are an
-            H-1B employer&apos;s notification requirements? (August
-            2009, archived)
+            20 CFR § 655.734 — What is the fourth LCA requirement,
+            regarding notice? (eCFR)
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.735"
+            className="underline text-blue-600"
+          >
+            20 CFR § 655.735 — Special provisions for short-term
+            placement of H-1B nonimmigrants outside the area(s) of
+            intended employment listed on the LCA (eCFR)
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-H/section-655.760"
+            className="underline text-blue-600"
+          >
+            20 CFR § 655.760 — What records are to be made available to
+            the public, and what records are to be retained? (eCFR)
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.dol.gov/agencies/whd/fact-sheets/62m-h1b-notice"
+            className="underline text-blue-600"
+          >
+            U.S. Department of Labor, Wage and Hour Division, Fact Sheet
+            #62M — What are an H-1B employer&apos;s notification
+            requirements? (revised August 2009)
           </a>
         </li>
       </ul>
 
       <p className="text-sm text-slate-500">
-        Published November 2, 2026. Regulatory statements checked
-        against the official sources above on November 2, 2026. This
-        guide is for informational purposes only and is not legal
-        advice; consult a qualified immigration attorney for advice
-        about a specific case.
+        Published November 2, 2026; updated December 26, 2026 for the
+        DOL prevailing-wage final rule (91 FR 82032, effective
+        February 9, 2027). Regulatory statements checked against the
+        official sources above on December 26, 2026.
+      </p>
+
+      <h2>Related guides</h2>
+      <ul>
+          <li><Link href="/blog/h1b-salary-database">H-1B salary database guide</Link></li>
+          <li><Link href="/blog/dol-prevailing-wage-rule-2026">DOL prevailing wage rule 2026 (effective February 9, 2027)</Link></li>
+          <li><Link href="/blog/h1b-wage-level-salary-2027">H-1B wage level salary 2027</Link></li>
+      </ul>
+
+      <p className="text-sm text-slate-500">
+        <em>
+          VisaTalentUSA is operated by HireSkys (
+          <a href="https://www.hireskys.com">www.hireskys.com</a>). This
+          guide is general information, not legal advice, and has not been
+          reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy">editorial policy</Link> for how we
+          source and update guides. Last checked December 26, 2026.
+        </em>
       </p>
     </>
   );

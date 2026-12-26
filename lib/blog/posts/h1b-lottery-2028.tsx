@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function H1BLottery2028Content() {
   return (
     <>
@@ -7,7 +9,7 @@ export default function H1BLottery2028Content() {
         registration (expected March 2027), understanding the new odds math is
         no longer optional. Since the DHS final rule published in December
         2025 (90 FR 60864, effective 27 February 2026) and first applied in
-        FY2027, USCIS no longer draws names with equal entries:
+        FY2027, USCIS no longer draws names with equal entries:{" "}
         <strong>Level IV wage filings get 4 lottery entries, Level I gets
         just 1</strong>. This guide breaks down the H-1B lottery 2028 odds by
         wage level, expected registration dates, fees, and the strategies
@@ -15,16 +17,6 @@ export default function H1BLottery2028Content() {
         1,644,807 real Department of Labor LCA records (FY2024–FY2026,
         FY2026 full year).
       </p>
-
-      <div className="overflow-hidden rounded-lg border border-slate-200">
-        <img
-          src="/blog/h1b-lottery-2028-hero.svg"
-          alt="H-1B lottery 2028: lottery tickets showing 1x to 4x entries by wage level"
-          className="h-auto w-full"
-          width={1200}
-          height={630}
-        />
-      </div>
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
         <p className="font-semibold text-blue-900">H-1B Lottery 2028: Key Facts</p>
@@ -34,8 +26,9 @@ export default function H1BLottery2028Content() {
           <li><strong>Registration window:</strong> Expected early March 2027 (TBA by USCIS)</li>
           <li><strong>Registration fee:</strong> $215 per beneficiary</li>
           <li><strong>Annual cap:</strong> 85,000 (65,000 regular + 20,000 master&apos;s)</li>
-          <li><strong>$100K fee status:</strong> Blocked by federal court — not in effect</li>
-          <li><strong>Last updated:</strong> December 25, 2026</li>
+          <li><strong>$100K fee status:</strong> Agency guidance vacated by the U.S. District Court for the District of Massachusetts (June 8, 2026); First Circuit denied a stay July 24, 2026 — USCIS says it will comply while considering next steps. The underlying proclamation was extended to September 21, 2027, so this can change on appeal</li>
+          <li><strong>Wage floors rise February 9, 2027:</strong> DOL final rule (<a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" className="underline">91 FR 82032</a>) lifts every OEWS level (I: 17th→34th percentile, II: 34th→52nd, III: 50th→70th, IV: 67th→88th) for LCAs filed on or after that date — before FY2028 registration</li>
+          <li><strong>Last updated:</strong> December 26, 2026</li>
         </ul>
       </div>
 
@@ -44,10 +37,10 @@ export default function H1BLottery2028Content() {
           <strong className="text-slate-800">About this guide&apos;s data:</strong> VisaTalentUSA
           analyzed 1,644,807 H-1B Labor Condition Application (LCA) records from the U.S.
           Department of Labor&apos;s public disclosure data (FY2024–FY2026, FY2026 full year;
-          sponsor database: 1,670 grouped employers) to compute
+          sponsor database: 1,680 grouped employers as of December 26, 2026) to compute
           real wage-level distributions. Unlike other H-1B lottery odds calculators that
           use assumed inputs, every statistic here comes from actual filings.{" "}
-          <a href="/about" className="text-blue-700 hover:underline">Learn about our methodology →</a>
+          <Link href="/methodology" className="text-blue-700 hover:underline">Learn about our methodology →</Link>
         </p>
       </div>
 
@@ -55,9 +48,11 @@ export default function H1BLottery2028Content() {
         This guide covers the FY2028 cap season specifically — expected
         dates, odds by wage level, and strategy. For the evergreen
         step-by-step process that applies every year, see our{" "}
-        <a href="/blog/h1b-lottery" className="text-blue-700 hover:underline">H-1B Lottery Guide</a>;
+        <Link href="/blog/h1b-lottery" className="text-blue-700 hover:underline">H-1B Lottery Guide</Link>;
         to estimate your own wage level and odds from your salary, use our{" "}
-        <a href="/tools/lottery-odds" className="text-blue-700 hover:underline">H-1B lottery odds calculator</a>.
+        <Link href="/tools/lottery-odds" className="text-blue-700 hover:underline">H-1B lottery odds calculator</Link>{" "}
+        and check which level an offer clears with our{" "}
+        <Link href="/tools/wage-level" className="text-blue-700 hover:underline">H-1B wage level checker</Link>.
       </p>
 
       <h2>What Is the H-1B Lottery 2028?</h2>
@@ -89,10 +84,10 @@ export default function H1BLottery2028Content() {
       <table>
         <thead>
           <tr>
-            <th>Wage Level</th>
-            <th>Lottery Entries</th>
-            <th>DHS-Projected Selection Rate</th>
-            <th>vs. Old Random (~29.6%)</th>
+            <th scope="col">Wage Level</th>
+            <th scope="col">Lottery Entries</th>
+            <th scope="col">DHS-Projected Selection Rate</th>
+            <th scope="col">vs. Old Random (~29.6%)</th>
           </tr>
         </thead>
         <tbody>
@@ -124,11 +119,12 @@ export default function H1BLottery2028Content() {
       </table>
       <p className="text-sm text-slate-500">
         Source: DHS projections published with the December 2025 final rule
-        (90 FR 60864), modeled on a past registration pool with the regular
+        (<a href="https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b" target="_blank" rel="noopener noreferrer" className="underline">90 FR 60864</a>),
+        modeled on a past registration pool with the regular
         and advanced-degree caps treated as one combined pool — a model, not
-        a forecast for FY2028. Actual
-        FY2027 selection results by wage level had not been published by USCIS as of
-        October 2026 — we will update this guide when they are.
+        a forecast for FY2028. USCIS has not published FY2027 selection
+        rates by wage level (see the FY2027 section below for the limited
+        figures it has shared) — we will update this guide when it does.
       </p>
 
       <div className="overflow-hidden rounded-lg border border-slate-200">
@@ -169,7 +165,34 @@ export default function H1BLottery2028Content() {
         Francisco — where prevailing wages run far higher — might only reach
         Level I. <em>Location changes your lottery odds even at identical
         salaries.</em> This geographic effect is one of the least understood
-        aspects of the new system.
+        aspects of the new system. You can test an offer against the levels
+        for its occupation and area with our{" "}
+        <Link href="/tools/wage-level" className="text-blue-700 hover:underline">
+          H-1B wage level checker
+        </Link>
+        .
+      </p>
+
+      <h3>The February 9, 2027 wage-floor shift changes what each level costs</h3>
+      <p>
+        Wage weighting decides how many entries a level buys; a separate
+        Department of Labor final rule decides what each level{" "}
+        <em>costs</em>. The prevailing-wage final rule (<a href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:underline">91 FR 82032</a>,
+        published December 11, 2026) raises every OEWS wage level —
+        Level I from about the 17th to the <strong>34th percentile</strong>,
+        Level II 34th to <strong>52nd</strong>, Level III 50th to{" "}
+        <strong>70th</strong>, Level IV 67th to <strong>88th</strong> —
+        for LCAs filed on or after <strong>February 9, 2027</strong>,
+        weeks before expected FY2028 registration. The entry counts
+        (4-3-2-1) do not change, but the salary needed to clear each
+        level does: an offer that clears Level II under today&apos;s
+        percentiles may clear only Level I under the new floors, halving
+        its entries. Wage-level planning for FY2028 must use the new
+        percentiles, not the ones in older salary tables. See our{" "}
+        <Link href="/blog/dol-prevailing-wage-rule-2026">
+          DOL prevailing wage rule guide
+        </Link>
+        .
       </p>
 
       <h3>Anti-Gaming Rules You Must Know</h3>
@@ -214,9 +237,9 @@ export default function H1BLottery2028Content() {
       <table>
         <thead>
           <tr>
-            <th>Milestone</th>
-            <th>FY2027 (Actual)</th>
-            <th>FY2028 (Projected)</th>
+            <th scope="col">Milestone</th>
+            <th scope="col">FY2027 (Typical Window)</th>
+            <th scope="col">FY2028 (Projected)</th>
           </tr>
         </thead>
         <tbody>
@@ -261,9 +284,9 @@ export default function H1BLottery2028Content() {
       <table>
         <thead>
           <tr>
-            <th>Fee</th>
-            <th>Amount</th>
-            <th>Paid When</th>
+            <th scope="col">Fee</th>
+            <th scope="col">Amount</th>
+            <th scope="col">Paid When</th>
           </tr>
         </thead>
         <tbody>
@@ -276,6 +299,11 @@ export default function H1BLottery2028Content() {
             <td>Form I-129 base filing</td>
             <td>$460 – $780 (varies)</td>
             <td>With petition (if selected)</td>
+          </tr>
+          <tr>
+            <td>Asylum Program Fee</td>
+            <td>$600 (more than 25 full-time equivalent employees) / $300 (small employer, 25 or fewer) / $0 (nonprofit)</td>
+            <td>With petition</td>
           </tr>
           <tr>
             <td>ACWIA training fee</td>
@@ -294,18 +322,25 @@ export default function H1BLottery2028Content() {
           </tr>
           <tr>
             <td>$100,000 supplemental fee</td>
-            <td><strong className="text-green-700">Not in effect</strong></td>
-            <td>Blocked by court order (Sep 30, 2026)</td>
+          <td><strong>Guidance vacated; appeal pending</strong></td>
+          <td>D. Mass. vacatur June 8, 2026; First Circuit stay denied July 24, 2026</td>
           </tr>
         </tbody>
       </table>
       <p>
-        <strong>About the $100,000 fee:</strong> A controversial fee on certain
-        new H-1B petitions was blocked by a federal court on September 30,
-        2026, and remains unenforced as of this writing. DHS has proposed a
-        separate fee through formal rulemaking. Because this situation is fluid,
-        verify the current status before making financial plans — we track it
-        on our fee status page.
+        <strong>About the $100,000 fee:</strong> the September 2025
+        proclamation requiring a $100,000 payment with certain new H-1B
+        petitions was extended in September 2026 through{" "}
+        <strong>September 21, 2027</strong>. Separately, on June 8, 2026
+        the U.S. District Court for the District of Massachusetts vacated
+        the agency guidance implementing the payment (State of California
+        v. Mullin, 1:25-cv-13829); the First Circuit denied the
+        government&apos;s stay motion on July 24, 2026, and USCIS states
+        it will comply with the order while considering next steps — and
+        that if the order is lifted, DHS still plans to collect. Do not
+        budget on either outcome being permanent: verify the current
+        status before filing, and see our{" "}
+        <Link href="/blog/h1b-100k-fee-status">$100K fee status guide</Link>.
       </p>
 
       <h2>H-1B Lottery 2028 Odds: What the Data Actually Shows</h2>
@@ -324,8 +359,38 @@ export default function H1BLottery2028Content() {
       <p>
         Our analysis of 1,644,807 LCA records (FY2024–FY2026, FY2026 full
         year) reveals the empirical
-        wage-level distribution of real H-1B filings. Three findings stand out:
+        wage-level distribution of real H-1B filings:
       </p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">OEWS Wage Level</th>
+              <th scope="col">Lottery Entries</th>
+              <th scope="col">Share of H-1B LCA Filings, FY2024–FY2026</th>
+              <th scope="col">Share, FY2026 Only</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Level I</strong></td><td>1</td><td>19.9% (298,737)</td><td>19.0%</td></tr>
+            <tr><td><strong>Level II</strong></td><td>2</td><td>42.1% (631,243)</td><td>40.0%</td></tr>
+            <tr><td><strong>Level III</strong></td><td>3</td><td>20.6% (308,678)</td><td>20.2%</td></tr>
+            <tr><td><strong>Level IV</strong></td><td>4</td><td>17.5% (262,277)</td><td>20.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="text-sm text-slate-500">
+        <em>Method: computed by VisaTalentUSA from DOL LCA disclosure
+        records, H-1B only, FY2024–FY2026. Shares use only filings that
+        state a prevailing-wage level — 1,500,935 of the 1,644,807 records;
+        the remaining 143,872 records with a blank or N/A wage level are
+        excluded from the denominator (FY2026 denominator: 482,417).
+        These are LCA filings, not cap registrations: the pool includes
+        cap-exempt, extension, and transfer filings, so it shows how real
+        offers distribute across levels, not the exact FY2028 registration
+        mix.</em>
+      </p>
+      <p>Three findings stand out:</p>
       <ul>
         <li>
           <strong>Entry-level concentration is extreme in IT services:</strong> high-volume
@@ -358,7 +423,7 @@ export default function H1BLottery2028Content() {
         USCIS selects for the 65,000 regular cap first, from all
         registrations including U.S. master&apos;s holders, then runs a
         second selection for the 20,000 advanced-degree exemption from the
-        remaining master&apos;s registrations.
+        remaining master&apos;s registrations.{" "}
         <strong>Wage weighting applies in both rounds.</strong> The practical
         consequence: a master&apos;s degree helps less than it used to if your
         wage level is low. A Level I master&apos;s registration holds 1 entry
@@ -394,7 +459,7 @@ export default function H1BLottery2028Content() {
       <h3>3. Target employers with high wage-level filing patterns</h3>
       <p>
         Not all sponsors are equal under weighting. Our{" "}
-        <a href="/#top-sponsors" className="text-blue-700 hover:underline">sponsor database</a>{" "}
+        <Link href="/#top-sponsors" className="text-blue-700 hover:underline">sponsor database</Link>{" "}
         shows each employer&apos;s wage distribution — look for companies whose
         filings concentrate at Levels III and IV. These employers&apos;
         registrations carry 3–4× the entries of Level I-heavy filers.
@@ -441,18 +506,54 @@ export default function H1BLottery2028Content() {
       <h2>H-1B Lottery 2028 Results: What Happened in FY2027</h2>
       <p>
         The FY2027 cap season (March 2026) was the first run under wage-weighted
-        selection. Key facts: the registration fee was $215, USCIS received
-        about 211,600 properly submitted registrations, the cap was reached on
-        17 July 2026, and USCIS did not need a second selection round. USCIS
-        has not published an overall FY2027 selection rate.
+        selection. Key facts: the registration fee was $215, the cap was
+        reached on July 17, 2026, and USCIS did not need a second selection
+        round.
       </p>
       <p>
-        <strong>What we are still waiting for:</strong> USCIS had not published
-        the FY2027 selection breakdown <em>by wage level</em> as of December
-        2026. That data — when released — will show whether reality matched
-        DHS&apos;s projections (15%/31%/46%/61%). We will update this section
-        the moment it publishes, because it is the single most important
-        empirical test of the new system.
+        <strong>The limited FY2027 figures USCIS has shared — read them
+        carefully:</strong> in May 2026 USCIS shared a small set of FY2027
+        figures in a post on X, as reported by Fragomen and other outlets
+        covering the announcement. These figures do not appear in the
+        registration data table on USCIS&apos;s H-1B electronic registration
+        page, which still ends at FY2026, so treat them as reported agency
+        figures, not a published USCIS dataset:
+      </p>
+      <ul>
+        <li>
+          <strong>211,600 properly submitted registrations</strong> for
+          FY2027, down 38.5% from 343,981 eligible registrations in FY2026.
+        </li>
+        <li>
+          <strong>17.7% of <em>selected</em> registrations were at OEWS
+          Level I.</strong> That is the Level I share of those selected —
+          it is <em>not</em> a 17.7% selection rate or odds figure for
+          Level I registrations.
+        </li>
+        <li>
+          <strong>71.5% of <em>selected</em> beneficiaries held a U.S.
+          advanced degree</strong> (master&apos;s or higher), up from 57%
+          in FY2026. That is the advanced-degree share of those selected —
+          it is <em>not</em> a 71.5% selection rate for advanced-degree
+          holders.
+        </li>
+      </ul>
+      <p>
+        A later presidential proclamation extending the $100,000 payment
+        (Proclamation 11069,{" "}
+        <a href="https://www.federalregister.gov/d/2026-19554" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:underline">91 FR 60497</a>, September 2026) put the lowest
+        wage level at 17.8% of FY2027 selections and the two highest
+        levels at about 46.3% combined, without naming its data source —
+        close to, but not identical with, the 17.7% figure above.
+      </p>
+      <p>
+        <strong>What we are still waiting for:</strong> as of December 26,
+        2026, USCIS has not published how many FY2027 registrations it
+        selected, an overall FY2027 selection rate, or selection rates
+        <em> by wage level</em>. That data — when released — will show
+        whether reality matched DHS&apos;s projections (15%/31%/46%/61%).
+        We will update this section the moment it publishes, because it is
+        the single most important empirical test of the new system.
       </p>
 
       <h2>What If You Are Not Selected in the H-1B Lottery 2028?</h2>
@@ -519,7 +620,11 @@ export default function H1BLottery2028Content() {
         Ask your employer or immigration attorney for your SOC (occupation) code
         and worksite area. Then check the Department of Labor&apos;s OEWS wage
         data for that occupation-area pair — your offered wage determines which
-        of the four levels you clear. Free DOL wage tools are available online.
+        of the four levels you clear. Our{" "}
+        <Link href="/tools/wage-level" className="text-blue-700 hover:underline">
+          H-1B wage level checker
+        </Link>{" "}
+        does this comparison for you.
       </p>
 
       <h3>Will there be a second H-1B lottery round for FY2028?</h3>
@@ -532,8 +637,11 @@ export default function H1BLottery2028Content() {
       <h3>What is the H-1B lottery 2028 registration fee?</h3>
       <p>
         <strong>$215 per beneficiary</strong>, paid by the employer at
-        registration. This is separate from petition filing fees ($460–$780
-        base, plus training and fraud fees) due only if selected.
+        registration. This is separate from petition filing fees due only
+        if selected: $460–$780 base, the Asylum Program Fee ($600, or $300
+        for a small employer with 25 or fewer full-time equivalent
+        employees, or $0 for a nonprofit), the ACWIA training fee
+        ($750/$1,500), and the $500 fraud prevention fee.
       </p>
 
       <h2>Methodology, Sources & About the Author</h2>
@@ -542,34 +650,44 @@ export default function H1BLottery2028Content() {
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600">
           <li><strong>Dataset:</strong> 1,644,807 H-1B Labor Condition Application records, U.S. Department of Labor public disclosure files, FY2024–FY2026 (FY2026 full year)</li>
           <li><strong>Wage-level mapping:</strong> offered wages matched to OEWS prevailing-wage levels by SOC code and worksite area</li>
-          <li><strong>DHS projections:</strong> published with the December 2025 final rule (90 FR 60864, effective 27 February 2026), combined-pool model, not an FY2028 forecast; actual FY2027 results by wage level pending USCIS release</li>
-          <li><strong>Fee figures:</strong> USCIS fee schedule as of 2026; $100K fee status per federal court order, N.D. Cal., Sep 30, 2026</li>
+          <li><strong>DHS projections:</strong> published with the December 2025 final rule (<a href="https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:underline">90 FR 60864</a>, effective February 27, 2026), combined-pool model, not an FY2028 forecast</li>
+          <li><strong>FY2027 figures:</strong> 211,600 properly submitted registrations; 17.7% of selected registrations at Level I and 71.5% of selected beneficiaries holding a U.S. advanced degree are shares of those selected, not selection rates — figures USCIS shared in a May 2026 post on X as reported by Fragomen; they are not in the USCIS registration page data table (which ends at FY2026), and USCIS has not published FY2027 selected counts or selection rates by wage level as of December 26, 2026</li>
+          <li><strong>Fee figures:</strong> USCIS fee schedule (<a href="https://www.uscis.gov/g-1055" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:underline">Form G-1055</a>) as of December 2026; $100K fee status per USCIS I-129 page alert (D. Mass. vacatur June 8, 2026; First Circuit stay denied July 24, 2026)</li>
           <li><strong>Dates:</strong> FY2027 actuals from USCIS announcements; FY2028 dates projected pending USCIS confirmation</li>
         </ul>
         <p className="mt-3 text-sm text-slate-600">
-          <strong className="text-slate-800">Author:</strong> VisaTalentUSA Research Team —
-          we build the H-1B sponsor intelligence database from primary DOL disclosure
-          data. Our employer pages track filings, salaries, and wage distributions for
-          the 1,670 grouped H-1B employers in our sponsor database. This guide is updated as USCIS releases new
-          information.
-        </p>
-        <p className="mt-2 text-xs text-slate-500">
-          <strong>Disclaimer:</strong> This guide is for informational purposes only and
-          is not legal advice. Immigration law changes frequently. Consult a qualified
-          immigration attorney about your specific situation.
+          <strong className="text-slate-800">Author:</strong>{" "}
+          <Link href="/author/muhammad-talha" className="text-blue-700 hover:underline">
+            Muhammad Talha
+          </Link>{" "}
+          — founder of VisaTalentUSA, which builds its H-1B sponsor
+          intelligence database from primary DOL disclosure data. Our
+          employer pages track filings, salaries, and wage distributions
+          for the 1,680 grouped H-1B employers in our sponsor database as
+          of December 26, 2026. This guide is updated as USCIS releases
+          new information.
         </p>
       </div>
       <p className="text-sm text-slate-500">
         <strong>Sources:</strong>{" "}
         <a
-          href="https://www.dhs.gov"
+          href="https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-700 hover:underline"
         >
-          DHS Final Rule on wage-weighted H-1B selection
+          DHS final rule on wage-weighted H-1B selection, 90 FR 60864
         </a>{" "}
-        (Dec 2025, effective Feb 27, 2026);{" "}
+        (December 29, 2025, effective February 27, 2026);{" "}
+        <a
+          href="https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-700 hover:underline"
+        >
+          DOL prevailing-wage final rule, 91 FR 82032
+        </a>{" "}
+        (December 11, 2026, effective February 9, 2027);{" "}
         <a
           href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
           target="_blank"
@@ -589,18 +707,36 @@ export default function H1BLottery2028Content() {
         </a>
         ; DOL OEWS wage data;{" "}
         <a
-          href="https://www.uscis.gov/forms/all-forms"
+          href="https://www.uscis.gov/g-1055"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-700 hover:underline"
         >
-          USCIS fee schedule
+          USCIS fee schedule, Form G-1055
         </a>{" "}
-        (2026).
+        (edition 11/30/26).
       </p>
       <p className="text-sm text-slate-500">
-        Last updated: December 25, 2026. We refresh this guide as USCIS announces FY2028
-        dates and publishes FY2027 wage-level results.
+        Last updated: December 26, 2026. We refresh this guide as USCIS announces FY2028
+        dates and publishes FY2027 selected counts and selection rates by wage level.
+      </p>
+
+      <h2>Related guides</h2>
+      <ul>
+          <li><Link href="/blog/h1b-lottery">H-1B lottery guide</Link></li>
+          <li><Link href="/blog/dol-prevailing-wage-rule-2026">DOL prevailing wage rule 2026 (effective February 9, 2027)</Link></li>
+          <li><Link href="/blog/h1b-100k-fee-status">$100K H-1B fee status</Link></li>
+      </ul>
+
+      <p className="text-sm text-slate-500">
+        <em>
+          VisaTalentUSA is operated by HireSkys (
+          <a href="https://www.hireskys.com">https://www.hireskys.com</a>).
+          This guide is general information, not legal or tax advice, and
+          has not been reviewed by an attorney. See our{" "}
+          <Link href="/editorial-policy">editorial policy</Link> for how we
+          source and update guides. Last checked December 26, 2026.
+        </em>
       </p>
     </>
   );

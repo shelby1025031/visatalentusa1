@@ -16,7 +16,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Complete H-1B lottery 2028 guide: wage-weighted selection odds by level (15% to 61%), expected registration dates, fees, and proven strategies to maximize your chances — backed by 1,644,807 real DOL LCA records (FY2024–FY2026, FY2026 full year).",
     datePublished: "2026-10-10T00:00:00+00:00",
-    dateModified: "2026-12-25T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 18,
     tags: ["H-1B Lottery", "Guides", "H-1B Odds", "H-1B Guides"],
     faqs: [
@@ -50,7 +50,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What is the H-1B lottery 2028 registration fee?",
-        answer: "$215 per beneficiary, paid by the employer at registration. This is separate from petition filing fees ($460–$780 base, plus training and fraud fees) due only if selected.",
+        answer: "$215 per beneficiary, paid by the employer at registration. This is separate from petition filing fees due only if selected: $460–$780 base, the Asylum Program Fee ($600, or $300 for a small employer with 25 or fewer full-time equivalent employees, or $0 for a nonprofit), the ACWIA training fee ($750/$1,500), and the $500 fraud prevention fee.",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Complete H-1B lottery guide: how wage-weighted H-1B selection works (4-3-2-1 entries by wage level since FY2027), registration process, when results are announced, real selection odds, fees, and proven strategies — backed by 1,644,807 real DOL LCA records (FY2024–FY2026, FY2026 full year).",
     datePublished: "2026-10-11T00:00:00+00:00",
-    dateModified: "2026-12-25T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 15,
     tags: ["H-1B Lottery", "Guides", "H-1B Odds", "H-1B Guides"],
     faqs: [
@@ -78,7 +78,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "How much does the H-1B lottery cost?",
-        answer: "The registration fee is $215 per beneficiary, paid by the employer. If selected, petition filing costs $460–$780 plus $750–$1,500 training fee and $500 fraud fee. Employers must pay all H-1B fees by law.",
+        answer: "The registration fee is $215 per beneficiary, paid by the employer. If selected, petition filing costs $460–$780 plus $750–$1,500 training fee, $500 fraud fee, and the Asylum Program Fee ($600, $300 for small employers, $0 for nonprofits). Employer-side petition costs cannot be shifted to the worker in a way that cuts pay below the required wage; premium processing ($2,965) is the exception — the worker may pay it only when faster processing is principally for the worker's own benefit.",
       },
       {
         question: "Can I enter the H-1B lottery without an employer?",
@@ -554,9 +554,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-lca",
     title: "H-1B LCA Guide 2026: The Employer Filing Playbook, From Wage Check to Certified LCA",
     excerpt:
-      "End-to-end employer guide to the Labor Condition Application: choosing the SOC code and wage, filing ETA Form 9035/9035E in FLAG, every worksite case, the posting notice in full, denial and correction, validity and amendment triggers, and the Public Access File — without repeating the salary guide's wage-level tables.",
+      "End-to-end employer guide to the Labor Condition Application: choosing the SOC code and wage, filing ETA Form 9035/9035E in FLAG, every worksite case, the posting notice in full, denial and correction, validity and amendment triggers, and the Public Access File — updated for the February 9, 2027 wage floors (91 FR 82032), without repeating the salary guide's wage-level tables.",
     datePublished: "2026-11-02T00:00:00+00:00",
-    dateModified: "2026-11-02T00:00:00+00:00",
+    dateModified: "2026-12-26T00:00:00+00:00",
     readingMinutes: 22,
     tags: ["H-1B LCA", "H-1B Guides", "Guides"],
     faqs: [
@@ -586,7 +586,7 @@ export const blogPosts: BlogPostMeta[] = [
       },
       {
         question: "What goes in the Public Access File?",
-        answer: "The certified LCA, the worker's rate of pay, a description of the actual wage system, the prevailing wage rate and its source, documentation of the notice given to workers, and evidence that the H-1B worker received a copy of the LCA. Keep it at the principal U.S. office or the worksite, make it available to any interested party who asks, and retain it for the full period the regulation sets.",
+        answer: "Under 20 CFR 655.760(a): the certified LCA and its cover pages (added when DOL certifies; the rest of the file cannot wait for that), documentation of the wage rate to be paid, a full explanation of the actual-wage system, the prevailing wage documentation, the document(s) showing worker notification under 655.734, and a summary of benefits offered to U.S. workers in the same occupational classification. The file must be available for public examination at the principal U.S. office or the place of employment within one working day after the LCA is filed, and retained for one year beyond the last date any H-1B worker is employed under the LCA — or, if none was employed under it, one year from the date the LCA expired or was withdrawn. Payroll records are retained for three years from creation.",
       },
       {
         question: "What happens if the LCA is denied?",
