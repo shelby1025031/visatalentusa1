@@ -278,7 +278,7 @@ export default function LotteryResultsPage() {
         <div className="rounded-lg border border-green-200 bg-green-50 p-5">
           <p className="font-semibold text-green-900">Find H-1B sponsors</p>
           <p className="mt-1 text-sm text-green-800">
-            Browse the Top 1,660 real H-1B sponsoring employers from DOL disclosure data.
+            Browse the Top 1,680 real H-1B sponsoring employers from DOL disclosure data.
           </p>
           <Link
             href="/sponsors"

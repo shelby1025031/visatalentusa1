@@ -52,7 +52,7 @@ export default async function MethodologyPage() {
       </nav>
       <h1 className="mt-4 text-3xl font-bold text-slate-900">Methodology</h1>
       <p className="mt-2 text-sm text-slate-500">
-        Last updated December 26, 2026
+        Last updated December 30, 2026
       </p>
       <div className="mt-6 space-y-4 leading-relaxed text-slate-700">
         <p>
@@ -102,9 +102,8 @@ export default async function MethodologyPage() {
           normalize these variants into a single employer profile so that,
           for example, filings under slightly different spellings of the same
           company are counted together. The database currently profiles{" "}
-          <strong>{employerCount} employer groups</strong>, ranked by filing volume,
-          and we add roughly 10 further employers per day as profiles are
-          built and checked.
+          <strong>{employerCount} employer groups</strong>, ranked by filing volume.
+          New profiles are added in checked batches as they are built.
         </p>
         <p>
           To keep profiles meaningful, an employer needs at least{" "}
@@ -153,10 +152,11 @@ export default async function MethodologyPage() {
             (above $3 million, usually a unit error on the filing) fall back
             to the stated figure if it is itself plausible, and are
             otherwise excluded; filings with no usable wage figure are
-            left out of the median. The median covers filings of every
-            case status — certified, certified-then-withdrawn, denied, and
-            withdrawn alike — because it describes the wages employers
-            offered on their filings, not only the filings DOL certified.
+            left out of the median. Employer-profile medians cover filings
+            of every case status — certified, certified-then-withdrawn,
+            denied, and withdrawn alike — because they describe the wages
+            employers offered on their filings. The FY2026 national
+            headline median is defined more narrowly below.
             Offered
             wages are what the employer put on the LCA; actual pay can
             differ. Each median we publish names the set it covers — fiscal
@@ -188,6 +188,57 @@ export default async function MethodologyPage() {
             confirm status with the employer.
           </li>
         </ul>
+
+        <h2 className="pt-4 text-xl font-bold text-slate-900">
+          FY2026 headline figures: definitions and limits
+        </h2>
+        <p>
+          Our FY2026 national statistics are built case by case from the
+          DOL OFLC LCA disclosure files for Q1–Q4 (553,859 processed
+          cases across all programs; 539,670 of them H-1B; fiscal year is
+          by decision date). Of the H-1B filings,{" "}
+          <strong>492,941 are strictly Certified</strong> and a further{" "}
+          <strong>35,324 were certified then later withdrawn</strong> —
+          528,265 certified at some point. Headline counts lead with
+          strict Certified; any table built on the wider certified set
+          (Certified including Certified-Withdrawn) names that set and keeps
+          528,265 as its denominator, so shares in those tables remain
+          exact.
+        </p>
+        <p>
+          The FY2026 headline median offered wage is{" "}
+          <strong>$128,877</strong>: the median annualised offered wage
+          (lower bound of the offered range) on{" "}
+          <strong>full-time, strictly Certified</strong> H-1B filings
+          (n = 482,938, after quarantining 327 implausible unit-error
+          values above $2,000,000; part-time filings are excluded, not
+          annualised — their hourly median is $49.14). It replaces an
+          earlier all-status headline: across all 539,670 filings of
+          every status the median is $126,447, and across the certified
+          set $126,818. We quote those only with their set named.
+        </p>
+        <p>
+          <strong>Worksite scope.</strong> 40.5% of FY2026 cases list
+          more than one worksite location (832,878 locations in DOL&apos;s
+          worksites file, which we join case by case; DOL&apos;s main file
+          claims 75 more locations across 68 cases — an upstream
+          discrepancy we disclose rather than adjust). State and metro
+          cuts therefore describe listed worksite geography, and a
+          multi-location case is not a single-place job.{" "}
+          <strong>Prevailing-wage source</strong> is reported split, never
+          merged: 8.7% of H-1B cases used a private wage survey and 1.3%
+          a collective bargaining agreement, neither of which carries an
+          OEWS wage level.{" "}
+          <strong>Snapshot note (hypothesis, labelled as such):</strong>{" "}
+          DOL&apos;s published FY2026 selected-statistics total counts
+          12,542 more cases as Certified than the disclosure file shows
+          as strictly Certified, with the same 12,542 appearing on the
+          withdrawn side and denied counts matching exactly. That pattern
+          is consistent with cases certified at DOL&apos;s snapshot date
+          and withdrawn before the disclosure extract, but DOL does not
+          publish withdrawal dates, so we treat the explanation as a
+          hypothesis, not a fact.
+        </p>
 
         <h2 className="pt-4 text-xl font-bold text-slate-900">
           Other datasets we use

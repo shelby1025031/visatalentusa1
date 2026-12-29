@@ -1,12 +1,12 @@
 # VisaTalentUSA
 
-> Free H-1B sponsor database built from real U.S. Department of Labor Labor Condition Application (LCA) disclosure data, FY2024-FY2026 (full-year FY2026: 539,670 H-1B filings, national median offered wage $126,447). Employer pages group related legal entities under one sponsor profile (for example Amazon: 25,214 grouped FY2026 filings, $162,600 median). LCA filings are not USCIS petition approvals; the LCA certification rate is not an approval rate. No signup, no cost.
+> Free H-1B sponsor database built from real U.S. Department of Labor Labor Condition Application (LCA) disclosure data, FY2024-FY2026 (full-year FY2026: 539,670 H-1B filings, national median offered wage $128,877 on full-time strictly Certified filings). Employer pages group related legal entities under one sponsor profile (for example Amazon: 25,214 grouped FY2026 filings, $162,600 median). LCA filings are not USCIS petition approvals; the LCA certification rate is not an approval rate. No signup, no cost.
 
 ## Key data pages
 
 - [H-1B Sponsors List](https://visatalentusa.com/sponsors): ranked grouped-employer sponsor profiles with filing history, LCA certification rates and median salaries
 - [State of H-1B 2026](https://visatalentusa.com/state-of-h1b-2026): full-year FY2026 data report
-- [H-1B Statistics FY2026](https://visatalentusa.com/h1b-statistics): headline FY2026 statistics hub with methodology, wage-level distribution and downloadable CSV (median $126,447 across all filings; $126,818 certified set)
+- [H-1B Statistics FY2026](https://visatalentusa.com/h1b-statistics): headline FY2026 statistics hub with methodology, wage-level distribution and downloadable CSV (headline median $128,877 on full-time strictly Certified filings)
 - [H-1B Wage Level Salary 2027](https://visatalentusa.com/blog/h1b-wage-level-salary-2027): what each wage level pays in real FY2026 filings
 
 ## Tools

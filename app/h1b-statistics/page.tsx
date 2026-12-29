@@ -9,7 +9,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "H-1B Statistics FY2026: Filings, Salaries, Wage Levels & Top Sponsors",
   description:
-    "539,670 H-1B LCA filings in FY2026, a 97.9% LCA certification rate, and a $126,447 median offered wage — full-year statistics from official U.S. Department of Labor disclosure data, with methodology and a downloadable CSV.",
+    "539,670 H-1B LCA filings in FY2026, a 97.9% LCA certification rate, and a $128,877 median offered wage on full-time certified filings — full-year statistics from official U.S. Department of Labor disclosure data, with methodology and a downloadable CSV.",
   alternates: { canonical: "https://visatalentusa.com/h1b-statistics" },
   openGraph: {
     title: "H-1B Statistics FY2026",
@@ -67,7 +67,7 @@ const jsonLd = [
         name: "How many H-1B filings were there in FY2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Employers filed 539,670 H-1B Labor Condition Applications (LCAs) in FY2026, according to the U.S. Department of Labor LCA disclosure file. Of those, 528,265 were certified or certified-then-withdrawn.",
+          text: "Employers filed 539,670 H-1B Labor Condition Applications (LCAs) in FY2026, according to the U.S. Department of Labor LCA disclosure file. Of those, 492,941 were strictly Certified and a further 35,324 were certified then later withdrawn — 528,265 certified at some point.",
         },
       },
       {
@@ -75,7 +75,7 @@ const jsonLd = [
         name: "What is the H-1B LCA certification rate in FY2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "97.9% of FY2026 H-1B LCAs were certified or certified-then-withdrawn (528,265 of 539,670). This is the Department of Labor LCA stage only — it is not a USCIS petition approval rate, and an LCA is not a visa.",
+          text: "97.9% of FY2026 H-1B LCAs were certified at some point: 492,941 strictly Certified plus 35,324 certified then later withdrawn (528,265 of 539,670). This is the Department of Labor LCA stage only — it is not a USCIS petition approval rate, and an LCA is not a visa.",
         },
       },
       {
@@ -83,7 +83,7 @@ const jsonLd = [
         name: "What is the median H-1B salary in FY2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The median annualised offered wage across all 539,670 FY2026 H-1B filings is $126,447. Across the certified set (528,265 filings) the median is $126,818.",
+          text: "The headline median is $128,877: the median annualised offered wage on full-time, strictly Certified FY2026 H-1B filings (n = 482,938 after outlier quarantine).",
         },
       },
       {
@@ -177,10 +177,11 @@ export default function H1BStatisticsPage() {
       <h1 className="text-3xl font-bold text-slate-900 sm:text-4xl">H-1B Statistics FY2026</h1>
       <p className="mt-4 leading-relaxed text-slate-700">
         Employers filed <strong>539,670 H-1B Labor Condition Applications (LCAs)</strong> in
-        fiscal year 2026. <strong>528,265</strong> were certified or certified-then-withdrawn —
-        an <strong>LCA certification rate of 97.9%</strong> at the Department of Labor stage.
-        The median annualised offered wage across all filings was <strong>$126,447</strong>{" "}
-        ($126,818 across the certified set). Amazon alone filed 25,214 LCAs at a $162,600 median.
+        fiscal year 2026. <strong>492,941</strong> were strictly Certified, and a further{" "}
+        <strong>35,324</strong> were certified then later withdrawn — 528,265 certified at
+        some point, an <strong>LCA certification rate of 97.9%</strong> at the Department of
+        Labor stage. The median annualised offered wage on full-time, strictly Certified
+        filings was <strong>$128,877</strong> (n = 482,938). Amazon alone filed 25,214 LCAs at a $162,600 median.
         Every figure on this page comes from the official U.S. Department of Labor LCA disclosure
         file for full-year FY2026, with the denominator stated next to each number.
       </p>
@@ -194,14 +195,14 @@ export default function H1BStatisticsPage() {
 
       <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
         <Stat value="539,670" label="H-1B LCA filings, FY2026 (all case statuses)" />
-        <Stat value="97.9%" label="LCA certification rate — 528,265 certified or certified-withdrawn of 539,670 filings (DOL stage, not USCIS approval)" />
-        <Stat value="$126,447" label="Median offered wage, all filings ($126,818 certified set)" />
+        <Stat value="97.9%" label="LCA certification rate — 492,941 strict Certified + 35,324 certified-withdrawn of 539,670 filings (DOL stage, not USCIS approval)" />
+        <Stat value="$128,877" label="Median offered wage, full-time strict Certified filings, n = 482,938" />
         <Stat value="25,214" label="Amazon filings — largest grouped employer family, $162,600 median" />
       </div>
 
-      <h2 className="mt-12 text-2xl font-bold text-slate-900">Pay distribution (certified set)</h2>
+      <h2 className="mt-12 text-2xl font-bold text-slate-900">Pay distribution (Certified including Certified-Withdrawn)</h2>
       <p className="mt-3 leading-relaxed text-slate-700">
-        Across the 528,265 certified or certified-withdrawn filings, the middle half of offered
+        Across the 528,265 filings certified at some point (492,941 strict Certified plus 35,324 certified then later withdrawn), the middle half of offered
         wages runs from $96,900 (25th percentile) to $165,131 (75th percentile). One in ten
         filings offers $77,189 or less; one in ten offers $210,000 or more. These are offered
         wages on the LCA, annualised — not total compensation, and not proof the job was filled.
@@ -210,7 +211,7 @@ export default function H1BStatisticsPage() {
       <h2 className="mt-12 text-2xl font-bold text-slate-900">Wage levels: 58.9% of filings are Level I or II</h2>
       <p className="mt-3 leading-relaxed text-slate-700">
         Among the 472,223 certified filings that carry a prevailing-wage level (89.4% of the
-        certified set), Level II is the modal filing at 40.0%. The median Level II filing offers
+        certified-including-certified-withdrawn set), Level II is the modal filing at 40.0%. The median Level II filing offers
         only about 2.4% above its prevailing-wage floor — the thinnest cushion of any level,
         which is why the DOL prevailing-wage rule effective 9 February 2027 matters most there.
         Read the full analysis in{" "}
@@ -247,7 +248,7 @@ export default function H1BStatisticsPage() {
       <p className="mt-3 leading-relaxed text-slate-700">
         Counts below group each employer&apos;s legal entities into one family (for example, all
         Amazon entities together), so they are larger than legal-entity counts elsewhere. Browse
-        the <Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,670 sponsor profiles</Link>{" "}
+        the <Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,680 sponsor profiles</Link>{" "}
         for per-employer salaries and LCA certification rates, or use{" "}
         <Link href="/tools/sponsor-match" className="font-medium text-blue-700 underline underline-offset-2">Sponsor Match</Link>{" "}
         to find who sponsors your job title.
@@ -263,12 +264,12 @@ export default function H1BStatisticsPage() {
       <h2 className="mt-12 text-2xl font-bold text-slate-900">Where the jobs are</h2>
       <p className="mt-3 leading-relaxed text-slate-700">
         California and Texas together account for about one in three certified filings
-        (19.5% + 14.9% of 528,265), but at very different pay: a $167,369 median in California
+        (19.5% + 14.9% of the 528,265 certified-including-certified-withdrawn filings), but at very different pay: a $167,369 median in California
         against $115,752 in Texas.
       </p>
       <div className="mt-4">
         <Table
-          caption="Certified set by worksite state (n = 528,265)."
+          caption="Certified including Certified-Withdrawn, by worksite state (n = 528,265 = 492,941 strict Certified + 35,324 certified-withdrawn)."
           head={["Worksite state", "Filings", "Share", "Median offered wage"]}
           rows={states}
         />
@@ -277,7 +278,7 @@ export default function H1BStatisticsPage() {
       <h2 className="mt-12 text-2xl font-bold text-slate-900">Most-sponsored job titles</h2>
       <div className="mt-4">
         <Table
-          caption="Certified set by normalised job-title group (n = 528,265)."
+          caption="Certified including Certified-Withdrawn, by normalised job-title group (n = 528,265 = 492,941 strict Certified + 35,324 certified-withdrawn)."
           head={["Job title group", "Filings", "Median offered wage"]}
           rows={titles}
         />
@@ -294,10 +295,10 @@ export default function H1BStatisticsPage() {
       <h2 className="mt-12 text-2xl font-bold text-slate-900">Methodology and definitions</h2>
       <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed text-slate-700">
         <li><strong>Source.</strong> U.S. Department of Labor LCA disclosure file, FY2026 full year (553,859 rows across all programs; 539,670 H-1B). VisaTalentUSA coverage is FY2024–FY2026.</li>
-        <li><strong>Certified set</strong> = case status Certified or Certified - Withdrawn (528,265). Certified-withdrawn filings were certified first, so they count toward the LCA certification rate; excluding them would understate DOL certification.</li>
-        <li><strong>LCA certification rate</strong> = certified set ÷ all H-1B filings. It measures only the DOL LCA step. It is not a USCIS petition approval rate, not a lottery selection rate, and an LCA does not guarantee sponsorship or a visa.</li>
-        <li><strong>Salaries</strong> are annualised offered wages from the LCA. The $126,447 headline median uses all filings; the certified-set median is $126,818. Each table states its set.</li>
-        <li><strong>Wage-level shares</strong> use the 472,223 certified filings that carry a wage level (89.4% of the certified set); filings without a level are excluded from those shares only.</li>
+        <li><strong>Strict Certified</strong> = case status Certified (492,941). <strong>Certified set (Certified including Certified-Withdrawn)</strong> = Certified or Certified - Withdrawn (528,265 = 492,941 + 35,324 certified then later withdrawn). Certified-withdrawn filings were certified first, so they count toward the LCA certification rate; excluding them would understate DOL certification. Headline counts use strict Certified first; tables built on that set say so and keep 528,265 as their denominator.</li>
+        <li><strong>LCA certification rate</strong> = certified-including-certified-withdrawn set ÷ all H-1B filings. It measures only the DOL LCA step. It is not a USCIS petition approval rate, not a lottery selection rate, and an LCA does not guarantee sponsorship or a visa.</li>
+        <li><strong>Salaries</strong> are annualised offered wages from the LCA (lower bound of the offered range). The $128,877 headline median covers full-time, strictly Certified filings only (n = 482,938 after quarantining 327 implausible unit-error values above $2,000,000; part-time filings are excluded, not annualised). Each table states its set; all-filings and certified-set medians are defined on the methodology page.</li>
+        <li><strong>Wage-level shares</strong> use the 472,223 certified filings that carry a wage level (89.4% of the certified-including-certified-withdrawn set); filings without a level are excluded from those shares only.</li>
         <li><strong>Employers are grouped families</strong>, not single legal entities — the main reason our Amazon count (25,214) exceeds legal-entity counts on other sites. 59,190 grouped families have at least one certified-set filing.</li>
         <li><strong>Lottery odds elsewhere on this site are modelled estimates</strong> under the weighted-selection rule, not observed selection rates.</li>
         <li><strong>Download:</strong> <a href="/data/h1b-statistics-fy2026.csv" download className="font-medium text-blue-700 underline underline-offset-2">h1b-statistics-fy2026.csv</a> — every figure above plus top-25 employers and top-15 states/titles, each row with its denominator and definition. Cite as: VisaTalentUSA, H-1B Statistics FY2026, from DOL LCA disclosure data.</li>
@@ -308,7 +309,7 @@ export default function H1BStatisticsPage() {
         <li><Link href="/state-of-h1b-2026" className="font-medium text-blue-700 underline underline-offset-2">State of H-1B 2026 report</Link> — year-on-year story behind these numbers.</li>
         <li><Link href="/tools/lottery-odds" className="font-medium text-blue-700 underline underline-offset-2">Lottery odds calculator</Link> — modelled selection odds by wage level.</li>
         <li><Link href="/tools/wage-level" className="font-medium text-blue-700 underline underline-offset-2">Wage level checker</Link> and <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-medium text-blue-700 underline underline-offset-2">the 2027 prevailing-wage rule</Link>.</li>
-        <li><Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,670 H-1B sponsors</Link> · <Link href="/tools/cap-exempt-employers" className="font-medium text-blue-700 underline underline-offset-2">Cap-exempt employers</Link> · <Link href="/blog/h1b-lottery-2028" className="font-medium text-blue-700 underline underline-offset-2">FY2028 lottery guide</Link></li>
+        <li><Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,680 H-1B sponsors</Link> · <Link href="/tools/cap-exempt-employers" className="font-medium text-blue-700 underline underline-offset-2">Cap-exempt employers</Link> · <Link href="/blog/h1b-lottery-2028" className="font-medium text-blue-700 underline underline-offset-2">FY2028 lottery guide</Link></li>
       </ul>
       <p className="mt-8 text-sm text-slate-500">
         Independent research from public DOL data; not affiliated with DOL or USCIS, and not legal advice.

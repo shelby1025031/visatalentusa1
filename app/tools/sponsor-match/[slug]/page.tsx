@@ -174,7 +174,7 @@ function buildInsights(t: TitleEntry, ctx: TitleContext): { label: string; text:
     const diff = ((t.median_wage - ctx.nationalMedian) / ctx.nationalMedian) * 100;
     out.push({
       label: "Salary position",
-      text: `Median offered pay of ${formatUSD(t.median_wage)} is ${pct(diff)} vs the median across listed employers of ${formatUSD(ctx.nationalMedian)} (the median of listed employers' median wages — not the $126,447 national filing median).`,
+      text: `Median offered pay of ${formatUSD(t.median_wage)} is ${pct(diff)} vs the median across listed employers of ${formatUSD(ctx.nationalMedian)} (the median of listed employers' median wages — not the $128,877 national full-time certified filing median).`,
     });
   } else {
     out.push({

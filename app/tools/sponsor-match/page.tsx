@@ -260,7 +260,7 @@ export default async function SponsorMatchPage() {
             <p className="mt-2 text-sm text-slate-600">
               Click through to any company&apos;s page in our{" "}
               <Link href="/sponsors" className="text-blue-700 underline underline-offset-2">
-                Top 1,670 sponsor database
+                Top 1,680 sponsor database
               </Link>{" "}
               to see its overall filing history, wage trends, and worksite
               states before you apply.

@@ -174,7 +174,7 @@ export default async function Home() {
             H-1B STATISTICS · FULL-YEAR FY2026 · FREE CSV
           </p>
           <h2 className="mt-2 text-2xl font-bold leading-tight">
-            H-1B Statistics FY2026: 539,670 Filings, $126,447 Median Wage
+            H-1B Statistics FY2026: 539,670 Filings, $128,877 Median Wage
           </h2>
           <p className="mt-2 text-blue-100">
             Wage levels, top sponsors, states and job titles from real U.S.
@@ -203,7 +203,7 @@ export default async function Home() {
             in full-year FY2026 — down 5.7% from FY2025.
             The decline is a consulting story: the big IT services firms
             pulled back 30.6%, Big Tech stayed roughly flat, and the median offered
-            wage across all filings still rose to $126,447. Built from real U.S. Department of
+            wage across full-time certified filings was $128,877. Built from real U.S. Department of
             Labor disclosure data.
           </p>
           <p className="mt-4 text-sm font-semibold text-blue-700">

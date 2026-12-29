@@ -1412,7 +1412,7 @@ export default function H1BVisaCostContent() {
         For most employers, the arithmetic is short. A regular
         employer pays $3,545 in government fees for a new cap
         petition — $6,510 with premium processing — against a
-        national median H-1B offered wage of $126,447 in the FY2026
+        national median H-1B offered wage of $128,877 on full-time certified filings in the FY2026
         full-year U.S. Department of Labor LCA disclosure data
         (VisaTalentUSA sponsor database: 1,680 sponsor groups, as of
         December 26, 2026). The fee is a fraction of one month&apos;s pay for
@@ -2003,7 +2003,7 @@ export default function H1BVisaCostContent() {
         <li>
           VisaTalentUSA&rsquo;s own analysis of U.S. Department of
           Labor LCA disclosure data &mdash; FY2026 full-year national
-          median H-1B offered wage of $126,447; sponsor database of
+          median H-1B offered wage of $128,877 on full-time certified filings; sponsor database of
           1,680 sponsor groups as of December 26, 2026. Used in the
           &ldquo;Is the H-1B worth the cost?&rdquo; section.
         </li>

@@ -126,7 +126,7 @@ export default function StateOfH1B2026Page() {
 
       <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
         <Stat value="539,670" label="Full-year FY2026 H-1B filings, down 5.7% from FY2025" />
-        <Stat value="$126,447" label="Median offered wage, up from $119,200 (+6.1%)" />
+        <Stat value="$126,447" label="Median offered wage, all H-1B filings, all statuses, up from $119,200 (+6.1%); headline full-time strict Certified median $128,877" />
         <Stat value="97.89%" label="LCA certification rate (denied just 0.47%)" />
         <Stat value="15.3%" label="Share of filings from the top 10 sponsors" />
       </div>
@@ -296,7 +296,7 @@ export default function StateOfH1B2026Page() {
         3. Fewer filings, higher pay
       </h2>
       <p className="mt-4 leading-relaxed text-slate-700">
-        The median offered wage across all FY2026 H-1B filings is{" "}
+        The median offered wage across all FY2026 H-1B filings, all statuses, is{" "}
         <strong>$126,447</strong>, up from $119,200 in FY2025
         (+6.1%) — while filings fell 5.7%. The full distribution
         moved up with it: the 25th percentile sits at $96,481, the 75th at
@@ -308,17 +308,22 @@ export default function StateOfH1B2026Page() {
           Offered-wage distribution, FY2026 H-1B filings
         </p>
         <ChartBars
-          ariaLabel="Bar chart of offered wage percentiles: 10th 77,000 dollars, 25th 96,481, median 126,447, 75th 165,000, 90th 210,000"
+          ariaLabel="Bar chart of offered wage percentiles across all FY2026 H-1B filings, all statuses: 10th 77,000 dollars, 25th 96,481, median 126,447, 75th 165,000, 90th 210,000"
           max={210000}
           rows={[
             { label: "10th pct", value: 77000, display: "$77,000" },
             { label: "25th pct", value: 96481, display: "$96,481" },
-            { label: "Median", value: 126447, display: "$126,447" },
+            { label: "Median (all filings)", value: 126447, display: "$126,447" },
             { label: "75th pct", value: 165000, display: "$165,000" },
             { label: "90th pct", value: 210000, display: "$210,000" },
           ]}
         />
       </div>
+      <p className="mt-3 text-sm leading-relaxed text-slate-600">
+        Note: this chart and the year-on-year comparison use all H-1B filings, all
+        statuses, so FY2026 stays comparable with FY2025. The primary-cohort median —
+        full-time, strictly Certified filings — is $128,877 (n = 482,938).
+      </p>
       <p className="mt-4 leading-relaxed text-slate-700">
         Part of the rise is mix shift, not just raises. The wage-level mix
         moved up a rung: among filings that carry a prevailing-wage
@@ -442,7 +447,7 @@ export default function StateOfH1B2026Page() {
       </h2>
       <p className="mt-4 leading-relaxed text-slate-700">
         The FY2026 LCA certification rate is <strong>97.89%</strong>{" "}
-        (528,265 certified, counting Certified-Withdrawn as certified).
+        (492,941 strict Certified plus 35,324 certified then later withdrawn — 528,265 certified at some point).
         Denied: 2,549 (0.47%). Withdrawn: 8,856 (1.64%). The denial rate
         has fallen three years running — 0.74% → 0.61% → 0.47% — while
         certification rose 97.60% → 97.78% → 97.89%. The only denial
@@ -584,8 +589,10 @@ export default function StateOfH1B2026Page() {
           rates, which are a different measure.
         </p>
         <p>
-          Median offered wage ($126,447) is the median across all
-          539,670 FY2026 H-1B filings, each filing counted once. Offered
+          The all-filings median offered wage ($126,447) is the median
+          across all 539,670 FY2026 H-1B filings, each filing counted
+          once; the headline full-time, strictly Certified median is
+          $128,877 (n = 482,938). Offered
           wage is the wage attested on the LCA, not verified paid
           salary. Employer medians are medians of offered wages within
           each employer&apos;s filings. Titles are normalized groups,

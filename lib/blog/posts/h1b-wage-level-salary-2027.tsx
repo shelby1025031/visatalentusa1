@@ -149,8 +149,9 @@ export default function H1bWageLevelSalary2027Content() {
       <h2>H-1B wage level distribution: where FY 2026 offers actually sit</h2>
       <p>
         Our dataset is the DOL LCA disclosure data for FY 2026: 539,670
-        H-1B cases, of which 528,265 were Certified or
-        Certified-Withdrawn. Of those,{" "}
+        H-1B cases, of which 492,941 were strictly Certified and a
+        further 35,324 certified then later withdrawn (528,265 certified
+        at some point). Of those,{" "}
         <strong>472,223 (89.4%) reported a wage level</strong>; every
         share and median in this section uses that set, and only that
         set. Filings without a reported level are excluded, not assumed
@@ -713,7 +714,7 @@ export default function H1bWageLevelSalary2027Content() {
           DOL LCA disclosure data
         </a>{" "}
         for FY 2026 (539,670 H-1B
-        cases; 528,265 Certified or Certified-Withdrawn; 472,223 with a
+        cases; 528,265 certified at some point (492,941 strict Certified plus 35,324 certified then later withdrawn); 472,223 with a
         reported wage level). Shares use only filings with a reported
         level. The LCA set includes extensions, amendments, transfers,
         and cap-exempt filings alongside cap-subject cases; it is not a

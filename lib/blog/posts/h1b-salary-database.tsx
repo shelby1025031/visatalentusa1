@@ -32,8 +32,8 @@ export default function H1BSalaryDatabaseContent() {
           </li>
           <li>
             <strong>National median offered salary (full-year FY2026,
-            all filings):</strong> $126,447 ($126,818 across the
-            certified set).
+            full-time strictly Certified filings):</strong> $128,877
+            (n = 482,938).
           </li>
           <li>
             <strong>FY2026 figures are full-year:</strong> FY2026 data
@@ -248,7 +248,7 @@ export default function H1BSalaryDatabaseContent() {
       </table>
       <p>
         Note the denominator: the shares describe only certified filings
-        with a level on file (472,223 of 528,265 certified filings).
+        with a level on file (472,223 of 528,265 certified or certified-withdrawn filings).
         That is normal in LCA data — a missing field is reported as
         missing, never filled in with a guess.
       </p>
@@ -355,8 +355,8 @@ export default function H1BSalaryDatabaseContent() {
       <p>
         Nationally, worksite state is concentrated: in the certified
         full-year FY2026 set, California accounts for 103,214 filings
-        (19.5% of 528,265) at a $167,369 median offered wage, and Texas
-        for 78,769 (14.9%) at a $115,752 median. So &ldquo;what does
+        (19.5% of the 528,265 certified-including-certified-withdrawn filings) at a $167,369 median offered wage, and Texas
+        for 78,769 (14.9% of the same set) at a $115,752 median. So &ldquo;what does
         this employer pay in Texas?&rdquo; is a meaningful question —
         but &ldquo;what does Texas pay?&rdquo; is not, until you fix the
         employer and the title too.

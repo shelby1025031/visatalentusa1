@@ -303,9 +303,8 @@ export default function DolPrevailingWageRule2026Content() {
       </p>
       <p>
         To put that in context, VisaTalentUSA&apos;s DOL data puts the
-        national median offered wage for H-1B workers at $126,447 across
-        all FY 2026 H-1B LCA filings (the certified-set median is
-        $126,818). A $14,000 average increase on top of the all-filings
+        national median offered wage for H-1B workers at $128,877 across
+        full-time, strictly Certified FY 2026 H-1B LCA filings. A $14,000 average increase on top of that
         median is roughly an 11% lift — but averages hide the spread.
         The increase lands hardest where wages are lowest relative to the
         local distribution, which is exactly the entry-level tier the rule
@@ -747,7 +746,7 @@ export default function DolPrevailingWageRule2026Content() {
         </li>
         <li>
           VisaTalentUSA H-1B salary data (U.S. Department of Labor LCA
-          disclosure data, full fiscal year 2026; all-filings median $126,447 and certified-set median $126,818, labeled by set) —{" "}
+          disclosure data, full fiscal year 2026; headline full-time strict-Certified median $128,877) —{" "}
           <Link href="/blog/h1b-salary-database">
             H-1B Salary Database Guide
           </Link>

@@ -137,7 +137,7 @@ export default async function SponsorsPage() {
         "@type": "Dataset",
         name: "VisaTalentUSA H-1B Sponsor Database — FY2026",
         description:
-          "Grouped-employer H-1B sponsor profiles built from U.S. Department of Labor LCA disclosure data, full-year FY2026 (539,670 H-1B filings; national median offered wage $126,447). LCA filings are not USCIS petition approvals.",
+          "Grouped-employer H-1B sponsor profiles built from U.S. Department of Labor LCA disclosure data, full-year FY2026 (539,670 H-1B filings; national median offered wage $128,877 on full-time certified filings). LCA filings are not USCIS petition approvals.",
         url: "https://visatalentusa.com/sponsors",
         creator: { "@type": "Organization", name: "VisaTalentUSA", url: "https://visatalentusa.com/" },
         isBasedOn: "U.S. Department of Labor Labor Condition Application disclosure data, FY2024-FY2026",
