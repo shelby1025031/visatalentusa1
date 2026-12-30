@@ -30,6 +30,29 @@ export default function H1bWageLevelSalary2027Content() {
         distribution is if the February 9 floors arrive on schedule.
       </p>
 
+
+      <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
+        <p className="font-semibold text-blue-900">
+          Full study: the H-1B Wage-Level Demotion Index
+        </p>
+        <p className="mt-2 text-sm text-blue-900">
+          This article covers what each level pays today. For the
+          nationwide impact of the February 9, 2027 floors, see our{" "}
+          <a
+            href="/h1b-wage-level-demotion-index"
+            className="font-semibold underline"
+          >
+            H-1B Wage-Level Demotion Index
+          </a>
+          : a modeled <strong>79.5%</strong> of OEWS-governed FY2026
+          filings (range 74.5–83.3%) sit below their new floor, and{" "}
+          <strong>66.9%</strong> of all strict Certified full-time filings
+          (a lower bound), with lottery-tier migration, employer and metro
+          tables, and a downloadable CSV (dataset DOI
+          10.5281/zenodo.25786791).
+        </p>
+      </div>
+
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">
           Read this first — what is confirmed and what is not
@@ -104,9 +127,11 @@ export default function H1bWageLevelSalary2027Content() {
             <strong>The exposure:</strong> because new Level I (34th
             percentile) sits where Level II sits today, a large share of
             today&apos;s Level I and II offers would need higher salaries
-            just to hold their current level if the rule takes effect —
-            the exact share cannot be computed from LCA data alone, and
-            this article explains why rather than inventing a number.
+            just to hold their current level if the rule takes effect.
+            Our modeled Demotion Index (linked above) puts the share
+            below the new floor at 79.5% of OEWS-governed filings, with a
+            74.5–83.3% sensitivity range — a modeled estimate, not an
+            official figure.
           </li>
         </ul>
       </div>
@@ -504,7 +529,7 @@ export default function H1bWageLevelSalary2027Content() {
         reported wage level, by worksite state.
       </p>
 
-      <h2>What February 9, 2027 would change — and what we cannot compute</h2>
+      <h2>What February 9, 2027 would change — the modeled estimate</h2>
       <p>
         If the rule takes effect as scheduled, the percentile behind
         each level rises by 17 to 21 points. In plain terms: new Level I
@@ -516,22 +541,30 @@ export default function H1bWageLevelSalary2027Content() {
       </p>
       <div className="rounded-lg border border-red-200 bg-red-50 p-5">
         <p className="font-semibold text-red-900">
-          The number nobody can honestly give you yet
+          The modeled number — and its limits
         </p>
         <p className="mt-2 text-sm text-red-900">
-          You will see claims that a precise percentage of current offers
-          &ldquo;drop a level&rdquo; under the new floors. That share{" "}
-          <strong>cannot be computed from LCA disclosure data alone</strong>
-          : reclassifying an offer needs the full OEWS wage distribution
-          for its SOC code and area at the new percentiles, which the LCA
-          file does not contain. What the data does prove is exposure:
-          58.9% of certified filings with a reported level sit at Levels
-          I–II, the typical Level II offer sits only 2.4% above its own
-          prevailing wage (the median filing-by-filing offer-to-prevailing-wage
-          ratio), and the new Level I percentile equals
-          today&apos;s Level II percentile. Any exact &ldquo;X% drop&rdquo;
-          figure without OEWS microdata behind it is an estimate wearing
-          a costume — treat it that way, including from us.
+          Since this article was first published, we have modeled the
+          share directly in the{" "}
+          <a
+            href="/h1b-wage-level-demotion-index"
+            className="font-semibold underline"
+          >
+            H-1B Wage-Level Demotion Index
+          </a>
+          : <strong>79.5%</strong> of OEWS-governed FY2026 filings
+          (sensitivity range 74.5–83.3%) sit below their modeled February
+          9, 2027 floor, and <strong>66.9%</strong> of all strict
+          Certified full-time filings — a conservative lower bound. That
+          is a modeled estimate interpolated from public BLS May 2025
+          OEWS percentiles, not an official figure: DOL computes the
+          exact percentiles from confidential BLS microdata, and we will
+          replace the modeled floors with the official DOL FLAG tables on
+          February 9, 2027. The exposure underneath it is visible in
+          this article&apos;s own data: 58.9% of certified filings with a
+          reported level sit at Levels I–II, and the typical Level II
+          offer sits only 2.4% above its own prevailing wage (the median
+          filing-by-filing offer-to-prevailing-wage ratio).
         </p>
       </div>
       <p>
@@ -644,9 +677,11 @@ export default function H1bWageLevelSalary2027Content() {
         each level rises 17–21 points, so an unchanged salary in the
         same occupation and area would generally classify lower than it
         does today — new Level I is priced at today&apos;s Level II
-        percentile. The exact share of offers that would drop cannot be
-        computed from LCA data alone, because reclassification needs the
-        full OEWS distribution for each SOC code and area. A court could
+        percentile. Our modeled Demotion Index estimates 79.5% of
+        OEWS-governed FY2026 filings (range 74.5–83.3%) sit below their
+        February 9, 2027 floor — a modeled estimate from public BLS
+        percentiles, to be refreshed with the official DOL FLAG tables
+        on February 9, 2027. A court could
         also pause the rule: DOL&apos;s October 2020 interim final rule
         raising the levels (85 FR 63872) was set aside on procedural
         grounds in December 2020, and its January 2021 final rule
@@ -781,7 +816,7 @@ export default function H1bWageLevelSalary2027Content() {
           wage level checker
         </Link>
         &apos;s February 9, 2027 toggle was live when this
-        article was last updated on December 26, 2026. Explore the
+        article was last updated on December 30, 2026. Explore the
         underlying employer and title data in our{" "}
         <Link href="/blog/h1b-salary-database" className="font-semibold underline">
           H-1B salary database guide

@@ -64,6 +64,12 @@ const jsonLd = [
     isBasedOn:
       "U.S. Department of Labor LCA disclosure data FY2026; BLS May 2025 OEWS; 91 FR 82032",
     temporalCoverage: "2025-10-01/2026-09-30",
+    identifier: [
+      "https://doi.org/10.5281/zenodo.25786791",
+      "https://doi.org/10.5281/zenodo.25786790",
+    ],
+    sameAs: "https://zenodo.org/records/25786791",
+    isAccessibleForFree: true,
     license: "https://creativecommons.org/licenses/by/4.0/",
     distribution: [
       {
@@ -663,7 +669,7 @@ export default function DemotionIndexPage() {
           Every table on this page, in one CSV, under CC BY 4.0. Cite as:
           VisaTalentUSA, H-1B Wage-Level Demotion Index (modeled on BLS May
           2025 OEWS; refreshing to official DOL FLAG tables on February 9,
-          2027).
+          2027). Dataset DOI: https://doi.org/10.5281/zenodo.25786791
         </p>
         <p className="mt-2 text-sm font-medium text-slate-700">
           This is modeled research, not legal advice.
@@ -683,7 +689,25 @@ export default function DemotionIndexPage() {
           VisaTalentUSA, Version 1.0, December 30, 2026.
           https://visatalentusa.com/h1b-wage-level-demotion-index (modeled
           on BLS May 2025 OEWS; refreshing to official DOL FLAG tables on
-          February 9, 2027). Data licensed under CC BY 4.0.
+          February 9, 2027). Dataset DOI (Version 1.0.0):{" "}
+          <a
+            href="https://doi.org/10.5281/zenodo.25786791"
+            className="font-medium text-blue-700 underline underline-offset-2"
+          >
+            https://doi.org/10.5281/zenodo.25786791
+          </a>
+          . Data licensed under CC BY 4.0.
+        </p>
+        <p className="mt-2 text-sm text-slate-600">
+          Concept DOI (always resolves to the latest release, including
+          the February 9, 2027 official FLAG refresh):{" "}
+          <a
+            href="https://doi.org/10.5281/zenodo.25786790"
+            className="font-medium text-blue-700 underline underline-offset-2"
+          >
+            https://doi.org/10.5281/zenodo.25786790
+          </a>
+          .
         </p>
         <p className="mt-3 text-sm text-slate-600">
           Press contact:{" "}

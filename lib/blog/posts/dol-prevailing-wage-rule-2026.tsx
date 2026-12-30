@@ -21,6 +21,30 @@ export default function DolPrevailingWageRule2026Content() {
         stays the same until it takes effect, and exactly which filings
         the new levels apply to.
       </p>
+      <p className="text-sm text-slate-500">Updated December 30, 2026.</p>
+
+      <div className="rounded-lg border border-blue-200 bg-blue-50 p-5">
+        <p className="font-semibold text-blue-900">
+          Data study: how many FY2026 filings sit below the February 9
+          floors?
+        </p>
+        <p className="mt-2 text-sm text-blue-900">
+          Our modeled{" "}
+          <a
+            href="/h1b-wage-level-demotion-index"
+            className="font-semibold underline"
+          >
+            H-1B Wage-Level Demotion Index
+          </a>{" "}
+          estimates that <strong>79.5%</strong> of OEWS-governed FY2026
+          filings (sensitivity range 74.5–83.3%) fall below their modeled
+          February 9, 2027 wage floor — <strong>66.9%</strong> of all
+          strict Certified full-time filings, a conservative lower bound.
+          Modeled on BLS May 2025 OEWS, with employer and metro tables, a
+          downloadable CSV, and a refresh to the official DOL FLAG tables
+          on February 9, 2027.
+        </p>
+      </div>
 
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-5">
         <p className="font-semibold text-amber-900">

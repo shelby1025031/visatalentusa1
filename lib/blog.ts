@@ -1500,7 +1500,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "The DOL prevailing-wage final rule (RIN 1205-AC30) was published in the Federal Register on December 11, 2026 and takes effect February 9, 2027. It adopts the March 2026 proposal's percentile levels: Level I rises from the 17th to the 34th percentile and the average certified wage by about $14,000 a year — but only filings submitted on or after February 9, 2027 get the new levels.",
     datePublished: "2026-12-10T00:00:00+00:00",
-    dateModified: "2026-12-26T00:00:00+00:00",
+    dateModified: "2026-12-30T00:00:00+00:00",
     readingMinutes: 13,
     tags: ["Prevailing Wage", "H-1B Salaries", "PERM"],
     faqs: [
@@ -1702,9 +1702,9 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "h1b-wage-level-salary-2027",
     title: "H-1B Wage Level Salary 2027: What Each Level Pays in Real FY 2026 Filings — and the February 9 Shift",
     excerpt:
-      "Data study of 472,223 certified FY 2026 H-1B LCAs with a reported wage level: 58.9% sit at Level I-II, median offers run $86,154 (Level I) to $169,100 (Level IV), and Software Developer is 65.7% Level II. The LCA pool includes extensions, transfers, and cap-exempt filings, not cap registrations only. What the February 9, 2027 prevailing-wage floors would change if they take effect as scheduled — and the drop-a-level number nobody can honestly compute yet.",
+      "Data study of 472,223 certified FY 2026 H-1B LCAs with a reported wage level: 58.9% sit at Level I-II, median offers run $86,154 (Level I) to $169,100 (Level IV), and Software Developer is 65.7% Level II. The LCA pool includes extensions, transfers, and cap-exempt filings, not cap registrations only. What the February 9, 2027 prevailing-wage floors would change if they take effect as scheduled — and our modeled Demotion Index estimate: 79.5% of OEWS-governed filings below the new floor (range 74.5–83.3%).",
     datePublished: "2026-12-19T00:00:00+00:00",
-    dateModified: "2026-12-26T00:00:00+00:00",
+    dateModified: "2026-12-30T00:00:00+00:00",
     readingMinutes: 11,
     tags: ["Prevailing Wage", "H-1B Salaries", "H-1B Lottery", "H-1B Odds"],
     faqs: [
@@ -1731,7 +1731,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Will my salary drop a wage level on February 9, 2027?",
         answer:
-          "If the DOL rule takes effect as scheduled, the percentile behind each level rises 17-21 points, so an unchanged salary in the same occupation and area would generally classify lower than it does today — new Level I is priced at today's Level II percentile. The exact share of offers that would drop cannot be computed from LCA data alone, because reclassification needs the full OEWS distribution for each SOC code and area. A court could also pause the rule, as happened to the 2020 attempt.",
+          "If the DOL rule takes effect as scheduled, the percentile behind each level rises 17-21 points, so an unchanged salary in the same occupation and area would generally classify lower than it does today — new Level I is priced at today's Level II percentile. Our modeled Demotion Index estimates 79.5% of OEWS-governed FY2026 filings (range 74.5-83.3%) sit below their February 9, 2027 floor, a modeled estimate from public BLS percentiles to be refreshed with the official DOL FLAG tables on February 9, 2027. A court could also pause the rule, as happened to the 2020 attempt.",
       },
       {
         question: "When is FY 2028 H-1B registration?",

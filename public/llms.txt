@@ -7,7 +7,7 @@
 - [H-1B Sponsors List](https://visatalentusa.com/sponsors): ranked grouped-employer sponsor profiles with filing history, LCA certification rates and median salaries
 - [State of H-1B 2026](https://visatalentusa.com/state-of-h1b-2026): full-year FY2026 data report
 - [H-1B Statistics FY2026](https://visatalentusa.com/h1b-statistics): headline FY2026 statistics hub with methodology, wage-level distribution and downloadable CSV (headline median $128,877 on full-time strictly Certified filings)
-- [H-1B Wage-Level Demotion Index](https://visatalentusa.com/h1b-wage-level-demotion-index): modeled exposure of FY2026 filings to the February 9, 2027 OEWS wage floors — 79.5% of OEWS-governed filings below their floor (range 74.5-83.3%), 66.9% of all strict Certified full-time filings; employer, metro, lottery-tier and private-survey tables with CSV
+- [H-1B Wage-Level Demotion Index](https://visatalentusa.com/h1b-wage-level-demotion-index): modeled exposure of FY2026 filings to the February 9, 2027 OEWS wage floors — 79.5% of OEWS-governed filings below their floor (range 74.5-83.3%), 66.9% of all strict Certified full-time filings; employer, metro, lottery-tier and private-survey tables with CSV; dataset DOI https://doi.org/10.5281/zenodo.25786791 (Zenodo record https://zenodo.org/records/25786791)
 - [H-1B Wage Level Salary 2027](https://visatalentusa.com/blog/h1b-wage-level-salary-2027): what each wage level pays in real FY2026 filings
 
 ## Tools
