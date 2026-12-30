@@ -60,6 +60,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add(cleanUrl("/state-of-h1b-2026"), now, "monthly", 0.8);
   add(cleanUrl("/h1b-statistics"), now, "weekly", 0.9);
   add(cleanUrl("/h1b-wage-level-demotion-index"), now, "weekly", 0.9);
+  add(cleanUrl("/edu"), now, "weekly", 0.85);
+  add(cleanUrl("/edu/acwia-cap-exempt-directory"), now, "weekly", 0.85);
   const titles = await getTitles();
   for (const t of titles) {
     if (!t.slug || typeof t.slug !== "string") continue;

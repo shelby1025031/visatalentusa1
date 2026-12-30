@@ -176,6 +176,12 @@ function Footer() {
                 H-1B Statistics FY2026 →
               </a>
             </p>
+            <p className="mt-2 text-sm">
+              {/* Plain anchor: ad-free page, full load drops Auto Ads. */}
+              <a href="/edu" className="font-medium text-blue-700 hover:underline">
+                University Advisor &amp; ISSS Hub →
+              </a>
+            </p>
           </div>
         </div>
         <div className="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-4 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">

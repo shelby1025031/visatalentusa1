@@ -79,6 +79,8 @@ const NO_ADS_PATHS = new Set([
   "/h1b-statistics",
   "/methodology",
   "/h1b-wage-level-demotion-index",
+  "/edu",
+  "/edu/acwia-cap-exempt-directory",
 ]);
 
 function NavLink({
@@ -116,6 +118,7 @@ export default function Header() {
     { href: "/#top-sponsors", label: "Top Sponsors" },
     { href: "/h1b-statistics", label: "Statistics", highlight: true },
     { href: "/h1b-wage-level-demotion-index", label: "Demotion Index" },
+    { href: "/edu", label: "University Hub" },
     { href: "/blog", label: "Blog" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
