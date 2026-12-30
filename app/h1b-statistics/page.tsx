@@ -307,6 +307,7 @@ export default function H1BStatisticsPage() {
       <h2 className="mt-12 text-2xl font-bold text-slate-900">Go deeper</h2>
       <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed text-slate-700">
         <li><Link href="/state-of-h1b-2026" className="font-medium text-blue-700 underline underline-offset-2">State of H-1B 2026 report</Link> — year-on-year story behind these numbers.</li>
+        <li><a href="/h1b-wage-level-demotion-index" className="font-medium text-blue-700 underline underline-offset-2">H-1B Wage-Level Demotion Index</a> — modeled exposure of these filings to the February 9, 2027 wage floors.</li>
         <li><Link href="/tools/lottery-odds" className="font-medium text-blue-700 underline underline-offset-2">Lottery odds calculator</Link> — modelled selection odds by wage level.</li>
         <li><Link href="/tools/wage-level" className="font-medium text-blue-700 underline underline-offset-2">Wage level checker</Link> and <Link href="/blog/dol-prevailing-wage-rule-2026" className="font-medium text-blue-700 underline underline-offset-2">the 2027 prevailing-wage rule</Link>.</li>
         <li><Link href="/sponsors" className="font-medium text-blue-700 underline underline-offset-2">Top 1,680 H-1B sponsors</Link> · <Link href="/tools/cap-exempt-employers" className="font-medium text-blue-700 underline underline-offset-2">Cap-exempt employers</Link> · <Link href="/blog/h1b-lottery-2028" className="font-medium text-blue-700 underline underline-offset-2">FY2028 lottery guide</Link></li>

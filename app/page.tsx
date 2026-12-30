@@ -106,6 +106,33 @@ export default async function Home() {
         Coverage: the database lists the employers with the most FY2026 filings. The full FY2026 market is 539,670 filings — see the State of H-1B 2026 report.
       </p>
 
+      {/* Demotion Index report */}
+      <section className="mx-auto max-w-6xl px-4 pt-10">
+        <div className="rounded-2xl border border-blue-200 bg-blue-50 p-6 md:p-8">
+          <p className="text-sm font-semibold uppercase tracking-wide text-blue-700">
+            New data report
+          </p>
+          <h2 className="mt-2 text-2xl font-bold text-slate-900">
+            H-1B Wage-Level Demotion Index
+          </h2>
+          <p className="mt-2 max-w-3xl leading-relaxed text-slate-700">
+            Roughly four in five OEWS-governed FY2026 filings sit below the
+            wage floors that take effect on February 9, 2027 — 79.5% modeled
+            (range 74.5–83.3%), 66.9% of all strict Certified full-time
+            filings. Employer, metro and lottery-tier breakdowns, with
+            methodology and a downloadable CSV.
+          </p>
+          {/* Plain anchor, not Next <Link>: full page load keeps the
+              already-loaded Auto Ads script off this ad-free report. */}
+          <a
+            href="/h1b-wage-level-demotion-index"
+            className="mt-4 inline-block rounded-full bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800"
+          >
+            Read the Demotion Index
+          </a>
+        </div>
+      </section>
+
       {/* Top sponsors */}
       <section id="top-sponsors" className="mx-auto max-w-6xl px-4 py-12">
         <h2 className="text-2xl font-bold text-slate-900">
@@ -166,7 +193,8 @@ export default async function Home() {
 
       {/* H-1B Statistics hub — featured data page */}
       <section className="mx-auto max-w-6xl px-4 pb-6">
-        <Link
+        {/* Plain anchor for the same ad-free reason as the report banner. */}
+        <a
           href="/h1b-statistics"
           className="block rounded-xl border-2 border-blue-700 bg-blue-700 p-6 text-white hover:bg-blue-800 md:p-8"
         >
@@ -182,7 +210,7 @@ export default async function Home() {
             its set, with a downloadable CSV for researchers and journalists.
           </p>
           <p className="mt-4 text-sm font-semibold">Explore the statistics →</p>
-        </Link>
+        </a>
       </section>
 
       {/* State of H-1B 2026 report — featured data report */}

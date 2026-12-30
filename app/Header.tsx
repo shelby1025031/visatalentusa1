@@ -5,6 +5,11 @@ import { useState } from "react";
 
 const tools = [
   {
+    href: "/h1b-wage-level-demotion-index",
+    label: "Wage-Level Demotion Index",
+    desc: "79.5% of OEWS filings below the Feb 9, 2027 floors (modeled)",
+  },
+  {
     href: "/tools/lottery-odds",
     label: "H-1B Lottery Odds Calculator",
     desc: "Estimate your selection odds by wage level",
@@ -66,6 +71,41 @@ const tools = [
   },
 ];
 
+// Ad-free authority pages (see AdSenseScript.tsx). Links to these routes
+// must be plain anchors, not Next <Link>: client-side navigation would carry
+// an already-loaded Auto Ads script onto the page, while a plain anchor
+// forces a full page load where the script is never requested.
+const NO_ADS_PATHS = new Set([
+  "/h1b-statistics",
+  "/methodology",
+  "/h1b-wage-level-demotion-index",
+]);
+
+function NavLink({
+  href,
+  className,
+  onClick,
+  children,
+}: {
+  href: string;
+  className?: string;
+  onClick?: () => void;
+  children: React.ReactNode;
+}) {
+  if (NO_ADS_PATHS.has(href)) {
+    return (
+      <a href={href} className={className} onClick={onClick}>
+        {children}
+      </a>
+    );
+  }
+  return (
+    <Link href={href} className={className} onClick={onClick}>
+      {children}
+    </Link>
+  );
+}
+
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [toolsOpen, setToolsOpen] = useState(false);
@@ -75,6 +115,7 @@ export default function Header() {
     { href: "/", label: "Home" },
     { href: "/#top-sponsors", label: "Top Sponsors" },
     { href: "/h1b-statistics", label: "Statistics", highlight: true },
+    { href: "/h1b-wage-level-demotion-index", label: "Demotion Index" },
     { href: "/blog", label: "Blog" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -90,7 +131,7 @@ export default function Header() {
         {/* Desktop nav */}
         <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
           {links.slice(0, 4).map((l) => (
-            <Link
+            <NavLink
               key={l.href}
               href={l.href}
               className={
@@ -100,7 +141,7 @@ export default function Header() {
               }
             >
               {l.label}
-            </Link>
+            </NavLink>
           ))}
 
           {/* Tools dropdown */}
@@ -133,7 +174,7 @@ export default function Header() {
               <div className="absolute left-0 top-full z-50 w-72 pt-2">
                 <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
                   {tools.map((t) => (
-                    <Link
+                    <NavLink
                       key={t.href}
                       href={t.href}
                       className="block px-4 py-3 hover:bg-blue-50"
@@ -141,7 +182,7 @@ export default function Header() {
                     >
                       <p className="font-semibold text-slate-900">{t.label}</p>
                       <p className="text-xs text-slate-500">{t.desc}</p>
-                    </Link>
+                    </NavLink>
                   ))}
                 </div>
               </div>
@@ -149,7 +190,7 @@ export default function Header() {
           </div>
 
           {links.slice(4).map((l) => (
-            <Link
+            <NavLink
               key={l.href}
               href={l.href}
               className={
@@ -159,7 +200,7 @@ export default function Header() {
               }
             >
               {l.label}
-            </Link>
+            </NavLink>
           ))}
         </nav>
 
@@ -198,14 +239,14 @@ export default function Header() {
       {open && (
         <nav className="border-t border-slate-200 bg-white px-4 py-2 md:hidden">
           {links.slice(0, 4).map((l) => (
-            <Link
+            <NavLink
               key={l.href}
               href={l.href}
               className={l.highlight ? "block py-2.5 text-sm font-semibold text-blue-700" : "block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700"}
               onClick={() => setOpen(false)}
             >
               {l.label}
-            </Link>
+            </NavLink>
           ))}
 
           {/* Mobile tools expandable */}
@@ -231,27 +272,27 @@ export default function Header() {
           {mobileToolsOpen && (
             <div className="pl-4">
               {tools.map((t) => (
-                <Link
+                <NavLink
                   key={t.href}
                   href={t.href}
                   className="block py-2 text-sm text-slate-600 hover:text-blue-700"
                   onClick={() => setOpen(false)}
                 >
                   {t.label}
-                </Link>
+                </NavLink>
               ))}
             </div>
           )}
 
           {links.slice(4).map((l) => (
-            <Link
+            <NavLink
               key={l.href}
               href={l.href}
               className="block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700"
               onClick={() => setOpen(false)}
             >
               {l.label}
-            </Link>
+            </NavLink>
           ))}
         </nav>
       )}

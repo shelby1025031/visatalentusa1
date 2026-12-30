@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import Link from "next/link";
 import Header from "./Header";
+import AdSenseScript from "./AdSenseScript";
 import RouteProgress from "./RouteProgress";
 import EmailCapture from "@/components/EmailCapture";
 import "./globals.css";
@@ -116,9 +117,10 @@ function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/methodology" className="hover:text-blue-700">
+                {/* Plain anchor: ad-free page, full load drops Auto Ads. */}
+                <a href="/methodology" className="hover:text-blue-700">
                   Methodology
-                </Link>
+                </a>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-blue-700">
@@ -170,9 +172,9 @@ function Footer() {
               Condition Application (LCA) disclosure data, FY2024–FY2026 (full-year FY2026).
             </p>
             <p className="mt-2 text-sm">
-              <Link href="/h1b-statistics" className="font-medium text-blue-700 hover:underline">
+              <a href="/h1b-statistics" className="font-medium text-blue-700 hover:underline">
                 H-1B Statistics FY2026 →
-              </Link>
+              </a>
             </p>
           </div>
         </div>
@@ -228,11 +230,7 @@ export default function RootLayout({
             })(window, document, "clarity", "script", "yw61le22k3");
           `}
         </Script>
-        <Script
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7375069227835841"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
+        <AdSenseScript />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
