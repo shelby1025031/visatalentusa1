@@ -104,21 +104,27 @@ const jsonLd = [
 
 function Stat({ value, label }: { value: string; label: string }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-      <div className="text-2xl font-bold text-slate-900">{value}</div>
+    <div className="h-fit self-start rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+      <div className="text-3xl font-bold tracking-tight text-blue-700">{value}</div>
       <div className="mt-1 text-sm leading-snug text-slate-600">{label}</div>
     </div>
   );
 }
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
-  return <h2 className="mt-12 text-2xl font-bold text-slate-900">{children}</h2>;
+  return (
+    <h2 className="mt-14 border-l-4 border-blue-700 pl-3 text-2xl font-bold tracking-tight text-slate-900">
+      {children}
+    </h2>
+  );
 }
 
 function TableWrap({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mt-4 overflow-x-auto rounded-lg border border-slate-200">
-      <table className="w-full min-w-[640px] text-left text-sm">{children}</table>
+    <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+      <table className="w-full min-w-[640px] text-left text-sm [&>tbody>tr:nth-child(even)]:bg-slate-50 [&>tbody>tr]:transition-colors [&>tbody>tr:hover]:bg-blue-50">
+        {children}
+      </table>
     </div>
   );
 }
@@ -225,13 +231,13 @@ const related = [
 
 export default function DemotionIndexPage() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12">
+    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <p className="text-sm font-semibold uppercase tracking-wide text-blue-700">
+      <p className="inline-block max-w-full rounded-full bg-blue-50 px-3.5 py-1.5 text-xs font-semibold uppercase leading-relaxed tracking-wide text-blue-700">
         Data report · Modeled on BLS May 2025 OEWS · Refreshing to official DOL
         FLAG tables on February 9, 2027
       </p>
@@ -251,7 +257,9 @@ export default function DemotionIndexPage() {
         OEWS
       </p>
 
-      <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-700">
+      <div className="mt-6 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div>
+      <p className="text-lg leading-relaxed text-slate-700">
         Roughly four in five OEWS-governed FY2026 H-1B filings sit below the
         wage floors that take effect on February 9, 2027. In our modeled
         central estimate, <strong>79.5% of OEWS-governed filings</strong>{" "}
@@ -270,7 +278,7 @@ export default function DemotionIndexPage() {
         modeled new Level I floor, requiring a salary adjustment or a
         qualifying private wage survey at the next filing.
       </p>
-      <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 leading-relaxed text-slate-700">
         These are modeled figures, not official ones. The February 9 floors
         are interpolated from public BLS May 2025 OEWS percentiles; the
         Department of Labor computes the exact 34th and 88th percentiles from
@@ -286,35 +294,45 @@ export default function DemotionIndexPage() {
         or reopen an LCA that is already certified.
       </p>
 
-      <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <Stat value="79.5%" label="OEWS-governed filings below their modeled Feb 9 floor (range 74.5–83.3%)" />
-        <Stat value="66.9%" label="of all 482,938 strict Certified full-time filings — a lower bound (ACWIA and top-coded/unmapped cases unmodeled)" />
-        <Stat value="$23,769" label="median annual raise needed among failing filings" />
-        <Stat value="29.2%" label="below even the modeled new Level I floor" />
+        </div>
+        <div className="grid grid-cols-1 items-start gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:grid-cols-2 lg:grid-cols-1">
+          <Stat value="79.5%" label="OEWS-governed filings below their modeled Feb 9 floor (range 74.5–83.3%)" />
+          <Stat value="66.9%" label="of all 482,938 strict Certified full-time filings — a lower bound (ACWIA and top-coded/unmapped cases unmodeled)" />
+          <Stat value="$23,769" label="median annual raise needed among failing filings" />
+          <Stat value="29.2%" label="below even the modeled new Level I floor" />
+        </div>
       </div>
 
-      {/* Headline range chart */}
-      <div className="mt-8 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50 p-4">
-        <svg viewBox="0 0 720 150" className="min-w-[640px]" role="img" aria-label="Sensitivity range: 74.5 percent at floors minus 3.89 percent, 79.5 percent central, 83.3 percent at floors plus 3.89 percent">
-          <text x="0" y="18" fontSize="14" fontWeight="700" fill="#0f172a">
+      {/* Headline range chart — labels staggered on three levels so the
+          74.5 / 79.5 / 83.3 markers never collide. */}
+      <div className="mt-8 overflow-x-auto rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <svg viewBox="0 0 720 205" className="h-auto w-full min-w-[640px]" role="img" aria-label="Sensitivity range: 74.5 percent at floors minus 3.89 percent, 79.5 percent central, 83.3 percent at floors plus 3.89 percent">
+          <text x="0" y="18" fontSize="15" fontWeight="700" fill="#0f172a">
             Share of OEWS-governed filings below the modeled Feb 9 floor
           </text>
-          <rect x="60" y="45" width="600" height="26" rx="6" fill="#dbeafe" />
-          <rect x="60" y="45" width={600 * 0.745} height="26" rx="6" fill="#93c5fd" />
-          <rect x="60" y="45" width={600 * 0.795} height="26" rx="6" fill="#1d4ed8" />
-          <line x1={60 + 600 * 0.745} y1="38" x2={60 + 600 * 0.745} y2="78" stroke="#334155" strokeWidth="2" />
-          <line x1={60 + 600 * 0.833} y1="38" x2={60 + 600 * 0.833} y2="78" stroke="#334155" strokeWidth="2" />
-          <text x={60 + 600 * 0.745} y="96" fontSize="13" textAnchor="middle" fill="#334155">74.5%</text>
-          <text x={60 + 600 * 0.795} y="96" fontSize="13" fontWeight="700" textAnchor="middle" fill="#1d4ed8">79.5% central</text>
-          <text x={60 + 600 * 0.833} y="96" fontSize="13" textAnchor="middle" fill="#334155">83.3%</text>
-          <text x="60" y="124" fontSize="12" fill="#64748b">
-            Range = modeled floors shifted ±3.89%, the LCA-weighted back-test error. DOL&apos;s own estimate is about 80%.
+          {/* Central label above the bar */}
+          <text x={60 + 600 * 0.795} y="48" fontSize="16" fontWeight="700" textAnchor="middle" fill="#1d4ed8">79.5% central</text>
+          <line x1={60 + 600 * 0.795} y1="56" x2={60 + 600 * 0.795} y2="92" stroke="#1d4ed8" strokeWidth="2.5" />
+          {/* Bar: full track, sensitivity band, central fill */}
+          <rect x="60" y="66" width="600" height="28" rx="7" fill="#e2e8f0" />
+          <rect x={60 + 600 * 0.745} y="66" width={600 * (0.833 - 0.745)} height="28" fill="#93c5fd" />
+          <rect x="60" y="66" width={600 * 0.795} height="28" rx="7" fill="#1d4ed8" />
+          {/* Endpoint ticks and labels below the bar, offset outward */}
+          <line x1={60 + 600 * 0.745} y1="94" x2={60 + 600 * 0.745} y2="108" stroke="#334155" strokeWidth="2" />
+          <line x1={60 + 600 * 0.833} y1="94" x2={60 + 600 * 0.833} y2="108" stroke="#334155" strokeWidth="2" />
+          <text x={60 + 600 * 0.745 - 6} y="128" fontSize="14" fontWeight="600" textAnchor="end" fill="#334155">74.5%</text>
+          <text x={60 + 600 * 0.833 + 6} y="128" fontSize="14" fontWeight="600" textAnchor="start" fill="#334155">83.3%</text>
+          <text x="60" y="160" fontSize="12.5" fill="#64748b">
+            Range = modeled floors shifted ±3.89%, the LCA-weighted back-test error.
+          </text>
+          <text x="60" y="182" fontSize="12.5" fill="#64748b">
+            DOL&apos;s own estimate is about 80%.
           </text>
         </svg>
       </div>
 
       <SectionTitle>Transfers and extensions carry the shock</SectionTitle>
-      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-3 w-full text-[17px] leading-8 text-slate-700">
         The headline is not a lottery story. Change-of-employer filings fail
         at 79.2% and continued-employment filings at 77.8% under the modeled
         floors — workers already in the United States, whose next transfer,
@@ -346,14 +364,14 @@ export default function DemotionIndexPage() {
           ))}
         </tbody>
       </TableWrap>
-      <p className="mt-2 text-sm text-slate-500">
+      <p className="mt-2 w-full text-sm leading-relaxed text-slate-500">
         Multi-basis filings are 1.7% of cases but hold a disproportionate share
         of requested positions; cases and positions are reported side by side
         throughout this report for that reason.
       </p>
 
       <SectionTitle>Employers: the private-survey shield, in three denominators</SectionTitle>
-      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-3 w-full text-[17px] leading-8 text-slate-700">
         Employers that price prevailing wages from a qualifying private survey
         are not governed by the OEWS floors, so their all-filings failure
         share is far below their OEWS-only share. Google&apos;s OEWS filings
@@ -383,7 +401,7 @@ export default function DemotionIndexPage() {
           ))}
         </tbody>
       </TableWrap>
-      <p className="mt-2 text-sm text-slate-500">
+      <p className="mt-2 w-full text-sm leading-relaxed text-slate-500">
         Employer names are the exact DOL legal entity names as filed on the
         LCA. There is no parent-company rollup: related entities (for
         example, the separate Amazon entities above) are reported as the
@@ -392,7 +410,7 @@ export default function DemotionIndexPage() {
       </p>
 
       <SectionTitle>Metros: offers priced at the old floor fail first</SectionTitle>
-      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-3 w-full text-[17px] leading-8 text-slate-700">
         For Software Developers, the deepest exposure is not in the cheapest
         metros — it is where offers are priced closest to the old prevailing
         wage. Dallas–Fort Worth offers sit at a median 1.001× the prevailing
@@ -424,7 +442,7 @@ export default function DemotionIndexPage() {
       </TableWrap>
 
       <SectionTitle>Weighted lottery: most filings lose at least one tier</SectionTitle>
-      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-3 w-full text-[17px] leading-8 text-slate-700">
         Under the wage-weighted lottery, the offered wage sets the entry
         weight. Re-pricing FY2026 offers against the modeled February 9
         floors, 79.9% of filings lose at least one tier and the mean tier
@@ -459,7 +477,7 @@ export default function DemotionIndexPage() {
       </TableWrap>
 
       <SectionTitle>The private-survey escape hatch has one dominant vendor</SectionTitle>
-      <p className="mt-3 max-w-3xl leading-relaxed text-slate-600">
+      <p className="mt-3 w-full text-[17px] leading-8 text-slate-700">
         Of the 42,621 survey-priced filings in the cohort, 54.85% name an
         Aon / Radford survey as the wage source — more than half the escape
         hatch runs through one vendor. The shield is not free of the new
@@ -468,8 +486,8 @@ export default function DemotionIndexPage() {
         on those filings do too. Survey filings are reported separately
         throughout and are never counted as OEWS failures.
       </p>
-      <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50 p-4">
-        <svg viewBox="0 0 720 190" className="min-w-[640px]" role="img" aria-label="Private survey publisher shares: Aon Radford 54.85 percent, WTW 31.92 percent, Mercer 7.37 percent">
+      <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <svg viewBox="0 0 720 190" className="h-auto w-full min-w-[640px]" role="img" aria-label="Private survey publisher shares: Aon Radford 54.85 percent, WTW 31.92 percent, Mercer 7.37 percent">
           <text x="0" y="18" fontSize="14" fontWeight="700" fill="#0f172a">
             Share of 42,621 survey-priced filings, by publisher
           </text>
@@ -509,7 +527,7 @@ export default function DemotionIndexPage() {
       </TableWrap>
 
       <SectionTitle>How this index is built</SectionTitle>
-      <div className="mt-3 max-w-3xl space-y-4 leading-relaxed text-slate-600">
+      <div className="mt-5 grid items-start gap-4 leading-relaxed text-slate-600 lg:grid-cols-2 [&>p]:h-fit [&>p]:rounded-xl [&>p]:border [&>p]:border-slate-200 [&>p]:bg-white [&>p]:p-5 [&>p]:shadow-sm">
         <p>
           <strong className="text-slate-900">Cohort.</strong> Strict Certified,
           full-time H-1B filings from the FY2026 DOL LCA disclosure file,
@@ -633,7 +651,7 @@ export default function DemotionIndexPage() {
           ))}
         </tbody>
       </TableWrap>
-      <p className="mt-2 text-sm text-slate-500">
+      <p className="mt-2 w-full text-sm leading-relaxed text-slate-500">
         A case with any OEWS worksite is OEWS-governed, even if another
         worksite is survey-priced (1,763 such cases). One rule governs every
         table on this page.
@@ -684,7 +702,7 @@ export default function DemotionIndexPage() {
           <Link
             key={r.href}
             href={r.href}
-            className="rounded-xl border border-slate-200 p-4 hover:border-blue-300 hover:bg-blue-50"
+            className="h-fit self-start rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-colors hover:border-blue-300 hover:bg-blue-50"
           >
             <p className="font-semibold leading-snug text-slate-900">{r.title}</p>
             <p className="mt-2 text-sm leading-snug text-slate-600">{r.desc}</p>
