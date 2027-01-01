@@ -47,6 +47,7 @@ export const metadata: Metadata = {
 };
 
 function Footer() {
+  const currentYear = new Date().getFullYear();
   return (
     <footer className="border-t border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-6xl px-4 py-10">
@@ -186,7 +187,7 @@ function Footer() {
         </div>
         <div className="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-4 text-xs text-slate-500 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 VisaTalentUSA. All rights reserved. This
+            © {currentYear} VisaTalentUSA. All rights reserved. This
             site is an independent research project and is not affiliated with
             the U.S. Department of Labor or USCIS. Filing data does not guarantee
             visa sponsorship or approval.
