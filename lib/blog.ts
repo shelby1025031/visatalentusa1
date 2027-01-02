@@ -1859,6 +1859,48 @@ export const blogPosts: BlogPostMeta[] = [
     },
   ],
 },
+  {
+    slug: "h1b-obamacare-subsidies-ended-2027",
+    title: "H-1B Obamacare Subsidies Ended Jan 1, 2027",
+    excerpt:
+      "From January 1, 2027, H-1B and H-4 family members can no longer get ACA Marketplace premium tax credits or cost-sharing savings under Public Law 119-21 section 71301. Green card holders, Cuban/Haitian entrants and COFA migrants still qualify; everyone else lawfully present pays full price. Employer coverage is untouched. General Open Enrollment runs to January 31, 2027 for February 1 coverage, but the separate notified-consumer special enrollment window is not a way back to subsidies for H-1B families — who each deadline is for, and what to check now.",
+    datePublished: "2027-01-02T00:00:00+00:00",
+    dateModified: "2027-01-02T00:00:00+00:00",
+    readingMinutes: 16,
+    tags: ["Health Insurance", "H-4 Visa", "H-1B Guides"],
+    faqs: [
+      {
+        question: "Can H-1B and H-4 family members still buy Obamacare coverage in 2027?",
+        answer:
+          "Yes. CMS states that lawfully present noncitizens outside the three eligible categories remain eligible to enroll in a qualified health plan through the Marketplace, if otherwise eligible. What ended on January 1, 2027 is the money: no premium tax credit (including advance payments) and no income-based cost-sharing reductions for their coverage, so the plan is full price.",
+      },
+      {
+        question: "Who still gets Marketplace subsidies from January 1, 2027?",
+        answer:
+          "U.S. citizens and nationals under the normal rules, and among noncitizens only lawful permanent residents (green card holders), Cuban and Haitian entrants, and Compact of Free Association migrants — each still subject to income rules: generally 100%–400% of the federal poverty line for the premium tax credit (the 400% cliff that returned for 2026), and a narrower 100%–250% on a Silver plan for income-based cost-sharing reductions.",
+      },
+      {
+        question: "Does this affect insurance through my employer?",
+        answer:
+          "No. Section 71301 of Public Law 119-21 limits Marketplace premium tax credits and cost-sharing reductions. It does not change employer-sponsored coverage. In fact, the IRS rules already denied the premium tax credit for months when a person could enroll in affordable, minimum-value employer coverage — tested on the employee-only premium for the worker and on family-coverage cost for a spouse or dependent — so many H-1B employees with an employer offer had no Marketplace credit to lose. Being offered COBRA after a layoff does not by itself block the credit; enrolling in COBRA does. For 2027 plan years the affordability percentage is 10.22% of household income (IRS Rev. Proc. 2026-26), and losing a subsidy alone does not guarantee mid-year employer-plan enrollment — confirm HIPAA special enrollment and Section 125 election-change rights with HR before dropping Marketplace coverage.",
+      },
+      {
+        question: "What are the two January 31, 2027 deadlines?",
+        answer:
+          "General Open Enrollment on HealthCare.gov runs through January 31, 2027 for everyone, including H-1B and H-4 families paying full price, with coverage generally starting February 1. Separately, there is an exceptional circumstances special enrollment period on the federal platform (FFE and SBE-FP states — the HealthCare.gov states; standalone State-based Marketplaces set their own mechanics), December 16, 2026 through January 31, 2027, for noncitizen consumers who lost APTC in auto re-enrollment because of the new rules and did not update their application by December 15, 2026 (the original January 1 plan-selection cutoff in CMS's November 25 memo, before the December extension moved January 1 selection to December 22, 2026). CMS says only consumers it notifies are eligible. It is aimed at people who are still eligible — green card holders, Cuban/Haitian entrants, COFA migrants — not at restoring credits for H-1B or H-4 status.",
+      },
+      {
+        question: "We have a U.S. citizen child. Does the whole family lose savings?",
+        answer:
+          "Eligibility is person by person. The limit applies to the coverage of a noncitizen outside the three categories; a U.S. citizen child or spouse is not barred by it, though normal income and other rules still apply. Expect a split eligibility result in a mixed-status household and rely on the updated 2027 application's determination rather than splitting last year's credit by hand. A citizen child may also qualify for Medicaid or CHIP under state income and residency rules, and any APTC received must be reconciled on Form 8962 using Form 1095-A — from tax year 2026 there is no cap on repaying excess APTC.",
+      },
+      {
+        question: "Our green cards are pending. Does a pending I-485 count?",
+        answer:
+          "No. The category is lawful permanent residents — people who have actually been granted permanent residence. An approved I-140, a pending I-485, or an employment authorization document does not put an H-1B or H-4 family member on the list. Savings under the normal rules become possible once permanent residence is granted.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
